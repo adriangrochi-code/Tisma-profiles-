@@ -15,18 +15,18 @@ Definiciones: Tisma Slicer a6b4f62 (PrusaSlicer), OrcaSlicer 1d577ea, Creality P
 
 | Variable | Tipo | Dónde | Qué es | En PrusaSlicer |
 |---|---|---|---|---|
-| `first_layer_temperature` | lista de enteros | `start`, `toolchange` (1031) | First layer nozzle temperature | `first_layer_temperature` |
-| `first_layer_bed_temperature` | lista de enteros | `start` (1022) | First layer bed temperature | `first_layer_bed_temperature` |
-| `layer_z` | número | `layer_change`, `before_layer_change`, `end`, `toolchange` (960) | Height of the current layer above the print bed, measured to the top of the layer | `layer_z` |
-| `max_layer_z` | número | `end` (600) | Maximal layer Z | `max_layer_z` |
-| `max_print_height` | número | `end`, `start` (549) | Max print height | `max_print_height` |
-| `z_offset` | número | `end` (521) | Z offset | `z_offset` |
-| `print_bed_max` | lista de números | `start`, `end` (411) | Top-right corner of print bed bounding box | `print_bed_max` |
-| `travel_speed` | número | `start`, `end`, `toolchange` (360) | Speed for travel moves (jumps between distant extrusion points) | `travel_speed` |
+| `first_layer_temperature` | lista de enteros | `start`, `toolchange` (1001) | First layer nozzle temperature | `first_layer_temperature` |
+| `first_layer_bed_temperature` | lista de enteros | `start` (992) | First layer bed temperature | `first_layer_bed_temperature` |
+| `layer_z` | número | `before_layer_change`, `layer_change`, `end`, `toolchange` (930) | Height of the current layer above the print bed, measured to the top of the layer | `layer_z` |
+| `max_layer_z` | número | `end` (570) | Maximal layer Z | `max_layer_z` |
+| `max_print_height` | número | `end`, `start` (525) | Max print height | `max_print_height` |
+| `z_offset` | número | `end` (497) | Z offset | `z_offset` |
+| `print_bed_max` | lista de números | `start`, `end` (381) | Top-right corner of print bed bounding box | `print_bed_max` |
+| `travel_speed` | número | `start`, `end`, `toolchange` (330) | Speed for travel moves (jumps between distant extrusion points) | `travel_speed` |
 | `nozzle_diameter` | lista de números | `start` (291) | This is the diameter of your extruder nozzle (for example: 0.5, 0.35 etc.) | `nozzle_diameter` |
 | `idle_temperature` | lista de enteros | `start`, `toolchange` (289) | Idle temperature | `idle_temperature` |
-| `layer_num` | entero | `toolchange`, `layer_change`, `before_layer_change`, `end` (278) | Zero-based index of the current layer (i.e | `layer_num` |
 | `first_layer_print_min` | lista de números | `start` (266) | Bottom-left corner of first layer bounding box | `first_layer_print_min` |
+| `layer_num` | entero | `toolchange`, `layer_change`, `before_layer_change`, `end` (248) | Zero-based index of the current layer (i.e | `layer_num` |
 | `first_layer_print_max` | lista de números | `start` (242) | Top-right corner of first layer bounding box | `first_layer_print_max` |
 | `filament_type` | lista de textos | `start`, `toolchange` (219) | The filament material type for use in custom G-codes | `filament_type` |
 | `initial_tool` | entero | `start`, `toolchange` (196) | Zero-based index of the first extruder used in the print | `initial_tool` |
@@ -35,10 +35,10 @@ Definiciones: Tisma Slicer a6b4f62 (PrusaSlicer), OrcaSlicer 1d577ea, Creality P
 | `filament_notes` | lista de textos | `start` (154) | You can put your notes regarding the filament here | `filament_notes` |
 | `chamber_temperature` | lista de enteros | `start` (136) | Chamber temperature | `chamber_temperature` |
 | `temperature` | lista de enteros | `start`, `toolchange`, `before_layer_change` (135) | Nozzle temperature | `temperature` |
-| `layer_height` | número | `start` (133) | Layer height | `layer_height` |
 | `chamber_minimal_temperature` | lista de enteros | `start` (116) | Chamber minimal temperature | `chamber_minimal_temperature` |
 | `next_extruder` | entero | `toolchange` (112) | Index of the extruder that is being loaded | `next_extruder` |
 | `retract_length` | lista de números | `start` (105) | Retraction Length | `retract_length` |
+| `layer_height` | número | `start` (103) | Layer height | `layer_height` |
 | `printer_model` | texto | `start` (98) | Type of the printer | `printer_model` |
 | `is_extruder_used` | lista de sí/no | `start`, `end`, `layer_change` (97) | Is extruder used? | `is_extruder_used` |
 | `first_layer_print_min_0` |  | `end`, `start` (84) |  |  |
@@ -471,8 +471,8 @@ Definiciones: Tisma Slicer a6b4f62 (PrusaSlicer), OrcaSlicer 1d577ea, Creality P
 
 | Variable | Tipo | Dónde | Qué es | En PrusaSlicer |
 |---|---|---|---|---|
-| `material_print_temperature_layer_0` | número | `start` (65) | Printing Temperature Initial Layer | `first_layer_temperature` |
-| `material_bed_temperature_layer_0` | número | `start` (51) | Build Plate Temperature Initial Layer | `first_layer_bed_temperature` |
+| `material_print_temperature_layer_0` | número | `start` (95) | Printing Temperature Initial Layer | `first_layer_temperature` |
+| `material_bed_temperature_layer_0` | número | `start` (81) | Build Plate Temperature Initial Layer | `first_layer_bed_temperature` |
 | `machine_depth` | número | `end` (31) | Machine Depth |  |
 | `material_print_temperature` | número | `start` (26) | Printing Temperature | `temperature` |
 | `material_bed_temperature` | número | `start` (19) | Build Plate Temperature | `bed_temperature` |

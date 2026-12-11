@@ -45,6 +45,42 @@ changes.
   they need a new PR, only when the owner asks.
 - Commit 0892fa7 carries the spec session's id in its Claude-Session line by mistake (history not rewritten).
 
+## G-code safety audit (owner, 2026-12-11: «revisa los gcodes para que sean los correctos»)
+
+Work resumed in a fresh container (the earlier scratchpad was gone): Tisma Slicer a6b4f62 and UVtools de8580d fetched
+again, tools/fetch_sources.py run, the pack converted as CI does. The engine could not be built: `tisma_engine` is
+disabled on GitHub, so `validate.py` was not run for this change (the owner works on the engine locally now).
+- Text: check_gcode_sources, every template equal to its source, 0 differences; check_pack 0 problems.
+- Beds: the pack's bed equals the OrcaSlicer-family source's printable_area in all 901 such variants (only the belt
+  printers differ, on purpose); Cura's centre-origin beds (deltas, Flashforge, Malyan…) are converted centred.
+- New tools/audit_gcode_safety.py (CI report, does not fail): homing, heat before extrusion (with what each source
+  program adds: PrusaSlicer/OrcaSlicer family M104 before and M109 after the start G-code, Creality Print M109
+  before, Cura M190/M109 before unless its temperature settings are in the template; Cura turns nozzles and bed off
+  after the end G-code), heaters off at the end, literal moves outside the bed or above the height, and Prusa model
+  checks fed a value that is not a firmware code. Numbers on the pack of this change: start_no_home 41, start_cold_
+  extrude 75, start_no_heat 2, end_no_heater_off 21, end_no_bed_off 64, out_of_bed 108, over_height 11,
+  model_code 0. All of them were looked at: firmware procedures (Anycubic G9111, BQ M800/M801, RRF G32/M0,
+  Flashforge 5M/A5 firmware start, Malyan G161), purge/park/wipe areas outside the printable area (Bambu, QIDI,
+  LulzBot, Raise3D), printers without a heated bed (Mega Zero, Dremel 3D20, M3D, Eazao clay, chocolate printers),
+  and source purges that extrude before M109 as the source program does too.
+- Owner's decisions (2026-12-11): Geeetech E180, GiantArm D200, Me Creator, Me Creator 2, Me Ducer (30 variants)
+  take start and end from Cura's definition of the same machine (convert.GCODE_FROM_CURA_DEFINITION: the bundle's
+  shared purge runs to Y200 on beds 130-180 mm deep); gCreate gMax 2 Pro and gMax 2 Dual 2in1 (6) take the end
+  G-code of the bundle's gMax 2 (convert.GCODE_KEY_FROM_SECTION: PrusaSlicer's default end leaves the bed on).
+  Kept as the source by the owner: Creality CR-100 (Cura's generic Creality start draws its purge to Y200 on a
+  100 mm bed; firmware clamps it) and WonderMaker ZR / ZR Ultra / ZR Ultra S (end is only ";PRINT_END"; Klipper's
+  idle timeout turns the heaters off). Left as the source, not asked: Flashforge Creator 5 / 5 Pro end (retract
+  only; firmware ends the job), gMax 1.5XT Plus end (Cura says no heated bed).
+- Prusa MINI (tester report via the owner, 2026-12-10: no thumbnail or stats on the printer, the start nearly
+  scratched the sheet, "something not recognised" with PrusaSlicer's official start G-code): the four MINI profiles
+  (PrusaResearch MINI & MINI+, MINI & MINI+ Input Shaper; Orca Prusa MINI, MINI IS) carry their source's start and
+  end exactly; printer_model is "MINI" where the template uses it; z_offset 0; first layer 0.2-0.3 mm; bed 180 x
+  180. Nothing in the pack explains it. Pending: the .gcode/.bgcode that was printed and the profile used. The
+  thumbnails (gcode.thumbnails) and print stats/progress (gcode.progress) are written by the engine, not the pack.
+  PrusaSlicer's official template with `[printer_model]` pasted into the Orca "Prusa MINI" profile would get "Prusa
+  MINI" (OrcaSlicer's name), which the printer refuses: Orca's own template writes "MINI" literally.
+- Pause relayed by QA on 2026-11-24 («pause all work until further notice»): lifted by the owner's request here.
+
 ## Prerelease pack-2026.11.23-9735510
 
 Published 2026-11-23 15:21 UTC (release.yml run 45203705029, prerelease from profiles/next 9735510) on the owner's yes

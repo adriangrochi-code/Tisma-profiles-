@@ -77,6 +77,9 @@ jobs:
       - name: Every printer's G-code as its source has it
         run: python3 tools/check_gcode_sources.py pack upstream.args "source/${{ steps.src.outputs.dir }}" source/src/libslic3r/PrintConfig.cpp
 
+      - name: Safety audit of every printer's start and end G-code (report)
+        run: python3 tools/audit_gcode_safety.py pack
+
       - name: docs/GCODE_VARIABLES.md in step with the pack
         run: |
           python3 tools/gcode_variables.py pack gcode_variables.md --defs prusaslicer=source/src/libslic3r/PrintConfig.cpp --defs orcaslicer=upstream/OrcaSlicer/src/libslic3r/PrintConfig.cpp --defs crealityprint=upstream/CrealityPrint/src/libslic3r/PrintConfig.cpp --defs elegooslicer=upstream/ElegooSlicer/src/libslic3r/PrintConfig.cpp --cura upstream/Cura --sources-json sources.json

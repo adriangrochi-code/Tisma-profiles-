@@ -302,6 +302,14 @@ G-code y hereda uno genérico de cambiador de herramientas (`PRINT_START` con te
 controles, la limpieza de boquilla ni la malla de cama del U1; lleva el de «Snapmaker U1 (0.4 nozzle)» de Snapmaker
 Orca (decisión del 16-11-2026).
 
+**G-code de otra fuente de la misma máquina** (`source.decision` en el bloque, decisión del 11-12-2026): el inicio
+común del paquete de PrusaSlicer de Geeetech traza la línea de purga hasta Y200, más larga que la cama de sus
+impresoras chicas. La E180, GiantArm D200, Me Creator, Me Creator 2 y Me Ducer llevan el bloque entero (inicio y fin)
+de la definición de Cura de la misma máquina, con la purga a la medida de su cama (E180: hasta Y120); el bloque es
+`cura` y `source_program`, y el resto de la impresora sigue siendo del paquete. Las gCreate gMax 2 Pro y gMax 2 Dual
+2in1 no tienen fin en el paquete y el de PrusaSlicer por defecto deja la cama caliente prendida: llevan el fin de la
+gMax 2 del mismo paquete (`from` nombra esa sección).
+
 **G-code de Cura corregido por decisión del dueño** (`source.decision` en el bloque, decisión del 17-11-2026): la
 Z-Bolt Classic tiene en Cura su G-code de fin como una expresión guardada como texto fijo (`default_value`, desde el
 commit 22f7d30 de Cura), así que Cura la envía tal cual y la impresora recibe líneas que empiezan con comilla. Se lee
@@ -461,6 +469,12 @@ paquete, da exactamente su `profile.settings`.
   escrita como lista JSON (`machine_start_gcode` de las Prusa CORE One y MK4S HF, SeeMeCNC, TwoTrees SK1 y BLOCKS
   RF50 en OrcaSlicer) se lee como el programa: los elementos unidos con una coma. Las opciones sí/no que terminan en
   `_gcode` (`emit_machine_limits_to_gcode`) no son G-code y no van en `templates`.
+- **Auditoría de seguridad del G-code** (`tools/audit_gcode_safety.py`, en la CI como informe, sin fallar): lee el
+  inicio y el fin de cada impresora FFF y lista los que no van al origen, extruyen antes de esperar la temperatura,
+  no apagan los calentadores, salen de la cama o pasan la altura, o mandan a una comprobación de modelo de Prusa
+  (`M862.3 P "[printer_model]"`) un valor que no es un código de firmware. Cuenta lo que agrega cada programa alrededor
+  del inicio y del fin (Cura apaga hotends y cama él mismo; Creality Print espera la temperatura antes del inicio).
+  Lo que lista hoy lo hace también el programa de origen.
 - **Toda impresora FFF tiene G-code de inicio y de fin** (`check_pack`: «fff variants with a start G-code»). Si su
   fuente no los define, se usa lo que usa el programa: el valor por defecto de Tisma Slicer para un paquete (`from`:
   `PrintConfig.cpp`) o la expresión de Cura evaluada (`evaluated`).

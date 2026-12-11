@@ -84,6 +84,11 @@ def main():
                     if g['from'].get(k) == 'PrintConfig.cpp':
                         # The program's default: only when no section sets the key.
                         want[k] = convert.gcode_text(defaults.get(key)) if key not in c else None
+                    elif key not in c and src.get('decision') and g['from'].get(k):
+                        # A key the printer does not set, taken from a sibling section by the owner's decision
+                        # (convert.GCODE_KEY_FROM_SECTION): the text of the section that "from" names.
+                        want[k] = convert.gcode_text(
+                            bundle(src['bundle']).flat('printer', g['from'][k], everything).get(key))
                     else:
                         want[k] = convert.gcode_text(c.get(key))
             for k, text in t.items():

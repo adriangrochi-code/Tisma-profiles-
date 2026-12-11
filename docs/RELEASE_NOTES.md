@@ -7,6 +7,10 @@ VertexSlice 1d6ad28; las Bambu Lab, de Bambu Studio 930fe93, y varias QIDI, Anyc
 
 ## Qué cambia desde pack-2026.11.10-dcb4250
 
+- **Purga a la medida de la cama en las Geeetech chicas** (E180, GiantArm D200, Me Creator, Me Creator 2 y Me Ducer):
+  el inicio común del paquete de PrusaSlicer trazaba la línea hasta Y200, más que su cama; ahora llevan el inicio y el
+  fin de la definición de Cura de cada una. Las gCreate gMax 2 Pro y gMax 2 Dual 2in1 apagan la cama al terminar
+  (fin de la gMax 2 del mismo paquete). Cada inicio y fin pasa además por una auditoría de seguridad en la CI.
 - **Toda impresora FDM tiene G-code de inicio y de fin, igual al de su origen.** 53 variantes no tenían inicio y 65 no
   tenían fin: las Prusa CORE One, CORE One HF, CORE One L HF y MK4S HF, las SeeMeCNC, la TwoTrees SK1 y la BLOCKS RF50
   de OrcaSlicer (su G-code escrito como lista), las gCreate gMax 1.5XT Plus y gMax 2 Pro (su paquete no lo define y

@@ -550,12 +550,124 @@ def sibling_gcode(b, name, sources, stats):
             'relative_extrusion': block['relative_extrusion']}
 
 
+# =====================================================================================================================
+# G-code of the same machine from another source (owner's decision)
+# =====================================================================================================================
+#
+# GCODE_FROM_CURA_DEFINITION
+#   What: printers of a PrusaSlicer-format bundle whose start G-code does not fit the machine, given the whole G-code
+#         block (start and end) of UltiMaker Cura's own definition of the same machine instead.
+#   Key:  (bundle id, printer_model of the bundle section) -> (Cura definition id, decision text).
+#   Why:  Geeetech.ini shares one start G-code among all its printers; its purge line runs from Y20 to Y200, longer
+#         than the bed of its small printers (E180: 130 mm deep). Cura defines each of these machines with a purge
+#         line that fits its bed (E180: Y10 to Y120), on the same bed size as the bundle.
+#   Effect: the block is Cura's (dialect "cura", origin "source_program", source.decision), the rest of the printer
+#         (bed, limits, retraction, variants) stays the bundle's. A printer that is not in the Cura checkout keeps
+#         the bundle's G-code.
+#   Overdoing it: only for machines whose Cura definition describes the same printer and bed; a definition of another
+#         machine would give it a wrong G-code. check_gcode_sources compares the block with Cura's text.
+GEEETECH_PURGE_DECISION = (
+    "owner, 2026-12-11: Geeetech.ini's shared start G-code draws its purge line to Y200, past the bed of this "
+    "printer; Cura's definition of the same machine has a purge line that fits its bed")
+GCODE_FROM_CURA_DEFINITION = {
+    ('Geeetech', 'E180'): ('geeetech_E180', GEEETECH_PURGE_DECISION),
+    ('Geeetech', 'GiantArmD200'): ('geeetech_GiantArmD200', GEEETECH_PURGE_DECISION),
+    ('Geeetech', 'MeCreator'): ('geeetech_MeCreator', GEEETECH_PURGE_DECISION),
+    ('Geeetech', 'MeCreator2'): ('geeetech_MeCreator2', GEEETECH_PURGE_DECISION),
+    ('Geeetech', 'MeDucer'): ('geeetech_MeDucer', GEEETECH_PURGE_DECISION),
+}
+CURA_REPOSITORY = 'https://github.com/Ultimaker/Cura'
+_cura_readers = {}  # Cura checkout folder -> upstream.CuraDefinitions (read once per run)
+
+
+def cura_definition_gcode(b, c, rel, sources, stats):
+    """The G-code block of a GCODE_FROM_CURA_DEFINITION printer, from Cura's definition of the same machine.
+
+    b       -- the bundle (its id selects the rule)
+    c       -- the printer's resolved section (its printer_model selects the rule)
+    rel     -- the bundle's relative extrusion (use_relative_e_distances), used when Cura's definition does not say
+    sources -- the checkouts of the source programs (--upstream); Cura's must be given
+    stats   -- counters of the conversion
+
+    Returns the block (as printer_gcode builds it for a Cura printer, with source.decision), or None when the printer
+    has no rule, the Cura checkout is missing or the definition is not in it."""
+    rule = GCODE_FROM_CURA_DEFINITION.get((b.id, c.get('printer_model')))
+    have = sources.repos.get(CURA_REPOSITORY)
+    if not rule or not have:
+        return None
+    definition, decision = rule
+    if have[0] not in _cura_readers:
+        _cura_readers[have[0]] = upstream.CuraDefinitions(os.path.join(have[0], 'resources'))
+    block = upstream.cura_machine_gcode(_cura_readers[have[0]], definition)
+    if not block or not block['templates'].get('start'):
+        return None
+    stats["printer G-code from Cura's definition of the same machine (owner's decision)"] += 1
+    out = {'dialect': 'cura', 'origin': 'source_program',
+           'source': {'repository': CURA_REPOSITORY, 'commit': have[1], 'preset': block['preset'],
+                      'decision': decision},
+           'templates': {k: v for k, v in block['templates'].items() if v},
+           'relative_extrusion': rel if block['relative_extrusion'] is None else block['relative_extrusion']}
+    out['keys'] = {k: v for k, v in block['keys'].items() if k in out['templates']}
+    out['from'] = {k: v for k, v in block['from'].items() if k in out['templates']}
+    # The machine's flavor stays the bundle's: Cura's (block['flavor']) is not passed on.
+    for k in ('expressions', 'evaluated'):
+        if block.get(k):
+            out[k] = block[k]
+    return out
+
+
+# --- G-code keys from a sibling section of the same bundle ---
+#
+# GCODE_KEY_FROM_SECTION
+#   What: printers of a PrusaSlicer-format bundle that set no value for a G-code key anywhere in their inheritance,
+#         given that key from a sibling section of the same bundle instead of Tisma Slicer's default.
+#   Key:  (bundle id, printer_model) -> {bundle key: (section, decision text)}.
+#   Why:  gCreate.ini gives no end_gcode to the gMax 2 Pro and gMax 2 Dual 2in1; PrusaSlicer's default end G-code
+#         ("M104 S0", "G28 X0", "M84") leaves the heated bed on. The bundle's gMax 2 section has an end G-code for the
+#         same frame that turns hotend and bed off.
+#   Effect: the key's text is the section's (block "from" names that section; source.decision records why). A printer
+#         that sets the key itself keeps its own.
+GCODE_KEY_FROM_SECTION = {
+    ('gCreate', 'GMAX2PRO'): {'end_gcode': (
+        '*gCreate gMax 2*',
+        "owner, 2026-12-11: gCreate.ini sets no end G-code for the gMax 2 Pro and PrusaSlicer's default leaves the "
+        "heated bed on; the end G-code of the bundle's gMax 2 is used")},
+    ('gCreate', 'GMAX2DUAL2IN1'): {'end_gcode': (
+        '*gCreate gMax 2*',
+        "owner, 2026-12-11: gCreate.ini sets no end G-code for the gMax 2 Dual 2in1 (one hotend) and PrusaSlicer's "
+        "default leaves the heated bed on; the end G-code of the bundle's gMax 2 is used")},
+}
+
+
+def section_gcode_keys(b, c, everything, templates, keys, origin, stats):
+    """Applies GCODE_KEY_FROM_SECTION to a bundle printer's G-code (templates, keys and origin, changed in place).
+
+    Returns the decisions applied (a list of texts, empty when none)."""
+    decisions = []
+    for key, (section, decision) in GCODE_KEY_FROM_SECTION.get((b.id, c.get('printer_model')), {}).items():
+        if key in c:
+            continue  # the printer sets it itself
+        text = gcode_text(b.flat('printer', section, everything).get(key))
+        if not text:
+            continue
+        neutral = PRINTER_KEYS[key]
+        templates[neutral], keys[neutral] = text, key
+        origin[neutral] = b.defined_in('printer', section, key, everything)
+        decisions.append(decision)
+        stats["printer G-code key from a sibling section (owner's decision)"] += 1
+    return decisions
+
+
 def printer_gcode(b, name, c, everything, sources, stats, filament_names=frozenset()):
     """The printer's G-code block: from the source program when the bundle was converted from another one and its
     checkout is given, else from the bundle."""
     sibling = sibling_gcode(b, name, sources, stats)
     if sibling is not None:
         return sibling
+    other = cura_definition_gcode(b, c, flag(c['use_relative_e_distances']) if 'use_relative_e_distances' in c
+                                  else None, sources, stats)
+    if other is not None:
+        return other
     src = sources.of(b, stats)
     rel = flag(c['use_relative_e_distances']) if 'use_relative_e_distances' in c else None
     if src and src[3] is not None:
@@ -582,9 +694,12 @@ def printer_gcode(b, name, c, everything, sources, stats, filament_names=frozens
             return out
         stats['printer G-code from the bundle: not in the source program (%s)' % dialect] += 1
     templates, keys, origin = bundle_gcode(b, 'printer', name, c, everything, PRINTER_KEYS)
+    decisions = section_gcode_keys(b, c, everything, templates, keys, origin, stats)
     out = {'dialect': 'prusaslicer', 'origin': 'converted_bundle' if src else 'bundle',
            'source': {'bundle': b.id, 'section': name}, 'templates': templates, 'keys': keys, 'from': origin,
            'relative_extrusion': rel}
+    if decisions:
+        out['source']['decision'] = '; '.join(decisions)
     if src:
         # The program the bundle was converted from (its dialect, when the pack reads it), and its repository.
         out['source'].update({'program': src[0], 'repository': src[1], 'commit': src[2]})
@@ -1721,7 +1836,11 @@ def main():
                 sources.matched.add(b.path)
                 if block.get('values'):
                     renames.add(block['dialect'], 'printer', block['values'], c)
-            elif block and block.get('origin') == 'source_program' and block['dialect'] == 'cura':
+            elif block and block.get('origin') == 'source_program' and block['dialect'] == 'cura' and \
+                    sources.of(b, w.stats):
+                # A bundle converted from Cura: its values against the definition's, for the names table. A
+                # PrusaSlicer bundle printer given Cura's G-code (GCODE_FROM_CURA_DEFINITION) is not compared: its
+                # values are the bundle's own, not a conversion of Cura's.
                 defs = sources.of(b, w.stats)[3]
                 values, _, _ = defs.resolve(block['source']['preset'])
                 renames.add('cura', 'printer', {k: dv for k, (dv, ex) in values.items()

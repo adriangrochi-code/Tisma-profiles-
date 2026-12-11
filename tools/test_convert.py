@@ -359,6 +359,47 @@ class OwnerDecisions(unittest.TestCase):
         self.assertEqual(list(b.models), ['Vertex K8400'])
         self.assertEqual([n for k, n in b.sections if k == 'printer'], ['Vertex K8400 0.35 nozzle'])
 
+    def test_gcode_from_curas_definition_of_the_same_machine(self):
+        # Geeetech.ini of Tisma Slicer a6b4f62: the E180 (bed 125 x 130) shares a start G-code whose purge runs to
+        # Y200; Cura 5bea2f8 geeetech_E180.def.json draws it to Y120.
+        with tempfile.TemporaryDirectory() as d:
+            os.makedirs(os.path.join(d, 'resources', 'definitions'))
+            json.dump({'overrides': {'machine_start_gcode': {'default_value': 'G28\nG1 X0.1 Y120.0 Z1.2 E30'},
+                                     'machine_end_gcode': {'default_value': 'M104 S0'}}},
+                      open(os.path.join(d, 'resources', 'definitions', 'geeetech_E180.def.json'), 'w'))
+
+            class Sources:
+                repos = {convert.CURA_REPOSITORY: (d, 'abc')}
+
+            class B:
+                id = 'Geeetech'
+            stats = collections.Counter()
+            block = convert.cura_definition_gcode(B(), {'printer_model': 'E180'}, True, Sources(), stats)
+            self.assertIsNone(convert.cura_definition_gcode(B(), {'printer_model': 'A10Pro'}, True, Sources(), stats))
+        self.assertEqual(block['dialect'], 'cura')
+        self.assertEqual(block['templates']['start'], 'G28\nG1 X0.1 Y120.0 Z1.2 E30')
+        self.assertEqual(block['source']['preset'], 'geeetech_E180')
+        self.assertIn('owner', block['source']['decision'])
+        self.assertNotIn('flavor', block)  # the machine's flavor stays the bundle's
+
+    def test_gcode_key_from_a_sibling_section(self):
+        # gCreate.ini of Tisma Slicer a6b4f62: the gMax 2 Pro sets no end_gcode; the gMax 2 section has one.
+        with tempfile.TemporaryDirectory() as d:
+            path = os.path.join(d, 'gCreate.ini')
+            with open(path, 'w') as f:
+                f.write('[vendor]\nname = gCreate\n\n[printer_model:GMAX2PRO]\nname = gMax 2 Pro\n\n'
+                        '[printer:*common*]\nlayer_gcode = ;AFTER\n\n'
+                        '[printer:*gCreate gMax 2*]\ninherits = *common*\nend_gcode = M104 S0 T0\\nM140 S0\n\n'
+                        '[printer:*gCreate gMax 2 Pro*]\ninherits = *common*\nprinter_model = GMAX2PRO\n\n'
+                        '[printer:gMax 2 Pro - 0.4mm nozzle]\ninherits = *gCreate gMax 2 Pro*\n')
+            b = convert.Bundle(path)
+        c = b.flat('printer', 'gMax 2 Pro - 0.4mm nozzle', b.sections)
+        templates, keys, origin = {'end': 'M104 S0'}, {'end': 'end_gcode'}, {'end': 'PrintConfig.cpp'}
+        decisions = convert.section_gcode_keys(b, c, b.sections, templates, keys, origin, collections.Counter())
+        self.assertEqual(templates['end'], 'M104 S0 T0\nM140 S0')
+        self.assertEqual(origin['end'], '*gCreate gMax 2*')
+        self.assertEqual(len(decisions), 1)
+
     def test_bed_from_the_manufacturers_slicer(self):
         # Creality.ini of Tisma Slicer a6b4f62: the CR-20 sets no bed_shape; Creality Print 59ae8cb "Creality CR-20
         # Pro 0.4 nozzle" has printable_area 0x0,220x0,220x220,0x220.
