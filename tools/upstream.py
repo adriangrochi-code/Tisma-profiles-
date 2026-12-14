@@ -49,8 +49,31 @@ ORCA_KEYS = {'machine_start_gcode': 'start', 'machine_end_gcode': 'end', 'before
 CURA_KEYS = {'machine_start_gcode': 'start', 'machine_end_gcode': 'end'}
 CURA_EXTRUDER_KEYS = {'machine_extruder_start_code': 'extruder_start', 'machine_extruder_end_code': 'extruder_end'}
 NON_GCODE = {'machine_start_gcode', 'machine_end_gcode'}  # Cura keys that are G-code without the suffix rule
-# Options of the OrcaSlicer family whose name ends in "_gcode" but are yes/no, not G-code (PrintConfig.cpp: coBool).
-NOT_TEXT = {'emit_machine_limits_to_gcode', 'export_gcode'}
+# Options of the OrcaSlicer family whose name ends in "_gcode" but are yes/no, not G-code (PrintConfig.cpp: coBool;
+# belt_inclined_gcode is VertexSlice's, 1d6ad28). They are machine values, never templates.
+NOT_TEXT = {'emit_machine_limits_to_gcode', 'export_gcode', 'belt_inclined_gcode'}
+
+# ORCA_PRINTER_GCODE_OPTIONS
+#   What: every G-code option of a printer preset in the OrcaSlicer family: the single-text ("coString") options
+#         whose name ends in "_gcode" in s_Preset_printer_options (Preset.cpp) of OrcaSlicer 1d577ea, Creality Print
+#         59ae8cb, Elegoo Slicer 2d507e3, Bambu Studio 930fe93, QIDI Studio 21d4745, Anycubic Slicer Next 6103ed8,
+#         Orca-Flashforge c45cc82 and Snapmaker Orca 9921461 (their union).
+#   Why:  a key of a preset file that is not an option of the program is dropped when the program loads the file
+#         (PrintConfigDef::handle_legacy empties an unknown key; Preset::remove_invalid_keys), so its text is never
+#         printed. The pack must not carry it as a template: OrcaSlicer's Raise3D Pro3 writes its tool change under
+#         "toolchange_gcode" (PrusaSlicer's name) next to an empty "change_filament_gcode", and its WonderMaker ZR
+#         Ultra a "filament_swap_gcode"; VertexSlice's IdeaFormer IR3 V2 a yes/no "belt_inclined_gcode".
+#   Overdoing it: a new G-code option of a later version of a program must be added here, or the pack leaves it
+#         out; tools/check_gcode_sources.py reads the programs' own lists and fails on it.
+ORCA_PRINTER_GCODE_OPTIONS = {
+    'file_start_gcode', 'machine_start_gcode', 'machine_end_gcode', 'before_layer_change_gcode',
+    'printing_by_object_gcode', 'layer_change_gcode', 'time_lapse_gcode', 'wrapping_detection_gcode',
+    'change_filament_gcode', 'change_extrusion_role_gcode', 'machine_pause_gcode', 'template_custom_gcode'}
+
+# ORCA_LEGACY_GCODE_KEYS
+#   Old names of G-code options that the family's programs still read (PrintConfigDef::handle_legacy in every
+#   PrintConfig.cpp listed above): old name -> the option it is read as.
+ORCA_LEGACY_GCODE_KEYS = {'tool_change_gcode': 'change_filament_gcode'}
 
 
 def bundle_source(path):
@@ -130,30 +153,132 @@ class CuraDefinitions:
                     continue
                 self.defs[os.path.basename(f)[:-len('.def.json')]] = (os.path.join(kind, os.path.basename(f)), d)
 
-    def resolve(self, def_id, depth=0):
-        """({key: (default_value or None, value expression or None)}, {key: file}, metadata) of a definition."""
+    def properties(self, def_id, depth=0):
+        """The "default_value" and "value" properties that the overrides of a definition and of its parents state,
+        merged as Cura does: ({key: {property: what the file says}}, {key: file that last touched it}, metadata).
+
+        Cura (Uranium, UM/Settings/DefinitionContainer.py: _resolveInheritance, _mergeDicts) merges the files of the
+        "inherits" chain key by key and property by property, the child over the parent. So a child that states
+        only "default_value" does not take away a "value" its parent stated, and the reverse."""
         path, d = self.defs[def_id]
-        values, where, meta = {}, {}, {}
+        props, where, meta = {}, {}, {}
         if d.get('inherits') and depth < 30:
-            values, where, meta = self.resolve(d['inherits'], depth + 1)
+            props, where, meta = self.properties(d['inherits'], depth + 1)
+            props = {k: dict(v) for k, v in props.items()}
         meta = dict(meta, **d.get('metadata', {}))
         for k, o in (d.get('overrides') or {}).items():
             if not isinstance(o, dict):
                 continue
-            dv = o.get('default_value', o.get('default value'))
-            ex = o.get('value')
-            if dv is None and ex is None:
-                continue
-            old = values.get(k, (None, None))
-            # A value expression wins over a default value (Cura), and an override of either replaces the other.
-            values[k] = (dv if dv is not None else (old[0] if ex is None else None), ex)
-            where[k] = path
-        # fdmprinter.def.json declares the settings in "settings" with their default values.
-        for k, dv in _setting_defaults(d.get('settings') or {}):
-            if k not in values:
-                values[k] = (dv, None)
+            own = {}
+            # "default value" (with a space) is not a property of Cura, which ignores it and keeps the parent's
+            # G-code; the two definitions that write it (seckit_skgo, seckit_sktank, their end G-code) mean
+            # "default_value", and the pack takes their text (docs/FORMAT.md).
+            if 'default_value' in o or 'default value' in o:
+                own['default_value'] = o.get('default_value', o.get('default value'))
+            if 'value' in o:
+                own['value'] = o['value']
+            if own:
+                props.setdefault(k, {}).update(own)
                 where[k] = path
+        return props, where, meta
+
+    def resolve(self, def_id, depth=0):
+        """({key: (fixed value or None, value expression or None)}, {key: file}, metadata) of a definition.
+
+        The value of a setting, as Cura takes it (DefinitionContainer.getProperty): its "value" when one is stated
+        anywhere in the chain, else its "default_value". A "value" is a Python expression when it is a text, and a
+        fixed value when it is not (relative_extrusion: {"value": true}); an expression that is only a number or
+        yes/no ("False", "300") is that fixed value too. A text expression stays an expression (the G-code that
+        cura_text_expression evaluates). Settings that only fdmprinter.def.json declares give their default_value."""
+        props, where, meta = self.properties(def_id)
+        values = {}
+        for k, p in props.items():
+            if 'value' in p and isinstance(p['value'], str):
+                try:
+                    literal = ast.literal_eval(p['value'].strip())
+                except (ValueError, SyntaxError):
+                    literal = None
+                values[k] = (literal, None) if isinstance(literal, (bool, int, float)) else (None, p['value'])
+            elif 'value' in p:
+                values[k] = (p['value'], None)
+            elif p.get('default_value') is not None:
+                values[k] = (p['default_value'], None)
+        # fdmprinter.def.json declares the settings in "settings" with their default values.
+        chain, cur = [], def_id
+        while cur in self.defs and len(chain) < 30:
+            chain.append(cur)
+            cur = self.defs[cur][1].get('inherits')
+        for cur in reversed(chain):
+            path, d = self.defs[cur]
+            for k, dv in _setting_defaults(d.get('settings') or {}):
+                if k not in values:
+                    values[k] = (dv, None)
+                    where.setdefault(k, path)
         return values, where, meta
+
+    def effective(self, def_id, key, depth=0):
+        """The value Cura gives a setting of a definition, or None when it cannot be worked out here.
+
+        As resolve(), and with the "value" that fdmprinter.def.json itself declares for the setting, which holds
+        for every printer that does not state another one: relative_extrusion is declared there as
+        machine_gcode_flavor=="RepRap (RepRap)", so every RepRapFirmware printer of Cura extrudes in relative.
+        A "value" text is evaluated when it only compares, joins or chooses between fixed values and other settings
+        of the same definition (==, !=, and, or, not, +, a if test else b)."""
+        if def_id not in self.defs or depth > 8:
+            return None
+        declared, cur, hops = {}, def_id, 0
+        while cur in self.defs and hops < 30:
+            found = _find_setting(self.defs[cur][1].get('settings') or {}, key)
+            if found is not None:
+                declared = found
+                break
+            cur, hops = self.defs[cur][1].get('inherits'), hops + 1
+        props = {p: declared[p] for p in ('default_value', 'value') if p in declared}
+        props.update(self.properties(def_id)[0].get(key, {}))
+        if 'value' not in props:
+            return props.get('default_value')
+        if not isinstance(props['value'], str):
+            return props['value']
+
+        def ev(n):
+            if isinstance(n, ast.Constant) and isinstance(n.value, (str, bool, int, float)):
+                return n.value
+            if isinstance(n, ast.Name):
+                value = self.effective(def_id, n.id, depth + 1)
+                if value is None:
+                    raise ValueError(n.id)
+                return value
+            if isinstance(n, ast.BinOp) and isinstance(n.op, ast.Add):
+                return ev(n.left) + ev(n.right)
+            if isinstance(n, ast.IfExp):
+                return ev(n.body) if ev(n.test) else ev(n.orelse)
+            if isinstance(n, ast.Compare) and len(n.ops) == 1 and isinstance(n.ops[0], (ast.Eq, ast.NotEq)):
+                same = ev(n.left) == ev(n.comparators[0])
+                return same if isinstance(n.ops[0], ast.Eq) else not same
+            if isinstance(n, ast.UnaryOp) and isinstance(n.op, ast.Not):
+                return not ev(n.operand)
+            if isinstance(n, ast.BoolOp):
+                results = [ev(v) for v in n.values]
+                return all(results) if isinstance(n.op, ast.And) else any(results)
+            raise ValueError(type(n).__name__)
+
+        try:
+            return ev(ast.parse(props['value'].strip(), mode='eval').body)
+        except (ValueError, SyntaxError, TypeError):
+            return None
+
+
+def _find_setting(tree, key):
+    """The declaration of a setting ({property: value}) in a definition's "settings" tree, or None."""
+    for k, s in tree.items():
+        if not isinstance(s, dict):
+            continue
+        if k == key:
+            return s
+        found = _find_setting(s.get('children') or {}, key)
+        if found is not None:
+            return found
+    return None
 
 
 def _setting_defaults(tree):
@@ -222,8 +347,22 @@ def merged_compatible(vendor, converted=None):
     return {n: union for names, union in merged_groups(vendor, converted) for n in names}
 
 
-def _gcode_keys(values, table):
+def _gcode_keys(values, table, options=None):
+    """The G-code texts among a preset's values: {pack name: (source key, text)}.
+
+    values  -- the resolved values of a preset ({key: value})
+    table   -- the dialect's {source key: pack name} (ORCA_KEYS); a G-code key not in it keeps its own name
+    options -- the G-code options the program has for this kind of preset (ORCA_PRINTER_GCODE_OPTIONS), or None to
+               take every key that ends in "_gcode"; with it, a key the program does not have is left out, and an
+               old name (ORCA_LEGACY_GCODE_KEYS) is read as its option unless the preset states the option too"""
     out = {}
+    if options is not None:
+        renamed = {}
+        for k, v in values.items():
+            new = ORCA_LEGACY_GCODE_KEYS.get(k, k)
+            if new in options and (new == k or new not in values):
+                renamed[new] = v
+        values = renamed
     for k, v in values.items():
         if k in NOT_TEXT:
             continue
@@ -267,14 +406,19 @@ def orca_machine_gcode(vendor, name):
         return None
     values, where = vendor.resolve(key)
     templates, keys, origin = {}, {}, {}
-    for neutral, (k, v) in sorted(_gcode_keys(values, ORCA_KEYS).items()):
+    for neutral, (k, v) in sorted(_gcode_keys(values, ORCA_KEYS, ORCA_PRINTER_GCODE_OPTIONS).items()):
         templates[neutral] = unescape_cstyle(v) if isinstance(v, str) else v
         keys[neutral] = k
-        origin[neutral] = where[k]
+        # An option read from its old name (ORCA_LEGACY_GCODE_KEYS) comes from the file that writes the old name.
+        origin[neutral] = where.get(k) or next(where[old] for old, new in ORCA_LEGACY_GCODE_KEYS.items()
+                                               if new == k and old in where)
     rel = values.get('use_relative_e_distances')
+    # The machine's values for the variables of the macros: everything but the G-code itself (a text or, in a few
+    # presets, a list of texts) and the file's own labels. A yes/no whose name ends in "_gcode" (NOT_TEXT) is a value.
     return {'preset': key, 'templates': templates, 'keys': keys, 'from': origin,
             'relative_extrusion': None if rel is None else str(rel).strip() in ('1', 'true'),
-            'values': {k: v for k, v in values.items() if not (isinstance(v, str) and k.endswith('_gcode'))
+            'values': {k: v for k, v in values.items()
+                       if not (k.endswith('_gcode') and k not in NOT_TEXT and isinstance(v, (str, list)))
                        and k not in ('name', 'type', 'instantiation', 'from', 'setting_id')}}
 
 
@@ -354,6 +498,11 @@ def cura_machine_gcode(cura, def_id):
             keys[neutral] = k
             origin[neutral] = where[k]
     trains = meta.get('machine_extruder_trains') or {}
+    # Cura enables the first machine_extruder_count extruders of the trains a definition lists (Deltacomb: 4 trains,
+    # 1 extruder by default): the G-code of the others is never written.
+    count = cura.effective(def_id, 'machine_extruder_count')
+    if isinstance(count, int) and not isinstance(count, bool) and 0 < count < len(trains):
+        trains = {i: trains[i] for i in sorted(trains, key=lambda x: int(x))[:count]}
     for k, neutral in CURA_EXTRUDER_KEYS.items():
         per = []
         for i in sorted(trains, key=lambda x: int(x)):
@@ -371,9 +520,11 @@ def cura_machine_gcode(cura, def_id):
             keys[neutral] = k
             origin[neutral] = [cura.defs[trains[i]][0] if trains[i] in cura.defs else None
                                for i in sorted(trains, key=lambda x: int(x))]
-    rel = values.get('relative_extrusion', (False, None))[0]
+    # Cura's own value of relative_extrusion: stated by the definition, or fdmprinter's rule (relative with the
+    # "RepRap (RepRap)" flavor).
     out = {'preset': def_id, 'templates': templates, 'keys': keys, 'from': origin,
-           'relative_extrusion': bool(rel), 'flavor': values.get('machine_gcode_flavor', (None, None))[0]}
+           'relative_extrusion': bool(cura.effective(def_id, 'relative_extrusion')),
+           'flavor': cura.effective(def_id, 'machine_gcode_flavor')}
     if expressions:
         out['expressions'] = expressions
     if evaluated:

@@ -292,13 +292,75 @@ def put(settings, group, key, value):
     settings.setdefault(group, {})[key] = value
 
 
+# =====================================================================================================================
+# G-code texts of a bundle, as Tisma Slicer reads them
+# =====================================================================================================================
+#
+# A bundle (.ini) is read line by line (boost read_ini: the value is the text after "=", trimmed) and each value goes
+# through the reader of its option's type (libslic3r/Config.cpp of Tisma Slicer a6b4f62):
+#   - a printer's G-code is one text (coString): unescape_string_cstyle. "\n" is a line break, "\r" a return, a
+#     backslash before any other character is dropped. Quotes are not special: they stay.
+#   - a filament's G-code is a list of texts, one per extruder (coStrings): unescape_strings_cstyle. The texts are
+#     separated by ";"; a text in quotes is unescaped as above, a text without quotes is taken as it is up to the next
+#     ";" (its "\n" stays as two characters).
+
 def gcode_text(v):
+    """A single-text G-code option of a bundle (a printer's start_gcode, end_gcode...) as the program reads it, or
+    None when the bundle has none. v is the value as written in the .ini."""
     if v is None:
         return None
-    v = v.strip()
-    if len(v) >= 2 and v[0] == '"' and v[-1] == '"':
-        v = v[1:-1]
-    return v.replace('\\n', '\n').replace('\\"', '"').replace('\\\\', '\\')
+    return upstream.unescape_cstyle(v.strip())
+
+
+def gcode_texts(v):
+    """A list-of-texts G-code option of a bundle (a filament's start_filament_gcode, end_filament_gcode) as the
+    program reads it: the texts, one per extruder ([] when the value is empty or None). A value the program would
+    refuse (a quote that is not closed) gives the texts read up to there."""
+    out, text = [], (v or '').strip()
+    i, n = 0, len(text)
+    if not text:
+        return out
+    while True:
+        while i < n and text[i] in ' \t':
+            i += 1
+        if i == n:
+            return out
+        buf = []
+        if text[i] == '"':
+            i += 1
+            while i < n and text[i] != '"':
+                c = text[i]
+                if c == '\\':
+                    i += 1
+                    if i == n:
+                        return out
+                    c = {'r': '\r', 'n': '\n'}.get(text[i], text[i])
+                buf.append(c)
+                i += 1
+            if i == n:
+                return out
+            i += 1
+        else:
+            while i < n and text[i] != ';':
+                buf.append(text[i])
+                i += 1
+        out.append(''.join(buf))
+        if i == n:
+            return out
+        while i < n and text[i] in ' \t':
+            i += 1
+        if i == n or text[i] != ';':
+            return out
+        i += 1
+        if i == n:
+            out.append('')  # a ";" at the end: one more, empty, text
+            return out
+
+
+def filament_gcode_text(v):
+    """The filament G-code of the first extruder (the one a single-extruder print uses), or None."""
+    texts = gcode_texts(v)
+    return texts[0] if texts else None
 
 
 # Placeholders of the source G-code templates. Values known from the printer profile are written in; values that only
@@ -436,7 +498,7 @@ def bundle_gcode(b, kind, name, c, everything, keys):
     section sets takes the program's default (PRUSA_GCODE_DEFAULTS), with "PrintConfig.cpp" as its origin."""
     templates, source_keys, origin = {}, {}, {}
     for k, neutral in keys.items():
-        text = gcode_text(c.get(k))
+        text = gcode_text(c.get(k)) if kind == 'printer' else filament_gcode_text(c.get(k))
         if text:
             templates[neutral] = text
             source_keys[neutral] = k
@@ -454,6 +516,19 @@ FILAMENT_KEYS = {k: v for k, v in upstream.PRUSA_KEYS.items() if v.startswith('f
 
 # Cura's machine_gcode_flavor for Marlin, without saying which (fdmprinter.def.json).
 CURA_MARLIN = 'RepRap (Marlin/Sprinter)'
+
+# PROGRAM_DEFAULT_FLAVOR
+#   What: the firmware (gcode_flavor) a program uses for a printer whose profile states none, by the pack's dialect
+#         of the program: the default of the option in its PrintConfig.cpp, in the program's own value name.
+#           prusaslicer    gcfRepRapSprinter  "reprap"   Tisma Slicer a6b4f62
+#           orcaslicer...  gcfMarlinLegacy    "marlin"   OrcaSlicer 1d577ea, Creality Print 59ae8cb, Elegoo Slicer
+#                                                        2d507e3 and the manufacturers' slicers of sources.json
+#   Why:  four printers state none (OrcaSlicer's and Elegoo Slicer's M3D Enabler, Print4Taste's mycusini 2.0) and
+#         were written without machine.flavor, leaving the choice to the engine's own default.
+#   Effect: machine.flavor is the program's default, translated as any other (translation.FLAVORS), and the printer
+#         entry lists "machine.flavor" in from_program_default.
+PROGRAM_DEFAULT_FLAVOR = {'prusaslicer': 'reprap', 'orcaslicer': 'marlin', 'crealityprint': 'marlin',
+                          'elegooslicer': 'marlin'}
 
 # Printers whose bundle section has another name than its preset in the source program: (bundle, section) -> preset.
 # Tisma Slicer's tools/profiles/make_belt_profiles.py builds the CR-30 PrintMill from Creality Print's
@@ -1556,7 +1631,7 @@ def build_models(w, index, printer_entries):
                 own = diff_block(common_gcode, e['gcode'])
                 if own:
                     var['gcode'] = own
-            for k in ('not_converted', 'from_source_program', 'source_decisions'):
+            for k in ('not_converted', 'from_source_program', 'from_program_default', 'source_decisions'):
                 if k in e:
                     var[k] = e[k]
             if rel in extra:
@@ -1679,7 +1754,8 @@ def main():
         if kind == 'filament':
             for key in FILAMENT_KEYS:
                 if values.get(key):
-                    filament_names.update(n for n, local in gcode_variables.variables(gcode_text(values[key]))
+                    filament_names.update(n for n, local in gcode_variables.variables(
+                        filament_gcode_text(values[key]) or '')
                                           if not local)
 
     w = Writer(args.out)
@@ -1728,6 +1804,7 @@ def main():
                 settings, used = map_printer(c, engine_texts(block, c))
             match = c
             filled = []
+            defaulted = []  # profile keys given by the source program's default (entry "from_program_default")
             source = (block or {}).get('values', {})
             given = source.get('nozzle_diameter')
             variant = num(c.get('printer_variant'))
@@ -1788,6 +1865,16 @@ def main():
                     filled += fill_lost(settings, full)
                     if any(p not in ('machine.nozzle_diameter', 'machine.max_height') for p in filled):
                         w.stats['printer values from the source program'] += 1
+            if not sla and 'flavor' not in settings.get('machine', {}):
+                # After the values the bundle lost were filled from the source program: no section of the bundle
+                # and no preset of the source program states the firmware. The program then uses its default
+                # (PROGRAM_DEFAULT_FLAVOR), and so does the pack instead of leaving it to the engine's own.
+                program = (sources.of(b, w.stats) or ('prusaslicer',))[0]
+                default = PROGRAM_DEFAULT_FLAVOR.get(program)
+                if default:
+                    put(settings, 'machine', 'flavor', translation.FLAVORS[default])
+                    defaulted.append('machine.flavor')
+                    w.stats["printer firmware from the program's default (%s)" % program] += 1
             notes = settings.pop('_notes', {})
             rel = w.path(vdir, 'printers', slug(name) + '.json')
             entry = {'format': 'tisma-pack-entry', 'version': FORMAT_VERSION,
@@ -1805,6 +1892,8 @@ def main():
                      'license': lic, 'origin': origin, 'original': c}
             if filled:
                 entry['from_source_program'] = filled
+            if defaulted:
+                entry['from_program_default'] = defaulted
             if decided:
                 entry['source_decisions'] = decided
             if block:

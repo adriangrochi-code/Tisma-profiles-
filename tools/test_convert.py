@@ -324,6 +324,88 @@ class OrcaTextOptions(unittest.TestCase):
         self.assertEqual(keys, {'start': ('machine_start_gcode', 'M17,G28\\nM83')})
 
 
+    def test_only_options_of_the_program(self):
+        # OrcaSlicer 1d577ea "Raise3D Pro3 0.4 nozzle (Dual)": an empty change_filament_gcode and the tool change
+        # under PrusaSlicer's name, which OrcaSlicer drops; "tool_change_gcode" is its old name of the option.
+        table, options = convert.upstream.ORCA_KEYS, convert.upstream.ORCA_PRINTER_GCODE_OPTIONS
+        keys = convert.upstream._gcode_keys({'change_filament_gcode': '', 'toolchange_gcode': 'T1',
+                                             'filament_swap_gcode': 'PAUSE', 'belt_inclined_gcode': '1',
+                                             'machine_end_gcode': 'M84'}, table, options)
+        self.assertEqual(keys, {'toolchange': ('change_filament_gcode', ''), 'end': ('machine_end_gcode', 'M84')})
+        keys = convert.upstream._gcode_keys({'tool_change_gcode': 'T[next_extruder]'}, table, options)
+        self.assertEqual(keys, {'toolchange': ('change_filament_gcode', 'T[next_extruder]')})
+
+
+class BundleTexts(unittest.TestCase):
+    def test_printer_text(self):
+        # unescape_string_cstyle: a backslash before any other character is dropped, quotes stay.
+        self.assertEqual(convert.gcode_text(' G28\\nM117 \\"go\\" \\; x '), 'G28\nM117 "go" ; x')
+        self.assertIsNone(convert.gcode_text(None))
+
+    def test_filament_texts(self):
+        # RatRig.ini of Tisma Slicer a6b4f62, "PunkFil PETG @RatRig": no opening quote, so the text for the first
+        # extruder ends at the first ";" and is empty. Artillery.ini: "; Filament gcode" without quotes, the same.
+        self.assertEqual(convert.gcode_texts(';Filament-specific end gcode \\n;END gcode for filament\\n"'),
+                         ['', 'Filament-specific end gcode \\n', 'END gcode for filament\\n"'])
+        self.assertIsNone(convert.filament_gcode_text('; Filament gcode') or None)
+        self.assertEqual(convert.gcode_texts('"M900 K0.05\\n; \\"PLA\\""; "M900 K0"'),
+                         ['M900 K0.05\n; "PLA"', 'M900 K0'])
+        self.assertEqual(convert.gcode_texts(''), [])
+
+
+class CuraSettings(unittest.TestCase):
+    def definitions(self, folder, files):
+        os.makedirs(os.path.join(folder, 'definitions'))
+        os.makedirs(os.path.join(folder, 'extruders'))
+        for name, doc in files.items():
+            kind = 'extruders' if 'extruder' in name else 'definitions'
+            with open(os.path.join(folder, kind, name + '.def.json'), 'w') as f:
+                json.dump(doc, f)
+        return convert.upstream.CuraDefinitions(folder)
+
+    def test_relative_extrusion_as_cura_takes_it(self):
+        # Cura 5bea2f8: fdmprinter declares relative_extrusion with the value machine_gcode_flavor=="RepRap
+        # (RepRap)" (fusion3_f410); cremaker_common states {"value": true}; a child's default_value does not take
+        # away its parent's value (Uranium merges the properties).
+        printer = {'settings': {'machine_settings': {'children': {
+            'machine_gcode_flavor': {'default_value': 'RepRap (Marlin/Sprinter)'},
+            'machine_start_gcode': {'default_value': 'G28'},
+            'relative_extrusion': {'default_value': False, 'value': 'machine_gcode_flavor=="RepRap (RepRap)"'}}}}}
+        with tempfile.TemporaryDirectory() as d:
+            cura = self.definitions(d, {
+                'fdmprinter': printer,
+                'marlin': {'inherits': 'fdmprinter'},
+                'duet': {'inherits': 'fdmprinter',
+                         'overrides': {'machine_gcode_flavor': {'default_value': 'RepRap (RepRap)'}}},
+                'stated': {'inherits': 'fdmprinter', 'overrides': {'relative_extrusion': {'value': True}}},
+                'child': {'inherits': 'stated', 'overrides': {'relative_extrusion': {'default_value': False}}}})
+            relative = {name: convert.upstream.cura_machine_gcode(cura, name)['relative_extrusion']
+                        for name in ('marlin', 'duet', 'stated', 'child')}
+        self.assertEqual(relative, {'marlin': False, 'duet': True, 'stated': True, 'child': True})
+
+    def test_extruders_the_machine_uses(self):
+        # Cura 5bea2f8 deltacomb_base: four extruder trains, machine_extruder_count 1.
+        trains = {str(i): 'box_extruder_%d' % i for i in range(4)}
+        files = {'fdmprinter': {'settings': {'machine_settings': {'children': {
+            'machine_start_gcode': {'default_value': 'G28'}, 'machine_extruder_count': {'default_value': 1}}}}},
+            'box': {'inherits': 'fdmprinter', 'metadata': {'machine_extruder_trains': trains}}}
+        for i in range(4):
+            files['box_extruder_%d' % i] = {'overrides': {'machine_extruder_start_code': {
+                'default_value': ';extruder %d' % i}}}
+        with tempfile.TemporaryDirectory() as d:
+            block = convert.upstream.cura_machine_gcode(self.definitions(d, files), 'box')
+        self.assertEqual(block['templates']['extruder_start'], [';extruder 0'])
+
+
+class DefaultFirmware(unittest.TestCase):
+    def test_every_default_is_a_firmware_of_the_engine(self):
+        # Tisma Slicer a6b4f62 PrintConfig.cpp: gcfRepRapSprinter; OrcaSlicer 1d577ea: gcfMarlinLegacy.
+        for program, flavor in convert.PROGRAM_DEFAULT_FLAVOR.items():
+            self.assertIn(flavor, convert.translation.FLAVORS, program)
+        self.assertEqual(convert.translation.FLAVORS[convert.PROGRAM_DEFAULT_FLAVOR['orcaslicer']], 'marlin_legacy')
+        self.assertEqual(convert.translation.FLAVORS[convert.PROGRAM_DEFAULT_FLAVOR['prusaslicer']], 'reprap')
+
+
 class ProgramDefaultGcode(unittest.TestCase):
     def test_unset_printer_gcode_takes_the_program_default(self):
         # PrusaSlicer.ini of gCreate: "gMax 1.5XT Plus" inherits only *common*, which sets no start_gcode/end_gcode;

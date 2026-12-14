@@ -191,6 +191,12 @@ comparten:
   porcentaje de la boquilla de cada una (OrcaSlicer: `line_width = 105%`) se escribe una vez por boquilla, con el mismo
   nombre, `nozzle` y sus impresoras de esa boquilla, y los anchos en mm que da el origen para ella; la ruta lleva la
   boquilla (`…_0.4mm.json`). El perfil por defecto de cada impresora es el de su boquilla.
+- **`from_program_default`** (en una variante de impresora): las claves del perfil (`grupo.clave`) que ni el paquete
+  ni el perfil del programa de origen dicen, y que valen el valor por defecto del programa, que es lo que usa al
+  laminar. Hoy solo el firmware (`machine.flavor`) de 4 variantes: las M3D Enabler D7500 y D8500 de OrcaSlicer y de
+  Elegoo Slicer (`marlin_legacy`: el valor por defecto de la familia OrcaSlicer es «Marlin (legacy)») y la mycusini
+  2.0 de Print4Taste (`reprap`: el de PrusaSlicer es «RepRap/Sprinter»). Toda impresora FFF tiene `machine.flavor`
+  (`check_pack`).
 - **`source_decisions`** (en una variante de impresora): los valores que no salen del paquete ni de su programa de
   origen sino de otro laminador, por decisión del dueño; por clave del perfil, `repository`, `commit`, `preset`, la
   clave y el valor de origen (`key`, `value`) y la decisión. Hoy solo la cama (`machine.bed`) de las Creality CR-20 y
@@ -262,16 +268,21 @@ siendo la versión con variables simples (abajo).
 | `dialect` | El lenguaje de macros y los nombres de las variables: `prusaslicer`, `orcaslicer`, `crealityprint`, `elegooslicer` o `cura` |
 | `origin` | De dónde sale: `source_program` (los archivos del programa de origen, en el commit que nombra el paquete de Tisma Slicer), `bundle` (un paquete en formato PrusaSlicer, tal cual) o `converted_bundle` (el paquete que convirtió Tisma Slicer, con las variables ya con nombres de PrusaSlicer, cuando el programa de origen no lo tiene) |
 | `source` | `repository`, `commit` y `preset` (el perfil o la definición de origen), o `bundle` y `section`; en `converted_bundle`, también `program`, `repository` y `commit` del programa del que salió |
-| `templates` | El G-code, por nombre (tabla de abajo). Texto; en `cura`, `extruder_start` y `extruder_end` son una lista, uno por extrusor (`null` si no tiene) |
+| `templates` | El G-code, por nombre (tabla de abajo). Texto; en `cura`, `extruder_start` y `extruder_end` son una lista, uno por extrusor que la máquina usa (`null` si no tiene): los primeros `machine_extruder_count` de los que lista la definición, como hace Cura (las Deltacomb listan 4 y usan 1) |
 | `keys` | El nombre de origen de cada uno |
 | `from` | El archivo o la sección de origen que lo define (después de la herencia y de los `include` de OrcaSlicer). En `bundle` y `converted_bundle`, `PrintConfig.cpp` si ninguna sección de la herencia de la impresora define esa clave: el texto es el valor por defecto de Tisma Slicer (su `PrintConfig.cpp`, el de los paquetes), que es lo que usa el programa al laminar (por ejemplo, el inicio y el fin de la gCreate gMax 1.5XT Plus, o `color_change` `M600`) |
-| `relative_extrusion` | Si el programa de origen extruye en relativo con este G-code (`null` si no lo dice). En `cura` es casi siempre `false`: su G-code de inicio pone `M82`. Al usar `templates`, el motor extruye como dice este campo |
+| `relative_extrusion` | Si el programa de origen extruye en relativo con este G-code (`null` si no lo dice). En `cura` es el valor que Cura le da a `relative_extrusion`: el que dice la definición (`"value": true` en las Cremaker, Liquid, Farm 2CE, Nwa3D A5, I3 Metal Motion) o, si no dice nada, la regla de `fdmprinter.def.json`, relativo con el firmware «RepRap (RepRap)» (Fusion3 F410, IDEX420 Duplicate); en las demás es `false`. Al usar `templates`, el motor extruye como dice este campo |
 | `values` | Los valores de la máquina para las variables de sus macros. En `source_program` de la familia OrcaSlicer, todos los de la máquina en el programa de origen, con sus nombres (listas como listas). En `bundle` y `converted_bundle`, los de la sección del paquete que usan su G-code y el G-code de los filamentos, con el tipo que les da PrusaSlicer (su `PrintConfig.cpp`, el de Tisma Slicer en el commit de los paquetes): sí/no, números, textos y listas; como texto si el tipo no se conoce |
 | `program_defaults` | Solo en `source_program` de la familia OrcaSlicer: las claves de `values` que el perfil no dice y que salen del valor por defecto del programa (su `PrintConfig.cpp`, en el commit de origen), como hace el programa al laminar; solo opciones de la máquina que usa el G-code de la máquina o de los filamentos (por ejemplo `support_air_filtration`) |
 | `expressions` | Solo en `cura`: el G-code que Cura calcula con una expresión (`value`) en vez de un texto y que el conversor no evalúa. No está en `templates` |
 | `evaluated` | Solo en `cura`: las expresiones que el conversor sí evalúa, con su texto de origen; su resultado está en `templates`. Solo las que usan texto, `+`, `a if condición else b` y `==`/`!=` con valores fijos de la propia definición (por ejemplo `machine_heated_bed` en el fin de Fused Form, FabX Pro y Ultimaker Original) |
 
-**Nombres de `templates`** (otras claves de G-code del origen quedan con su nombre):
+**Nombres de `templates`.** Solo van las opciones de G-code que el programa de origen tiene para una impresora; las
+que no están en la tabla quedan con su nombre (`file_start_gcode`, `wrapping_detection_gcode`). Una clave del perfil
+que el programa no tiene no se imprime nunca en él (la descarta al cargar) y no va en el paquete: `toolchange_gcode`
+en las Raise3D Pro3 de OrcaSlicer (su cambio de herramienta escrito con el nombre de PrusaSlicer, al lado de un
+`change_filament_gcode` vacío) y `filament_swap_gcode` en las WonderMaker ZR Ultra. El nombre antiguo
+`tool_change_gcode` se lee como `change_filament_gcode`, como hace el programa.
 
 | Nombre | `prusaslicer` | `orcaslicer`, `crealityprint`, `elegooslicer` | `cura` |
 |---|---|---|---|
@@ -458,10 +469,21 @@ paquete, da exactamente su `profile.settings`.
   `crosshatch` de OrcaSlicer es `grid`), también en una clave que conserva su nombre (la costura `back` de OrcaSlicer
   es `rear`; ahí, un valor que no aparece se escribe igual en PrusaSlicer). Una clave sin `prusaslicer` no tiene un
   nombre que los perfiles muestren.
-- **El G-code, revisado contra su fuente:** `tools/check_gcode_sources.py` (en la CI, después de `check_pack`) compara
-  el G-code de cada variante de impresora con el texto de su fuente tal como lo lee el programa (el perfil de la
-  familia OrcaSlicer con sus padres, la definición de Cura o la sección del paquete de Tisma Slicer) y falla si alguno
-  difiere.
+- **El G-code, revisado contra su original:** `tools/check_gcode_sources.py` (en la CI, después de `check_pack`) lee
+  cada original con código propio, sin usar nada del conversor, siguiendo cómo carga sus perfiles cada programa (el
+  `.ini` de PrusaSlicer con su herencia y sus valores por defecto; los JSON de la familia OrcaSlicer por el índice del
+  fabricante, con `inherits`, `include`, nombres antiguos y valores por defecto; las definiciones de Cura con la
+  mezcla de Uranium, donde un `value` gana a un `default_value` en toda la cadena). Compara en los dos sentidos cada
+  opción de G-code de cada impresora FFF, el G-code de cada extrusor de Cura y el de cada filamento, y con qué corre
+  ese G-code: extrusión relativa o absoluta, firmware, cama, altura y boquilla. Falla con cualquier diferencia que no
+  sea una decisión anotada. Con el paquete de hoy: 2296 variantes y 12 262 filamentos, 0 diferencias.
+- **G-code de filamento de un paquete, como lo lee el programa:** es una lista de textos, uno por extrusor, separados
+  por `;`; un texto entre comillas se lee con sus escapes y uno sin comillas tal cual hasta el siguiente `;`. El
+  paquete lleva el del primer extrusor. Un valor sin comillas que empieza con `;` (el comentario `; Filament gcode`
+  de 12 filamentos de Artillery, el fin de 2 PunkFil de RatRig) da un primer texto vacío: no lleva plantilla.
+- **`default value` en Cura:** `seckit_skgo` y `seckit_sktank` escriben su G-code de fin en la propiedad
+  `default value` (con espacio), que Cura no conoce: Cura imprime el fin de `fdmprinter.def.json`. El paquete lleva
+  el texto que escribió el autor de la definición (apaga hotend y cama, sube Z, retrae, aparca y apaga motores).
 - **Texto como lo lee el programa** (familia OrcaSlicer): el programa lee cada opción de texto de sus JSON con
   `unescape_string_cstyle` (`\n` es un salto de línea, `\r` un retorno, `\` antes de otro carácter se quita); el G-code
   del bloque se lee igual. Snapmaker Orca escribe todo su G-code así, y OrcaSlicer el `file_start_gcode` de las Ender-3

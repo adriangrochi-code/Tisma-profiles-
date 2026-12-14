@@ -383,7 +383,9 @@ def main():
                 original = dict(doc.get('original_common', {}), **var.get('original', {}))
                 settings = merged_block(doc['common']['settings'], var['settings'])
                 settings = json.loads(json.dumps(settings))
-                for path in var.get('from_source_program', []):  # filled from the source, not translated
+                # Filled from the source program, or its default where nothing states the option (the firmware):
+                # not a translation of the variant's own values.
+                for path in var.get('from_source_program', []) + var.get('from_program_default', []):
                     group, _, key = path.partition('.')
                     settings.get(group, {}).pop(key, None)
                 for path in quoted_texts(settings):
@@ -435,6 +437,9 @@ def main():
                     elif '\n' not in t and len(COMMAND.findall(t.partition(';')[2])) >= 3:
                         # Vertex Nano K8600 in Cura: every command after the ';' of a single line, so none runs.
                         problems['%s G-code on one commented line' % k].append(where)
+                if not merged_block(doc['common']['settings'], var['settings']).get('machine', {}).get('flavor'):
+                    # Without it the engine's own default firmware decides the commands (M3D Enabler, 2026-12-14).
+                    problems['FFF printer without a firmware (machine.flavor)'].append(where)
                 start = (g.get('templates') or {}).get('start')
                 if start and start.strip():
                     counts['fff variants with a start G-code'] += 1

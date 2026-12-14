@@ -7,6 +7,12 @@ VertexSlice 1d6ad28; las Bambu Lab, de Bambu Studio 930fe93, y varias QIDI, Anyc
 
 ## Qué cambia desde pack-2026.11.10-dcb4250
 
+- **El G-code, comparado con los originales con un lector independiente del conversor.** Encontró y corrigió 36
+  diferencias: 9 impresoras de Cura extruían en absoluto donde Cura extruye en relativo (Cremaker, Liquid, Farm 2CE,
+  Nwa3D A5, I3 Metal Motion, Fusion3 F410, IDEX420 Duplicate); 4 no decían su firmware y ahora llevan el que usa su
+  programa por defecto (M3D Enabler, mycusini 2.0); 15 plantillas que el programa original nunca imprime salieron
+  (Raise3D Pro3, WonderMaker ZR Ultra, IdeaFormer IR3 V2); las Deltacomb listan solo el extrusor que usan; y 2
+  filamentos PunkFil de RatRig ya no llevan una línea con una comilla suelta. La comprobación queda en la CI.
 - **Purga a la medida de la cama en las Geeetech chicas** (E180, GiantArm D200, Me Creator, Me Creator 2 y Me Ducer):
   el inicio común del paquete de PrusaSlicer trazaba la línea hasta Y200, más que su cama; ahora llevan el inicio y el
   fin de la definición de Cura de cada una. Las gCreate gMax 2 Pro y gMax 2 Dual 2in1 apagan la cama al terminar

@@ -126,26 +126,26 @@ Definiciones: Tisma Slicer a6b4f62 (PrusaSlicer), OrcaSlicer 1d577ea, Creality P
 
 | Variable | Tipo | Dónde | Qué es | En PrusaSlicer |
 |---|---|---|---|---|
-| `layer_z` | número | `before_layer_change`, `layer_change`, `toolchange`, `timelapse`, `end`, `toolchange_gcode` (668) | Height of the current layer above the print bed, measured to the top of the layer | `layer_z` |
-| `nozzle_temperature_initial_layer` | lista de enteros | `start`, `toolchange_gcode`, `before_layer_change`, `end`, `toolchange` (483) | First layer nozzle temperature | `first_layer_temperature` |
+| `layer_z` | número | `before_layer_change`, `layer_change`, `toolchange`, `timelapse`, `end` (668) | Height of the current layer above the print bed, measured to the top of the layer | `layer_z` |
+| `nozzle_temperature_initial_layer` | lista de enteros | `start`, `before_layer_change`, `end`, `toolchange` (483) | First layer nozzle temperature | `first_layer_temperature` |
 | `bed_temperature_initial_layer_single` | entero | `start`, `before_layer_change` (413) | set by the program while slicing (GCode.cpp) | `first_layer_bed_temperature` |
 | `first_layer_temperature` | lista de enteros | `start`, `toolchange` (270) | set by the program while slicing (GCode.cpp) | `first_layer_temperature` |
 | `first_layer_print_min` | lista de números | `start` (260) | Bottom-left corner of the first layer bounding box | `first_layer_print_min` |
-| `layer_num` | entero | `layer_change`, `before_layer_change`, `toolchange`, `wrapping_detection_gcode`, `timelapse`, `toolchange_gcode` (238) | Index of the current layer | `layer_num` |
+| `layer_num` | entero | `layer_change`, `before_layer_change`, `toolchange`, `wrapping_detection_gcode`, `timelapse` (238) | Index of the current layer | `layer_num` |
 | `first_layer_bed_temperature` | lista de enteros | `start` (231) | set by the program while slicing (GCode.cpp) | `first_layer_bed_temperature` |
 | `max_layer_z` | número | `end`, `toolchange`, `timelapse` (217) | Maximal layer Z | `max_layer_z` |
 | `first_layer_print_max` | lista de números | `start` (190) | Top-right corner of the first layer bounding box | `first_layer_print_max` |
 | `total_layer_count` | entero | `start`, `layer_change` (169) | Total layer count | `total_layer_count` |
 | `initial_tool` | entero | `start`, `toolchange` (162) | Zero-based index of the first extruder used in the print | `initial_tool` |
 | `chamber_temperature` | lista de enteros | `start`, `end` (141) | Chamber temperature | `chamber_temperature` |
-| `next_extruder` | entero | `toolchange`, `toolchange_gcode`, `filament_swap_gcode` (137) | set by the program while slicing (GCode.cpp) | `next_extruder` |
+| `next_extruder` | entero | `toolchange` (127) | set by the program while slicing (GCode.cpp) | `next_extruder` |
 | `print_bed_max` | lista de números | `start`, `toolchange`, `end` (114) | Top-right corner of print bed bounding box | `print_bed_max` |
-| `nozzle_temperature` | lista de enteros | `start`, `toolchange`, `before_layer_change`, `end`, `toolchange_gcode` (107) | Nozzle temperature after the first layer | `temperature` |
 | `filament_type` | lista de textos | `start`, `toolchange`, `layer_change`, `before_layer_change` (106) | Filament material type | `filament_type` |
+| `nozzle_temperature` | lista de enteros | `start`, `toolchange`, `before_layer_change`, `end` (105) | Nozzle temperature after the first layer | `temperature` |
 | `max_print_height` | entero | `end`, `toolchange`, `layer_change` (102) | set by the program while slicing (GCode.cpp) | `max_print_height` |
 | `bed_temperature_initial_layer` | lista de enteros | `start` (93) | set by the program while slicing (GCode.cpp) | `first_layer_bed_temperature` |
 | `curr_bed_type` | opción | `start`, `custom` (87) | Plate types supported by the printer | `curr_bed_type` |
-| `initial_layer_print_height` | número | `toolchange`, `start`, `before_layer_change`, `toolchange_gcode` (85) | First layer height | `first_layer_height` |
+| `initial_layer_print_height` | número | `toolchange`, `start`, `before_layer_change` (85) | First layer height | `first_layer_height` |
 | `new_filament_temp` | entero | `toolchange` (82) | set by the program while slicing (GCode.cpp) |  |
 | `z_offset` | número | `end`, `start` (81) | Z offset | `z_offset` |
 | `initial_no_support_extruder` | entero | `start` (78) | set by the program while slicing (Print.cpp) | `initial_extruder` |
@@ -185,7 +185,7 @@ Definiciones: Tisma Slicer a6b4f62 (PrusaSlicer), OrcaSlicer 1d577ea, Creality P
 | `travel_point_3_y` | número | `toolchange` (48) | set by the program while slicing (GCode.cpp) |  |
 | `long_retractions_when_cut` | lista de sí/no | `toolchange` (44) | Long retraction when cut (beta) |  |
 | `temperature` | lista de enteros | `start`, `toolchange` (43) | set by the program while slicing (GCode.cpp) | `temperature` |
-| `current_extruder` | entero | `toolchange`, `end`, `toolchange_gcode`, `start` (41) | Zero-based index of currently used extruder | `current_extruder` |
+| `current_extruder` | entero | `toolchange`, `end`, `start` (39) | Zero-based index of currently used extruder | `current_extruder` |
 | `long_retraction_when_cut` | sí/no | `toolchange`, `end` (36) | set by the program while slicing (GCode.cpp) |  |
 | `old_retract_length_toolchange` | número | `toolchange` (36) | set by the program while slicing (GCode.cpp) |  |
 | `retraction_distance_when_cut` | número | `toolchange`, `end` (36) | set by the program while slicing (GCode.cpp) |  |
@@ -224,7 +224,7 @@ Definiciones: Tisma Slicer a6b4f62 (PrusaSlicer), OrcaSlicer 1d577ea, Creality P
 | `adaptive_bed_mesh_max` | lista de números | `start` (18) | set by the program while slicing (GCode.cpp) | `first_layer_print_max` |
 | `adaptive_bed_mesh_min` | lista de números | `start` (18) | set by the program while slicing (GCode.cpp) | `first_layer_print_min` |
 | `printer_notes` | texto | `start` (18) | You can put your notes regarding the printer here | `printer_notes` |
-| `layer_height` | número | `before_layer_change`, `start`, `file_start_gcode`, `toolchange_gcode` (17) | This is the height for each layer | `layer_height` |
+| `layer_height` | número | `before_layer_change`, `start`, `file_start_gcode` (17) | This is the height for each layer | `layer_height` |
 | `z_hop` | lista de números | `toolchange` (17) | Z-hop height | `retract_lift` |
 | `additional_cooling_fan_speed` | lista de enteros | `layer_change`, `toolchange`, `start` (16) | Fan speed |  |
 | `bed_mesh_probe_count` | lista de enteros | `start` (16) | set by the program while slicing (GCode.cpp) |  |

@@ -45,6 +45,48 @@ changes.
   they need a new PR, only when the owner asks.
 - Commit 0892fa7 carries the spec session's id in its Claude-Session line by mistake (history not rewritten).
 
+## G-code against the originals, read independently (owner, 2026-12-14: «Busca errores en los gcodes comparados a los originales para evitar fallos al laminar»)
+
+check_gcode_sources.py compared the pack with the converter's own readers, so a mistake in how the converter reads a
+source could not show. It is rewritten to read every original with its own code, from the way each program loads
+its profiles (Tisma Slicer's PresetBundle.cpp/Config.cpp for the .ini; each OrcaSlicer-family program's
+PresetBundle.cpp, Config.cpp, PrintConfig.cpp and Preset.cpp for the JSON, by the vendor index; Uranium's
+DefinitionContainer.py for Cura), both ways, with the program defaults, the per-extruder G-code of Cura, every
+filament's G-code, and what the G-code runs with (relative extrusion, firmware, bed, height, nozzle). On the pack of
+8f82080 it found 36 differences; all fixed in the converter, and the check is 0 on the new pack (2296 variants,
+12 262 filaments; 20 697 printer options, 23 428 filament texts and 650 Cura extruder texts equal).
+- Cura, relative extrusion wrong in 9 variants (pack absolute, Cura relative): the converter read only
+  "default_value". Cura takes a "value" stated anywhere in the chain (a fixed `true` in Cremaker M V1/M V2/S V1,
+  Liquid, Farm 2CE, Nwa3D A5, I3 Metal Motion) and fdmprinter's own rule, relative with the "RepRap (RepRap)" flavor
+  (Fusion3 F410, IDEX420 Duplicate). upstream.CuraDefinitions now merges the chain's properties as Uranium does
+  (properties(), effective()).
+- No firmware in 4 variants (M3D Enabler D7500/D8500 of OrcaSlicer and Elegoo Slicer, Print4Taste mycusini 2.0):
+  nothing states gcode_flavor, so the program uses its default (OrcaSlicer family: Marlin legacy; PrusaSlicer:
+  RepRap/Sprinter). The pack writes it (convert.PROGRAM_DEFAULT_FLAVOR, entry field from_program_default); check_pack
+  fails on an FFF variant without machine.flavor.
+- 15 templates the original program never prints, dropped: "toolchange_gcode" in OrcaSlicer's Raise3D Pro3 / Pro3
+  Plus (6; PrusaSlicer's name next to an empty change_filament_gcode), "filament_swap_gcode" in WonderMaker ZR
+  Ultra / Ultra S (8), and VertexSlice's yes/no "belt_inclined_gcode" on the IdeaFormer IR3 V2 (now a value). Only
+  the family's printer G-code options are templates (upstream.ORCA_PRINTER_GCODE_OPTIONS); the old name
+  tool_change_gcode is read as change_filament_gcode.
+- Cura extruder G-code: the Deltacomb DC-20/21/30 list 4 extruder trains and use 1; the pack listed 4. Now the
+  first machine_extruder_count.
+- Bundle filament G-code read as the program reads a list of texts (convert.gcode_texts): 2 RatRig PunkFil end
+  G-codes carried a line with a lone quote (the bundle's value has no opening quote; the program's text for the
+  first extruder is empty), and 12 Artillery start G-codes were the comment "; Filament gcode" (also empty in the
+  program). A printer's bundle G-code now goes through the program's own unescape (no text of the pack changed).
+- gcode.values of the OrcaSlicer family no longer repeats the G-code of the 28 presets that write it as a list, and
+  has emit_machine_limits_to_gcode (a yes/no) where the preset states it. The five G-code rows those lists had put
+  in translation/orcaslicer.json are gone (the other dialects never had them).
+- Left as it is, told to the owner: Cura's seckit_skgo and seckit_sktank write their end G-code under "default
+  value" (with a space), which Cura ignores (it prints fdmprinter's end G-code); the pack takes the author's text
+  (both turn the heaters off). The belt printers' bed length is the pack's own.
+- Not checked: slicing with the engine. `tisma_engine` is still disabled on GitHub (2026-12-14), so validate.py was
+  not run for this change nor for 8f82080. Before a release, run validate.py --macros/--reader/--all locally.
+- For Tisma Slicer (not this repo): its Orca_M3D.ini has no gcode_flavor either, so Tisma Slicer uses PrusaSlicer's
+  default (RepRap/Sprinter) where OrcaSlicer uses Marlin legacy; and its Cura bundles force relative extrusion
+  ("M83 ; relative extrusion (Tisma)") whatever Cura says.
+
 ## G-code safety audit (owner, 2026-12-11: «revisa los gcodes para que sean los correctos»)
 
 Work resumed in a fresh container (the earlier scratchpad was gone): Tisma Slicer a6b4f62 and UVtools de8580d fetched
