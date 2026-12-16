@@ -16,6 +16,8 @@
    - What that G-code runs with: relative or absolute extrusion, the firmware, the bed, the height and the nozzle.
    - For Cura, the start and end G-code of each extruder the machine uses.
    And for every filament, its start and end G-code.
+   For the OrcaSlicer family, also every value of the source program that the pack hands to the macros (a printer's
+   gcode.values, a filament's source_values.values): the temperatures and speeds the G-code is written with.
 
  How each original is read
    PrusaSlicer / Tisma Slicer bundle (.ini)   [libslic3r/PresetBundle.cpp, Config.cpp of Tisma Slicer]
@@ -41,7 +43,7 @@
    - A variant with source_decisions["machine.bed"]: its bed is not compared.
    - Belt printers: the bed's length is the pack's own (the original writes a nominal 2000 or 9999 mm).
    - Cura's "default value" (with a space), which Cura ignores: read as "default_value" (CURA_MISSPELT_PROPERTY).
-   - A filament G-code that is only comments equals none.
+   - A text of spaces only (the family's default for a filament's G-code is one space) equals no template.
 
  Usage
    python3 tools/check_gcode_sources.py <pack> <upstream.args> <Tisma Slicer resources/profiles> \\
@@ -50,8 +52,8 @@
    Preset.cpp is read from the folder of PrintConfig.cpp. Exits with 1 and lists every difference found.
 
  Units and conventions
-   Lengths in mm. Texts are compared exactly, character by character. "kind" in the output is the way the original
-   was read: ini, json or cura.
+   Lengths in mm. Texts are compared byte for byte (their UTF-8 bytes), with no tolerance for spaces, line ends or
+   comments. "kind" in the output is the way the original was read: ini, json or cura.
 =======================================================================================================================
 """
 
@@ -66,6 +68,12 @@ import sys
 # =====================================================================================================================
 # Configuration
 # =====================================================================================================================
+
+# INI_SPACE
+#   What boost's read_ini trims from the ends of a line, a key and a value (std::isspace on single bytes): these six
+#   characters. Not Python's strip(), which also takes Unicode spaces such as the U+2029 that ends the end G-code of
+#   Creality Print's CR-10 and Ender-3 V2.
+INI_SPACE = ' \t\n\v\f\r'
 
 # LENGTH_TOLERANCE_MM
 #   How far a bed corner or a height of the pack may be from the original's and still be the same (the pack writes
@@ -213,29 +221,32 @@ class Program:
 
 def read_ini(path, problems):
     """boost::property_tree::read_ini: {section: {key: value}} in file order. A section left empty is dropped; a
-    section or a key written twice is an error of the program (reported in problems)."""
+    section or a key written twice is an error of the program (reported in problems). The file is read as bytes and
+    cut at line feeds only; a line, a key and a value are trimmed of INI_SPACE and nothing else."""
     tree, section, name = collections.OrderedDict(), None, None
-    with open(path, encoding='utf-8') as f:
-        for raw in f:
-            line = raw.strip()
-            if not line or line[0] in ';#':
-                continue
-            if line[0] == '[':
-                if section is not None and not section and name in tree:
-                    del tree[name]
-                name = line[1:line.find(']')].strip()
-                if ':' in name:
-                    # "[filament: Name]": the pack knows the preset without the space after the colon.
-                    name = '%s:%s' % tuple(part.strip() for part in name.split(':', 1))
-                if name in tree:
-                    problems.append('%s: section [%s] twice' % (os.path.basename(path), name))
-                section = tree.setdefault(name, collections.OrderedDict())
-            elif section is not None and line.find('=') > 0:
-                key, value = line[:line.find('=')].strip(), line[line.find('=') + 1:].strip()
-                if key in section:
-                    problems.append('%s: key %s twice in [%s]' % (os.path.basename(path), key, name))
-                else:
-                    section[key] = value
+    with open(path, 'rb') as f:
+        lines = f.read().decode('utf-8').split('\n')
+    for raw in lines:
+        line = raw.strip(INI_SPACE)
+        if not line or line[0] in ';#':
+            continue
+        if line[0] == '[':
+            if section is not None and not section and name in tree:
+                del tree[name]
+            name = line[1:line.find(']')].strip(INI_SPACE)
+            if ':' in name:
+                # "[filament: Name]": the pack knows the preset without the space after the colon.
+                name = '%s:%s' % tuple(part.strip(INI_SPACE) for part in name.split(':', 1))
+            if name in tree:
+                problems.append('%s: section [%s] twice' % (os.path.basename(path), name))
+            section = tree.setdefault(name, collections.OrderedDict())
+        elif section is not None and line.find('=') > 0:
+            key = line[:line.find('=')].strip(INI_SPACE)
+            value = line[line.find('=') + 1:].strip(INI_SPACE)
+            if key in section:
+                problems.append('%s: key %s twice in [%s]' % (os.path.basename(path), key, name))
+            else:
+                section[key] = value
     return tree
 
 
@@ -530,11 +541,6 @@ def box(points):
             max(p[1] for p in points))
 
 
-def commands(text):
-    """A G-code text without its comment-only and blank lines: what the machine runs."""
-    return '\n'.join(line.rstrip() for line in (text or '').split('\n') if line.split(';', 1)[0].strip())
-
-
 # =====================================================================================================================
 # Comparisons
 # =====================================================================================================================
@@ -555,7 +561,7 @@ def compare_options(where, expected, block, found, kind, decided=()):
             if not isinstance(text, list)}  # the per-extruder lists of Cura are compared apart
     for key, text in expected.items():
         got = have.pop(key, None) or ''
-        if got == (text or ''):
+        if got.encode('utf-8') == (text or '').encode('utf-8'):  # byte for byte
             found['equal (%s)' % kind].append('%s %s' % (where, key))
         elif key in decided:
             found['by a recorded decision (%s)' % kind].append('%s %s' % (where, key))
@@ -604,6 +610,35 @@ def compare_machine(where, original, machine, block, belt, found, flavors, kind,
     nozzle = nozzle[0] if isinstance(nozzle, list) and nozzle else nozzle
     if original.get('nozzle') is not None and (nozzle is None or abs(float(nozzle) - original['nozzle']) > 1e-6):
         found['nozzle differs (%s)' % kind].append('%s: pack %s, original %s' % (where, nozzle, original['nozzle']))
+
+
+def model_values(model, variant):
+    """A variant's gcode.values: the model's common ones with the variant's own over them."""
+    return dict((model['common'].get('gcode') or {}).get('values') or {},
+                **((variant.get('gcode') or {}).get('values') or {}))
+
+
+def compare_values(where, given, original, found, kind, skip=()):
+    """The values of the source program that the pack gives for the variables of the macros (a printer's
+    gcode.values, a filament's source_values.values), each against what the same preset states in the program.
+
+    given    -- {source key: value} of the pack
+    original -- {source key: value} the preset and its parents state, read independently
+    skip     -- keys whose value is the program's default, not stated by any preset (the block's program_defaults)
+
+    A wrong value here is a wrong temperature or speed in the G-code a macro writes: OrcaSlicer's Flashforge
+    Creator 5 filaments inherit a preset of the shared library, and reading that preset's parents from the vendor's
+    own folder gave them a first layer 15 degrees colder than the program's."""
+    for key, value in given.items():
+        if key in skip or key in JSON_LABELS:
+            continue
+        if key not in original:
+            found['value the original preset does not state (%s)' % kind].append('%s %s: %r' % (where, key, value))
+        elif original[key] == value:
+            found['equal (%s values)' % kind].append('%s %s' % (where, key))
+        else:
+            found['value differs (%s)' % kind].append('%s %s: pack %r, original %r' % (
+                where, key, value, original[key]))
 
 
 def compare_cura_extruders(where, cura, def_id, block, found):
@@ -700,17 +735,27 @@ def check_printer(where, model, variant, sources, found, flavors):
         if cura is None or cura.merged(def_id) is None:
             found['original not found (cura)'].append('%s: %s' % (where, def_id))
             return
-        expected, text_decided = {}, ()
+        expected, decided = {}, []
+        have = {block['keys'].get(name, name): text for name, text in block['templates'].items()}
         for key in ('machine_start_gcode', 'machine_end_gcode'):
             value, how = cura.effective(def_id, key)
             if how == 'unevaluated':
                 found['cura expression this check cannot work out'].append('%s %s' % (where, key))
                 continue
             expected[key] = value or ''
-        if DECISION_TEXT_AS_EXPRESSION in decision:
-            # A text Cura prints as it is, read as the expression it was (Z-Bolt Classic).
-            text_decided = ('machine_start_gcode', 'machine_end_gcode')
-        compare_options(where, expected, block, found, 'cura', text_decided)
+            if DECISION_TEXT_AS_EXPRESSION in decision and how == 'default_value' and isinstance(value, str) \
+                    and have.get(key) != value:
+                # A text Cura prints as it is, read as the expression it was (Z-Bolt Classic): the pack's text
+                # must be, byte for byte, what that expression gives with the definition's own settings.
+                try:
+                    tree = ast.parse(value.replace('\n', '\\n').strip(), mode='eval')
+                    expected[key] = cura.evaluate(tree.body, def_id, 0)
+                    decided.append(key)
+                except (ValueError, SyntaxError, TypeError):
+                    pass
+        compare_options(where, expected, block, found, 'cura')
+        for key in decided:
+            found['by a recorded decision (cura)'].append('%s %s' % (where, key))
         compare_cura_extruders(where, cura, def_id, block, found)
         if DECISION_OTHER_PROGRAM not in decision:
             # A bundle printer given Cura's G-code keeps the bundle's bed and firmware; they are not Cura's.
@@ -735,6 +780,9 @@ def check_printer(where, model, variant, sources, found, flavors):
             return
         expected, other = presets.final(src['preset'])
         compare_options(where, expected, block, found, 'json')
+        if not decision:
+            compare_values(where, model_values(model, variant), other, found, 'json printer',
+                           skip=block.get('program_defaults') or ())
         if str(presets.entries[src['preset']][2].get('instantiation', '')).lower() != 'true':
             found['the original preset is a base, not a printer (json)'].append('%s: %s' % (where, src['preset']))
         if not decision:
@@ -796,6 +844,9 @@ def check_filament(where, doc, sources, found):
             found['a filament preset with other G-code in another vendor (%s)' % kind].append(
                 '%s: %s' % (where, src['preset']))
         original = finals[0]
+        given = doc.get('source_values') or {}
+        if given.get('values') and given.get('preset', src['preset']) == src['preset']:
+            compare_values(where, given['values'], listed[0].resolve(src['preset'])[1], found, 'json filament')
     else:
         kind, keys = 'ini filaments', ('start_filament_gcode', 'end_filament_gcode')
         bundle = sources.bundle(src.get('bundle'))
@@ -808,8 +859,11 @@ def check_filament(where, doc, sources, found):
     for key in keys:
         texts = original.get(key) or []
         text, got = (texts[0] if texts else ''), have.get(key) or ''
-        if got == text or commands(got) == commands(text):
+        if got.encode('utf-8') == text.encode('utf-8'):
             found['equal (%s)' % kind].append('%s %s' % (where, key))
+        elif not got.strip(INI_SPACE) and not text.strip(INI_SPACE):
+            # The pack writes no template for a text of spaces only (the family's default is one space).
+            found['equal (%s, blank)' % kind].append('%s %s' % (where, key))
         else:
             found['text differs (%s)' % kind].append('%s %s %s' % (where, key, where_they_part(got, text)))
 

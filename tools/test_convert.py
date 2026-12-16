@@ -353,6 +353,57 @@ class BundleTexts(unittest.TestCase):
         self.assertEqual(convert.gcode_texts(''), [])
 
 
+class ByteForByte(unittest.TestCase):
+    def test_bundle_values_keep_unicode_spaces(self):
+        # CrealityPrintOfficial_Creality.ini (from Creality Print 59ae8cb "Creality CR-10 0.4 nozzle"): the end
+        # G-code ends in U+2029, which the program's reader does not trim (only space, tab and line ends).
+        with tempfile.TemporaryDirectory() as d:
+            path = os.path.join(d, 'b.ini')
+            with open(path, 'w', encoding='utf-8', newline='') as f:
+                f.write('[printer:P]\r\nend_gcode =  M84 ;off\u2029 \t\r\n')
+            sections = convert.parse_ini(path)
+        self.assertEqual(sections[0][2]['end_gcode'], 'M84 ;off\u2029')
+        self.assertEqual(convert.gcode_text(' M84 ;off\u2029 '), 'M84 ;off\u2029')
+
+    def test_list_value_without_index_in_the_converted_copy(self):
+        # PrusaResearch.ini "Original Prusa MINI & MINI+": M204 T[machine_max_acceleration_travel], a list option
+        # (2500,2500: normal and stealth). The program prints the value for the extruder in use.
+        saved = dict(convert.OPTION_TYPES)
+        convert.OPTION_TYPES.update({'machine_max_acceleration_travel': 'coFloats', 'printer_model': 'coString'})
+        try:
+            text, why = convert.engine_gcode('M862.3 P "[printer_model]"\nM204 T[machine_max_acceleration_travel]',
+                                             {'machine_max_acceleration_travel': '2500,2500',
+                                              'printer_model': 'MINI'})
+        finally:
+            convert.OPTION_TYPES.clear()
+            convert.OPTION_TYPES.update(saved)
+        self.assertEqual(text, 'M862.3 P "MINI"\nM204 T2500')
+        self.assertIsNone(why)
+
+    def test_a_library_preset_keeps_to_the_library(self):
+        # OrcaSlicer 1d577ea: FLSun's "Generic PLA High Speed @FLSun S1" inherits the library's "Generic PLA High
+        # Speed @System", whose parent "fdm_filament_pla" is the library's, not FLSun's own preset of that name.
+        with tempfile.TemporaryDirectory() as d:
+            for folder, files in (('FLSun', {
+                    'fdm_filament_pla': {'filament_end_gcode': ['; vendor \n'], 'nozzle_temperature': ['205']},
+                    'Generic PLA High Speed @FLSun S1': {'inherits': 'Generic PLA High Speed @System'},
+                    'Own PLA': {'inherits': 'fdm_filament_pla'}}),
+                    ('OrcaFilamentLibrary', {
+                        'fdm_filament_pla': {'filament_end_gcode': ['; library\n'], 'nozzle_temperature': ['220']},
+                        'Generic PLA High Speed @System': {'inherits': 'fdm_filament_pla'}})):
+                os.makedirs(os.path.join(d, folder, 'filament'))
+                for name, doc in files.items():
+                    with open(os.path.join(d, folder, 'filament', name + '.json'), 'w') as f:
+                        json.dump(dict(doc, name=name), f)
+            vendor = convert.upstream.OrcaVendor(os.path.join(d, 'FLSun'),
+                                                 (os.path.join(d, 'OrcaFilamentLibrary'),), kind='filament')
+            through_library = vendor.resolve('Generic PLA High Speed @FLSun S1')[0]
+            own = vendor.resolve('Own PLA')[0]
+        self.assertEqual(through_library['nozzle_temperature'], ['220'])
+        self.assertEqual(through_library['filament_end_gcode'], ['; library\n'])
+        self.assertEqual(own['nozzle_temperature'], ['205'])  # the vendor's own preset keeps the vendor's parent
+
+
 class CuraSettings(unittest.TestCase):
     def definitions(self, folder, files):
         os.makedirs(os.path.join(folder, 'definitions'))

@@ -33,24 +33,33 @@ FORMAT_VERSION = 2
 # ---------------------------------------------------------------------------------------------------------------------
 # Bundles
 
+# INI_SPACE
+#   The characters the program's bundle reader trims from the ends of a line, a key and a value: boost read_ini uses
+#   std::isspace on single bytes, which is these six and nothing else. Python's own strip() also takes Unicode
+#   spaces (U+00A0, U+2029...), so it must not be used on a value: Creality Print's CR-10 and Ender-3 V2 end G-code
+#   ends in U+2029, which the programs keep.
+INI_SPACE = ' \t\n\v\f\r'
+
+
 def parse_ini(path):
-    """[(kind, name, {key: value})] in file order; kind is 'vendor' for the [vendor] section."""
+    """[(kind, name, {key: value})] in file order; kind is 'vendor' for the [vendor] section. Values are the text
+    after "=", trimmed of INI_SPACE only, byte for byte otherwise."""
     out = []
     current = None
-    with open(path, encoding='utf-8') as f:
-        for line in f:
-            line = line.rstrip('\r\n')
-            if not line or line.lstrip().startswith('#'):
+    with open(path, encoding='utf-8', newline='') as f:  # newline='': no line-ending translation inside a line
+        for line in f.read().split('\n'):
+            line = line.strip(INI_SPACE)
+            if not line or line.startswith('#'):
                 continue
             m = re.match(r'\[([^:\]]+)(?::(.*))?\]\s*$', line)
             if m:
                 current = {}
-                out.append((m.group(1).strip(), (m.group(2) or '').strip(), current))
+                out.append((m.group(1).strip(INI_SPACE), (m.group(2) or '').strip(INI_SPACE), current))
                 continue
             if current is None or '=' not in line:
                 continue
             k, v = line.split('=', 1)
-            current[k.strip()] = v.strip()
+            current[k.strip(INI_SPACE)] = v.strip(INI_SPACE)
     return out
 
 
@@ -309,14 +318,14 @@ def gcode_text(v):
     None when the bundle has none. v is the value as written in the .ini."""
     if v is None:
         return None
-    return upstream.unescape_cstyle(v.strip())
+    return upstream.unescape_cstyle(v.strip(INI_SPACE))
 
 
 def gcode_texts(v):
     """A list-of-texts G-code option of a bundle (a filament's start_filament_gcode, end_filament_gcode) as the
     program reads it: the texts, one per extruder ([] when the value is empty or None). A value the program would
     refuse (a quote that is not closed) gives the texts read up to there."""
-    out, text = [], (v or '').strip()
+    out, text = [], (v or '').strip(INI_SPACE)
     i, n = 0, len(text)
     if not text:
         return out
@@ -411,7 +420,12 @@ def engine_gcode(text, c):
             v = box[name][index or 0]
             return str(clean_num(v))
         if name in c and name not in ('start_gcode', 'end_gcode'):
-            items = split_list(c[name]) if index is not None else [c[name].strip('"')]
+            # A list option written without an index ("[machine_max_acceleration_travel]", 2500,2500 in the Prusa
+            # MINI: normal and stealth) is its element for the extruder in use, the first here, as the program
+            # prints it (PlaceholderParser, legacy_variable_expansion). The whole list would give "M204 T2500,2500".
+            # PrusaSlicer's list types are the plurals: coFloats, coInts, coStrings, coBools, coFloatsOrPercents...
+            is_list = OPTION_TYPES.get(name, '').endswith('s')
+            items = split_list(c[name]) if index is not None or is_list else [c[name].strip('"')]
             if index is None or index < len(items):
                 return items[index or 0]
         if name.isdigit():

@@ -389,7 +389,12 @@ proceso genérico, pero el motor no acepta un borde en una impresora de cinta.
   variables de OrcaSlicer pasadas a los nombres de PrusaSlicer, como hace Tisma Slicer), salvo en Cura, que usa el
   del paquete convertido.
 - **Valores fijos:** los que salen del perfil de la impresora (boquilla, modelo, tamaño de la cama…) se escriben en el
-  texto al convertir.
+  texto al convertir. Una opción que es una lista, escrita sin índice (`M204 T[machine_max_acceleration_travel]` en
+  la Prusa MINI, `2500,2500`: normal y silencioso), vale su primer elemento, el del extrusor en uso, como lo imprime
+  el programa (`M204 T2500`).
+- **No es el original:** este texto es una conversión (otros nombres de variables, valores ya escritos; en Cura, el
+  del paquete de Tisma Slicer, que pone `M83`). El G-code idéntico al del programa de origen, byte por byte, es el de
+  `gcode.templates`, y es el que tiene que imprimir el motor.
 - **Temperaturas:** quedan como variables que llena el perfil del filamento: `temperature`, `first_layer_temperature`,
   `bed_temperature`, `first_layer_bed_temperature`, `chamber_temperature`, `chamber_minimal_temperature` e
   `idle_temperature`.
@@ -475,8 +480,19 @@ paquete, da exactamente su `profile.settings`.
   fabricante, con `inherits`, `include`, nombres antiguos y valores por defecto; las definiciones de Cura con la
   mezcla de Uranium, donde un `value` gana a un `default_value` en toda la cadena). Compara en los dos sentidos cada
   opción de G-code de cada impresora FFF, el G-code de cada extrusor de Cura y el de cada filamento, y con qué corre
-  ese G-code: extrusión relativa o absoluta, firmware, cama, altura y boquilla. Falla con cualquier diferencia que no
-  sea una decisión anotada. Con el paquete de hoy: 2296 variantes y 12 262 filamentos, 0 diferencias.
+  ese G-code: extrusión relativa o absoluta, firmware, cama, altura y boquilla. Los textos se comparan byte por byte
+  (sus bytes UTF-8), sin tolerancia para espacios, saltos de línea ni comentarios. En la familia OrcaSlicer compara
+  también cada valor del programa de origen que el paquete da a las macros (`gcode.values` de la impresora,
+  `source_values.values` del filamento). Falla con cualquier diferencia que no sea una decisión anotada. Con el
+  paquete de hoy: 2296 variantes y 12 262 filamentos; 20 698 opciones de G-code de impresora, 23 428 de filamento,
+  650 de extrusores de Cura y 159 551 valores iguales, 0 diferencias.
+- **Ni un carácter de más ni de menos al leer un paquete:** de un valor de un `.ini` solo se quitan, en las puntas,
+  el espacio, el tabulador y los fines de línea, que es lo que quita el programa. Otros espacios de Unicode quedan:
+  el G-code de fin de las Creality CR-10 y Ender-3 V2 de Creality Print termina en U+2029 y así va en el paquete.
+- **Un perfil de la biblioteca de filamentos hereda dentro de la biblioteca.** OrcaSlicer resuelve entera su biblioteca
+  compartida (`OrcaFilamentLibrary`) antes que a cualquier fabricante. Un filamento de un fabricante que hereda un
+  perfil de la biblioteca recibe los valores que ese perfil tiene en la biblioteca, aunque el fabricante tenga un
+  perfil base del mismo nombre (`fdm_filament_pla` de FLSun y de Flashforge no son el de la biblioteca).
 - **G-code de filamento de un paquete, como lo lee el programa:** es una lista de textos, uno por extrusor, separados
   por `;`; un texto entre comillas se lee con sus escapes y uno sin comillas tal cual hasta el siguiente `;`. El
   paquete lleva el del primer extrusor. Un valor sin comillas que empieza con `;` (el comentario `; Filament gcode`

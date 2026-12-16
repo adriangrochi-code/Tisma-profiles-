@@ -7,6 +7,13 @@ VertexSlice 1d6ad28; las Bambu Lab, de Bambu Studio 930fe93, y varias QIDI, Anyc
 
 ## Qué cambia desde pack-2026.11.10-dcb4250
 
+- **Valores corregidos en 80 filamentos** (Flashforge Creator 5 «@FF C5» y «@FF C5P», FLSun S1 y T1, un Prusa CORE
+  One INDX): heredaban de un perfil base equivocado y tenían, por ejemplo, la primera capa a 205 °C en vez de 220, la
+  boquilla a 235 en vez de 255, la cama a 60 en vez de 55, una cámara a 60 °C que el original no pide y, en 8 TPU, un
+  caudal máximo de 15 mm³/s en vez de 3,2. Ahora son los del programa de origen. El G-code de inicio y de fin de las
+  2296 impresoras y el de los 12 262 filamentos se compara byte por byte con el original en la CI: 0 diferencias.
+- **`M204 T2500,2500` en la Prusa MINI** (y lo mismo en Eryone Thinker X400, Construct3D, CoLiDo, Kingroon KP3S 3.0 y
+  WEMAKE3D): la versión convertida del G-code de inicio escribía la lista entera donde el original da un solo valor.
 - **El G-code, comparado con los originales con un lector independiente del conversor.** Encontró y corrigió 36
   diferencias: 9 impresoras de Cura extruían en absoluto donde Cura extruye en relativo (Cremaker, Liquid, Farm 2CE,
   Nwa3D A5, I3 Metal Motion, Fusion3 F410, IDEX420 Duplicate); 4 no decían su firmware y ahora llevan el que usa su

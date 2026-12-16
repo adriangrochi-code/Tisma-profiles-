@@ -45,6 +45,35 @@ changes.
   they need a new PR, only when the owner asks.
 - Commit 0892fa7 carries the spec session's id in its Claude-Session line by mistake (history not rewritten).
 
+## Byte for byte (owner, 2026-12-16: «Asegúrate de que los g codes sean iguales bit por bit», «El gcode de inicio y final tiene que ser igual»)
+
+check_gcode_sources.py now compares UTF-8 bytes with no tolerance (the filament comparison had let comment-only
+differences pass), verifies the Z-Bolt decision against the expression's own result, and compares every value of the
+source program the pack hands to the macros (gcode.values, source_values.values). Numbers on the pack of this
+change: start G-code byte-identical to the block's source in 2296/2296 FFF variants, end in 2296/2296 (7 of them
+against the source an owner's decision names); 20 698 printer G-code options, 23 428 filament G-code texts, 650 Cura
+extruder texts and 159 551 values equal; 0 differences. On the pack of 93e401e the same check finds 206.
+- Real error found, wrong values in 80 filaments: upstream.OrcaVendor looked up the parents of a preset of the
+  shared filament library among the vendor's own presets first. OrcaSlicer resolves the library whole before any
+  vendor. FLSun's and Flashforge's own "fdm_filament_pla"/"fdm_filament_common" are other presets than the
+  library's, so Flashforge Creator 5 (@FF C5, @FF C5P), FLSun S1/T1 and one Prusa CORE One INDX filament got 141
+  wrong values (first layer 205 instead of 220 °C in 22, nozzle 235 instead of 255 in 6, bed 60 instead of 55 in 13,
+  a 60 °C chamber in 12, max volumetric speed 15 instead of 3.2 mm3/s in 8 TPU, flow 100 instead of 98 %...) and 64
+  filament G-codes a byte off. The pack had even written them as "the source over the bundle" (source_over_bundle,
+  52 filaments), against Tisma Slicer's bundle, which was right. Fixed (resolve(root=...)).
+- The converted copy of the start/end G-code (profile.settings.machine.start_gcode/end_gcode, the "simple
+  variables" version) wrote a list option whole when the template has no index: "M204 T2500,2500" in the Prusa MINI
+  (PrusaResearch and Orca), "M204 S10000,20000 T5000,5000" in the Eryone Thinker X400, and the same in Construct3D,
+  CoLiDo, Kingroon KP3S 3.0 and WEMAKE3D (19 models). Now the first element, as the program prints it.
+- A bundle value is trimmed only of what the program trims (space, tab, line ends): Python's strip() also took
+  Unicode spaces (6 end G-codes of Creality Print end in U+2029). No text of the pack changed.
+- Open for the owner (asked 2026-12-16): (1) the converted copy is not the original by nature (1039 start and 125
+  end texts differ from the template); whether to drop it from the pack so that only the byte-identical original
+  exists depends on the app using gcode.templates (the engine QA validated does: GM13). (2) 38 start/end texts are
+  not the printer's own original by the owner's decisions (Geeetech x30, gCreate x6 end, Z-Bolt end, Snapmaker U1
+  0.4+0.6) plus SecKit SK-Go's end; keep or revert.
+- validate.py still not run (engine repository disabled).
+
 ## G-code against the originals, read independently (owner, 2026-12-14: «Busca errores en los gcodes comparados a los originales para evitar fallos al laminar»)
 
 check_gcode_sources.py compared the pack with the converter's own readers, so a mistake in how the converter reads a

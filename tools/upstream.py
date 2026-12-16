@@ -93,15 +93,23 @@ class OrcaVendor:
 
     def __init__(self, folder, fallback_folders=(), kind='machine'):
         self.folder = folder
-        self.presets = {}
-        for root in (folder,) + tuple(fallback_folders):
+        self.presets = {}   # every preset by name: the vendor's own first, then the fallback folders'
+        self.by_root = []   # the same, one dictionary per folder (the vendor's, then each fallback)
+        self.root_of = {}   # preset name -> the place in by_root of the folder self.presets took it from
+        for place, root in enumerate((folder,) + tuple(fallback_folders)):
+            own = {}
             for f in sorted(glob.glob(os.path.join(root, kind, '**', '*.json'), recursive=True)):
                 try:
                     d = json.load(open(f, encoding='utf-8'))
                 except (ValueError, UnicodeDecodeError):
                     continue
                 if isinstance(d, dict) and d.get('name'):
-                    self.presets.setdefault(d['name'], (os.path.relpath(f, os.path.dirname(folder)), d))
+                    own.setdefault(d['name'], (os.path.relpath(f, os.path.dirname(folder)), d))
+            self.by_root.append(own)
+            for name, entry in own.items():
+                if name not in self.presets:
+                    self.presets[name] = entry
+                    self.root_of[name] = place
 
     def find(self, name):
         """The preset of a Tisma Slicer name. Tisma Slicer adds ' @Orca <vendor>' when a name clashes."""
@@ -110,23 +118,33 @@ class OrcaVendor:
         short = re.sub(r' @(Orca|CrealityPrint|ElegooSlicer)\b.*$', '', name)
         return short if short in self.presets else None
 
-    def resolve(self, name, depth=0):
+    def resolve(self, name, depth=0, root=None):
         """(values, {key: file that set it}) with "inherits" and "include" followed: the parent first, then the
-        included templates in order, then the preset's own values."""
-        path, d = self.presets[name]
+        included templates in order, then the preset's own values.
+
+        root -- None for a preset of the vendor: its parents are looked for among the vendor's own presets first and
+                then in the fallback folders, as the program does (the presets it installed for the vendor, then the
+                shared library's). A number (a place in by_root) for a preset of a fallback folder: its parents are
+                looked for in that folder only. The program resolves the shared filament library whole before any
+                vendor, so a library preset never takes a parent from a vendor: OrcaSlicer's FLSun has its own
+                "fdm_filament_pla", another one than the library's that "Generic PLA High Speed @System" inherits."""
+        known = self.presets if root is None else self.by_root[root]
+        path, d = known[name]
+        inner = (self.root_of[name] or None) if root is None else root  # where this preset's own parents live
         values, where = {}, {}
         parent = d.get('inherits')
         if parent and depth < 30:
-            if parent not in self.presets:
+            if parent not in (self.presets if inner is None else self.by_root[inner]):
                 raise KeyError('parent "%s" of "%s" not found' % (parent, name))
-            values, where = self.resolve(parent, depth + 1)
+            values, where = self.resolve(parent, depth + 1, inner)
         includes = d.get('include') or []
         if isinstance(includes, str):
             includes = [includes]
+        known = self.presets if inner is None else self.by_root[inner]
         for inc in includes:
-            if inc not in self.presets:
+            if inc not in known:
                 raise KeyError('include "%s" of "%s" not found' % (inc, name))
-            ipath, idoc = self.presets[inc]
+            ipath, idoc = known[inc]
             for k, v in idoc.items():
                 if k not in ('name', 'type', 'instantiation', 'inherits', 'from', 'setting_id', 'include'):
                     values[k] = v
