@@ -26,9 +26,14 @@ sus herramientas de conversión de formato y su paquete `ElegooSLA`. AGPL-3.0-or
   simples como `EXTRUDER=[first_layer_temperature{initial_tool}]`, que la impresora no entiende; el programa original
   imprime `EXTRUDER=265`. Ahora es `EXTRUDER={first_layer_temperature}`. Lo encontró el laminado con el original, y
   la CI lo vuelve a comparar en cada cambio.
-- **Filamento por defecto que sirve para la impresión por defecto** (las Prusa CORE One con hotend de alta
-  temperatura nombraban uno que no es para sus impresiones). Las tres Caribou IDEX de 0,35 mm no entran: su paquete
-  oficial no tiene ningún perfil de impresión para ellas.
+- **Perfiles por defecto de fábrica.** 169 impresoras recibían un filamento por defecto que no era el de fábrica, 117
+  de ellas de otro material (las RatRig V-Core 4, PLA en vez de su PETG; 38 Snapmaker de dos extrusores, un solo PETG
+  en vez de PLA y PETG; 18 Flashforge, ABS en vez de PLA; las CORE One con hotend de alta temperatura, un PPS-CF en
+  vez de su Prusament PLA). Ahora cada extrusor lleva el que nombra su origen o, si no le sirve, uno del mismo
+  material. Lo señaló la sesión local al laminar con los programas de los fabricantes.
+- **Placa de fábrica** (`model.default_bed_type`, 62 modelos; las 15 Bambu Lab, «Textured PEI Plate»): sin ella el
+  inicio de las Bambu Lab perdía el ajuste `G29.1` de la altura para esa placa.
+- Las tres Caribou IDEX de 0,35 mm no entran: su paquete oficial no tiene ningún perfil de impresión para ellas.
 - **Imágenes y datos de impresión de la Prusa MINI:** documentado, a partir del archivo que escribe PrusaSlicer, qué
   imágenes pide la impresora, cómo van en el archivo binario y en el de texto, y qué datos y líneas `M73` necesita la
   pantalla (`docs/LAMINADO_DE_REFERENCIA.md`). El paquete ya lleva esos ajustes; escribirlos es trabajo del motor.

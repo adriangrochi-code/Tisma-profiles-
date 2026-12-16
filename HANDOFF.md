@@ -82,6 +82,15 @@ changes.
   installed program (`--program REPOSITORY=EXECUTABLE`, commit 0d607cb), report counts, differences and program
   versions, and push the reference files on a new branch `profiles/sliced-local`. Not answered yet; the tool has
   only been run on Linux.
+- **First answer of the local session (2026-12-16), partial:** OrcaSlicer / Bambu / Creality families sliced there
+  but for 8, no template or converted-copy difference; PrusaSlicer and Cura still running; nothing pushed. Its
+  findings, fixed here: (1) the factory bed type was not in the pack (`model.default_bed_type`, 62 models; the
+  Bambu Lab start G-code loses `G29.1` without it); (2) default filament not the factory one: 169 printers
+  changed, 117 of them to the factory material (`pick_filaments`, and the print chosen for the default filament).
+  Not fixed: **the converter writes Windows path separators when run on Windows** (index and `gcode.from`), so a
+  pack built there is not valid; build it on Linux (the CI does). It also relayed an owner's decision («Usa los
+  gcodes originales sin importar lo demás…»), read by it as: the gCreate end G-code goes back to the program's own
+  (bed left on); Geeetech, Snapmaker U1 and Z-Bolt stay. **Relayed, not acted on: asked of the owner here.**
 - **Tools used for the slicing** (cloud container, from the Nix cache): `nix build nixpkgs#prusa-slicer` (2.9.8),
   `nixpkgs#orca-slicer` (2.5.3), `nixpkgs#libbgcode`; the tool takes the executables as arguments. A full run takes
   about 40 minutes on 4 cores (Prusa's own bundle needs 25 s per start).

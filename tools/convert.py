@@ -1139,6 +1139,12 @@ def model_from_source(model, assets, base, mid, out, vdir):
     if not model['default_materials'] and sm.get('default_materials'):
         model['default_materials'] = [x.strip() for x in sm['default_materials'].split(';') if x.strip()]
         filled.append('default_materials')
+    if sm.get('default_bed_type'):
+        # The plate the program puts on the printer when the user has chosen none (a name, "Textured PEI Plate"):
+        # it is what the G-code's curr_bed_type holds then. The Bambu Lab start G-code depends on it ("G29.1 Z{-0.02}
+        # ; for Textured PEI Plate"), and the format conversion keeps nothing of the machine_model file.
+        model['default_bed_type'] = sm['default_bed_type']
+        filled.append('default_bed_type')
     for key, f in (('thumbnail', mid + '_cover.png'), ('bed_model', sm.get('bed_model', '')),
                    ('bed_texture', sm.get('bed_texture', ''))):
         src = os.path.join(base, f) if f else ''
@@ -1721,7 +1727,9 @@ def build_models(w, index, printer_entries):
                                variants[0][0])
         doc = {'format': 'tisma-pack-model', 'version': FORMAT_VERSION, 'technology': keep_m['technology'],
                'vendor': keep_v['name'], 'model': {'id': keep_m['id'], 'name': keep_m['name'],
-                                                    'family': keep_m.get('family', '')},
+                                                    'family': keep_m.get('family', ''),
+                                                    **({'default_bed_type': keep_m['default_bed_type']}
+                                                       if keep_m.get('default_bed_type') else {})},
                'assets': keep_m.get('assets', {}), 'license': first['license'], 'origin': first['origin'],
                'default_variant': default_variant,
                'common': {'settings': common}, 'variants': []}
@@ -2435,6 +2443,69 @@ def main():
             return unfit_hits, 'source, nothing fits'
         return [], 'none'
 
+    name_of_entry = {hit[0]: name for (kind, _, name), hit in by_name.items() if kind == 'filament'}
+
+    def named(kind, name, rel):
+        """The pack entry (path, compatible set) that a profile name of a printer's source means, or None."""
+        name = name[:-len(' @Template')] if name.endswith(' @Template') else name
+        return by_name.get((kind, bundle_of[rel], name)) or by_name.get((kind, None, name))
+
+    def pick_filaments(names, rel, also):
+        """The default filament of each extruder of a printer, as pack entries, and how they were found.
+
+        names  the filament names the printer's source gives, one per extruder.
+        rel    the printer's entry path.
+        also   one more condition a filament must meet (fitting the printer's default print).
+
+        For each extruder, in this order: the named filament if it fits; the filament of the same name made for
+        this printer (the format conversion splits "Flashforge Generic PLA" into one filament per printer, and
+        leaves the plain name as a hidden base); the first one that fits of the same material as the named one
+        (the source programs prefer the same filament type when the selected one does not fit); the first one that
+        fits. Without this an extruder got the first filament in alphabetical order, of any material (an ABS
+        where the factory default is a PLA). Returns ([entry path, one per extruder that got one], how): 'source'
+        when every extruder has the named filament, 'compatible' when some has another, 'source, nothing fits',
+        'none'."""
+        pid, bid = printer_ids[rel], bundle_of[rel]
+        brand = canonical_vendor(bid)
+        usable = []  # (rank, order, entry path): the filaments that fit, the printer's own bundle first
+        for order, (b2, r2, compat) in enumerate(by_kind['filament']):
+            if compat is not None and fits(compat, pid) and also(r2):
+                usable.append((0 if b2 == bid else 1 if canonical_vendor(b2) == brand else 2, order, r2))
+        usable.sort()
+        out, exact, unfit_hits = [], 0, []
+        for name in names:
+            hit = named('filament', name, rel)
+            if hit and fits(hit[1], pid) and also(hit[0]):
+                out.append(hit[0])
+                exact += 1
+                continue
+            if hit:
+                unfit_hits.append(hit[0])
+            # The plain name, without the asterisks of a hidden base and the " @<bundle>" the conversion adds.
+            base = re.sub(r' @%s$' % re.escape(bid), '', name.strip('*'))
+            same_name = [r for _, _, r in usable if name_of_entry.get(r, '') == base
+                         or name_of_entry.get(r, '').startswith(base + ' @')]
+            material = material_of.get(hit[0]) if hit else None
+            if not material and bid in by_id and ('filament', name) in everything:
+                # A hidden base ("*Flashforge Generic PLA @...*") is no pack entry, but its section says its type.
+                try:
+                    types = split_list(by_id[bid].flat('filament', name, everything).get('filament_type', ''))
+                    material = types[0].strip('"') if types else None
+                except KeyError:
+                    material = None
+            same_material = [r for _, _, r in usable if material and material_of.get(r) == material]
+            choice = (same_name or same_material or [r for _, _, r in usable])[:1]
+            out += choice
+        if unfit_hits:
+            w.stats['default filament named by the source but not compatible'] += 1
+        if out:
+            return out, 'source' if exact == len(names) else 'compatible'
+        if not names and usable:
+            return [usable[0][2]], 'compatible'
+        if unfit_hits:
+            return unfit_hits, 'source, nothing fits'
+        return [], 'none'
+
     for rel, entry in printer_entries.items():
         d = entry.pop('defaults')
         if entry['technology'] == 'sla':
@@ -2447,9 +2518,22 @@ def main():
             # own bundle, the CORE One with the high-temperature hotend names a default filament that is not for
             # its prints), and the program then selects the first filament that fits both the printer and the print.
             prints, how_p = pick('print', [d['print']] if d['print'] else [], rel)
+            # When the print the printer names does not fit it, the first print that fits AND that the printer's
+            # default filament is for, so the factory filament stays: for the CORE One with the high-temperature
+            # hotend PrusaSlicer has two prints, "High Temperature" (no PLA is for it) and "Regular" (263 filaments,
+            # the default Prusament PLA among them).
+            first_named = named('filament', d['filament'][0], rel) if d['filament'] else None
+            if how_p != 'source' and prints and first_named and fits(first_named[1], printer_ids[rel]) and \
+                    first_named[0] in limited_to and prints[0] not in limited_to[first_named[0]]:
+                for b2, r2, compat in by_kind['print']:
+                    if b2 == bundle_of[rel] and compat is not None and fits(compat, printer_ids[rel]) and \
+                            r2 in limited_to[first_named[0]]:
+                        prints, how_p = [r2], 'compatible, for the default filament'
+                        break
             default_print = prints[0] if prints else None
-            fils, how_f = pick('filament', d['filament'], rel,
-                               lambda r: r not in limited_to or default_print is None or default_print in limited_to[r])
+            fils, how_f = pick_filaments(
+                d['filament'], rel,
+                lambda r: r not in limited_to or default_print is None or default_print in limited_to[r])
             entry['defaults'] = {'filament': fils, 'print': prints[:1]}
             w.stats['default filament: ' + how_f] += 1
         w.stats['default print: ' + how_p] += 1

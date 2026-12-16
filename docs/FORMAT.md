@@ -67,11 +67,24 @@ hoy, las tres Caribou IDEX con boquilla de 0,35 mm de `Caribou.ini` 0.7.0 (su `d
 paquete y ninguna impresión acepta esa boquilla en la IDEX). La tabla es `LEFT_OUT_NO_PRINT` del conversor, atada a
 la versión del paquete: con otra versión la impresora vuelve.
 
-**Filamento por defecto según la impresión por defecto.** Un filamento puede ser solo para algunas impresiones
-(`compatible_prints_condition`). El filamento por defecto de una impresora es el que nombra su origen si vale para la
-impresora **y** para su impresión por defecto; si no, el primero que valga para las dos, como hace el programa al
-elegir la impresora (las Prusa CORE One con hotend de alta temperatura nombran un filamento que no es para sus
-impresiones).
+**Perfiles por defecto: los de fábrica.** `defaults` de cada impresora lleva la impresión y el filamento (uno por
+extrusor) que nombra su origen. Cuando el que nombra no le sirve, se elige como lo hace el programa, sin cambiar de
+material:
+
+- *Impresión:* si la que nombra no vale para la impresora, la primera que valga **y** para la que sirva su filamento
+  por defecto (un filamento puede ser solo para algunas impresiones, `compatible_prints_condition`). La Prusa CORE One
+  con hotend de alta temperatura tiene dos impresiones en PrusaSlicer, «High Temperature» (ningún PLA es para ella) y
+  «Regular» (263 filamentos, entre ellos su Prusament PLA): le toca «Regular».
+- *Filamento*, por extrusor y en este orden: el que nombra, si vale; el del mismo nombre hecho para esa impresora (la
+  conversión de formato parte «Flashforge Generic PLA» en uno por impresora); el primero que valga del **mismo
+  material**; el primero que valga. Antes un extrusor podía recibir el primero por orden alfabético, de cualquier
+  material (un ABS donde la fábrica pone PLA).
+
+**Placa de fábrica (`model.default_bed_type`).** En la familia OrcaSlicer el modelo de máquina (su archivo
+`machine_model`) puede nombrar la placa que el programa pone cuando el usuario no eligió ninguna («Textured PEI
+Plate» en las 15 Bambu Lab). Es lo que vale `curr_bed_type` en el G-code en ese caso, y el inicio depende de ella
+(en las Bambu Lab, el ajuste `G29.1` de la altura). Está en `model.default_bed_type` del archivo del modelo y en su
+entrada de `index.json`, 62 modelos; un modelo que no la nombra no lleva la clave.
 
 ## `index.json`
 
