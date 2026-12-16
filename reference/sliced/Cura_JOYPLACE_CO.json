@@ -1,0 +1,20 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_JOYPLACE_CO/models/Cremaker_M_V1.json#0.4": {
+   "printer": "Cremaker M V1 0.4 nozzle",
+   "vendor": "Cura_JOYPLACE_CO",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_JOYPLACE_CO/models/Cremaker_M_V2.json#0.4": {
+   "printer": "Cremaker M V2 0.4 nozzle",
+   "vendor": "Cura_JOYPLACE_CO",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_JOYPLACE_CO/models/Cremaker_S_V1.json#0.4": {
+   "printer": "Cremaker S V1 0.4 nozzle",
+   "vendor": "Cura_JOYPLACE_CO",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

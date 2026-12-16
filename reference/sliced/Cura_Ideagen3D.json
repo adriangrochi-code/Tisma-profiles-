@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Ideagen3D/models/Ideagen3D_Sapphire_Plus.json#0.4": {
+   "printer": "Ideagen3D Sapphire Plus 0.4 nozzle",
+   "vendor": "Cura_Ideagen3D",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

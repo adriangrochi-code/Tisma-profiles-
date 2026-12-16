@@ -1,0 +1,25 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Tronxy/models/Tronxy_D01.json#0.4": {
+   "printer": "Tronxy D01 0.4 nozzle",
+   "vendor": "Cura_Tronxy",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Tronxy/models/Tronxy_XY-2.json#0.4": {
+   "printer": "Tronxy XY-2 0.4 nozzle",
+   "vendor": "Cura_Tronxy",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Tronxy/models/Tronxy_XY-2_Pro_Pro_2E_XY3_SE.json#0.4": {
+   "printer": "Tronxy XY-2 Pro/Pro 2E/XY3 SE 0.4 nozzle",
+   "vendor": "Cura_Tronxy",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Tronxy/models/Tronxy_XY-3_Pro_V2.json#0.4": {
+   "printer": "Tronxy XY-3 Pro V2 0.4 nozzle",
+   "vendor": "Cura_Tronxy",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Crazy3DPrint/models/Crazy3DPrint_CZ-300.json#0.4": {
+   "printer": "Crazy3DPrint CZ-300 0.4 nozzle",
+   "vendor": "Cura_Crazy3DPrint",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

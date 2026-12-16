@@ -1,0 +1,204 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Trimaker/models/Trimaker_Cosmos_II.json#0.4": {
+   "printer": "Trimaker Cosmos II 0.4 nozzle",
+   "vendor": "Trimaker",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 Layer - 0,4 Nozzle",
+    "filament": [
+     "Generic PLA @Trimaker Nebula Cloud"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M104 S200 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S200 ; wait for extruder temp",
+    "G28 ; home all",
+    "G92 E0.0",
+    "G29 ; bed leveling",
+    "M500",
+    "G1 F3000 X0.5 Y0.5",
+    "G1 F2000 Z0.300",
+    "G1 F900 X0.5 Y51.5 E2.56436 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    ";printing object ENDGCODE",
+    " M107; Apagamos fan",
+    " G90",
+    " G92 E0",
+    " G1 X200 Y200",
+    " G91",
+    " G1 Z5",
+    " G92 E0",
+    " M140 S0; Enfriamos",
+    " M104 S0; Enfriamos",
+    " M84",
+    " G90",
+    " M117 Impresion finalizada",
+    " M300 S440 P700"
+   ],
+   "pack_templates_sha256": {
+    "start": "817bd09e4073977c24faaf02ea3c9b1a09105b43b7d5982f0ace855840eda95d",
+    "end": "09efdca49a16f6ca8185185838bcb06b9cdc3a3c8f6f75300471cabe10aad824"
+   }
+  },
+  "vendors/Trimaker/models/Trimaker_Nebula.json#0.4": {
+   "printer": "Trimaker Nebula  0.4 nozzle",
+   "vendor": "Trimaker",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 Layer - 0,4 Nozzle",
+    "filament": [
+     "Generic PLA @Trimaker Nebula Cloud"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M104 S200 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S200 ; wait for extruder temp",
+    "G28 ; home all",
+    "G92 E0.0",
+    "G1 F3000 X0.5 Y0.5",
+    "G1 F2000 Z0.300",
+    "G1 F900 X0.5 Y51.5 E2.56436 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    ";printing object ENDGCODE",
+    " M107; Apagamos fan",
+    " G90",
+    " G92 E0",
+    " G1 X200 Y200",
+    " G91",
+    " G1 Z5",
+    " G92 E0",
+    " M140 S0; Enfriamos",
+    " M104 S0; Enfriamos",
+    " M84",
+    " G90",
+    " M117 Impresion finalizada",
+    " M300 S440 P700"
+   ],
+   "pack_templates_sha256": {
+    "start": "df0297536b47a24e7765d585983f98aaea752ffd08d5706faf48a48a7f64fc3e",
+    "end": "09efdca49a16f6ca8185185838bcb06b9cdc3a3c8f6f75300471cabe10aad824"
+   }
+  },
+  "vendors/Trimaker/models/Trimaker_Nebula_Cloud.json#0.4": {
+   "printer": "Trimaker Nebula Cloud 0.4 nozzle",
+   "vendor": "Trimaker",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 Layer - 0,4 Nozzle",
+    "filament": [
+     "Generic PLA @Trimaker Nebula Cloud"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M104 S200 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S200 ; wait for extruder temp",
+    "G28 ; home all",
+    "G92 E0.0",
+    "G29 ; bed leveling",
+    "M500",
+    "G1 F3000 X0.5 Y0.5",
+    "G1 F2000 Z0.300",
+    "G1 F900 X0.5 Y51.5 E2.56436 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    ";printing object ENDGCODE",
+    " M107; Apagamos fan",
+    " G90",
+    " G92 E0",
+    " G1 X200 Y200",
+    " G91",
+    " G1 Z5",
+    " G92 E0",
+    " M140 S0; Enfriamos",
+    " M104 S0; Enfriamos",
+    " M84",
+    " G90",
+    " M117 Impresion finalizada",
+    " M300 S440 P700"
+   ],
+   "pack_templates_sha256": {
+    "start": "817bd09e4073977c24faaf02ea3c9b1a09105b43b7d5982f0ace855840eda95d",
+    "end": "09efdca49a16f6ca8185185838bcb06b9cdc3a3c8f6f75300471cabe10aad824"
+   }
+  }
+ }
+}

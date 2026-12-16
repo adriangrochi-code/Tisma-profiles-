@@ -1,0 +1,256 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_InfiMech/models/InfiMech_EX+APS.json#0.4": {
+   "printer": "InfiMech EX+APS 0.4 nozzle",
+   "vendor": "Orca_InfiMech",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @InfiMech EX+APS",
+    "filament": [
+     "InfiMech PLA Basic @EX+APS"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "430x344/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    ";v1.0.1-20250822;",
+    ";*****************************",
+    "BED_MESH_CLEAR",
+    "M140 S60",
+    "PRINT_START",
+    ";*************PRINT START*************",
+    "G1 X111.5 Y193 F6000 ;move head to drawing line position",
+    "G1 Z0 F100",
+    "M109 S220 ;heat nozzle temp set by user and wait ",
+    "M190 S60;heat bed temp set by user and wait ",
+    "M106 S0 ;close head_nozzle fan",
+    ";BED_MESH_CLEAR                                  ",
+    ";BED_MESH_PROFILE LOAD=default   # bedmesh load",
+    "G1 Z2.0 F200 ;Move Z Axis up",
+    " ; ; ; ; ; ; ; ; ; draw line along model",
+    ";G92 E0 ;reset extruder",
+    "G1 E8 F300 ;extrude filament",
+    "G90",
+    "G1 X111.5 Y193 F6000 ",
+    "G1 Z0.22 F600",
+    "G1 X111.5 Y111.5  F1500 E15",
+    "G1 Z0.22 F600",
+    "G1 X173 F1200 E18",
+    " ; ; ; ; ; ; ; ; ;draw line along model end ",
+    "G4 P200",
+    "G1 Z2",
+    "M73 P1 R14",
+    "G92 E0 ;Reset Extruder",
+    "CLEAR_PAUSE",
+    "",
+    "SET_PRINT_STATS_INFO TOTAL_LAYER=100 ; display layers begin",
+    ";***********model start************",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.034; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "725e8ae0ad6977d48a08edc9deddd94644e2eb1d12bf22b4e32d09411b38bfd8",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  },
+  "vendors/Orca_InfiMech/models/InfiMech_EX.json#0.4": {
+   "printer": "InfiMech EX 0.4 nozzle",
+   "vendor": "Orca_InfiMech",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @InfiMech EX",
+    "filament": [
+     "InfiMech PLA Basic @EX"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "430x344/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    ";v1.0.1-20250822;",
+    ";*****************************",
+    "BED_MESH_CLEAR",
+    "M140 S60",
+    "PRINT_START",
+    ";*************PRINT START*************",
+    "G1 X111.5 Y193 F6000 ;move head to drawing line position",
+    "G1 Z0 F100",
+    "M109 S220 ;heat nozzle temp set by user and wait ",
+    "M190 S60;heat bed temp set by user and wait ",
+    "M106 S0 ;close head_nozzle fan",
+    ";BED_MESH_CLEAR                                  ",
+    ";BED_MESH_PROFILE LOAD=default   # bedmesh load",
+    "G1 Z2.0 F200 ;Move Z Axis up",
+    " ; ; ; ; ; ; ; ; ; draw line along model",
+    ";G92 E0 ;reset extruder",
+    "G1 E8 F300 ;extrude filament",
+    "G90",
+    "G1 X111.5 Y193 F6000 ",
+    "G1 Z0.22 F600",
+    "G1 X111.5 Y111.5  F1500 E15",
+    "G1 Z0.22 F600",
+    "G1 X173 F1200 E18",
+    " ; ; ; ; ; ; ; ; ;draw line along model end ",
+    "G4 P200",
+    "G1 Z2",
+    "M73 P1 R14",
+    "G92 E0 ;Reset Extruder",
+    "CLEAR_PAUSE",
+    "",
+    "SET_PRINT_STATS_INFO TOTAL_LAYER=100 ; display layers begin",
+    ";***********model start************",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.034; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "725e8ae0ad6977d48a08edc9deddd94644e2eb1d12bf22b4e32d09411b38bfd8",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  },
+  "vendors/Orca_InfiMech/models/InfiMech_TX.json#0.4": {
+   "printer": "InfiMech TX 0.4 nozzle",
+   "vendor": "Orca_InfiMech",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @InfiMech TX",
+    "filament": [
+     "Generic PLA @InfiMech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    ";v2.9.2-20240814;",
+    ";wiping nozzle start",
+    "M106 P3 S0",
+    "M140 S60",
+    "clean_nozzle_position",
+    ";wiping nozzle end",
+    ";*************preheat nozzle and hotbed for Z_TILT_ADJUST*************",
+    "M140 S60",
+    "M104 S130",
+    "G1 X110 Y110 F10000 ",
+    "G4 P200",
+    "probe",
+    "SET_KINEMATIC_POSITION Z=0 ;Z homing",
+    "G1 Z5",
+    "M190 S60",
+    "Z_TILT_ADJUST ",
+    ";*************Z_TILT_ADJUST end*************",
+    "M140 S60 ;heat hotbed temp set by user",
+    "G1 X5 Y5 F8000 ",
+    "G28 ",
+    "G1 X96.5 Y198 F6000 ",
+    "G1 Z0 F400",
+    "M104 S220 ;heat nozzle temp set by user",
+    "M106 S100 ;close head_nozzle fan",
+    "G4 P3000",
+    "M106 S255 ;close head_nozzle fan",
+    "G4 P3000",
+    "M106 S100 ;close head_nozzle fan",
+    ";*************PRINT START*************",
+    "M109 S220 ;heat nozzle temp set by user and wait ",
+    "M190 S60;heat bed temp set by user and wait ",
+    "M106 S0 ;close head_nozzle fan",
+    "BED_MESH_CLEAR                                  ",
+    "BED_MESH_PROFILE LOAD=default   # bedmesh load",
+    "G92 E0 ;Reset Extruder",
+    ";G1 Z4.0 F200 ;Move Z Axis up",
+    "G90 ;absolute position",
+    " ; ; ; ; ; ; ; ; ; draw line along model",
+    ";G92 E0 ;reset extruder",
+    "G1 E3 F300 ;extrude filament",
+    "G1 X96.5 Y198 F6000 ",
+    "G1 Z0.22 F600",
+    "G1 X96.5 Y96.5  F2000 E10",
+    "M73 P1 R14",
+    "G1 Z0.22 F600",
+    "G1 X158 F1200 E12",
+    " ; ; ; ; ; ; ; ; ;draw line along model end ",
+    "G4 P200",
+    "G1 Z2",
+    "G92 E0 ;Reset Extruder",
+    "CLEAR_PAUSE",
+    ";***********model start************",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "583d4793fe7fd0b295fdaf2750a72ab0fcdc64c73e732143e67c6853cba1ca6d",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  },
+  "vendors/Orca_InfiMech/models/InfiMech_TX_Hardened_Steel_Nozzle.json#0.4": {
+   "printer": "InfiMech TX HSN 0.4 nozzle",
+   "vendor": "Orca_InfiMech",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @InfiMech TX / Generic PLA @InfiMech: run found error, return -17, exit...",
+    "0.20mm Standard @InfiMech TX / InfiMech PLA @HSN: run found error, return -17, exit..."
+   ],
+   "status": "not sliced"
+  }
+ }
+}

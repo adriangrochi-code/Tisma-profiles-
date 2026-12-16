@@ -1,0 +1,269 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/E2D/models/E2D_i310.json#0.3": {
+   "printer": "E2D i310 0.3 nozzle",
+   "vendor": "E2D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm DETAIL @E2D 0.30 nozzle i310",
+    "filament": [
+     "Generic PLA @E2D"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M104 S200 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "G28 ; home all",
+    "G29; Detailed Z-Probe",
+    "G1 Z3 F240",
+    "M190 S60 ; wait for bed temp",
+    "M109 S200 ; wait for extruder temp",
+    "G1 X2 Y10 F3000",
+    "G1 Z0.28 F240",
+    "G92 E0.0",
+    "G1 Y190 E15.0 F1500.0 ; intro line",
+    "G1 X2.3 F5000",
+    "G1 Y10 E30 F1200.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z30 F600 ; Move print head up",
+    "G1 X0 Y200 F3000 ; present print",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "0f89d1b96424b36fee4269bb5af6da87544daa279e32b86afc3b7a44c9e57084",
+    "end": "23ea7299bb7b4bac1d5783cdb5604da5912746b3b4e766524c81bc39a1357849"
+   }
+  },
+  "vendors/E2D/models/E2D_i310.json#0.4": {
+   "printer": "E2D i310 0.4 nozzle",
+   "vendor": "E2D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.10mm DETAIL @E2D i310",
+    "filament": [
+     "Generic PLA @E2D"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M104 S200 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "G28 ; home all",
+    "G29; Detailed Z-Probe",
+    "G1 Z3 F240",
+    "M190 S60 ; wait for bed temp",
+    "M109 S200 ; wait for extruder temp",
+    "G1 X2 Y10 F3000",
+    "G1 Z0.28 F240",
+    "G92 E0.0",
+    "G1 Y190 E15.0 F1500.0 ; intro line",
+    "G1 X2.3 F5000",
+    "G1 Y10 E30 F1200.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z30 F600 ; Move print head up",
+    "G1 X0 Y200 F3000 ; present print",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "0f89d1b96424b36fee4269bb5af6da87544daa279e32b86afc3b7a44c9e57084",
+    "end": "23ea7299bb7b4bac1d5783cdb5604da5912746b3b4e766524c81bc39a1357849"
+   }
+  },
+  "vendors/E2D/models/E2D_i311.json#0.3": {
+   "printer": "E2D i311 0.3 nozzle",
+   "vendor": "E2D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.08mm DETAIL @E2D 0.30 nozzle i311",
+    "filament": [
+     "Generic PLA @E2D"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M104 S200 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "G28 ; home all",
+    "G29; Detailed Z-Probe",
+    ";M420 S1; Bed Leveling State",
+    "G1 Z3 F240",
+    "G1 X-5 Y2 F3000",
+    "M190 S60 ; wait for bed temp",
+    "M109 S200 ; wait for extruder temp",
+    ";",
+    "; Extrude purge line",
+    ";",
+    "G92 E0 ; reset extruder position",
+    "G1 E2 F2400 ; deretraction after the initial one before nozzle cleaning",
+    "G0 E7 X15 Z0.2 F500 ; purge",
+    "G0 X25 E4 F500 ; purge",
+    "G0 X35 E4 F650 ; purge",
+    "G0 X45 E4 F800 ; purge",
+    "G0 X48 Z0.05 F8000 ; wipe, move close to the bed",
+    "G0 X51 Z0.2 F8000 ; wipe, move quickly away from the bed",
+    "",
+    "G92 E0",
+    "M221 S100 ; set flow to 100%",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z30.04 F600 ; Move print head up",
+    "G27 ; present print",
+    "G1 E-6 F300  ;retract the filament a bit before lifting the nozzle, to release some of the pressure",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "cf2c3accc07d340c2fbca773796451677ae6c829e39bcdc2aae25fb52d6736a1",
+    "end": "c5e58ba96039a910849ecb69b6ab1a22afda8ce2cbcb77ce54bf14059cdd77f7"
+   }
+  },
+  "vendors/E2D/models/E2D_i311.json#0.4": {
+   "printer": "E2D i311 0.4 nozzle",
+   "vendor": "E2D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.10mm DETAIL @E2D i311",
+    "filament": [
+     "Generic PLA @E2D"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M104 S200 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "G28 ; home all",
+    "G29; Detailed Z-Probe",
+    ";M420 S1; Bed Leveling State",
+    "G1 Z3 F240",
+    "G1 X-5 Y2 F3000",
+    "M190 S60 ; wait for bed temp",
+    "M109 S200 ; wait for extruder temp",
+    ";",
+    "; Extrude purge line",
+    ";",
+    "G92 E0 ; reset extruder position",
+    "G1 E2 F2400 ; deretraction after the initial one before nozzle cleaning",
+    "G0 E7 X15 Z0.2 F500 ; purge",
+    "G0 X25 E4 F500 ; purge",
+    "G0 X35 E4 F650 ; purge",
+    "G0 X45 E4 F800 ; purge",
+    "G0 X48 Z0.05 F8000 ; wipe, move close to the bed",
+    "G0 X51 Z0.2 F8000 ; wipe, move quickly away from the bed",
+    "",
+    "G92 E0",
+    "M221 S100 ; set flow to 100%",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z30 F600 ; Move print head up",
+    "G27 ; present print",
+    "G1 E-6 F300  ;retract the filament a bit before lifting the nozzle, to release some of the pressure",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "cf2c3accc07d340c2fbca773796451677ae6c829e39bcdc2aae25fb52d6736a1",
+    "end": "c5e58ba96039a910849ecb69b6ab1a22afda8ce2cbcb77ce54bf14059cdd77f7"
+   }
+  }
+ }
+}

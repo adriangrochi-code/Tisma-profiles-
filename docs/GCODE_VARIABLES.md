@@ -7,50 +7,53 @@ Cada variable que usan los G-code de `gcode.templates` del paquete (`docs/FORMAT
 - **En PrusaSlicer:** el mismo nombre si PrusaSlicer lo tiene, o el que le pone Tisma Slicer al convertir (el mismo G-code en su paquete). Vacío si ninguno lo dice.
 - **Propia de la macro:** la asigna el G-code mismo (`local` o `global`).
 
-Definiciones: Tisma Slicer a6b4f62 (PrusaSlicer), OrcaSlicer 1d577ea, Creality Print 59ae8cb, Elegoo Slicer 2d507e3, UltiMaker Cura 5bea2f8, VertexSlice 1d6ad28.
+Definiciones: PrusaSlicer 2.9.8 (9d6d124), OrcaSlicer 1d577ea, Creality Print 59ae8cb, Elegoo Slicer 2d507e3, UltiMaker Cura 5bea2f8, VertexSlice 1d6ad28.
 
 ## `prusaslicer`
 
-104 variables.
+133 variables.
 
 | Variable | Tipo | Dónde | Qué es | En PrusaSlicer |
 |---|---|---|---|---|
-| `first_layer_temperature` | lista de enteros | `start`, `toolchange` (1001) | First layer nozzle temperature | `first_layer_temperature` |
-| `first_layer_bed_temperature` | lista de enteros | `start` (992) | First layer bed temperature | `first_layer_bed_temperature` |
-| `layer_z` | número | `before_layer_change`, `layer_change`, `end`, `toolchange` (930) | Height of the current layer above the print bed, measured to the top of the layer | `layer_z` |
-| `max_layer_z` | número | `end` (570) | Maximal layer Z | `max_layer_z` |
-| `max_print_height` | número | `end`, `start` (525) | Max print height | `max_print_height` |
-| `z_offset` | número | `end` (497) | Z offset | `z_offset` |
-| `print_bed_max` | lista de números | `start`, `end` (381) | Top-right corner of print bed bounding box | `print_bed_max` |
-| `travel_speed` | número | `start`, `end`, `toolchange` (330) | Speed for travel moves (jumps between distant extrusion points) | `travel_speed` |
-| `nozzle_diameter` | lista de números | `start` (291) | This is the diameter of your extruder nozzle (for example: 0.5, 0.35 etc.) | `nozzle_diameter` |
-| `idle_temperature` | lista de enteros | `start`, `toolchange` (289) | Idle temperature | `idle_temperature` |
-| `first_layer_print_min` | lista de números | `start` (266) | Bottom-left corner of first layer bounding box | `first_layer_print_min` |
-| `layer_num` | entero | `toolchange`, `layer_change`, `before_layer_change`, `end` (248) | Zero-based index of the current layer (i.e | `layer_num` |
-| `first_layer_print_max` | lista de números | `start` (242) | Top-right corner of first layer bounding box | `first_layer_print_max` |
-| `filament_type` | lista de textos | `start`, `toolchange` (219) | The filament material type for use in custom G-codes | `filament_type` |
-| `initial_tool` | entero | `start`, `toolchange` (196) | Zero-based index of the first extruder used in the print | `initial_tool` |
-| `filament_abrasive` | lista de sí/no | `start` (155) | This flag means that the material is abrasive and requires a hardened nozzle | `filament_abrasive` |
-| `nozzle_high_flow` | lista de sí/no | `start` (155) | High flow nozzle | `nozzle_high_flow` |
-| `filament_notes` | lista de textos | `start` (154) | You can put your notes regarding the filament here | `filament_notes` |
-| `chamber_temperature` | lista de enteros | `start` (136) | Chamber temperature | `chamber_temperature` |
-| `temperature` | lista de enteros | `start`, `toolchange`, `before_layer_change` (135) | Nozzle temperature | `temperature` |
-| `chamber_minimal_temperature` | lista de enteros | `start` (116) | Chamber minimal temperature | `chamber_minimal_temperature` |
-| `next_extruder` | entero | `toolchange` (112) | Index of the extruder that is being loaded | `next_extruder` |
-| `retract_length` | lista de números | `start` (105) | Retraction Length | `retract_length` |
-| `layer_height` | número | `start` (103) | Layer height | `layer_height` |
+| `first_layer_temperature` | lista de enteros | `start`, `toolchange` (1126) | First layer nozzle temperature | `first_layer_temperature` |
+| `first_layer_bed_temperature` | lista de enteros | `start` (1117) | First layer bed temperature | `first_layer_bed_temperature` |
+| `layer_z` | número | `before_layer_change`, `layer_change`, `end`, `toolchange` (1057) | Height of the current layer above the print bed, measured to the top of the layer | `layer_z` |
+| `max_layer_z` | número | `end` (663) | Maximal layer Z | `max_layer_z` |
+| `max_print_height` | número | `end`, `start` (618) | Max print height | `max_print_height` |
+| `z_offset` | número | `end` (590) | Z offset | `z_offset` |
+| `print_bed_max` | lista de números | `start`, `end` (413) | Top-right corner of print bed bounding box | `print_bed_max` |
+| `travel_speed` | número | `start`, `end`, `toolchange` (354) | Speed for travel moves (jumps between distant extrusion points) | `travel_speed` |
+| `nozzle_diameter` | lista de números | `start`, `toolchange` (341) | This is the diameter of your extruder nozzle (for example: 0.5, 0.35 etc.) | `nozzle_diameter` |
+| `first_layer_print_min` | lista de números | `start` (318) | Bottom-left corner of first layer bounding box | `first_layer_print_min` |
+| `idle_temperature` | lista de enteros | `start`, `toolchange` (317) | Idle temperature | `idle_temperature` |
+| `layer_num` | entero | `toolchange`, `layer_change`, `before_layer_change`, `end` (297) | Zero-based index of the current layer (i.e | `layer_num` |
+| `first_layer_print_max` | lista de números | `start` (292) | Top-right corner of first layer bounding box | `first_layer_print_max` |
+| `initial_tool` | entero | `start`, `toolchange` (252) | Zero-based index of the first extruder used in the print | `initial_tool` |
+| `filament_type` | lista de textos | `start`, `toolchange`, `layer_change` (251) | The filament material type for use in custom G-codes | `filament_type` |
+| `filament_abrasive` | lista de sí/no | `start` (187) | This flag means that the material is abrasive and requires a hardened nozzle | `filament_abrasive` |
+| `nozzle_high_flow` | lista de sí/no | `start` (187) | High flow nozzle | `nozzle_high_flow` |
+| `temperature` | lista de enteros | `start`, `toolchange`, `layer_change`, `before_layer_change` (184) | Nozzle temperature | `temperature` |
+| `filament_notes` | lista de textos | `start` (182) | You can put your notes regarding the filament here | `filament_notes` |
+| `chamber_temperature` | lista de enteros | `start` (166) | Chamber temperature | `chamber_temperature` |
+| `next_extruder` | entero | `toolchange` (154) | Index of the extruder that is being loaded | `next_extruder` |
+| `chamber_minimal_temperature` | lista de enteros | `start` (146) | Chamber minimal temperature | `chamber_minimal_temperature` |
+| `retract_length` | lista de números | `start`, `toolchange` (129) | Retraction Length | `retract_length` |
+| `is_extruder_used` | lista de sí/no | `start`, `end`, `layer_change` (128) | Is extruder used? | `is_extruder_used` |
+| `layer_height` | número | `start` (119) | Layer height | `layer_height` |
+| `initial_extruder` | entero | `start` (104) | Zero-based index of the first extruder used in the print | `initial_extruder` |
+| `retract_length_toolchange` | lista de números | `start`, `toolchange` (99) | Retraction Length (Toolchange) | `retract_length_toolchange` |
 | `printer_model` | texto | `start` (98) | Type of the printer | `printer_model` |
-| `is_extruder_used` | lista de sí/no | `start`, `end`, `layer_change` (97) | Is extruder used? | `is_extruder_used` |
+| `first_layer_height` | número o porcentaje | `start`, `toolchange` (94) | First layer height | `first_layer_height` |
+| `standby_temperature_delta` | entero | `start`, `toolchange`, `layer_change` (90) | Temperature variation | `standby_temperature_delta` |
+| `max_fan_speed` | lista de enteros | `start`, `toolchange` (88) | This setting represents the maximum speed of your fan | `max_fan_speed` |
 | `first_layer_print_min_0` |  | `end`, `start` (84) |  |  |
 | `first_layer_print_min_1` |  | `end`, `start` (84) |  |  |
+| `current_extruder` | entero | `toolchange`, `start` (82) | Zero-based index of currently used extruder | `current_extruder` |
 | `machine_max_acceleration_extruding` | lista de números | `start` (81) | Maximum acceleration when extruding | `machine_max_acceleration_extruding` |
 | `machine_max_acceleration_retracting` | lista de números | `start` (81) | Maximum acceleration when retracting | `machine_max_acceleration_retracting` |
 | `machine_max_acceleration_travel` | lista de números | `start` (80) | Maximum acceleration for travel moves | `machine_max_acceleration_travel` |
-| `initial_extruder` | entero | `start` (79) | Zero-based index of the first extruder used in the print | `initial_extruder` |
-| `first_layer_height` | número o porcentaje | `start`, `toolchange` (78) | First layer height | `first_layer_height` |
 | `bed_temperature` | lista de enteros | `toolchange`, `start`, `layer_change` (76) | Bed temperature | `bed_temperature` |
-| `retract_length_toolchange` | lista de números | `start`, `toolchange` (75) | Retraction Length (Toolchange) | `retract_length_toolchange` |
-| `standby_temperature_delta` | entero | `start`, `toolchange` (75) | Temperature variation | `standby_temperature_delta` |
+| `total_layer_count` | entero | `start`, `end` (76) | Total layer count | `total_layer_count` |
 | `machine_max_feedrate_x` | lista de números | `start`, `end` (73) |  | `machine_max_feedrate_x` |
 | `machine_max_feedrate_z` | lista de números | `start`, `end` (73) |  | `machine_max_feedrate_z` |
 | `first_layer_print_max_0` |  | `end` (72) |  |  |
@@ -65,38 +68,66 @@ Definiciones: Tisma Slicer a6b4f62 (PrusaSlicer), OrcaSlicer 1d577ea, Creality P
 | `machine_max_jerk_x` | lista de números | `start` (72) |  | `machine_max_jerk_x` |
 | `machine_max_jerk_y` | lista de números | `start` (72) |  | `machine_max_jerk_y` |
 | `machine_max_jerk_z` | lista de números | `start` (72) |  | `machine_max_jerk_z` |
-| `max_fan_speed` | lista de enteros | `start` (72) | This setting represents the maximum speed of your fan | `max_fan_speed` |
 | `physical_printer_preset` | texto | `start` (72) | Physical printer name | `physical_printer_preset` |
 | `print_preset` | texto | `start` (72) | Print preset name | `print_preset` |
 | `printer_preset` | texto | `start` (72) | Printer preset name | `printer_preset` |
-| `current_extruder` | entero | `toolchange`, `start` (66) | Zero-based index of currently used extruder | `current_extruder` |
 | `extruded_weight_total` | número | `before_layer_change`, `layer_change` (65) | Total weight of the print | `extruded_weight_total` |
 | `spiral_vase` | sí/no | `layer_change` (65) | Spiral vase | `spiral_vase` |
+| `print_bed_min` | lista de números | `start` (62) | Bottom-left corner of print bed bounding box | `print_bed_min` |
 | `has_wipe_tower` | sí/no | `start`, `toolchange`, `end` (60) | Has wipe tower | `has_wipe_tower` |
-| `total_layer_count` | entero | `start`, `end` (58) | Total layer count | `total_layer_count` |
-| `print_bed_min` | lista de números | `start` (50) | Bottom-left corner of print bed bounding box | `print_bed_min` |
+| `previous_extruder` | entero | `toolchange` (59) | Index of the extruder that is being unloaded | `previous_extruder` |
+| `e_retracted` | lista de números | `start`, `toolchange` (56) | Retraction | `e_retracted` |
+| `retract_speed` | lista de números | `toolchange`, `start` (53) | The speed for retractions (it only applies to the extruder motor) | `retract_speed` |
 | `default_acceleration` | número | `toolchange` (40) | Default | `default_acceleration` |
 | `disable_fan_first_layers` | lista de enteros | `toolchange` (40) | Disable fan for the first | `disable_fan_first_layers` |
+| `filament_multitool_ramming` | lista de sí/no | `start` (40) | Enable ramming for multitool setups | `filament_multitool_ramming` |
 | `first_layer_acceleration` | número | `toolchange` (40) | First layer | `first_layer_acceleration` |
+| `max_speed_toolchange` | propia de la macro | `toolchange` (40) |  |  |
 | `min_fan_speed` | lista de enteros | `toolchange` (40) | This setting represents the minimum PWM your fan needs to work | `min_fan_speed` |
+| `num_extruders` | entero | `start` (40) | Number of extruders | `num_extruders` |
+| `position` | lista de números | `toolchange` (40) | Position | `position` |
+| `speed_toolchange` | propia de la macro | `toolchange` (40) |  |  |
+| `then` |  | `toolchange` (40) |  |  |
 | `total_toolchanges` | entero | `start`, `toolchange` (40) | Total number of toolchanges | `total_toolchanges` |
-| `retract_speed` | lista de números | `toolchange`, `start` (37) | The speed for retractions (it only applies to the extruder motor) | `retract_speed` |
+| `wait_for_extruder_temp` | propia de la macro | `toolchange` (40) |  |  |
+| `zhop` | número | `start` (40) | Contains z-hop present at the beginning of the custom G-code block | `zhop` |
 | `wipe_tower_x` |  | `toolchange` (36) |  |  |
 | `wipe_tower_y` |  | `toolchange` (36) |  |  |
-| `previous_extruder` | entero | `toolchange` (35) | Index of the extruder that is being unloaded | `previous_extruder` |
-| `e_retracted` | lista de números | `start` (32) | Retraction | `e_retracted` |
-| `filament_multitool_ramming` | lista de sí/no | `start` (32) | Enable ramming for multitool setups | `filament_multitool_ramming` |
-| `max_speed_toolchange` | propia de la macro | `toolchange` (32) |  |  |
-| `num_extruders` | entero | `start` (32) | Number of extruders | `num_extruders` |
-| `position` | lista de números | `toolchange` (32) | Position | `position` |
-| `speed_toolchange` | propia de la macro | `toolchange` (32) |  |  |
-| `then` |  | `toolchange` (32) |  |  |
-| `wait_for_extruder_temp` | propia de la macro | `toolchange` (32) |  |  |
-| `zhop` | número | `start` (32) | Contains z-hop present at the beginning of the custom G-code block | `zhop` |
 | `print_settings_id` | texto | `end`, `start` (29) |  | `print_settings_id` |
 | `extra_loading_move` | número | `start` (21) | Extra loading distance | `extra_loading_move` |
 | `parking_pos_retraction` | número | `start` (21) | Filament parking position | `parking_pos_retraction` |
+| `filament_max_volumetric_speed` | lista de números | `start`, `toolchange` (20) | Max volumetric speed | `filament_max_volumetric_speed` |
+| `filament_diameter` | lista de números | `start`, `toolchange` (18) | Diameter | `filament_diameter` |
 | `has_single_extruder_multi_material_priming` | sí/no | `start` (17) | Has single extruder MM priming | `has_single_extruder_multi_material_priming` |
+| `deretract_length` | propia de la macro | `toolchange`, `start` (16) |  |  |
+| `deretract_speed` | lista de números | `start`, `toolchange` (16) | Deretraction Speed | `deretract_speed` |
+| `e_restart_extra` | lista de números | `start`, `toolchange` (16) | Currently planned extra extruder priming after deretraction | `e_restart_extra` |
+| `eject_temp` | propia de la macro | `start`, `toolchange` (16) |  |  |
+| `external_perimeter_extrusion_width` | número o porcentaje | `start` (16) | External perimeters | `external_perimeter_extrusion_width` |
+| `external_perimeter_speed` | número o porcentaje | `start` (16) | External perimeters | `external_perimeter_speed` |
+| `filament_area` | propia de la macro | `toolchange`, `start` (16) |  |  |
+| `filament_flush_speed` | lista de números | `start`, `toolchange` (16) | Flush speed | `filament_flush_speed` |
+| `filament_flush_volume` | lista de números | `toolchange` (16) | Flush volume | `filament_flush_volume` |
+| `filament_minimal_purge_on_wipe_tower` | lista de números | `toolchange` (16) | Minimal purge on wipe tower | `filament_minimal_purge_on_wipe_tower` |
+| `filament_retract_length_toolchange` |  | `toolchange` (16) |  |  |
+| `low_temp_types` | propia de la macro | `layer_change`, `start` (16) |  |  |
+| `perimeter_flow_rate` | propia de la macro | `start` (16) |  |  |
+| `perimeter_speed` | número | `start` (16) | Speed for perimeters (contours, aka vertical shells) | `perimeter_speed` |
+| `probe_temp` | propia de la macro | `start` (16) |  |  |
+| `purge_mm` | propia de la macro | `toolchange`, `start` (16) |  |  |
+| `purge_speed_fast` | propia de la macro | `toolchange`, `start` (16) |  |  |
+| `purge_speed_slow` | propia de la macro | `start`, `toolchange` (16) |  |  |
+| `retract_restart_extra_toolchange` | lista de números | `start`, `toolchange` (16) | Extra length on restart | `retract_restart_extra_toolchange` |
+| `retract_toolchange` | propia de la macro | `toolchange`, `start` (16) |  |  |
+| `speed_tc` | propia de la macro | `toolchange`, `start` (16) |  |  |
+| `target_temp` | propia de la macro | `toolchange`, `start` (16) |  |  |
+| `tc_deretract_speed` | propia de la macro | `toolchange`, `start` (16) |  |  |
+| `tc_retract_speed` | propia de la macro | `toolchange` (16) |  |  |
+| `tool_init` | propia de la macro | `toolchange`, `start` (16) |  |  |
+| `travel_max_lift` | lista de números | `toolchange` (16) | Maximum ramping lift | `travel_max_lift` |
+| `travel_slope` | lista de números | `toolchange` (16) | Ramping slope angle | `travel_slope` |
+| `used_tools` | propia de la macro | `start`, `layer_change` (16) |  |  |
+| `wipe_tower` | sí/no | `toolchange` (16) | Enable | `wipe_tower` |
 | `Checks` |  | `start` (12) |  |  |
 | `Config` |  | `start` (12) |  |  |
 | `Macros` |  | `start` (12) |  |  |
@@ -108,7 +139,6 @@ Definiciones: Tisma Slicer a6b4f62 (PrusaSlicer), OrcaSlicer 1d577ea, Creality P
 | `nozzle_check` |  | `start` (12) |  |  |
 | `first_layer_temperature_` |  | `start` (9) |  |  |
 | `print_bed_size` | lista de números | `start` (5) | Size of the print bed bounding box | `print_bed_size` |
-| `filament_max_volumetric_speed` | lista de números | `toolchange` (4) | Max volumetric speed | `filament_max_volumetric_speed` |
 | `load_heightmap` |  | `start` (4) |  |  |
 | `printer_settings_id` | texto | `start` (4) |  | `printer_settings_id` |
 | `start_filament_gcode` | lista de textos | `start` (4) | Start G-code | `start_filament_gcode` |
@@ -116,7 +146,6 @@ Definiciones: Tisma Slicer a6b4f62 (PrusaSlicer), OrcaSlicer 1d577ea, Creality P
 | `day` | entero | `start` (2) | Day | `day` |
 | `extruded_volume` | lista de números | `start` (2) | Volume per extruder | `extruded_volume` |
 | `extrusion_width` | número o porcentaje | `start` (2) | Default extrusion width | `extrusion_width` |
-| `filament_diameter` | lista de números | `start` (2) | Diameter | `filament_diameter` |
 | `month` | entero | `start` (2) | Month | `month` |
 | `year` | entero | `start` (2) | Year | `year` |
 
@@ -126,28 +155,28 @@ Definiciones: Tisma Slicer a6b4f62 (PrusaSlicer), OrcaSlicer 1d577ea, Creality P
 
 | Variable | Tipo | Dónde | Qué es | En PrusaSlicer |
 |---|---|---|---|---|
-| `layer_z` | número | `before_layer_change`, `layer_change`, `toolchange`, `timelapse`, `end` (668) | Height of the current layer above the print bed, measured to the top of the layer | `layer_z` |
+| `layer_z` | número | `before_layer_change`, `layer_change`, `toolchange`, `timelapse`, `end` (672) | Height of the current layer above the print bed, measured to the top of the layer | `layer_z` |
 | `nozzle_temperature_initial_layer` | lista de enteros | `start`, `before_layer_change`, `end`, `toolchange` (483) | First layer nozzle temperature | `first_layer_temperature` |
 | `bed_temperature_initial_layer_single` | entero | `start`, `before_layer_change` (413) | set by the program while slicing (GCode.cpp) | `first_layer_bed_temperature` |
-| `first_layer_temperature` | lista de enteros | `start`, `toolchange` (270) | set by the program while slicing (GCode.cpp) | `first_layer_temperature` |
-| `first_layer_print_min` | lista de números | `start` (260) | Bottom-left corner of the first layer bounding box | `first_layer_print_min` |
+| `first_layer_temperature` | lista de enteros | `start`, `toolchange` (274) | set by the program while slicing (GCode.cpp) | `first_layer_temperature` |
+| `first_layer_print_min` | lista de números | `start` (264) | Bottom-left corner of the first layer bounding box | `first_layer_print_min` |
 | `layer_num` | entero | `layer_change`, `before_layer_change`, `toolchange`, `wrapping_detection_gcode`, `timelapse` (238) | Index of the current layer | `layer_num` |
-| `first_layer_bed_temperature` | lista de enteros | `start` (231) | set by the program while slicing (GCode.cpp) | `first_layer_bed_temperature` |
-| `max_layer_z` | número | `end`, `toolchange`, `timelapse` (217) | Maximal layer Z | `max_layer_z` |
-| `first_layer_print_max` | lista de números | `start` (190) | Top-right corner of the first layer bounding box | `first_layer_print_max` |
+| `first_layer_bed_temperature` | lista de enteros | `start` (235) | set by the program while slicing (GCode.cpp) | `first_layer_bed_temperature` |
+| `max_layer_z` | número | `end`, `toolchange`, `timelapse` (221) | Maximal layer Z | `max_layer_z` |
+| `first_layer_print_max` | lista de números | `start` (194) | Top-right corner of the first layer bounding box | `first_layer_print_max` |
 | `total_layer_count` | entero | `start`, `layer_change` (169) | Total layer count | `total_layer_count` |
-| `initial_tool` | entero | `start`, `toolchange` (162) | Zero-based index of the first extruder used in the print | `initial_tool` |
-| `chamber_temperature` | lista de enteros | `start`, `end` (141) | Chamber temperature | `chamber_temperature` |
+| `initial_tool` | entero | `start`, `toolchange` (166) | Zero-based index of the first extruder used in the print | `initial_tool` |
+| `chamber_temperature` | lista de enteros | `start`, `end` (145) | Chamber temperature | `chamber_temperature` |
 | `next_extruder` | entero | `toolchange` (127) | set by the program while slicing (GCode.cpp) | `next_extruder` |
-| `print_bed_max` | lista de números | `start`, `toolchange`, `end` (114) | Top-right corner of print bed bounding box | `print_bed_max` |
-| `filament_type` | lista de textos | `start`, `toolchange`, `layer_change`, `before_layer_change` (106) | Filament material type | `filament_type` |
+| `print_bed_max` | lista de números | `start`, `toolchange`, `end` (118) | Top-right corner of print bed bounding box | `print_bed_max` |
+| `filament_type` | lista de textos | `start`, `toolchange`, `layer_change`, `before_layer_change` (110) | Filament material type | `filament_type` |
+| `max_print_height` | entero | `end`, `toolchange`, `layer_change` (106) | set by the program while slicing (GCode.cpp) | `max_print_height` |
 | `nozzle_temperature` | lista de enteros | `start`, `toolchange`, `before_layer_change`, `end` (105) | Nozzle temperature after the first layer | `temperature` |
-| `max_print_height` | entero | `end`, `toolchange`, `layer_change` (102) | set by the program while slicing (GCode.cpp) | `max_print_height` |
 | `bed_temperature_initial_layer` | lista de enteros | `start` (93) | set by the program while slicing (GCode.cpp) | `first_layer_bed_temperature` |
-| `curr_bed_type` | opción | `start`, `custom` (87) | Plate types supported by the printer | `curr_bed_type` |
+| `curr_bed_type` | opción | `start`, `custom` (87) | Plate types supported by the printer |  |
 | `initial_layer_print_height` | número | `toolchange`, `start`, `before_layer_change` (85) | First layer height | `first_layer_height` |
+| `z_offset` | número | `end`, `start` (85) | Z offset | `z_offset` |
 | `new_filament_temp` | entero | `toolchange` (82) | set by the program while slicing (GCode.cpp) |  |
-| `z_offset` | número | `end`, `start` (81) | Z offset | `z_offset` |
 | `initial_no_support_extruder` | entero | `start` (78) | set by the program while slicing (Print.cpp) | `initial_extruder` |
 | `first_layer_print_size` | lista de números | `start` (72) | Size of the first layer bounding box | `first_layer_print_size` |
 | `old_filament_temp` | entero | `toolchange` (70) | set by the program while slicing (GCode.cpp) |  |
@@ -161,12 +190,12 @@ Definiciones: Tisma Slicer a6b4f62 (PrusaSlicer), OrcaSlicer 1d577ea, Creality P
 | `previous_extruder` | entero | `toolchange` (60) | set by the program while slicing (GCode.cpp) | `previous_extruder` |
 | `toolchange_count` | entero | `toolchange` (58) | set by the program while slicing (GCode.cpp) |  |
 | `initial_extruder` | entero | `start`, `toolchange` (57) | Zero-based index of the first extruder used in the print | `initial_extruder` |
+| `nozzle_diameter` | lista de números | `start`, `toolchange` (56) | The diameter of nozzle | `nozzle_diameter` |
 | `retraction_distances_when_cut` | lista de números | `toolchange`, `start` (56) | Retraction distance when cut |  |
 | `bed_temperature` | lista de enteros | `start`, `end`, `before_layer_change`, `toolchange` (55) | set by the program while slicing (GCode.cpp) | `bed_temperature` |
 | `filament_max_volumetric_speed` | lista de números | `start`, `toolchange` (54) | Max volumetric speed | `filament_max_volumetric_speed` |
 | `spiral_mode` | sí/no | `timelapse`, `wrapping_detection_gcode`, `layer_change`, `end` (53) | Spiral vase | `spiral_vase` |
 | `new_filament_e_feedrate` | entero | `toolchange` (52) | set by the program while slicing (GCode.cpp) |  |
-| `nozzle_diameter` | lista de números | `start`, `toolchange` (52) | The diameter of nozzle | `nozzle_diameter` |
 | `old_filament_e_feedrate` | entero | `toolchange` (52) | set by the program while slicing (GCode.cpp) |  |
 | `printable_height` | número | `end` (52) | This is the maximum printable height which is limited by the height of the build area | `max_print_height` |
 | `flush_length` | número | `toolchange` (51) | set by the program while slicing (GCode.cpp) |  |
@@ -193,6 +222,7 @@ Definiciones: Tisma Slicer a6b4f62 (PrusaSlicer), OrcaSlicer 1d577ea, Creality P
 | `retraction_length` | lista de números | `start`, `layer_change`, `toolchange`, `end` (35) | Retraction Length | `retract_length` |
 | `filament_map` | lista de enteros | `toolchange`, `start` (32) | Filament map to extruder |  |
 | `overall_chamber_temperature` | entero | `start`, `layer_change`, `toolchange` (32) | set by the program while slicing (GCode.cpp) |  |
+| `filament_notes` | lista de textos | `start` (29) | You can put your notes regarding the filament here | `filament_notes` |
 | `current_filament_id` | entero | `toolchange`, `layer_change`, `end` (28) | set by the program while slicing (GCode.cpp) |  |
 | `current_nozzle_id` | entero | `toolchange`, `layer_change` (28) | set by the program while slicing (GCode.cpp) |  |
 | `filament_cooling_before_tower` | lista de números | `toolchange` (28) | Wipe tower cooling |  |
@@ -203,7 +233,6 @@ Definiciones: Tisma Slicer a6b4f62 (PrusaSlicer), OrcaSlicer 1d577ea, Creality P
 | `next_nozzle_id` | entero | `toolchange` (28) | set by the program while slicing (GCode.cpp) |  |
 | `nozzle_diameter_at_nozzle_id` | lista de números | `start`, `toolchange`, `layer_change` (28) | set by the program while slicing (GCode.cpp) |  |
 | `is_extruder_used` | lista de sí/no | `start`, `layer_change`, `end` (26) | Is extruder used? | `is_extruder_used` |
-| `filament_notes` | lista de textos | `start` (25) | You can put your notes regarding the filament here | `filament_notes` |
 | `print_bed_min` | lista de números | `start` (25) | Bottom-left corner of print bed bounding box | `print_bed_min` |
 | `standby_temperature_delta` | entero | `start` (25) | Temperature variation | `standby_temperature_delta` |
 | `filament_tower_interface_print_temp` | lista de enteros | `toolchange` (24) | Interface layer print temperature |  |
@@ -213,6 +242,7 @@ Definiciones: Tisma Slicer a6b4f62 (PrusaSlicer), OrcaSlicer 1d577ea, Creality P
 | `timelapse_inline_photo` | sí/no | `timelapse` (24) | set by the program while slicing (GCode.cpp) |  |
 | `nozzle_temperature_range_high` | lista de enteros | `toolchange`, `start` (23) |  |  |
 | `print_time_sec` | texto | `file_start_gcode` (22) | Print time (seconds component) |  |
+| `printer_notes` | texto | `start` (22) | You can put your notes regarding the printer here | `printer_notes` |
 | `print_sequence` | opción | `timelapse`, `end`, `toolchange` (21) | This determines the print sequence, allowing you to print layer-by-layer or object-by-object |  |
 | `has_tpu_in_first_layer` | sí/no | `start` (20) | set by the program while slicing (GCode.cpp) |  |
 | `is_all_bbl_filament` |  | `start`, `layer_change`, `toolchange` (20) |  |  |
@@ -223,7 +253,6 @@ Definiciones: Tisma Slicer a6b4f62 (PrusaSlicer), OrcaSlicer 1d577ea, Creality P
 | `machine_max_acceleration_retracting` | lista de números | `start` (19) | Maximum acceleration for retracting | `machine_max_acceleration_retracting` |
 | `adaptive_bed_mesh_max` | lista de números | `start` (18) | set by the program while slicing (GCode.cpp) | `first_layer_print_max` |
 | `adaptive_bed_mesh_min` | lista de números | `start` (18) | set by the program while slicing (GCode.cpp) | `first_layer_print_min` |
-| `printer_notes` | texto | `start` (18) | You can put your notes regarding the printer here | `printer_notes` |
 | `layer_height` | número | `before_layer_change`, `start`, `file_start_gcode` (17) | This is the height for each layer | `layer_height` |
 | `z_hop` | lista de números | `toolchange` (17) | Z-hop height | `retract_lift` |
 | `additional_cooling_fan_speed` | lista de enteros | `layer_change`, `toolchange`, `start` (16) | Fan speed |  |
@@ -434,7 +463,7 @@ Definiciones: Tisma Slicer a6b4f62 (PrusaSlicer), OrcaSlicer 1d577ea, Creality P
 | `printable_height` | número | `end`, `toolchange` (65) | Maximum printable height which is limited by mechanism of printer | `max_print_height` |
 | `total_layer_count` | entero | `start`, `layer_change` (65) | Total layer count | `total_layer_count` |
 | `initial_extruder` | entero | `start` (58) | Zero-based index of the first extruder used in the print | `initial_extruder` |
-| `curr_bed_type` | opción | `start` (57) | Bed types supported by the printer | `curr_bed_type` |
+| `curr_bed_type` | opción | `start` (57) | Bed types supported by the printer |  |
 | `filament_type` | lista de textos | `start` (57) | The material type of filament | `filament_type` |
 | `printer_model` | texto | `start` (57) | Type of the printer | `printer_model` |
 | `travel_speed` | número | `end` (49) | Speed of travel which is faster and without extrusion | `travel_speed` |

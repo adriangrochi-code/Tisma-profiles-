@@ -1,0 +1,283 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_Comgrow/models/Comgrow_T300.json#0.4": {
+   "printer": "Comgrow T300 0.4 nozzle",
+   "vendor": "Orca_Comgrow",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Comgrow T500 / Generic PETG @Comgrow: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Optimal @Comgrow T300 0.4 - official",
+    "filament": [
+     "Generic PLA @Comgrow T300"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/JPG, 160x160/JPG, 176x176/JPG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "G28",
+    "G90",
+    "G1 X0 F3000",
+    "G1 Z0.300 F600",
+    "G1 Y0 F3000",
+    "G91 ",
+    "G1 X-2 Y-6 F3000",
+    "START_PRINT",
+    "M400",
+    "G90",
+    "M83",
+    "G90",
+    "G1 X0 F3000",
+    "G1 Z0.300 F600",
+    "G1 Y0 F3000",
+    "G91 ",
+    "G1 X-2 Y-6 F3000",
+    "M140 S60 ;set bed temp",
+    "M104 S235 ;set extruder temp",
+    "M190 S60 ;wait for bed temp",
+    "M109 S235;wait for extruder temp",
+    "G1 E25 F480",
+    "G4 P1000",
+    "G1 E-0.200 Z5 F600",
+    "G1 X90.000 F6000",
+    "G1 Z-5.200 F600",
+    "G1 X60.000 E14.4 F3000",
+    "G1 X60.000 E9.6 F3000",
+    "M73 P1 R12",
+    "G1 Y1 E0.16 F3000",
+    "M73 P1 R11",
+    "G1 X-60.000 E9.6 F3000",
+    "G1 X-60.000 E14.4 F3000",
+    "G1 Y1 E0.16 F3000",
+    "G1 X60.000 E14.4 F3000",
+    "G1 X60.000 E9.6 F3000",
+    "G1 E-0.100 Z0.5 F600",
+    "M400",
+    "",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "6171af6d603a12ed89ec8356f501e734b9dd8f90490f60491485798e8eed0757",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/Orca_Comgrow/models/Comgrow_T500.json#0.4": {
+   "printer": "Comgrow T500 0.4 nozzle",
+   "vendor": "Orca_Comgrow",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Comgrow T500",
+    "filament": [
+     "Generic PETG @Comgrow"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "32x32/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G28 ; home all",
+    "M104 S260 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S260 ; wait for extruder temp",
+    "G1 Z2 F240",
+    "G1 X2 Y10 F3000",
+    "G1 Z0.28 F240",
+    "G92 E0",
+    "G1 Y190 E15 F1500 ; intro line",
+    "G1 X2.3 F5000",
+    "G92 E0",
+    "G1 Y10 E15 F1200 ; intro line",
+    "G92 E0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y400 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z300 F600 ; Move print head further up",
+    "M73 P98 R0",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fc3873298947577e203fea21190290fef513ab116902a6804b67a7d68bf60e9f",
+    "end": "e04bf5a21ac3fcd1ce7b02aa8b59ff92c309aa72df8754cb8eb397f3d817c4fb"
+   }
+  },
+  "vendors/Orca_Comgrow/models/Comgrow_T500.json#0.6": {
+   "printer": "Comgrow T500 0.6 nozzle",
+   "vendor": "Orca_Comgrow",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Comgrow T500 / Generic PETG @Comgrow: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.16mm Opitmal @Comgrow T500 0.6",
+    "filament": [
+     "Generic PETG @Comgrow"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "32x32/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G28 ; home all",
+    "M104 S260 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S260 ; wait for extruder temp",
+    "G1 Z2 F240",
+    "G1 X2 Y10 F3000",
+    "G1 Z0.28 F240",
+    "G92 E0",
+    "G1 Y190 E15 F1500 ; intro line",
+    "G1 X2.3 F5000",
+    "G92 E0",
+    "G1 Y10 E15 F1200 ; intro line",
+    "G92 E0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y400 F10200 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z300 F600 ; Move print head further up",
+    "M73 P98 R0",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fc3873298947577e203fea21190290fef513ab116902a6804b67a7d68bf60e9f",
+    "end": "e04bf5a21ac3fcd1ce7b02aa8b59ff92c309aa72df8754cb8eb397f3d817c4fb"
+   }
+  },
+  "vendors/Orca_Comgrow/models/Comgrow_T500.json#0.8": {
+   "printer": "Comgrow T500 0.8 nozzle",
+   "vendor": "Orca_Comgrow",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Comgrow T500 / Generic PETG @Comgrow: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.24mm Optimal @Comgrow T500 0.8",
+    "filament": [
+     "Generic PETG @Comgrow"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "32x32/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G28 ; home all",
+    "M104 S260 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S260 ; wait for extruder temp",
+    "G1 Z2 F240",
+    "G1 X2 Y10 F3000",
+    "G1 Z0.28 F240",
+    "G92 E0",
+    "G1 Y190 E15 F1500 ; intro line",
+    "G1 X2.3 F5000",
+    "M73 P1 R13",
+    "G92 E0",
+    "G1 Y10 E15 F1200 ; intro line",
+    "G92 E0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G1 Z21.96 F600 ; Move print head up",
+    "G1 X5 Y400 F6600 ; present print",
+    "G1 Z89.96 F600 ; Move print head further up",
+    "G1 Z300 F600 ; Move print head further up",
+    "M73 P97 R0",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fc3873298947577e203fea21190290fef513ab116902a6804b67a7d68bf60e9f",
+    "end": "e04bf5a21ac3fcd1ce7b02aa8b59ff92c309aa72df8754cb8eb397f3d817c4fb"
+   }
+  }
+ }
+}

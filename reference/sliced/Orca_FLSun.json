@@ -1,0 +1,307 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_FLSun/models/FLSun_S1.json#0.4": {
+   "printer": "FLSun S1 0.4 nozzle",
+   "vendor": "Orca_FLSun",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @FLSun S1",
+    "filament": [
+     "Generic ABS @FLSun S1"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G90",
+    "M82",
+    "G28",
+    "M140 S105 A1 B0",
+    "M104 S280 T0",
+    "M107 T0",
+    "M109 S280 T0",
+    "M190 S105 A1 B0",
+    "G1 Z150 F6000",
+    "G1 X-160 Y0 Z0.4 F4000",
+    "G92 E0",
+    "G3 X0 Y-160 I160 J0 Z0.3 E30 F2000",
+    "M73 P1 R11",
+    "G1 Z2 F2000",
+    "G92 E0",
+    "SET_TMC_CURRENT STEPPER=extruder CURRENT=0.8",
+    "M106 P3 S0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "M107 T0",
+    "M104 S0",
+    "M140 S0",
+    "M104 S0 T1",
+    "G92 E0",
+    "G91",
+    "G1 E-1 F2100",
+    "G1 Z+0.5 F6000",
+    "G28",
+    "G90",
+    "M106 P3 S0",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "8829d8c39770f21b7e206f354f458b94a7c5255cee26ad3ab569bda2bb780054",
+    "end": "446947673c91f1c823d44415fab79817b2e8f6382c3a35d17aba94c5d2a58257"
+   }
+  },
+  "vendors/Orca_FLSun/models/FLSun_Super_Racer_SR.json#0.4": {
+   "printer": "FLSun Super Racer 0.4 nozzle",
+   "vendor": "Orca_FLSun",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @FLSun SR",
+    "filament": [
+     "Generic PLA @FLSun"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "260x260/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";STARTGCODE",
+    "M117 Initializing",
+    "; Set coordinate modes",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "; Reset speed and extrusion rates",
+    "M200 D0 ; disable volumetric E",
+    "M220 S100 ; reset speed",
+    "; Set initial warmup temps",
+    "M117 Nozzle preheat",
+    "M104 S100 ; preheat extruder to no ooze temp",
+    "M140 S35 ; set bed temp",
+    "M190 S35 ; wait for bed final temp",
+    "M300 S40 P10 ; Bip",
+    "; Home",
+    "M117 Homing",
+    "G28 ; home all with default mesh bed level",
+    "; For ABL users put G29 for a leveling request",
+    "; Final warmup routine",
+    "M117 Final warmup",
+    "M104 S220 ; set extruder final temp",
+    "M109 S220 ; wait for extruder final temp",
+    "M190 S35 ; wait for bed final temp",
+    "M300 S440 P200     ; 1st beep for printer ready and allow some time to clean nozzle",
+    "M300 S0 P250       ; wait between dual beep",
+    "M300 S440 P200     ; 2nd beep for printer ready",
+    "G4 S10             ; wait to clean the nozzle",
+    "M300 S440 P200     ; 3rd beep for ready to start printing",
+    "; Prime line routine",
+    "M117 Printing prime line",
+    ";M900 K0; Disable Linear Advance (Marlin) for prime line",
+    "G92 E0.0; reset extrusion distance",
+    "G1 F3000 Z1",
+    "G1 X-150 Y0 Z0.4",
+    "G92 E0",
+    "G3 X0 Y-130 I150 Z0.3 E30 F2000",
+    "M73 P1 R16",
+    "G92 E0.0 ; reset extrusion distance",
+    "; Final print adjustments",
+    "M117 Preparing to print",
+    ";M82 ; extruder absolute mode",
+    "M221 S95",
+    "M300 S40 P10 ; chirp",
+    "M117 Print cube; Display: Printing started...",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "; printing object ENDGCODE",
+    "G92 E0.0 ; prepare to retract",
+    "G1 E-6 F3000; retract to avoid stringing",
+    "; Anti-stringing end wiggle",
+    "G1 Z120 F4000 ; Move print head up",
+    "G1 X0 Y120 F3000 ; present print",
+    "; Reset print setting overrides",
+    "G92 E0",
+    "M200 D0 ; disable volumetric e",
+    "M220 S100 ; reset speed factor to 100%",
+    "M221 S100 ; reset extruder factor to 100%",
+    ";M900 K0 ; reset linear acceleration(Marlin)",
+    "; Shut down printer",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "M18 S180 ;disable motors after 180s",
+    "M300 S40 P10 ; Bip",
+    "M117 Print finish.",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "c5572e6651e816c56eecde104a1bd306cdcd0a6540556ff5e2973a7ebc7a06fa",
+    "end": "7a4979214a3691d7626cb9ac8a2c690cec11ba570549fce72dadbe30598eb48d"
+   }
+  },
+  "vendors/Orca_FLSun/models/FLSun_T1.json#0.4": {
+   "printer": "FLSun T1 0.4 nozzle",
+   "vendor": "Orca_FLSun",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @FLSun T1",
+    "filament": [
+     "Generic ABS @FLSun S1"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "G21",
+    "G90",
+    "M82",
+    "G28",
+    "M140 S105",
+    "M104 S280 T0",
+    "M109 S280 T0",
+    "M190 S105",
+    "G1 Z150 F3000",
+    "G1 X-130 Y0 Z0.4",
+    "M73 P0 R11",
+    "M107 T0",
+    "G92 E0",
+    "G3 X0 Y-130 I130 J0 Z0.3 E30 F2000",
+    "M73 P1 R11",
+    "G1 Z2 F2000",
+    "G92 E0",
+    "SET_TMC_CURRENT STEPPER=extruder CURRENT=0.8",
+    "M106 P3 S0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "M107 T0",
+    "M104 S0",
+    "M104 S0 T1",
+    "M140 S0",
+    "G92 E0",
+    "G91",
+    "G1 E-1 F2100",
+    "G1 Z+0.5 F6000",
+    "G28",
+    "G90",
+    "M106 P3 S0",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "5b0bcae9d9dc8e915fe032ca24396aeee0c0bfc55bb244826a8ca6416bdb3698",
+    "end": "bcbd0cbf6ae0c3bb9517027e2b3fe5918fe0d4ec2a36565888e5b88dae4e002b"
+   }
+  },
+  "vendors/Orca_FLSun/models/FLSun_V400.json#0.4": {
+   "printer": "FLSun V400 0.4 nozzle",
+   "vendor": "Orca_FLSun",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @FLSun V400",
+    "filament": [
+     "Generic ABS @FLSun"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "G21",
+    "G90",
+    "M82",
+    "M107 T0",
+    "M140 S105",
+    "M104 S260 T0",
+    "M190 S105",
+    "M109 S260 T0",
+    "G28",
+    "G1 F3000 Z1",
+    "G1 X-150 Y0 Z0.4",
+    "G92 E0",
+    "G3 X0 Y-130 I150 Z0.3 E30 F2000",
+    "M73 P1 R8",
+    "G92 E0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "M107 T0",
+    "M104 S0",
+    "M104 S0 T1",
+    "M140 S0",
+    "G92 E0",
+    "G91",
+    "G1 E-1 F300",
+    "G1 Z+0.5  F6000",
+    "G28 ",
+    "G90 ;absolute positioning",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "97eaec28f77a6d21b46af3bcecfd354a6831f362da1d89533bd5a753b3e4accc",
+    "end": "d84113111adc8fbf1973cd79b36d0c937bf87658f840437767fa42284198d8d8"
+   }
+  }
+ }
+}

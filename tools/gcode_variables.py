@@ -157,9 +157,13 @@ def main():
     args = ap.parse_args()
     if args.sources_json:
         s = json.load(open(args.sources_json, encoding='utf-8'))
-        args.sources = 'Definiciones: Tisma Slicer %s (PrusaSlicer), %s.' % (
-            s['tisma_slicer']['commit'][:7],
-            ', '.join('%s %s' % (x['program'], x['commit'][:7]) for x in s['converted_from']))
+        # PrusaSlicer's own definitions when sources.json names the program (the bundles are its official ones);
+        # before that, the definitions were the ones of Tisma Slicer's copy of PrusaSlicer.
+        prusa = s.get('prusaslicer')
+        first = ('PrusaSlicer %s (%s)' % (prusa['version'], prusa['commit'][:7]) if prusa
+                 else 'Tisma Slicer %s (PrusaSlicer)' % s['tisma_slicer']['commit'][:7])
+        args.sources = 'Definiciones: %s, %s.' % (
+            first, ', '.join('%s %s' % (x['program'], x['commit'][:7]) for x in s['converted_from']))
 
     defs = {}
     for spec in args.defs:

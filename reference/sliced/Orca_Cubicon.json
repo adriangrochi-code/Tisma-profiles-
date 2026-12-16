@@ -1,0 +1,35 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_Cubicon/models/Cubicon_xCeler-I.json#0.4": {
+   "printer": "Cubicon xCeler-I 0.4 nozzle",
+   "vendor": "Orca_Cubicon",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "cubicon default @base / Cubicon PLA @Cubicon xCeler-I 0.4 nozzle: not in the index of Cubicon",
+    "cubicon default @Cubicon xCeler-I 0.4 nozzle / Cubicon PLA @Cubicon xCeler-I 0.4 nozzle: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/Cubicon/process/cubicon default @Cubicon xCeler-I 0.4 nozzle.json's from  unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Cubicon/models/Cubicon_xCeler-Mini.json#0.4": {
+   "printer": "Cubicon xCeler-Mini 0.4 nozzle",
+   "vendor": "Orca_Cubicon",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "cubicon default @base / Cubicon PLA @Cubicon xCeler-Mini 0.4 nozzle: not in the index of Cubicon",
+    "cubicon default @Cubicon xCeler-I 0.4 nozzle / Cubicon PLA @Cubicon xCeler-I 0.4 nozzle: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/Cubicon/process/cubicon default @Cubicon xCeler-I 0.4 nozzle.json's from  unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Cubicon/models/Cubicon_xCeler-Plus.json#0.4": {
+   "printer": "Cubicon xCeler-Plus 0.4 nozzle",
+   "vendor": "Orca_Cubicon",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "cubicon default @base / Cubicon PLA @Cubicon xCeler-Plus 0.4 nozzle: not in the index of Cubicon",
+    "cubicon default @Cubicon xCeler-I 0.4 nozzle / Cubicon PLA @Cubicon xCeler-I 0.4 nozzle: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/Cubicon/process/cubicon default @Cubicon xCeler-I 0.4 nozzle.json's from  unsupported"
+   ],
+   "status": "not sliced"
+  }
+ }
+}

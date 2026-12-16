@@ -1,0 +1,40 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Renkforce/models/Renkforce_Basic_3.json#0.4": {
+   "printer": "Renkforce Basic 3 0.4 nozzle",
+   "vendor": "Cura_Renkforce",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Renkforce/models/Renkforce_Cube_One.json#0.4": {
+   "printer": "Renkforce Cube One 0.4 nozzle",
+   "vendor": "Cura_Renkforce",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Renkforce/models/Renkforce_Pro_10+.json#0.4": {
+   "printer": "Renkforce Pro 10+ 0.4 nozzle",
+   "vendor": "Cura_Renkforce",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Renkforce/models/Renkforce_Pro_6.json#0.4": {
+   "printer": "Renkforce Pro 6 0.4 nozzle",
+   "vendor": "Cura_Renkforce",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Renkforce/models/Renkforce_RF100.json#0.4": {
+   "printer": "Renkforce RF100 0.4 nozzle",
+   "vendor": "Cura_Renkforce",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Renkforce/models/Renkforce_RF100_V2.json#0.4": {
+   "printer": "Renkforce RF100 V2 0.4 nozzle",
+   "vendor": "Cura_Renkforce",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Renkforce/models/Renkforce_RF100_XL.json#0.4": {
+   "printer": "Renkforce RF100 XL 0.4 nozzle",
+   "vendor": "Cura_Renkforce",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

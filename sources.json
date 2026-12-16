@@ -2,7 +2,43 @@
  "tisma_slicer": {
   "repository": "https://github.com/adriangrochi-code/Nuevo-slicer-basado-en-prusa-",
   "commit": "a6b4f623ed51ab885169cfbb7f107f67b44d0f9c",
-  "directory": "resources/profiles"
+  "directory": "resources/profiles",
+  "role": "conversion tools (tools/profiles) and option definitions (src/libslic3r) only; no bundle of resources/profiles is read, except own_bundles",
+  "own_bundles": [
+   "ElegooSLA"
+  ],
+  "own_bundles_note": "bundles that Tisma Slicer wrote itself and no original program has (ElegooSLA: Elegoo's published specifications checked against UVtools, as its header says)"
+ },
+ "prusaslicer": {
+  "program": "PrusaSlicer",
+  "version": "2.9.8",
+  "repository": "https://github.com/prusa3d/PrusaSlicer",
+  "commit": "9d6d12461f0ac466fa3f923a266a6ba818ef464a",
+  "directory": "src/libslic3r src/slic3r/Config",
+  "license": "AGPL-3.0 (LICENSE at the commit: GNU Affero General Public License, version 3)",
+  "note": "of each vendor, the bundle version that this PrusaSlicer version installs (index.idx, as Slic3r::GUI::Config::Index::recommended picks it)",
+  "profiles": [
+   {
+    "repository": "https://github.com/prusa3d/PrusaSlicer-settings-prusa-fff",
+    "commit": "7c4bfbc9af1e14d30150c042578b7d6687f1472f",
+    "license": "no licence file in the repository at the commit; these are the vendor bundles that PrusaSlicer (AGPL-3.0, LICENSE of https://github.com/prusa3d/PrusaSlicer) downloads and installs"
+   },
+   {
+    "repository": "https://github.com/prusa3d/PrusaSlicer-settings-non-prusa-fff",
+    "commit": "a01e756eceadc4d7b47e56f7296f00e4dd6b85bf",
+    "license": "no licence file in the repository at the commit; these are the vendor bundles that PrusaSlicer (AGPL-3.0, LICENSE of https://github.com/prusa3d/PrusaSlicer) downloads and installs"
+   },
+   {
+    "repository": "https://github.com/prusa3d/PrusaSlicer-settings-prusa-sla",
+    "commit": "b049df0c95fede5d9d03542ad9cb370f9c36d031",
+    "license": "no licence file in the repository at the commit; these are the vendor bundles that PrusaSlicer (AGPL-3.0, LICENSE of https://github.com/prusa3d/PrusaSlicer) downloads and installs"
+   },
+   {
+    "repository": "https://github.com/prusa3d/PrusaSlicer-settings-non-prusa-sla",
+    "commit": "fb1d0826d31152c5595dbf1b9a7ba467ed7abfc5",
+    "license": "no licence file in the repository at the commit; these are the vendor bundles that PrusaSlicer (AGPL-3.0, LICENSE of https://github.com/prusa3d/PrusaSlicer) downloads and installs"
+   }
+  ]
  },
  "uvtools": {
   "repository": "https://github.com/sn4k3/UVtools",
@@ -14,25 +50,33 @@
    "program": "OrcaSlicer",
    "repository": "https://github.com/SoftFever/OrcaSlicer",
    "commit": "1d577ea4e219d3fcd56ed52648c5d0b1cb8dce8e",
-   "directory": "resources/profiles src/libslic3r"
+   "directory": "resources/profiles src/libslic3r",
+   "tool": "convert_orca_profiles.py",
+   "prefix": "Orca_"
   },
   {
    "program": "Creality Print",
    "repository": "https://github.com/CrealityOfficial/CrealityPrint",
    "commit": "59ae8cbb0437dcc7236e27433ecd4aeb52be0244",
-   "directory": "resources/profiles src/libslic3r"
+   "directory": "resources/profiles src/libslic3r",
+   "tool": "convert_orca_profiles.py",
+   "prefix": "CrealityPrint_"
   },
   {
    "program": "Elegoo Slicer",
    "repository": "https://github.com/ELEGOO-3D/ElegooSlicer",
    "commit": "2d507e39a96ab9562b35d06b23ef5df8fe613297",
-   "directory": "resources/profiles src/libslic3r"
+   "directory": "resources/profiles src/libslic3r",
+   "tool": "convert_orca_profiles.py",
+   "prefix": "ElegooSlicer_"
   },
   {
    "program": "UltiMaker Cura",
    "repository": "https://github.com/Ultimaker/Cura",
    "commit": "5bea2f86153faed3a1c2d9081b8d6b753684678a",
-   "directory": "resources/definitions resources/extruders plugins/CuraEngineBackend resources/meshes"
+   "directory": "resources/definitions resources/extruders plugins/CuraEngineBackend resources/meshes",
+   "tool": "convert_cura_profiles.py",
+   "prefix": "Cura_"
   },
   {
    "program": "VertexSlice",
@@ -41,6 +85,16 @@
    "directory": "resources/profiles/IdeaFormer"
   }
  ],
+ "belt_printers": {
+  "program": "BlackBelt Cura",
+  "repository": "https://github.com/BlackBelt3D/Cura",
+  "commit": "4e18b197ad7cb929058cacdf7ef8031fb6804bbd",
+  "directory": "resources/definitions resources/variants resources/extruders",
+  "license": "LGPL-3.0 (LICENSE at the commit: GNU Lesser General Public License, version 3)",
+  "tool": "make_belt_profiles.py",
+  "prefix": "Belt_",
+  "note": "with VertexSlice and Creality Print of converted_from, for the IdeaFormer IR3 V2 and the Creality CR-30"
+ },
  "official": [
   {
    "program": "Bambu Studio",

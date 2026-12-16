@@ -1,0 +1,30 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Sri_Vignan/models/Arjun_300_Duplication.json#0.4": {
+   "printer": "Arjun 300 Duplication 0.4 nozzle",
+   "vendor": "Cura_Sri_Vignan",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Sri_Vignan/models/Arjun_300_Mirror.json#0.4": {
+   "printer": "Arjun 300 Mirror 0.4 nozzle",
+   "vendor": "Cura_Sri_Vignan",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Sri_Vignan/models/Diytech_220.json#0.4": {
+   "printer": "Diytech 220 0.4 nozzle",
+   "vendor": "Cura_Sri_Vignan",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Sri_Vignan/models/Kosher_Duplication.json#0.4": {
+   "printer": "Kosher Duplication 0.4 nozzle",
+   "vendor": "Cura_Sri_Vignan",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Sri_Vignan/models/Kosher_Mirror.json#0.4": {
+   "printer": "Kosher Mirror 0.4 nozzle",
+   "vendor": "Cura_Sri_Vignan",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

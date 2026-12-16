@@ -1,0 +1,165 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_Co_Print/models/Co_Print_ChromaSet.json#0.4": {
+   "printer": "Co Print ChromaSet 0.4 nozzle",
+   "vendor": "Orca_Co_Print",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2mm Standard @Co Print ChromaSet 0.4",
+    "filament": [
+     "Generic PLA @CoPrint"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "300x300/PNG, 400x300/PNG, 96x96/PNG, 32x32/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "start_print  EXTRUDER=0 EXTRUDER_TEMP=210 BED_TEMP=35",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.05; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "end_print",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "3385973dc8f19bc247cd0ac39632c343b73437f68b057db5eb664610c2206151",
+    "end": "49c64f89dca1f26785df54ebe0c2799d257eccb67feca35a4818b16f972e266e"
+   }
+  },
+  "vendors/Orca_Co_Print/models/Co_Print_ChromaSet.json#Co Print ChromaSet 0.4 nozzle - Ender-3 V3": {
+   "printer": "Co Print ChromaSet 0.4 nozzle - Ender-3 V3",
+   "vendor": "Orca_Co_Print",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2mm Standard @Co Print ChromaSet 0.4",
+    "filament": [
+     "Generic PLA @CoPrint"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "300x300/PNG, 400x300/PNG, 96x96/PNG, 32x32/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "start_print  EXTRUDER=0 EXTRUDER_TEMP=210 BED_TEMP=35",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.05; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "end_print",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "3385973dc8f19bc247cd0ac39632c343b73437f68b057db5eb664610c2206151",
+    "end": "49c64f89dca1f26785df54ebe0c2799d257eccb67feca35a4818b16f972e266e"
+   }
+  },
+  "vendors/Orca_Co_Print/models/Co_Print_ChromaSet.json#Co Print ChromaSet 0.4 nozzle - Ender-3 V3 Plus": {
+   "printer": "Co Print ChromaSet 0.4 nozzle - Ender-3 V3 Plus",
+   "vendor": "Orca_Co_Print",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2mm Standard @Co Print ChromaSet 0.4",
+    "filament": [
+     "Generic PLA @CoPrint"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "300x300/PNG, 400x300/PNG, 96x96/PNG, 32x32/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "start_print  EXTRUDER=0 EXTRUDER_TEMP=210 BED_TEMP=35",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.05; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "end_print",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "3385973dc8f19bc247cd0ac39632c343b73437f68b057db5eb664610c2206151",
+    "end": "49c64f89dca1f26785df54ebe0c2799d257eccb67feca35a4818b16f972e266e"
+   }
+  },
+  "vendors/Orca_Co_Print/models/Co_Print_ChromaSet.json#Co Print ChromaSet 0.4 nozzle fast": {
+   "printer": "Co Print ChromaSet 0.4 nozzle fast",
+   "vendor": "Orca_Co_Print",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2mm Fast @Co Print ChromaSet 0.4",
+    "filament": [
+     "Generic PLA @CoPrint"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "300x300/PNG, 400x300/PNG, 96x96/PNG, 32x32/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "start_print  EXTRUDER=0 EXTRUDER_TEMP=210 BED_TEMP=35",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.05; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "end_print",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "3385973dc8f19bc247cd0ac39632c343b73437f68b057db5eb664610c2206151",
+    "end": "49c64f89dca1f26785df54ebe0c2799d257eccb67feca35a4818b16f972e266e"
+   }
+  }
+ }
+}

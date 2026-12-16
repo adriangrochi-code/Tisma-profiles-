@@ -1,0 +1,56 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_Kingroon/models/Kingroon_KLP1.json#0.4": {
+   "printer": "Kingroon KLP1 0.4 nozzle",
+   "vendor": "Orca_Kingroon",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Kingroon KLP1 / Generic PLA @System: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/Kingroon/process/0.20mm Standard @Kingroon KLP1.json's from  unsupported",
+    "0.20mm Standard @Kingroon KLP1 / Generic PLA @Orca @Template: not in the index of Kingroon",
+    "0.20mm Standard @Kingroon KLP1 / Generic PLA @Orca: not in the index of Kingroon"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Kingroon/models/Kingroon_KP3S_3.0.json#0.4": {
+   "printer": "Kingroon KP3S 3.0 0.4 nozzle",
+   "vendor": "Orca_Kingroon",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.30mm Standard @Kingroon KP3S 3.0 / AliZ PA-CF @Orca: not in the index of Kingroon"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Kingroon/models/Kingroon_KP3S_PRO_S1.json#0.4": {
+   "printer": "Kingroon KP3S PRO S1 0.4 nozzle",
+   "vendor": "Orca_Kingroon",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Kingroon KLP1 / AliZ PA-CF @Orca: not in the index of Kingroon"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Kingroon/models/Kingroon_KP3S_PRO_V2.json#0.4": {
+   "printer": "Kingroon KP3S PRO V2 0.4 nozzle",
+   "vendor": "Orca_Kingroon",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Kingroon KP3S PRO V2 / Generic PLA @System: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/Kingroon/process/0.20mm Standard @Kingroon KP3S PRO V2.json's from  unsupported",
+    "0.20mm Standard @Kingroon KLP1 / Generic PLA @Orca @Template: not in the index of Kingroon",
+    "0.20mm Standard @Kingroon KLP1 / Generic PLA @Orca: not in the index of Kingroon"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Kingroon/models/Kingroon_KP3S_V1.json#0.4": {
+   "printer": "Kingroon KP3S V1 0.4 nozzle",
+   "vendor": "Orca_Kingroon",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Kingroon KP3S V1 / Generic PLA @System: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/Kingroon/process/0.20mm Standard @Kingroon KP3S V1.json's from  unsupported",
+    "0.20mm Standard @Kingroon KP3S V1 / Generic PLA @Orca @Template: not in the index of Kingroon",
+    "0.20mm Standard @Kingroon KP3S V1 / Generic PLA @Orca: not in the index of Kingroon"
+   ],
+   "status": "not sliced"
+  }
+ }
+}

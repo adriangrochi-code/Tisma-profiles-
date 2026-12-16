@@ -1,0 +1,281 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_SeeMeCNC/models/SeeMeCNC_Artemis_300.json#0.4": {
+   "printer": "SeeMeCNC Artemis 0.4 nozzle",
+   "vendor": "Orca_SeeMeCNC",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @SeeMeCNC Artemis 0.4 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_Artemis_0_4mm.json's from System unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_SeeMeCNC/models/SeeMeCNC_Artemis_300.json#0.5": {
+   "printer": "SeeMeCNC Artemis 0.5 nozzle",
+   "vendor": "Orca_SeeMeCNC",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.25mm Standard @SeeMeCNC Artemis 0.5 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_Artemis_0_5mm.json's from System unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_SeeMeCNC/models/SeeMeCNC_Artemis_300.json#0.7": {
+   "printer": "SeeMeCNC Artemis 0.7 nozzle",
+   "vendor": "Orca_SeeMeCNC",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.35mm Standard @SeeMeCNC Artemis 0.7 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_Artemis_0_7mm.json's from System unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_SeeMeCNC/models/SeeMeCNC_Artemis_300.json#1.0": {
+   "printer": "SeeMeCNC Artemis 1.0 nozzle",
+   "vendor": "Orca_SeeMeCNC",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.50mm Standard @SeeMeCNC Artemis 1.0 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_Artemis_1_0mm.json's from System unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_SeeMeCNC/models/SeeMeCNC_BOSSdelta_300.json#0.4": {
+   "printer": "SeeMeCNC BOSSdelta 300 0.4 nozzle",
+   "vendor": "Orca_SeeMeCNC",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @SeeMeCNC BOSSdelta 300 0.4 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta_300_0_4mm.json's from System unsupported",
+    "0.20mm Standard @SeeMeCNC Artemis 0.4 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta_300_0_4mm.json's from System unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_SeeMeCNC/models/SeeMeCNC_BOSSdelta_300.json#0.5": {
+   "printer": "SeeMeCNC BOSSdelta 300 0.5 nozzle",
+   "vendor": "Orca_SeeMeCNC",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.25mm Standard @SeeMeCNC BOSSdelta 300 0.5 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta_300_0_5mm.json's from System unsupported",
+    "0.25mm Standard @SeeMeCNC Artemis 0.5 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta_300_0_5mm.json's from System unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_SeeMeCNC/models/SeeMeCNC_BOSSdelta_300.json#0.7": {
+   "printer": "SeeMeCNC BOSSdelta 300 0.7 nozzle",
+   "vendor": "Orca_SeeMeCNC",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.35mm Standard @SeeMeCNC BOSSdelta 300 0.7 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta_300_0_7mm.json's from System unsupported",
+    "0.35mm Standard @SeeMeCNC Artemis 0.7 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta_300_0_7mm.json's from System unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_SeeMeCNC/models/SeeMeCNC_BOSSdelta_300.json#1.0": {
+   "printer": "SeeMeCNC BOSSdelta 300 1.0 nozzle",
+   "vendor": "Orca_SeeMeCNC",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.50mm Standard @SeeMeCNC BOSSdelta 300 1.0 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta_300_1_0mm.json's from System unsupported",
+    "0.50mm Standard @SeeMeCNC Artemis 1.0 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta_300_1_0mm.json's from System unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_SeeMeCNC/models/SeeMeCNC_BOSSdelta_500_0505.json#0.4": {
+   "printer": "SeeMeCNC BOSSdelta 500 0505 0.4 nozzle",
+   "vendor": "Orca_SeeMeCNC",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @SeeMeCNC BOSSdelta 500 0505 0.4 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta500_0505_0_4mm.json's from System unsupported",
+    "0.20mm Standard @SeeMeCNC Artemis 0.4 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta500_0505_0_4mm.json's from System unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_SeeMeCNC/models/SeeMeCNC_BOSSdelta_500_0505.json#0.5": {
+   "printer": "SeeMeCNC BOSSdelta 500 0505 0.5 nozzle",
+   "vendor": "Orca_SeeMeCNC",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.25mm Standard @SeeMeCNC BOSSdelta 500 0505 0.5 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta500_0505_0_5mm.json's from System unsupported",
+    "0.25mm Standard @SeeMeCNC Artemis 0.5 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta500_0505_0_5mm.json's from System unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_SeeMeCNC/models/SeeMeCNC_BOSSdelta_500_0505.json#0.7": {
+   "printer": "SeeMeCNC BOSSdelta 500 0505 0.7 nozzle",
+   "vendor": "Orca_SeeMeCNC",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.35mm Standard @SeeMeCNC BOSSdelta 500 0505 0.7 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta500_0505_0_7mm.json's from System unsupported",
+    "0.35mm Standard @SeeMeCNC Artemis 0.7 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta500_0505_0_7mm.json's from System unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_SeeMeCNC/models/SeeMeCNC_BOSSdelta_500_0505.json#1.0": {
+   "printer": "SeeMeCNC BOSSdelta 500 0505 1.0 nozzle",
+   "vendor": "Orca_SeeMeCNC",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.50mm Standard @SeeMeCNC BOSSdelta 500 0505 1.0 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta500_0505_1_0mm.json's from System unsupported",
+    "0.50mm Standard @SeeMeCNC Artemis 1.0 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta500_0505_1_0mm.json's from System unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_SeeMeCNC/models/SeeMeCNC_BOSSdelta_500_0510.json#0.4": {
+   "printer": "SeeMeCNC BOSSdelta 500 0510 0.4 nozzle",
+   "vendor": "Orca_SeeMeCNC",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @SeeMeCNC BOSSdelta 500 0510 0.4 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta500_0510_0_4mm.json's from System unsupported",
+    "0.20mm Standard @SeeMeCNC Artemis 0.4 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta500_0510_0_4mm.json's from System unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_SeeMeCNC/models/SeeMeCNC_BOSSdelta_500_0510.json#0.5": {
+   "printer": "SeeMeCNC BOSSdelta 500 0510 0.5 nozzle",
+   "vendor": "Orca_SeeMeCNC",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.25mm Standard @SeeMeCNC BOSSdelta 500 0510 0.5 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta500_0510_0_5mm.json's from System unsupported",
+    "0.25mm Standard @SeeMeCNC Artemis 0.5 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta500_0510_0_5mm.json's from System unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_SeeMeCNC/models/SeeMeCNC_BOSSdelta_500_0510.json#0.7": {
+   "printer": "SeeMeCNC BOSSdelta 500 0510 0.7 nozzle",
+   "vendor": "Orca_SeeMeCNC",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.35mm Standard @SeeMeCNC BOSSdelta 500 0510 0.7 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta500_0510_0_7mm.json's from System unsupported",
+    "0.35mm Standard @SeeMeCNC Artemis 0.7 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta500_0510_0_7mm.json's from System unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_SeeMeCNC/models/SeeMeCNC_BOSSdelta_500_0510.json#1.0": {
+   "printer": "SeeMeCNC BOSSdelta 500 0510 1.0 nozzle",
+   "vendor": "Orca_SeeMeCNC",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.50mm Standard @SeeMeCNC BOSSdelta 500 0510 1.0 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta500_0510_1_0mm.json's from System unsupported",
+    "0.50mm Standard @SeeMeCNC Artemis 1.0 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta500_0510_1_0mm.json's from System unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_SeeMeCNC/models/SeeMeCNC_BOSSdelta_500_0521.json#0.4": {
+   "printer": "SeeMeCNC BOSSdelta 500 0521 0.4 nozzle",
+   "vendor": "Orca_SeeMeCNC",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @SeeMeCNC BOSSdelta 500 0521 0.4 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta500_0521_0_4mm.json's from System unsupported",
+    "0.20mm Standard @SeeMeCNC Artemis 0.4 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta500_0521_0_4mm.json's from System unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_SeeMeCNC/models/SeeMeCNC_BOSSdelta_500_0521.json#0.5": {
+   "printer": "SeeMeCNC BOSSdelta 500 0521 0.5 nozzle",
+   "vendor": "Orca_SeeMeCNC",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.25mm Standard @SeeMeCNC BOSSdelta 500 0521 0.5 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta500_0521_0_5mm.json's from System unsupported",
+    "0.25mm Standard @SeeMeCNC Artemis 0.5 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta500_0521_0_5mm.json's from System unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_SeeMeCNC/models/SeeMeCNC_BOSSdelta_500_0521.json#0.7": {
+   "printer": "SeeMeCNC BOSSdelta 500 0521 0.7 nozzle",
+   "vendor": "Orca_SeeMeCNC",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.35mm Standard @SeeMeCNC BOSSdelta 500 0521 0.7 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta500_0521_0_7mm.json's from System unsupported",
+    "0.35mm Standard @SeeMeCNC Artemis 0.7 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta500_0521_0_7mm.json's from System unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_SeeMeCNC/models/SeeMeCNC_BOSSdelta_500_0521.json#1.0": {
+   "printer": "SeeMeCNC BOSSdelta 500 0521 1.0 nozzle",
+   "vendor": "Orca_SeeMeCNC",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.50mm Standard @SeeMeCNC BOSSdelta 500 0521 1.0 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta500_0521_1_0mm.json's from System unsupported",
+    "0.50mm Standard @SeeMeCNC Artemis 1.0 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_BOSSdelta500_0521_1_0mm.json's from System unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_SeeMeCNC/models/SeeMeCNC_RostockMAX_v3.2.json#0.4": {
+   "printer": "SeeMeCNC RostockMAX v3.2 0.4 nozzle",
+   "vendor": "Orca_SeeMeCNC",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @SeeMeCNC RostockMAX v3.2 0.4 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_RostockMAX_v3.2_0_4mm.json's from System unsupported",
+    "0.20mm Standard @SeeMeCNC Artemis 0.4 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_RostockMAX_v3.2_0_4mm.json's from System unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_SeeMeCNC/models/SeeMeCNC_RostockMAX_v3.2.json#0.5": {
+   "printer": "SeeMeCNC RostockMAX v3.2 0.5 nozzle",
+   "vendor": "Orca_SeeMeCNC",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.25mm Standard @SeeMeCNC RostockMAX v3.2 0.5 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_RostockMAX_v3.2_0_5mm.json's from System unsupported",
+    "0.25mm Standard @SeeMeCNC Artemis 0.5 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_RostockMAX_v3.2_0_5mm.json's from System unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_SeeMeCNC/models/SeeMeCNC_RostockMAX_v3.2.json#0.7": {
+   "printer": "SeeMeCNC RostockMAX v3.2 0.7 nozzle",
+   "vendor": "Orca_SeeMeCNC",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.35mm Standard @SeeMeCNC RostockMAX v3.2 0.7 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_RostockMAX_v3.2_0_7mm.json's from System unsupported",
+    "0.35mm Standard @SeeMeCNC Artemis 0.7 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_RostockMAX_v3.2_0_7mm.json's from System unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_SeeMeCNC/models/SeeMeCNC_RostockMAX_v3.2.json#1.0": {
+   "printer": "SeeMeCNC RostockMAX v3.2 1.0 nozzle",
+   "vendor": "Orca_SeeMeCNC",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.50mm Standard @SeeMeCNC RostockMAX v3.2 1.0 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_RostockMAX_v3.2_1_0mm.json's from System unsupported",
+    "0.50mm Standard @SeeMeCNC Artemis 1.0 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_RostockMAX_v3.2_1_0mm.json's from System unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_SeeMeCNC/models/SeeMeCNC_RostockMAX_v4.json#0.4": {
+   "printer": "SeeMeCNC RostockMAX v4 0.4 nozzle",
+   "vendor": "Orca_SeeMeCNC",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @SeeMeCNC RostockMAX v4 0.4 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_RostockMAX_v4_0_4mm.json's from System unsupported",
+    "0.20mm Standard @SeeMeCNC Artemis 0.4 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_RostockMAX_v4_0_4mm.json's from System unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_SeeMeCNC/models/SeeMeCNC_RostockMAX_v4.json#0.5": {
+   "printer": "SeeMeCNC RostockMAX v4 0.5 nozzle",
+   "vendor": "Orca_SeeMeCNC",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.25mm Standard @SeeMeCNC RostockMAX v4 0.5 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_RostockMAX_v4_0_5mm.json's from System unsupported",
+    "0.25mm Standard @SeeMeCNC Artemis 0.5 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_RostockMAX_v4_0_5mm.json's from System unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_SeeMeCNC/models/SeeMeCNC_RostockMAX_v4.json#0.7": {
+   "printer": "SeeMeCNC RostockMAX v4 0.7 nozzle",
+   "vendor": "Orca_SeeMeCNC",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.35mm Standard @SeeMeCNC RostockMAX v4 0.7 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_RostockMAX_v4_0_7mm.json's from System unsupported",
+    "0.35mm Standard @SeeMeCNC Artemis 0.7 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_RostockMAX_v4_0_7mm.json's from System unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_SeeMeCNC/models/SeeMeCNC_RostockMAX_v4.json#1.0": {
+   "printer": "SeeMeCNC RostockMAX v4 1.0 nozzle",
+   "vendor": "Orca_SeeMeCNC",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.50mm Standard @SeeMeCNC RostockMAX v4 1.0 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_RostockMAX_v4_1_0mm.json's from System unsupported",
+    "0.50mm Standard @SeeMeCNC Artemis 1.0 / SeeMeCNC PLA: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/SeeMeCNC/machine/SeeMeCNC_RostockMAX_v4_1_0mm.json's from System unsupported"
+   ],
+   "status": "not sliced"
+  }
+ }
+}

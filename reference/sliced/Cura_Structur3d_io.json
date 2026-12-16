@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Structur3d_io/models/Discov3ry_Complete.json#0.84": {
+   "printer": "Discov3ry Complete 0.84 nozzle",
+   "vendor": "Cura_Structur3d_io",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

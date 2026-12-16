@@ -1,0 +1,30 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_WEEDO/models/WEEDO_F150S.json#0.4": {
+   "printer": "WEEDO F150S 0.4 nozzle",
+   "vendor": "Cura_WEEDO",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_WEEDO/models/WEEDO_F152S.json#0.4": {
+   "printer": "WEEDO F152S 0.4 nozzle",
+   "vendor": "Cura_WEEDO",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_WEEDO/models/WEEDO_F370.json#0.4": {
+   "printer": "WEEDO F370 0.4 nozzle",
+   "vendor": "Cura_WEEDO",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_WEEDO/models/WEEDO_ME40.json#0.4": {
+   "printer": "WEEDO ME40 0.4 nozzle",
+   "vendor": "Cura_WEEDO",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_WEEDO/models/WEEDO_ME40_Lite.json#0.4": {
+   "printer": "WEEDO ME40 Lite 0.4 nozzle",
+   "vendor": "Cura_WEEDO",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

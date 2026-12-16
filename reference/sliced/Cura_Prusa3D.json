@@ -1,0 +1,15 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Prusa3D/models/Prusa_i3_Mk2.json#0.4": {
+   "printer": "Prusa i3 Mk2 0.4 nozzle",
+   "vendor": "Cura_Prusa3D",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Prusa3D/models/Prusa_i3_xl.json#0.4": {
+   "printer": "Prusa i3 xl 0.4 nozzle",
+   "vendor": "Cura_Prusa3D",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

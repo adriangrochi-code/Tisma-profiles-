@@ -1,0 +1,15 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Maker/models/Maker_Pegasus.json#0.4": {
+   "printer": "Maker Pegasus 0.4 nozzle",
+   "vendor": "Cura_Maker",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Maker/models/Maker_Prusa_Tairona_i3.json#0.4": {
+   "printer": "Maker Prusa Tairona i3 0.4 nozzle",
+   "vendor": "Cura_Maker",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

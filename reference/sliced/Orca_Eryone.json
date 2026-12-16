@@ -1,0 +1,179 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_Eryone/models/Eryone_ER20.json#0.2": {
+   "printer": "Eryone ER20 0.2 nozzle",
+   "vendor": "Orca_Eryone",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.10mm Standard @Eryone ER20 0.2 nozzle / AliZ PA-CF @Orca: not in the index of Eryone"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Eryone/models/Eryone_ER20.json#0.4": {
+   "printer": "Eryone ER20 0.4 nozzle",
+   "vendor": "Orca_Eryone",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Eryone ER20 / AliZ PA-CF @Orca: not in the index of Eryone"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Eryone/models/Eryone_ER20.json#0.5": {
+   "printer": "Eryone ER20 0.5 nozzle",
+   "vendor": "Orca_Eryone",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.25mm Standard @Eryone ER20 0.5 nozzle / AliZ PA-CF @Orca: not in the index of Eryone"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Eryone/models/Eryone_ER20.json#0.6": {
+   "printer": "Eryone ER20 0.6 nozzle",
+   "vendor": "Orca_Eryone",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.30mm Standard @Eryone ER20 0.6 nozzle / AliZ PA-CF @Orca: not in the index of Eryone"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Eryone/models/Eryone_ER20.json#0.8": {
+   "printer": "Eryone ER20 0.8 nozzle",
+   "vendor": "Orca_Eryone",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.40mm Standard @Eryone ER20 0.8 nozzle / AliZ PA-CF @Orca: not in the index of Eryone"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Eryone/models/Eryone_ER20_Klipper.json#0.2": {
+   "printer": "Eryone ER20 Klipper 0.2 nozzle",
+   "vendor": "Orca_Eryone",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.10mm Standard @Eryone ER20 Klipper 0.2 nozzle / AliZ PA-CF @Orca: not in the index of Eryone"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Eryone/models/Eryone_ER20_Klipper.json#0.4": {
+   "printer": "Eryone ER20 Klipper 0.4 nozzle",
+   "vendor": "Orca_Eryone",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Eryone ER20 Klipper / AliZ PA-CF @Orca: not in the index of Eryone"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Eryone/models/Eryone_ER20_Klipper.json#0.5": {
+   "printer": "Eryone ER20 Klipper 0.5 nozzle",
+   "vendor": "Orca_Eryone",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.25mm Standard @Eryone ER20 Klipper 0.5 nozzle / AliZ PA-CF @Orca: not in the index of Eryone"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Eryone/models/Eryone_ER20_Klipper.json#0.6": {
+   "printer": "Eryone ER20 Klipper 0.6 nozzle",
+   "vendor": "Orca_Eryone",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.30mm Standard @Eryone ER20 Klipper 0.6 nozzle / AliZ PA-CF @Orca: not in the index of Eryone"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Eryone/models/Eryone_ER20_Klipper.json#0.8": {
+   "printer": "Eryone ER20 Klipper 0.8 nozzle",
+   "vendor": "Orca_Eryone",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.40mm Standard @Eryone ER20 Klipper 0.8 nozzle / AliZ PA-CF @Orca: not in the index of Eryone"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Eryone/models/Thinker_X400.json#0.2": {
+   "printer": "Thinker X400 0.2 nozzle",
+   "vendor": "Orca_Eryone",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.10mm Standard @Thinker X400 0.2 nozzle / Eryone PLA @0.2 nozzle;Eryone ABS @0.2 nozzle;Eryone ASA @0.2 nozzle;Eryone PETG @0.2 nozzle;Eryone Silk PLA @0.2 nozzle;Eryone TPU @0.2 nozzle;Eryone ABS-CF @0.2 nozzle;Eryone ASA-CF @0.2 nozzle;Eryone PA @0.2 nozzle;Eryone PA-CF @0.2 nozzle;Eryone PA-GF @0.2 nozzle;Eryone PETG-CF @0.2 nozzle;Eryone PLA-CF @0.2 nozzle;Eryone PP @0.2 nozzle;Eryone PP-CF @0.2 nozzle;: not in the index of Eryone"
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.10mm Standard @Thinker X400 0.2 nozzle",
+    "filament": [
+     "Eryone ABS @0.2 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "250x250/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M117 Heating",
+    "M104 S260 ; set extruder temp",
+    "M109 S260 ; wait for extruder temp",
+    "PRINT_START ",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M204 S10000 T5000",
+    "M104 S0",
+    "M140 S0 ; set bed temp",
+    "M117 Heating",
+    "M190 S0",
+    "M104 S260 ; set extruder temp",
+    "M109 S260 ; wait for extruder temp",
+    ";QUAD_GANTRY_LEVEL",
+    "CLEAN_N S=260 X=240 Y=-3 A=0 D=0.4",
+    "M117 Quad Level",
+    "_QUAD_GANTRY_LEVEL  horizontal_move_z=10 retry_tolerance=1 LIFT_SPEED=5",
+    "G28 Z",
+    "M117 Quad Level",
+    "_QUAD_GANTRY_LEVEL  horizontal_move_z=5 retry_tolerance=0.05 LIFT_SPEED=5",
+    "M117 Bed Mesh Level",
+    "G1 X132.5 Y197.5",
+    "G28 N",
+    "BED_MESH_CALIBRATE",
+    "M117 Heating",
+    "G1 X275.0 Y0.0 Z0.3 F1500 ; move print head up",
+    "M104 S260 ; set extruder temp",
+    "M109 S260 ; wait for extruder temp",
+    "M117 .",
+    "INTRO_LINE D=0.2 ;intro line with 0.2 mm nozzle",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "SET_FAN_SPEED FAN=filter_fan SPEED=0",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "SET_FAN_SPEED FAN=filter_fan SPEED=0",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "ab5766c49e9da0aeae66d6e6a6c8fb2a1717042013c9437ea2957268b01730ec",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  },
+  "vendors/Orca_Eryone/models/Thinker_X400.json#0.4": {
+   "printer": "Thinker X400 0.4 nozzle",
+   "vendor": "Orca_Eryone",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Thinker X400 / Eryone PLA;Eryone ABS;Eryone ASA;Eryone PETG;Eryone Silk PLA;Eryone TPU;Eryone ABS-CF;Eryone ASA-CF;Eryone PA;Eryone PA-CF;Eryone PA-GF;Eryone PETG-CF;Eryone PLA-CF;Eryone PP;Eryone PP-CF;: not in the index of Eryone",
+    "0.20mm Standard @Thinker X400 / Eryone ABS: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/Eryone/process/0.20mm Standard @Thinker X400.json's from  unsupported"
+   ],
+   "status": "not sliced"
+  }
+ }
+}

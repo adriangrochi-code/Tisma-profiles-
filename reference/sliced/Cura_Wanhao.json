@@ -1,0 +1,50 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Wanhao/models/Wanhao_Duplicator_4S.json#0.4": {
+   "printer": "Wanhao Duplicator 4S 0.4 nozzle",
+   "vendor": "Cura_Wanhao",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Wanhao/models/Wanhao_Duplicator_5S.json#0.4": {
+   "printer": "Wanhao Duplicator 5S 0.4 nozzle",
+   "vendor": "Cura_Wanhao",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Wanhao/models/Wanhao_Duplicator_5S_Mini.json#0.4": {
+   "printer": "Wanhao Duplicator 5S Mini 0.4 nozzle",
+   "vendor": "Cura_Wanhao",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Wanhao/models/Wanhao_Duplicator_6.json#0.4": {
+   "printer": "Wanhao Duplicator 6 0.4 nozzle",
+   "vendor": "Cura_Wanhao",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Wanhao/models/Wanhao_Duplicator_6_Plus.json#0.4": {
+   "printer": "Wanhao Duplicator 6 Plus 0.4 nozzle",
+   "vendor": "Cura_Wanhao",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Wanhao/models/Wanhao_Duplicator_9.json#0.4": {
+   "printer": "Wanhao Duplicator 9 0.4 nozzle",
+   "vendor": "Cura_Wanhao",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Wanhao/models/Wanhao_Duplicator_i3.json#0.4": {
+   "printer": "Wanhao Duplicator i3 0.4 nozzle",
+   "vendor": "Cura_Wanhao",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Wanhao/models/Wanhao_Duplicator_i3_Mini.json#0.4": {
+   "printer": "Wanhao Duplicator i3 Mini 0.4 nozzle",
+   "vendor": "Cura_Wanhao",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Wanhao/models/Wanhao_Duplicator_i3_Plus.json#0.4": {
+   "printer": "Wanhao Duplicator i3 Plus 0.4 nozzle",
+   "vendor": "Cura_Wanhao",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

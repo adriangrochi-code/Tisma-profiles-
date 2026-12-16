@@ -1,0 +1,30 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_BQ/models/BQ_Hephestos_2.json#0.4": {
+   "printer": "BQ Hephestos 2 0.4 nozzle",
+   "vendor": "Cura_BQ",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_BQ/models/BQ_Prusa_i3_Hephestos.json#0.4": {
+   "printer": "BQ Prusa i3 Hephestos 0.4 nozzle",
+   "vendor": "Cura_BQ",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_BQ/models/BQ_Prusa_i3_Hephestos_XL.json#0.4": {
+   "printer": "BQ Prusa i3 Hephestos XL 0.4 nozzle",
+   "vendor": "Cura_BQ",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_BQ/models/BQ_Witbox.json#0.4": {
+   "printer": "BQ Witbox 0.4 nozzle",
+   "vendor": "Cura_BQ",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_BQ/models/BQ_Witbox_2.json#0.4": {
+   "printer": "BQ Witbox 2 0.4 nozzle",
+   "vendor": "Cura_BQ",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

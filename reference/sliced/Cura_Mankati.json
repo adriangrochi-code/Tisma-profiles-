@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Mankati/models/Mankati_Fullscale_XT_Plus.json#0.4": {
+   "printer": "Mankati Fullscale XT Plus 0.4 nozzle",
+   "vendor": "Cura_Mankati",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

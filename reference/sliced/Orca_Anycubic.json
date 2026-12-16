@@ -1,0 +1,360 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_Anycubic/models/Anycubic_Kobra_3_Max.json#0.4": {
+   "printer": "Anycubic Kobra 3 Max 0.4 nozzle",
+   "vendor": "Orca_Anycubic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Anycubic Kobra 3 Max 0.4 nozzle",
+    "filament": [
+     "Anycubic PLA @Anycubic Kobra 3 Max 0.4 nozzle",
+     "Anycubic PLA High Speed @Anycubic Kobra 3 Max 0.4 nozzle",
+     "Anycubic PLA Luminous @Anycubic Kobra 3 Max 0.4 nozzle",
+     "Anycubic PLA Matte @Anycubic Kobra 3 Max 0.4 nozzle",
+     "Anycubic PLA Silk @Anycubic Kobra 3 Max 0.4 nozzle",
+     "Anycubic PLA+ @Anycubic Kobra 3 Max 0.4 nozzle",
+     "Generic PLA @Anycubic",
+     "Generic PLA Silk @System",
+     "Anycubic ABS @Anycubic Kobra 3 Max 0.4 nozzle",
+     "Anycubic PEBA 95A @Anycubic Kobra 3 Max 0.4 nozzle",
+     "Anycubic PETG @Anycubic Kobra 3 Max 0.4 nozzle",
+     "Anycubic TPU @Anycubic Kobra 3 Max 0.4 nozzle",
+     "Generic ABS @Anycubic",
+     "Generic PETG @Anycubic",
+     "Generic TPU @Anycubic"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "230x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G9111 bedTemp=35 extruderTemp=220",
+    "M117",
+    "; print_bed_min = 0,0",
+    "; print_bed_max = 426,420",
+    "; print_bed_size = 426,420",
+    "; first_layer_print_min = 201,198",
+    "; first_layer_print_max = 225,222",
+    "; first_layer_print_size = 24,24",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "T0",
+    "M104 S220 ; set nozzle temperature",
+    "; filament start gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.036; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "M400",
+    "G92 E0 ; zero the extruder",
+    "G1 E-2 F3600",
+    "G1 Z22 F900 ; Move print head further up",
+    "G1 X420 Y420 F12000 ; present print",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107;turn off fan",
+    "M84; disable motors",
+    "; disable stepper motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f785ca676340cdcb697f2ec31fae4a6f42118051365658741a1f0b46e23f5237",
+    "end": "d65e06ae3334dc2be4d67d302619db16a0f9a37bed7a3467fee2c1f6a1fbf96a"
+   }
+  },
+  "vendors/Orca_Anycubic/models/Anycubic_Kobra_3_Max.json#0.6": {
+   "printer": "Anycubic Kobra 3 Max 0.6 nozzle",
+   "vendor": "Orca_Anycubic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Standard @Anycubic Kobra 3 Max 0.6 nozzle",
+    "filament": [
+     "Anycubic PLA @Anycubic Kobra 3 Max 0.6 nozzle",
+     "Anycubic ABS @Anycubic Kobra 3 Max 0.6 nozzle",
+     "Anycubic ASA @Anycubic Kobra 3 Max 0.6 nozzle",
+     "Anycubic PETG @Anycubic Kobra 3 Max 0.6 nozzle",
+     "Anycubic TPU @Anycubic Kobra 3 Max 0.6 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "230x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G9111 bedTemp=35 extruderTemp=220",
+    "M117",
+    "; print_bed_min = 0,0",
+    "; print_bed_max = 426,420",
+    "; print_bed_size = 426,420",
+    "; first_layer_print_min = 201,198",
+    "; first_layer_print_max = 225,222",
+    "; first_layer_print_size = 24,24",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "T0",
+    "M104 S220 ; set nozzle temperature",
+    "; filament start gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.036; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "M400",
+    "G92 E0 ; zero the extruder",
+    "G1 E-2 F3600",
+    "G1 Z22.1 F900 ; Move print head further up",
+    "G1 X420 Y420 F12000 ; present print",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107;turn off fan",
+    "M84; disable motors",
+    "; disable stepper motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f785ca676340cdcb697f2ec31fae4a6f42118051365658741a1f0b46e23f5237",
+    "end": "d65e06ae3334dc2be4d67d302619db16a0f9a37bed7a3467fee2c1f6a1fbf96a"
+   }
+  },
+  "vendors/Orca_Anycubic/models/Anycubic_Kobra_3_Max.json#0.8": {
+   "printer": "Anycubic Kobra 3 Max 0.8 nozzle",
+   "vendor": "Orca_Anycubic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm Standard @Anycubic Kobra 3 Max 0.8 nozzle",
+    "filament": [
+     "Anycubic PLA @Anycubic Kobra 3 Max 0.8 nozzle",
+     "Anycubic ABS @Anycubic Kobra 3 Max 0.8 nozzle",
+     "Anycubic ASA @Anycubic Kobra 3 Max 0.8 nozzle",
+     "Anycubic PETG @Anycubic Kobra 3 Max 0.8 nozzle",
+     "Anycubic TPU @Anycubic Kobra 3 Max 0.8 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "230x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G9111 bedTemp=35 extruderTemp=220",
+    "M117",
+    "; print_bed_min = 0,0",
+    "; print_bed_max = 426,420",
+    "; print_bed_size = 426,420",
+    "; first_layer_print_min = 201,198",
+    "; first_layer_print_max = 225,222",
+    "; first_layer_print_size = 24,24",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "T0",
+    "M104 S220 ; set nozzle temperature",
+    "; filament start gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.036; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "M400",
+    "G92 E0 ; zero the extruder",
+    "G1 E-2 F3600",
+    "G1 Z22 F900 ; Move print head further up",
+    "G1 X420 Y420 F12000 ; present print",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107;turn off fan",
+    "M84; disable motors",
+    "; disable stepper motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f785ca676340cdcb697f2ec31fae4a6f42118051365658741a1f0b46e23f5237",
+    "end": "d65e06ae3334dc2be4d67d302619db16a0f9a37bed7a3467fee2c1f6a1fbf96a"
+   }
+  },
+  "vendors/Orca_Anycubic/models/Anycubic_Kobra_3_V2.json#0.2": {
+   "printer": "Anycubic Kobra 3 V2 0.2 nozzle",
+   "vendor": "Orca_Anycubic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.10mm Standard @Anycubic Kobra 3 V2 0.2 nozzle / Anycubic PLA @Anycubic Kobra 3 V2 0.2 nozzle: run found error, return -18, exit... | Param values in 3mf/config error:  | retraction_distances_when_cut: 0 not in range [10, 18]"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Anycubic/models/Anycubic_Kobra_3_V2.json#0.4": {
+   "printer": "Anycubic Kobra 3 V2 0.4 nozzle",
+   "vendor": "Orca_Anycubic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Anycubic Kobra 3 V2 0.4 nozzle / Anycubic PLA @Anycubic Kobra 3 V2 0.4 nozzle: run found error, return -18, exit... | Param values in 3mf/config error:  | retraction_distances_when_cut: 0 not in range [10, 18]"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Anycubic/models/Anycubic_Kobra_3_V2.json#0.6": {
+   "printer": "Anycubic Kobra 3 V2 0.6 nozzle",
+   "vendor": "Orca_Anycubic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.30mm Standard @Anycubic Kobra 3 V2 0.6 nozzle / Anycubic PLA @Anycubic Kobra 3 V2 0.6 nozzle: run found error, return -18, exit... | Param values in 3mf/config error:  | retraction_distances_when_cut: 0 not in range [10, 18]"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Anycubic/models/Anycubic_Kobra_3_V2.json#0.8": {
+   "printer": "Anycubic Kobra 3 V2 0.8 nozzle",
+   "vendor": "Orca_Anycubic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.40mm Standard @Anycubic Kobra 3 V2 0.8 nozzle / Anycubic PLA @Anycubic Kobra 3 V2 0.8 nozzle: run found error, return -18, exit... | Param values in 3mf/config error:  | retraction_distances_when_cut: 0 not in range [10, 18]"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Anycubic/models/Anycubic_Kobra_Neo.json#0.4": {
+   "printer": "Anycubic Kobra Neo 0.4 nozzle",
+   "vendor": "Orca_Anycubic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Anycubic Kobra Neo 0.4 nozzle",
+    "filament": [
+     "Generic PLA @Anycubic"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "230x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "G21 ; metric values",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M104 S220 ; set extruder temp",
+    "M140 S35 ; set bed temp",
+    "G28 ; home all axes",
+    "G29 ; auto bed leveling",
+    "M300 S1318 P266",
+    "G1 Z5 F5000 ; lift nozzle",
+    "G1 X0 Y0 F3000",
+    "G1 Z0.3 ; lower nozzle",
+    "G92 E0 ; zero extruded length",
+    "G1 X10 Y5 F1800 ; move to purge line start",
+    "M190 S35 ; wait for bed temp",
+    "M109 S220 ; wait for extruder temp",
+    "G1 X60 Y5 E20 F500 ; purge line",
+    "G92 E0 ; zero extruded length",
+    "G1 E-4.5 F4000 ; retract",
+    "G92 E0 ; zero extruded length",
+    "G1 X120 F4000 ; wipe",
+    "M117 Printing...",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "M140 S0 ; heatbed off",
+    "M107 ; fan off",
+    "G91 ; relative positioning",
+    "M83 ; extruder relative mode",
+    "G1 E-3 F3000 ; retract",
+    "G1 Z+0.5 F3000 ; lift nozzle",
+    "M104 S0 ; extruder off",
+    "G28 X Y ; home X/Y",
+    "G90 ; absolute positioning",
+    "G1 Y220 F3000",
+    "M84 ; steppers off",
+    "M300 S1318 P266"
+   ],
+   "pack_templates_sha256": {
+    "start": "fc7344ea56afea5e9ed3a92484a07208ce200f355c3dd86a0769849687cebc43",
+    "end": "df07864185d692c98bbd396672b846222cc5ff0da65f94d4e362425648735451"
+   }
+  },
+  "vendors/Orca_Anycubic/models/Anycubic_Kobra_S1_Max.json#0.25": {
+   "printer": "Anycubic Kobra S1 Max 0.25 nozzle",
+   "vendor": "Orca_Anycubic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.08mm Standard @Anycubic Kobra S1 Max 0.25 nozzle / Anycubic PLA @Anycubic Kobra S1 Max 0.25 nozzle: run found error, return -18, exit... | Param values in 3mf/config error:  | retraction_distances_when_cut: 0 not in range [10, 18]"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Anycubic/models/Anycubic_Kobra_S1_Max.json#0.4": {
+   "printer": "Anycubic Kobra S1 Max 0.4 nozzle",
+   "vendor": "Orca_Anycubic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Anycubic Kobra S1 Max 0.4 nozzle / Anycubic PLA @Anycubic Kobra S1 Max 0.4 nozzle: run found error, return -18, exit... | Param values in 3mf/config error:  | retraction_distances_when_cut: 0 not in range [10, 18]"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Anycubic/models/Anycubic_Kobra_S1_Max.json#0.6": {
+   "printer": "Anycubic Kobra S1 Max 0.6 nozzle",
+   "vendor": "Orca_Anycubic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.30mm Standard @Anycubic Kobra S1 Max 0.6 nozzle / Anycubic PLA @Anycubic Kobra S1 Max 0.6 nozzle: run found error, return -18, exit... | Param values in 3mf/config error:  | retraction_distances_when_cut: 0 not in range [10, 18]"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Anycubic/models/Anycubic_Kobra_S1_Max.json#0.8": {
+   "printer": "Anycubic Kobra S1 Max 0.8 nozzle",
+   "vendor": "Orca_Anycubic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.40mm Standard @Anycubic Kobra S1 Max 0.8 nozzle / Anycubic PLA @Anycubic Kobra S1 Max 0.8 nozzle: run found error, return -18, exit... | Param values in 3mf/config error:  | retraction_distances_when_cut: 0 not in range [10, 18]"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Anycubic/models/Anycubic_Kobra_X.json#0.4": {
+   "printer": "Anycubic Kobra X 0.4 nozzle",
+   "vendor": "Orca_Anycubic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Anycubic Kobra X 0.4 nozzle;0.08mm Standard @Anycubic Kobra X 0.4 nozzle / Anycubic PLA @Anycubic Kobra X 0.4 nozzle, Anycubic ABS @Anycubic Kobra X 0.4 nozzle, Anycubic ASA @Anycubic Kobra X 0.4 nozzle, Anycubic PETG @Anycubic Kobra X 0.4 nozzle, Anycubic PLA+ @Anycubic Kobra X 0.4 nozzle, Anycubic PLA Glow @Anycubic Kobra X 0.4 nozzle, Anycubic PLA High Speed @Anycubic Kobra X 0.4 nozzle, Anycubic PLA Matte @Anycubic Kobra X 0.4 nozzle, Anycubic PLA Silk @Anycubic Kobra X 0.4 nozzle, Anycubic PVA @Anycubic Kobra X 0.4 nozzle, Anycubic TPU 95A @Anycubic Kobra X 0.4 nozzle, Anycubic TPU for ACE @Anycubic Kobra X 0.4 nozzle, Generic PETG @Anycubic Kobra X 0.4 nozzle: not in the index of Anycubic",
+    "0.28mm Standard @Anycubic Kobra X / Anycubic PLA @Anycubic Kobra X 0.4 nozzle: run found error, return -18, exit... | Param values in 3mf/config error:  | retraction_distances_when_cut: 0 not in range [10, 18]"
+   ],
+   "status": "not sliced"
+  }
+ }
+}

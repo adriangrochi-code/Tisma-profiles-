@@ -1,0 +1,225 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/QIDITechnology/models/Q1_Pro.json#0.2": {
+   "printer": "Q1 Pro 0.2 nozzle",
+   "vendor": "QIDITechnology",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.12mm Fine @Q1 Pro 0.2 nozzle / Generic PLA @Q1 Pro 0.2 nozzle: Error: The composite configation is not valid: Value out of range: infill_extruder"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/QIDITechnology/models/Q1_Pro.json#0.4": {
+   "printer": "Q1 Pro 0.4 nozzle",
+   "vendor": "QIDITechnology",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20mm Fine @Q1 Pro 0.4 nozzle / Generic PLA @Q1 Pro 0.4 nozzle: Error: The composite configation is not valid: Value out of range: infill_extruder"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/QIDITechnology/models/Q1_Pro.json#0.6": {
+   "printer": "Q1 Pro 0.6 nozzle",
+   "vendor": "QIDITechnology",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.30mm Fine @Q1 Pro 0.6 nozzle / Generic PLA @Q1 Pro 0.6 nozzle: Error: The composite configation is not valid: Value out of range: infill_extruder"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/QIDITechnology/models/Q1_Pro.json#0.8": {
+   "printer": "Q1 Pro 0.8 nozzle",
+   "vendor": "QIDITechnology",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.40mm Fine @Q1 Pro 0.8 nozzle / Generic PLA @Q1 Pro 0.8 nozzle: Error: The composite configation is not valid: Value out of range: infill_extruder"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/QIDITechnology/models/X-MAX_3.json#0.2": {
+   "printer": "X-MAX 3 0.2 nozzle",
+   "vendor": "QIDITechnology",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.12mm Fine @X-MAX 3 0.2 nozzle / Generic PLA @X-MAX 3 0.2 nozzle: Error: The composite configation is not valid: Value out of range: infill_extruder"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/QIDITechnology/models/X-MAX_3.json#0.4": {
+   "printer": "X-MAX 3 0.4 nozzle",
+   "vendor": "QIDITechnology",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20mm Fine @X-MAX 3 0.4 nozzle / Generic PLA @X-MAX 3 0.4 nozzle: Error: The composite configation is not valid: Value out of range: infill_extruder"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/QIDITechnology/models/X-MAX_3.json#0.6": {
+   "printer": "X-MAX 3 0.6 nozzle",
+   "vendor": "QIDITechnology",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.30mm Fine @X-MAX 3 0.6 nozzle / Generic PLA @X-MAX 3 0.6 nozzle: Error: The composite configation is not valid: Value out of range: infill_extruder"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/QIDITechnology/models/X-MAX_3.json#0.8": {
+   "printer": "X-MAX 3 0.8 nozzle",
+   "vendor": "QIDITechnology",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.40mm Fine @X-MAX 3 0.8 nozzle / Generic PLA @X-MAX 3 0.8 nozzle: Error: The composite configation is not valid: Value out of range: infill_extruder"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/QIDITechnology/models/X-Plus_3.json#0.2": {
+   "printer": "X-Plus 3 0.2 nozzle",
+   "vendor": "QIDITechnology",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.12mm Fine @X-Plus 3 0.2 nozzle / Generic PLA @X-Plus 3 0.2 nozzle: Error: The composite configation is not valid: Value out of range: infill_extruder"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/QIDITechnology/models/X-Plus_3.json#0.4": {
+   "printer": "X-Plus 3 0.4 nozzle",
+   "vendor": "QIDITechnology",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20mm Fine @X-Plus 3 0.4 nozzle / Generic PLA @X-Plus 3 0.4 nozzle: Error: The composite configation is not valid: Value out of range: infill_extruder"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/QIDITechnology/models/X-Plus_3.json#0.6": {
+   "printer": "X-Plus 3 0.6 nozzle",
+   "vendor": "QIDITechnology",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.30mm Fine @X-Plus 3 0.6 nozzle / Generic PLA @X-Plus 3 0.6 nozzle: Error: The composite configation is not valid: Value out of range: infill_extruder"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/QIDITechnology/models/X-Plus_3.json#0.8": {
+   "printer": "X-Plus 3 0.8 nozzle",
+   "vendor": "QIDITechnology",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.40mm Fine @X-Plus 3 0.8 nozzle / Generic PLA @X-Plus 3 0.8 nozzle: Error: The composite configation is not valid: Value out of range: infill_extruder"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/QIDITechnology/models/X-Plus_4.json#0.2": {
+   "printer": "X-Plus 4 0.2 nozzle",
+   "vendor": "QIDITechnology",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.12mm Fine @X-Plus 4 0.2 nozzle / Generic PLA @X-Plus 4 0.2 nozzle: Error: The composite configation is not valid: Value out of range: infill_extruder"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/QIDITechnology/models/X-Plus_4.json#0.4": {
+   "printer": "X-Plus 4 0.4 nozzle",
+   "vendor": "QIDITechnology",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20mm Fine @X-Plus 4 0.4 nozzle / Generic PLA @X-Plus 4 0.4 nozzle: Error: The composite configation is not valid: Value out of range: infill_extruder"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/QIDITechnology/models/X-Plus_4.json#0.6": {
+   "printer": "X-Plus 4 0.6 nozzle",
+   "vendor": "QIDITechnology",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.30mm Fine @X-Plus 4 0.6 nozzle / Generic PLA @X-Plus 4 0.6 nozzle: Error: The composite configation is not valid: Value out of range: infill_extruder"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/QIDITechnology/models/X-Plus_4.json#0.8": {
+   "printer": "X-Plus 4 0.8 nozzle",
+   "vendor": "QIDITechnology",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.40mm Fine @X-Plus 4 0.8 nozzle / Generic PLA @X-Plus 4 0.8 nozzle: Error: The composite configation is not valid: Value out of range: infill_extruder"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/QIDITechnology/models/X-Plus_4_+_BOX.json#0.2": {
+   "printer": "X-Plus 4 + BOX 0.2 nozzle",
+   "vendor": "QIDITechnology",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.12mm Fine @X-Plus 4 0.2 nozzle / Generic PLA @X-Plus 4 0.2 nozzle: Error while loading config from profiles:  | Print profile '0.12mm Fine @X-Plus 4 0.2 nozzle' is not compatible with printer profile X-Plus 4 + BOX 0.2 nozzle. | Material profile 'Generic PLA @X-Plus 4 0.2 nozzle' is not compatible with printer profile X-Plus 4 + BOX 0.2 nozzle.",
+    "0.08mm Extra High @X-Plus 4 + BOX 0.2 nozzle / QIDI PLA Rapido @X-Plus 4 + BOX 0.2 nozzle: Error: The composite configation is not valid: Value out of range: infill_extruder"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/QIDITechnology/models/X-Plus_4_+_BOX.json#0.4": {
+   "printer": "X-Plus 4 + BOX 0.4 nozzle",
+   "vendor": "QIDITechnology",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20mm Fine @X-Plus 4 0.4 nozzle / Generic PLA @X-Plus 4 0.4 nozzle: Error while loading config from profiles:  | Print profile '0.20mm Fine @X-Plus 4 0.4 nozzle' is not compatible with printer profile X-Plus 4 + BOX 0.4 nozzle. | Material profile 'Generic PLA @X-Plus 4 0.4 nozzle' is not compatible with printer profile X-Plus 4 + BOX 0.4 nozzle.",
+    "0.12mm Extra High @X-Plus 4 + BOX 0.4 nozzle / QIDI PLA Rapido @X-Plus 4 + BOX 0.4 nozzle: Error: The composite configation is not valid: Value out of range: infill_extruder"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/QIDITechnology/models/X-Plus_4_+_BOX.json#0.6": {
+   "printer": "X-Plus 4 + BOX 0.6 nozzle",
+   "vendor": "QIDITechnology",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.30mm Fine @X-Plus 4 0.6 nozzle / Generic PLA @X-Plus 4 0.6 nozzle: Error while loading config from profiles:  | Print profile '0.30mm Fine @X-Plus 4 0.6 nozzle' is not compatible with printer profile X-Plus 4 + BOX 0.6 nozzle. | Material profile 'Generic PLA @X-Plus 4 0.6 nozzle' is not compatible with printer profile X-Plus 4 + BOX 0.6 nozzle.",
+    "0.24mm High @X-Plus 4 + BOX 0.6 nozzle / QIDI PLA Rapido @X-Plus 4 + BOX 0.6 nozzle: Error: The composite configation is not valid: Value out of range: infill_extruder"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/QIDITechnology/models/X-Plus_4_+_BOX.json#0.8": {
+   "printer": "X-Plus 4 + BOX 0.8 nozzle",
+   "vendor": "QIDITechnology",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.40mm Fine @X-Plus 4 0.8 nozzle / Generic PLA @X-Plus 4 0.8 nozzle: Error while loading config from profiles:  | Print profile '0.40mm Fine @X-Plus 4 0.8 nozzle' is not compatible with printer profile X-Plus 4 + BOX 0.8 nozzle. | Material profile 'Generic PLA @X-Plus 4 0.8 nozzle' is not compatible with printer profile X-Plus 4 + BOX 0.8 nozzle.",
+    "0.32mm High @QX-Plus 4 + BOX 0.8 nozzle / QIDI PLA Rapido @X-Plus 4 + BOX 0.8 nozzle: Error: The composite configation is not valid: Value out of range: infill_extruder"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/QIDITechnology/models/X-smart_3.json#0.2": {
+   "printer": "X-smart 3 0.2 nozzle",
+   "vendor": "QIDITechnology",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.12mm Fine @X-smart 3 0.2 nozzle / Generic PLA @X-smart 3 0.2 nozzle: Error: The composite configation is not valid: Value out of range: infill_extruder"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/QIDITechnology/models/X-smart_3.json#0.4": {
+   "printer": "X-smart 3 0.4 nozzle",
+   "vendor": "QIDITechnology",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20mm Fine @X-smart 3 0.4 nozzle / Generic PLA @X-smart 3 0.4 nozzle: Error: The composite configation is not valid: Value out of range: infill_extruder"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/QIDITechnology/models/X-smart_3.json#0.6": {
+   "printer": "X-smart 3 0.6 nozzle",
+   "vendor": "QIDITechnology",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.30mm Fine @X-smart 3 0.6 nozzle / Generic PLA @X-smart 3 0.6 nozzle: Error: The composite configation is not valid: Value out of range: infill_extruder"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/QIDITechnology/models/X-smart_3.json#0.8": {
+   "printer": "X-smart 3 0.8 nozzle",
+   "vendor": "QIDITechnology",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.40mm Fine @X-smart 3 0.8 nozzle / Generic PLA @X-smart 3 0.8 nozzle: Error: The composite configation is not valid: Value out of range: infill_extruder"
+   ],
+   "status": "not sliced"
+  }
+ }
+}

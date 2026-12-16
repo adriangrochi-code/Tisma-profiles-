@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_tank_m/models/Tank_M3_Max.json#0.4": {
+   "printer": "Tank M3 Max 0.4 nozzle",
+   "vendor": "Cura_tank_m",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

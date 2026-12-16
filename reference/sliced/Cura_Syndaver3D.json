@@ -1,0 +1,15 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Syndaver3D/models/SyndaverAxi.json#0.4": {
+   "printer": "SyndaverAxi 0.4 nozzle",
+   "vendor": "Cura_Syndaver3D",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Syndaver3D/models/SyndaverAxi2.json#0.4": {
+   "printer": "SyndaverAxi2 0.4 nozzle",
+   "vendor": "Cura_Syndaver3D",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

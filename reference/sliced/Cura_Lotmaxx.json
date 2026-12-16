@@ -1,0 +1,20 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Lotmaxx/models/Lotmaxx_SC-10.json#0.4": {
+   "printer": "Lotmaxx SC-10 0.4 nozzle",
+   "vendor": "Cura_Lotmaxx",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Lotmaxx/models/Lotmaxx_SC-20.json#0.4": {
+   "printer": "Lotmaxx SC-20 0.4 nozzle",
+   "vendor": "Cura_Lotmaxx",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Lotmaxx/models/Lotmaxx_Shark.json#0.4": {
+   "printer": "Lotmaxx Shark 0.4 nozzle",
+   "vendor": "Cura_Lotmaxx",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

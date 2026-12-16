@@ -1,0 +1,25 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_JGAurora/models/JGAurora_A3S.json#0.4": {
+   "printer": "JGAurora A3S 0.4 nozzle",
+   "vendor": "Cura_JGAurora",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_JGAurora/models/JGAurora_A5_A5S.json#0.4": {
+   "printer": "JGAurora A5 & A5S 0.4 nozzle",
+   "vendor": "Cura_JGAurora",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_JGAurora/models/JGAurora_JGMaker_Magic.json#0.4": {
+   "printer": "JGAurora JGMaker Magic 0.4 nozzle",
+   "vendor": "Cura_JGAurora",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_JGAurora/models/JGAurora_Z-603S.json#0.4": {
+   "printer": "JGAurora Z-603S 0.4 nozzle",
+   "vendor": "Cura_JGAurora",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

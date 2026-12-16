@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Multicomp_Pro/models/Multicomp_Pro_MCPI-200.json#0.4": {
+   "printer": "Multicomp Pro MCPI-200 0.4 nozzle",
+   "vendor": "Cura_Multicomp_Pro",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

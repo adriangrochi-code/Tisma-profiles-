@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_German_RepRap/models/German_RepRap_Neo.json#0.5": {
+   "printer": "German RepRap Neo 0.5 nozzle",
+   "vendor": "Cura_German_RepRap",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

@@ -35,6 +35,44 @@ Para instalar:
 - cada fabricante: de unos KB a 2,7 MB;
 - todo junto: unos 33 MB, en 243 archivos (con `stats.json`).
 
+## De dónde salen los perfiles
+
+Regla del dueño (2026-12-16): los perfiles son los de los **slicers originales**, para cada modelo y marca, y no las
+copias que Tisma Slicer guarda en su repositorio. `tools/fetch_sources.py` arma la carpeta de entrada del conversor
+solo con originales, cada uno en el commit de `sources.json`:
+
+| Paquetes | Origen | Cómo entran |
+|---|---|---|
+| `<Fabricante>` (37: Prusa Research, Creality, Anycubic, Voron…, y los de resina de Prusa y Anycubic) | Los cuatro repositorios de perfiles de Prusa (`PrusaSlicer-settings-prusa-fff`, `-non-prusa-fff`, `-prusa-sla`, `-non-prusa-sla`) | El archivo copiado byte por byte, en la versión que instala la versión de PrusaSlicer de `sources.json` (hoy 2.9.8: `index.idx` de cada fabricante, leído como lo lee PrusaSlicer) |
+| `Orca_*`, `CrealityPrint_*`, `ElegooSlicer_*` | OrcaSlicer, Creality Print, Elegoo Slicer | Convertidos al formato de PrusaSlicer durante la construcción, con las herramientas de Tisma Slicer |
+| `Cura_*` | UltiMaker Cura | Ídem (`convert_cura_profiles.py`) |
+| `Belt_*` | BlackBelt Cura, VertexSlice, Creality Print | Ídem (`make_belt_profiles.py`) |
+| `BambuStudio_*`, `QIDIStudio_*`, `OrcaFlashforge_*`, `AnycubicSlicerNext_*`, `CrealityPrintOfficial_*`, `ElegooSlicerOfficial_*`, `SnapmakerOrca_*` | El slicer del propio fabricante (Bambu Studio para las Bambu Lab, etc.) | Ídem, y reemplazan a los mismos modelos de OrcaSlicer |
+| `ElegooSLA` | Tisma Slicer (lo escribió él; ningún programa original lo tiene) | Copiado de su repositorio; es el único |
+| `UVtools_*` | UVtools | Como antes |
+
+Las herramientas de Tisma Slicer solo cambian el **formato** del perfil. El G-code de inicio y de fin y los valores de
+sus variables no pasan por ese cambio: el conversor los lee de los archivos originales, y dos comprobaciones
+independientes los vuelven a contrastar (`tools/check_gcode_sources.py`, que lee los originales por su cuenta, y
+`tools/slice_originals.py`, que lamina con el programa original: ver `docs/LAMINADO_DE_REFERENCIA.md`).
+
+Los paquetes convertidos que Tisma Slicer tiene en su repositorio salen de estas mismas herramientas y commits: al
+regenerarlos, los 110 de Cura y los 3 de cinta salen idénticos byte por byte, y los 66 de la familia OrcaSlicer
+difieren solo en una opción que la herramienta aprendió después (`xy_hole_compensation`) y en imágenes y modelos de
+cama que ahora encuentra.
+
+**Impresoras que el original deja sin perfil de impresión.** Una impresora FDM a la que ningún perfil de impresión de
+su paquete acepta no entra (el programa solo le ofrecería su perfil interno por defecto, que el paquete no tiene):
+hoy, las tres Caribou IDEX con boquilla de 0,35 mm de `Caribou.ini` 0.7.0 (su `default_print_profile` no existe en el
+paquete y ninguna impresión acepta esa boquilla en la IDEX). La tabla es `LEFT_OUT_NO_PRINT` del conversor, atada a
+la versión del paquete: con otra versión la impresora vuelve.
+
+**Filamento por defecto según la impresión por defecto.** Un filamento puede ser solo para algunas impresiones
+(`compatible_prints_condition`). El filamento por defecto de una impresora es el que nombra su origen si vale para la
+impresora **y** para su impresión por defecto; si no, el primero que valga para las dos, como hace el programa al
+elegir la impresora (las Prusa CORE One con hotend de alta temperatura nombran un filamento que no es para sus
+impresiones).
+
 ## `index.json`
 
 | Clave | Qué es |
@@ -42,7 +80,8 @@ Para instalar:
 | `format`, `version` | `"tisma-profile-pack"` y `2`. Una versión mayor que la conocida no se carga |
 | `pack_version` | La versión de este paquete (`AAAA.MM.DD-commit`) |
 | `generated` | Fecha y hora de la conversión (UTC), o la de `SOURCE_DATE_EPOCH` si está definida (la CI usa la del commit) |
-| `source`, `other_sources` | De dónde salieron los perfiles: repositorio, commit y carpeta de Tisma Slicer y de UVtools |
+| `source` | Tisma Slicer: repositorio y commit de sus **herramientas de conversión** (`tools/profiles`) y de sus definiciones de opciones (`src/libslic3r`), con `role` y `own_bundles` (los paquetes que escribió él mismo y ningún otro programa tiene: `ElegooSLA`). Ningún otro paquete de su carpeta `resources/profiles` se lee: los perfiles salen de los programas originales (ver «De dónde salen los perfiles») |
+| `other_sources` | Los repositorios de perfiles de PrusaSlicer (uno por entrada: `repository`, `commit`, `program_version` y `bundles`, con la versión de cada paquete de fabricante que esa versión de PrusaSlicer instala) y UVtools. Los demás programas de origen y sus commits están en `sources.json` y en `gcode.source` de cada impresora |
 | `license` | `AGPL-3.0-or-later` (ver «Licencias») |
 | `vendors` | Los fabricantes (abajo) |
 | `printers` | Todas las impresoras como `<archivo del modelo>#<variante>`, en orden: el número de una impresora es su lugar en esta lista (para `compatible.json`) |
@@ -57,6 +96,7 @@ Para instalar:
 | `id` | Identificador del paquete de origen; también el nombre del archivo comprimido y de su carpeta |
 | `name` | Nombre para mostrar |
 | `license`, `origin` | La licencia y de qué programa salieron sus perfiles |
+| `source` | Solo en los paquetes oficiales de PrusaSlicer: `repository`, `commit` y `file` (por ejemplo `PrusaResearch/2.5.19.ini`), el archivo del que el paquete es copia byte por byte |
 | `models` | Modelos de impresora (abajo) |
 | `printers` | Sus impresoras, como en `index.json` |
 | `filaments`, `prints`, `resins`, `resin_prints` | Rutas de cada perfil, dentro de la carpeta del paquete |
@@ -392,6 +432,12 @@ proceso genérico, pero el motor no acepta un borde en una impresora de cinta.
   texto al convertir. Una opción que es una lista, escrita sin índice (`M204 T[machine_max_acceleration_travel]` en
   la Prusa MINI, `2500,2500`: normal y silencioso), vale su primer elemento, el del extrusor en uso, como lo imprime
   el programa (`M204 T2500`).
+- **Índice con el extrusor en uso:** la forma antigua `[first_layer_temperature[initial_extruder]]` (y
+  `[first_layer_temperature_[current_extruder]]`) es la opción del extrusor en uso: una temperatura queda como
+  `{first_layer_temperature}`, y una opción de la impresora, como su primer valor. Ninguna copia convertida lleva una
+  variable dentro de los corchetes de otra; si no se puede escribir bien, la impresora queda sin copia.
+- **Contrastada con el programa:** cada copia convertida se compara con lo que el programa original imprime al laminar
+  (`docs/LAMINADO_DE_REFERENCIA.md`, `reference/sliced`).
 - **No es el original:** este texto es una conversión (otros nombres de variables, valores ya escritos; en Cura, el
   del paquete de Tisma Slicer, que pone `M83`). El G-code idéntico al del programa de origen, byte por byte, es el de
   `gcode.templates`, y es el que tiene que imprimir el motor.

@@ -1,0 +1,165 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_Qidi/models/Qidi_X-CF_Pro.json#0.4": {
+   "printer": "Qidi X-CF Pro 0.4 nozzle",
+   "vendor": "Orca_Qidi",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Qidi XCFPro",
+    "filament": [
+     "Generic PLA @Qidi"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G28",
+    "M140 S60",
+    "M190 S60",
+    "M109 S210",
+    "G92 E-19",
+    "G0 Y5 Z0.3 F3600",
+    "G1 X5 E0 F2400",
+    "M106 P3 S255",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M900 K0.031; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "M104 S0",
+    "M140 S0",
+    ";Retract the filament",
+    "G92 E0",
+    "G1 E-3 F300",
+    "G28",
+    "M84",
+    "M106 P3 S0",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "729015e44a861e5b40f88d09ea21d6ef814f86b3a006f5ca95ce9a1af4fa867a",
+    "end": "801d4d90c68cb87afec6c779e37975bef8a2a91741f2918a5515eb3f19c8cb32"
+   }
+  },
+  "vendors/Orca_Qidi/models/Qidi_X-Max.json#0.4": {
+   "printer": "Qidi X-Max 0.4 nozzle",
+   "vendor": "Orca_Qidi",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Qidi XMax",
+    "filament": [
+     "Generic PLA @Qidi"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "G28",
+    "G92 E0",
+    "G0 X300 Y5 Z50 F3600",
+    "M190 S45",
+    "M109 S210",
+    "G92 E-19",
+    "M106 P3 S255",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M900 K0.031; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "M104 S0",
+    "M140 S0",
+    ";Retract the filament",
+    "G92 E0",
+    "G1 E-3 F300",
+    "G28",
+    "M84",
+    "M106 P3 S0",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bdf9d141d66c789e1f65ed2df50df1d957b46cd6b9f5be96fd16d84617d13b4f",
+    "end": "801d4d90c68cb87afec6c779e37975bef8a2a91741f2918a5515eb3f19c8cb32"
+   }
+  },
+  "vendors/Orca_Qidi/models/Qidi_X-Plus.json#0.4": {
+   "printer": "Qidi X-Plus 0.4 nozzle",
+   "vendor": "Orca_Qidi",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Qidi XPlus",
+    "filament": [
+     "Generic PLA @Qidi"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "G28",
+    "G92 E0",
+    "G0 X270 Y5 Z50 F3600",
+    "M190 S45",
+    "M109 S210",
+    "G92 E-16",
+    "M106 P3 S255",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M900 K0.031; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "M104 S0",
+    "M140 S0",
+    ";Retract the filament",
+    "G92 E0",
+    "G1 E-3 F300",
+    "G28",
+    "M84",
+    "M106 P3 S0",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "15c886acd9d30d7d8148395b2053ee1bd7299d17e18b5c28367210bc05c7dd27",
+    "end": "801d4d90c68cb87afec6c779e37975bef8a2a91741f2918a5515eb3f19c8cb32"
+   }
+  }
+ }
+}

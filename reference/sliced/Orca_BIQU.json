@@ -1,0 +1,118 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_BIQU/models/BIQU_B1.json#0.4": {
+   "printer": "BIQU B1 (0.4 nozzle)",
+   "vendor": "Orca_BIQU",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @BIQU B1 (0.4 nozzle)",
+    "filament": [
+     "Generic PLA @System"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "; BIQU B1 Start G-code",
+    "M117 Getting the bed up to temp!",
+    "M140 S35; Set Heat Bed temperature",
+    "M190 S35; Wait for Heat Bed temperature",
+    "M117 Getting the extruder up to temp!",
+    "M104 S220; Set Extruder temperature",
+    "G92 E0; Reset Extruder",
+    "M117 Homing axes",
+    "G28; Home all axes",
+    "M109 S220; Wait for Extruder temperature",
+    "G1 Z2.0 F3000; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X4.1 Y20 Z0.3 F5000.0; Move to start position",
+    "M117 Purging",
+    "G1 X4.1 Y200.0 Z0.3 F1500.0 E15; Draw the first line",
+    "G1 X4.4 Y200.0 Z0.3 F5000.0; Move to side a little",
+    "G1 X4.4 Y20 Z0.3 F1500.0 E30; Draw the second line",
+    "G92 E0; Reset Extruder",
+    "M117 Lets make",
+    "G1 Z2.0 F3000; Move Z Axis up little to prevent scratching of Heat Bed",
+    "M73 P0 R25",
+    "G1 X5 Y20 Z0.3 F5000.0; Move over to prevent blob squish",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    ";BIQU B1 Default End Gcode",
+    "G91;Relative positioning",
+    "G1 E-2 F2700;Retract a bit",
+    "G1 E-2 Z0.2 F2400;Retract a bit more and raise Z",
+    "G1 X5 Y5 F3000;Wipe out",
+    "G1 Z10;Raise Z by 10mm",
+    "G90;Return to absolute positioning",
+    "G1 X0 Y235;",
+    "M106 S0;Turn-off fan",
+    "M104 S0;Turn-off hotend",
+    "M140 S0;Turn-off bed",
+    "M84 X Y E;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "3e77c7a32b156b8c634c74a8967697145ba2160045584441cd856bda02ec393c",
+    "end": "e193f0bcae86290672a2ddc52fdcc7641db69c0e92f30bd52ea8403983a4d51f"
+   }
+  },
+  "vendors/Orca_BIQU/models/BIQU_Hurakan.json#0.4": {
+   "printer": "BIQU Hurakan (0.4 nozzle)",
+   "vendor": "Orca_BIQU",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @BIQU Hurakan (0.4 nozzle)",
+    "filament": [
+     "Generic PLA @System"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=220 BED_TEMP=35",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "5d11eac1cec39c5cb41f4c0b1d785c1156296a3a14c135b84b53514c63c33b0c",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_LH/models/LH_Stinger.json#0.4": {
+   "printer": "LH Stinger 0.4 nozzle",
+   "vendor": "Orca_LH",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Daily @LH Stinger",
+    "filament": [
+     "LHS PLA"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "PRINT_START_LHS BED=35 HOTEND=230 AUTOMESH=1 AUTOPURGE=1 QUIETMODE=0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "; MPC_SET HEATER=extruder FILAMENT_DENSITY=1.24 FILAMENT_HEAT_CAPACITY=3.2",
+    "; MAX_FAN LINK_AUX=0",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.02; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "b03755bd0fcb3c77b4e39ee24cc42f701877346431926726e07756533f208234",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  },
+  "vendors/Orca_LH/models/LH_Stinger_MMU.json#0.4": {
+   "printer": "LH Stinger MMU 0.4 nozzle",
+   "vendor": "Orca_LH",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Daily @LH Stinger",
+    "filament": [
+     "LHS PLA"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "_SP_PRINT_START LANE=0 TEMP=230",
+    "",
+    "PRINT_START_LHS BED=35 HOTEND=230 AUTOMESH=1 AUTOPURGE=1 QUIETMODE=0",
+    "",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "; MPC_SET HEATER=extruder FILAMENT_DENSITY=1.24 FILAMENT_HEAT_CAPACITY=3.2",
+    "; MAX_FAN LINK_AUX=0",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.02; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "PRINT_END",
+    "",
+    "_SP_PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "48433e7f489b4a435710ee5a449085249c710b6b157adaa969bef8236358beaf",
+    "end": "3d73947366e30fa3dae048eb20d6b4e7b4b5a3195421454e8329a4fc38c79133"
+   }
+  }
+ }
+}

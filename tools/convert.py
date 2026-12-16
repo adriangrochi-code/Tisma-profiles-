@@ -1,13 +1,19 @@
 #!/usr/bin/env python3
-"""Converts the Tisma Slicer vendor bundles (PrusaSlicer INI format, with the profiles it took from PrusaSlicer,
-OrcaSlicer, Creality Print, Elegoo Slicer and Cura) and the UVtools resin printer profiles into a Tisma profile pack
+"""Converts vendor bundles (PrusaSlicer INI format) and the UVtools resin printer profiles into a Tisma profile pack
 (docs/FORMAT.md).
+
+The bundles are the folder that tools/fetch_sources.py builds from the original programs (owner's rule, 2026-12-16:
+the original slicers' profiles for every model and brand, not the copies in Tisma Slicer's repository): PrusaSlicer's
+official vendor bundles as they are, and the profiles of OrcaSlicer, Creality Print, Elegoo Slicer, Cura and the
+manufacturers' own slicers put into that format by Tisma Slicer's conversion tools. The start and end G-code and the
+values of their variables do not go through that format change: they are read here from the original files
+(tools/upstream.py), and tools/check_gcode_sources.py reads them again on its own and compares.
 
 Each profile keeps every value of its source (inheritance resolved) under "original", and the values the engine
 understands, under its own keys (the engine's docs/CONFIG.md), under "profile.settings".
 
-Usage: convert.py <profiles dir> <out dir> [--source-commit SHA] [--uvtools DIR --uvtools-commit SHA]
-                  [--upstream REPOSITORY=DIR ...]
+Usage: convert.py <bundles dir> <out dir> [--source-commit SHA] [--uvtools DIR --uvtools-commit SHA]
+                  [--upstream REPOSITORY=DIR ...] [--bundle-origins bundles.json]
 """
 
 import argparse
@@ -386,6 +392,19 @@ RUNTIME = {('first_layer_print_min', 0): 'first_layer_min_x', ('first_layer_prin
            ('input_filename_base', None): 'input_filename_base'}
 PLACEHOLDER = re.compile(r'\[(\w+)\]|\{(\w+)(?:\[(\d+)\])?\}')
 
+# NESTED_LEGACY
+#   The old square-bracket form with the extruder in use as its index, which PrusaSlicer still reads:
+#   "[first_layer_temperature[initial_extruder]]" (every Voron, Positron3D and Caribou start G-code of its bundles,
+#   and Anycubic's in OrcaSlicer) and "[first_layer_temperature_[current_extruder]]" (MakerGear). The program prints
+#   the value of that extruder: "PRINT_START EXTRUDER=265". Group 1 is the option, group 2 the extruder variable.
+#   It has to be handled before PLACEHOLDER, which would take the inner "[initial_extruder]" on its own and leave
+#   "[first_layer_temperature{initial_tool}]": text no program and no firmware understands (found by slicing with
+#   the original programs, 2026-12-16: 224 printers had it).
+NESTED_LEGACY = re.compile(r'\[(\w*[a-z0-9])_?\[(initial_extruder|initial_tool|current_extruder)\]\]')
+
+# What must never be left in a converted G-code: a variable inside another one's brackets.
+BROKEN_VARIABLE = re.compile(r'\[\w*[\{\[]|\{\w*\{')
+
 
 def bed_box(c):
     pts = []
@@ -432,9 +451,21 @@ def engine_gcode(text, c):
             return m.group(0)
         missing.append(name)
         return m.group(0)
-    out = PLACEHOLDER.sub(repl, text)
+    def nested(m):
+        # The option of the extruder in use: a filament variable stays a variable that the filament in use fills;
+        # a list option of the printer is its first element (one extruder in use, the first, as in repl).
+        name = m.group(1)
+        if name in FILAMENT_VARIABLES:
+            return '{%s}' % name
+        if name in c and OPTION_TYPES.get(name, '').endswith('s'):
+            items = split_list(c[name])
+            if items:
+                return items[0]
+        missing.append(name)
+        return m.group(0)
+    out = PLACEHOLDER.sub(repl, NESTED_LEGACY.sub(nested, text))
     rest = PLACEHOLDER.sub('', out)
-    if '{' in rest:
+    if '{' in rest or BROKEN_VARIABLE.search(out):
         return None, 'macros'
     if missing:
         return None, 'unknown: ' + ', '.join(sorted(set(missing)))
@@ -562,6 +593,21 @@ GCODE_FROM_SIBLING = {
 }
 
 
+# LEFT_OUT_NO_PRINT
+#   Printers left out because their own original bundle has no print profile that fits them: the program can only
+#   offer its built-in default print for them, which the pack does not have, so they could not be sliced.
+#   (bundle, the bundle's config_version, printer section) -> what the bundle says. The version is part of the key
+#   on purpose: with another version of the bundle the printer comes back, and tools/check_pack.py fails again if it
+#   still has no print. Not an owner's decision: reported in HANDOFF.md for the owner to confirm.
+LEFT_OUT_NO_PRINT = {
+    ('Caribou', '0.7.0', 'Caribou IDEX %s 0.35 nozzle' % mode): (
+        "Caribou.ini 0.7.0 (PrusaSlicer-settings-non-prusa-fff): its default_print_profile, '0.20mm QUALITY 0.35mm "
+        "nozzle @Caribou', is not in the bundle, and no print of the bundle accepts a 0.35 mm nozzle on the IDEX "
+        "(their conditions ask for another nozzle or for one extruder)")
+    for mode in ('Standard', 'Duplicate', 'Mirror')
+}
+
+
 # Printers left out of the pack (owner's decision): their source G-code cannot run and no source gives a correct one.
 # (bundle, section) -> decision. A model left without printers goes too.
 LEFT_OUT_PRINTERS = {
@@ -572,11 +618,21 @@ LEFT_OUT_PRINTERS = {
 
 
 def leave_out_printers(b, stats):
-    """Takes the LEFT_OUT_PRINTERS of a bundle out of it, with the models they leave without printers."""
+    """Takes the LEFT_OUT_PRINTERS and the LEFT_OUT_NO_PRINT of a bundle out of it, with the models they leave without
+    printers.
+
+    b      the bundle (its sections and models are changed in place).
+    stats  counter that receives how many printers went, by reason."""
     gone = [n for (bid, n) in LEFT_OUT_PRINTERS if bid == b.id and ('printer', n) in b.sections]
     for name in gone:
         del b.sections[('printer', name)]
         stats["printer left out (owner's decision)"] += 1
+    unusable = [n for (bid, version, n) in LEFT_OUT_NO_PRINT
+                if bid == b.id and version == b.vendor.get('config_version') and ('printer', n) in b.sections]
+    for name in unusable:
+        del b.sections[('printer', name)]
+        stats['printer left out (its bundle has no print profile for it)'] += 1
+    gone += unusable
     if gone:
         used = {v.get('printer_model') for (kind, n), v in b.sections.items() if kind == 'printer'}
         for mid in [m for m in b.models if m not in used]:
@@ -1434,7 +1490,39 @@ class Writer:
             f.write('\n')
 
 
+# BUNDLE_ORIGINS
+#   Where each bundle of the input folder came from, as tools/fetch_sources.py wrote it (bundles.json, given with
+#   --bundle-origins): "prusaslicer" {bundle: {"repository", "commit", "file", "config_version"}} for the bundles
+#   copied from Prusa's profile repositories, "tisma_slicer" [bundle] for the ones Tisma Slicer wrote itself, and
+#   "program" (PrusaSlicer's version and commit). Empty when the converter is run on a folder without that file
+#   (the tests, or a folder of bundles of unknown origin): then nothing is said about the origin of a plain bundle
+#   beyond its format.
+BUNDLE_ORIGINS = {}
+
+# BUNDLE_PROGRAM
+#   bundle id -> the program its profiles were converted from, as the conversion tool wrote it in the bundle's first
+#   line ("# Profiles converted from Bambu Studio (https://...), AGPLv3.", or "# ... belt printer converted from
+#   Creality Print (https://..."). Filled when the bundles are loaded; it
+#   names the origin of the bundles made from the manufacturers' own slicers, whose names follow no fixed prefix.
+BUNDLE_PROGRAM = {}
+
+
+def converted_from(path):
+    """The program named in the first line of a converted bundle, or None for a bundle that is not a conversion.
+
+    path  the bundle (.ini)."""
+    with open(path, encoding='utf-8', errors='replace') as f:
+        m = re.search(r'converted from (.+?) \(https?://', f.readline())
+    return m and m.group(1)
+
+
 def license_of(bundle_id):
+    """(SPDX licence, a few words on where its profiles come from) of a bundle, by its name.
+
+    The licence of a converted bundle is its source program's (the header the conversion tool writes names it; the
+    commits and licence files are in sources.json)."""
+    if bundle_id in BUNDLE_ORIGINS.get('tisma_slicer', ()):
+        return 'AGPL-3.0-or-later', 'Tisma Slicer vendor profiles (no other program has them)'
     if bundle_id.startswith('UVtools_'):
         return 'AGPL-3.0-or-later', 'UVtools resin printer profiles'
     if bundle_id.startswith('Cura_') or bundle_id == 'Belt_BLACKBELT_3D':
@@ -1445,6 +1533,10 @@ def license_of(bundle_id):
         return 'AGPL-3.0-or-later', 'Creality Print profiles'
     if bundle_id.startswith('ElegooSlicer_'):
         return 'AGPL-3.0-or-later', 'Elegoo Slicer profiles'
+    if bundle_id in BUNDLE_PROGRAM:
+        return 'AGPL-3.0-or-later', '%s profiles' % BUNDLE_PROGRAM[bundle_id]
+    if bundle_id in BUNDLE_ORIGINS.get('prusaslicer', ()):
+        return 'AGPL-3.0-or-later', 'PrusaSlicer vendor profiles (Prusa\'s profile repositories)'
     return 'AGPL-3.0-or-later', 'PrusaSlicer / Tisma Slicer vendor profiles'
 
 
@@ -1694,6 +1786,9 @@ def main():
     ap.add_argument('profiles')
     ap.add_argument('out')
     ap.add_argument('--source-commit', default='')
+    ap.add_argument('--bundle-origins', metavar='bundles.json',
+                    help='where each bundle of the folder came from (tools/fetch_sources.py writes it), for the '
+                         'sources named in index.json')
     ap.add_argument('--uvtools', help='a checkout of UVtools, for its resin printer profiles')
     ap.add_argument('--uvtools-commit', default='')
     ap.add_argument('--upstream', action='append', metavar='REPOSITORY=DIR',
@@ -1713,6 +1808,8 @@ def main():
                          "the models it has of the bundles REPLACED (e.g. BambuStudio_BBL.ini=Orca_BBL): sources.json, "
                          "\"official\"")
     args = ap.parse_args()
+    if args.bundle_origins:
+        BUNDLE_ORIGINS.update(json.load(open(args.bundle_origins, encoding='utf-8')))
     if args.prusa_config:
         OPTION_TYPES.update(translation.option_types(args.prusa_config))
         defaults = upstream.program_defaults(args.prusa_config)
@@ -1738,6 +1835,10 @@ def main():
     bundles = [Bundle(p) for p in sorted(paths, key=os.path.basename)]
     by_id = {b.id: b for b in bundles}
     by_path = {b.path: b for b in bundles}
+    for b in bundles:
+        program = converted_from(b.path)
+        if program:
+            BUNDLE_PROGRAM[b.id] = program
     early_stats = collections.Counter()
     for b in bundles:
         leave_out_printers(b, early_stats)
@@ -1780,9 +1881,26 @@ def main():
                         'https://github.com/adriangrochi-code/Nuevo-slicer-basado-en-prusa-',
                         'commit': args.source_commit, 'directory': 'resources/profiles'},
              'license': 'AGPL-3.0-or-later', 'vendors': []}
+    index['other_sources'] = []
+    if BUNDLE_ORIGINS:
+        # The profiles are the original programs'; of Tisma Slicer only the conversion tools, the option
+        # definitions and the bundles it wrote itself are used.
+        index['source']['directory'] = 'tools/profiles src/libslic3r'
+        index['source']['role'] = 'conversion tools and option definitions'
+        index['source']['own_bundles'] = sorted(BUNDLE_ORIGINS.get('tisma_slicer', []))
+        program = BUNDLE_ORIGINS.get('program', {})
+        by_repository = collections.defaultdict(dict)
+        for bundle, origin in sorted(BUNDLE_ORIGINS.get('prusaslicer', {}).items()):
+            by_repository[(origin['repository'], origin['commit'])][bundle] = origin['config_version']
+        for (repository, commit), versions in sorted(by_repository.items()):
+            index['other_sources'].append({'program': 'PrusaSlicer', 'program_version': program.get('version', ''),
+                                           'repository': repository, 'commit': commit, 'directory': '',
+                                           'bundles': versions})
     if args.uvtools:
-        index['other_sources'] = [{'program': 'UVtools', 'repository': 'https://github.com/sn4k3/UVtools',
-                                   'commit': args.uvtools_commit, 'directory': 'PrusaSlicer'}]
+        index['other_sources'].append({'program': 'UVtools', 'repository': 'https://github.com/sn4k3/UVtools',
+                                       'commit': args.uvtools_commit, 'directory': 'PrusaSlicer'})
+    if not index['other_sources']:
+        del index['other_sources']
     all_printers = []  # (config, entry id) of every FDM printer, for the generic (template) bundles
     all_sla = []  # the same for resin printers: resin materials name their printers by keywords of any bundle
     deferred = []
@@ -1801,6 +1919,9 @@ def main():
         vendor = {'id': b.id, 'name': vendor_name, 'license': lic, 'origin': origin,
                   'config_version': b.vendor.get('config_version', ''), 'models': [], 'printers': [],
                   'filaments': [], 'prints': [], 'resins': [], 'resin_prints': []}
+        if b.id in BUNDLE_ORIGINS.get('prusaslicer', {}):
+            # The exact file of Prusa's repository that this vendor is a copy of.
+            vendor['source'] = {k: BUNDLE_ORIGINS['prusaslicer'][b.id][k] for k in ('repository', 'commit', 'file')}
         printers = []
         for (kind, name), values in b.sections.items():
             if kind != 'printer' or name.startswith('*'):
@@ -2250,10 +2371,12 @@ def main():
 
     # Filaments for some prints only (compatible_prints / compatible_prints_condition): the prints of the pack they fit,
     # as the source program decides it (a print named in the list, or else one whose values meet the condition).
+    limited_to = {}  # filament entry path -> the print entry paths it is for
     for b, rel, entry, c in print_limited:
         fits = prints_for(c, print_configs)
         if fits is not None:
             entry['compatible_prints'] = fits
+            limited_to[rel] = set(fits)
             w.write(rel, entry)
             w.stats['filaments for some prints only'] += 1
 
@@ -2265,7 +2388,18 @@ def main():
     def fits(compat, pid):
         return compat is None or pid in members[compat]
 
-    def pick(kind, names, rel):
+    def pick(kind, names, rel, also=lambda entry_path: True):
+        """The default profiles of one kind for a printer, as pack entries, and how they were found.
+
+        kind   'filament', 'print', 'sla_material' or 'sla_print'.
+        names  the profile names the printer's source gives as its defaults (one per extruder for filaments).
+        rel    the printer's entry path.
+        also   one more condition a profile must meet besides fitting the printer (for a filament: fitting the
+               printer's default print, when the filament is for some prints only).
+
+        Returns ([entry path], how): 'source' (the named ones fit), 'compatible' (the first that fits, because the
+        named one does not: the source programs do the same when a printer is selected), 'source, nothing fits'
+        or 'none'."""
         pid, bid = printer_ids[rel], bundle_of[rel]
         out, unfit, unfit_hits = [], 0, []
         for n in names:
@@ -2276,7 +2410,7 @@ def main():
             if hit and hit[0] not in out:
                 # Only one that fits the printer: the source programs take the first compatible profile when the
                 # one a printer names does not fit it.
-                if fits(hit[1], pid):
+                if fits(hit[1], pid) and also(hit[0]):
                     out.append(hit[0])
                 else:
                     unfit += 1
@@ -2293,7 +2427,7 @@ def main():
             for same in ((True, False) if wanted else (False,)):
                 for b2, r2, compat in by_kind[kind]:
                     level = 0 if b2 == bid else 1 if canonical_vendor(b2) == brand else 2
-                    if level == rank and compat is not None and fits(compat, pid) and \
+                    if level == rank and compat is not None and fits(compat, pid) and also(r2) and \
                             (not same or material_of.get(r2) in wanted):
                         return [r2], 'compatible'
         if unfit_hits:
@@ -2309,8 +2443,13 @@ def main():
             entry['defaults'] = {'resin': resins[:1], 'resin_print': prints[:1]}
             w.stats['default resin: ' + how_r] += 1
         else:
-            fils, how_f = pick('filament', d['filament'], rel)
+            # The print first: a filament may be for some prints only (compatible_prints_condition: in PrusaSlicer's
+            # own bundle, the CORE One with the high-temperature hotend names a default filament that is not for
+            # its prints), and the program then selects the first filament that fits both the printer and the print.
             prints, how_p = pick('print', [d['print']] if d['print'] else [], rel)
+            default_print = prints[0] if prints else None
+            fils, how_f = pick('filament', d['filament'], rel,
+                               lambda r: r not in limited_to or default_print is None or default_print in limited_to[r])
             entry['defaults'] = {'filament': fils, 'print': prints[:1]}
             w.stats['default filament: ' + how_f] += 1
         w.stats['default print: ' + how_p] += 1

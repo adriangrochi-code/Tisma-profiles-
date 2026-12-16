@@ -1,0 +1,25 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_AtomStack/models/Cambrian_Max_E175.json#0.4": {
+   "printer": "Cambrian Max E175 0.4 nozzle",
+   "vendor": "Cura_AtomStack",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_AtomStack/models/Cambrian_Max_E285.json#0.8": {
+   "printer": "Cambrian Max E285 0.8 nozzle",
+   "vendor": "Cura_AtomStack",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_AtomStack/models/Cambrian_Pro_E175.json#0.4": {
+   "printer": "Cambrian Pro E175 0.4 nozzle",
+   "vendor": "Cura_AtomStack",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_AtomStack/models/Cambrian_Pro_E285.json#0.8": {
+   "printer": "Cambrian Pro E285 0.8 nozzle",
+   "vendor": "Cura_AtomStack",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

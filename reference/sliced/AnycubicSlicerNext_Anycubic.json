@@ -1,0 +1,656 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/AnycubicSlicerNext_Anycubic/models/Anycubic_4Max_Pro.json#0.4": {
+   "printer": "Anycubic 4Max Pro 0.4 nozzle",
+   "vendor": "AnycubicSlicerNext_Anycubic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ANYCUBIC-3D/AnycubicSlicerNext",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Anycubic 4MaxPro",
+    "filament": [
+     "Anycubic Generic ASA"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M190 S105",
+    "M109 S260",
+    "PRINT_START EXTRUDER=260 BED=105",
+    "; You can use following code instead if your PRINT_START macro support Chamber and print area bedmesh",
+    "; PRINT_START EXTRUDER=260 BED=105 Chamber=0 PRINT_MIN=123,90.5 PRINT_MAX=147,114.5",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "c6dbb01ecb099582523873e52e4e1a14426a6e96e4abffda679d422f4b122b91",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  },
+  "vendors/AnycubicSlicerNext_Anycubic/models/Anycubic_4Max_Pro_2.json#0.4": {
+   "printer": "Anycubic 4Max Pro 2 0.4 nozzle",
+   "vendor": "AnycubicSlicerNext_Anycubic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ANYCUBIC-3D/AnycubicSlicerNext",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Anycubic 4MaxPro2",
+    "filament": [
+     "Anycubic Generic PLA"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G21 ; metric values",
+    "G90 ; absolute positioning",
+    "M82 ; set extruder to absolute mode",
+    "M140 S35 ; set bed temp",
+    "G28 X0 Y0 ; home X and Y",
+    "G28 Z0 ; home Z",
+    "G1 Z30 F960 ; move Z a bit down to not blow on the bed edge while heating",
+    "G1 X10 F3900 ; let some space on x to prevent the filament cooling exhaust from beeing blocked by the servo motor",
+    "M190 S35 ; wait for bed temp",
+    "M104 S220 ; set extruder temp",
+    "M106 S80 ; turn on fan to prevent air nozzle melt while heating up",
+    "M109 S220 ; wait for extruder temp",
+    "M107 ; start with the fan off",
+    "G28 X0 ; goto X home again",
+    "G92 E0 ; zero the extruded length",
+    "G1 Z0.2 F360 ; move plattform upwards",
+    "; extrude material next to the plattform (comment or remove following lines to disable)",
+    "G1 F180 E20 ; extrude some material next to the plattform",
+    "G92 E0 ; zero the extruded length",
+    "G1 E-2.5 F2100 ; do a filament retract",
+    "G92 E0 ; zero the extruded length again",
+    "G1 X5 F3900 ; move sideways to get rid of that string",
+    "G1 E2.5 F2100 ; do a filament deretract with retract parameters",
+    "M73 P1 R23",
+    "G92 E0 ; zero the extruded length again",
+    "; draw intro line (comment or remove following lines to disable)",
+    "G1 X30 E5 F700 ; draw intro line",
+    "G92 E0 ; zero the extruded length",
+    "G1 E-2.5 F2100 ; do a filament retract",
+    "G1 X40 Z2.0 ; move away from the introline",
+    "G92 E0 ; zero the extruded length again",
+    "G1 E2.5 F2100 ; do a filament deretract with retract parameters",
+    "; end of intro line code",
+    "M117 Printing...",
+    "G5",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "M104 S0 ; turn off extruder heating",
+    "M140 S0 ; turn off bed heating",
+    "M107 ; turn off fans",
+    "G91 ; relative positioning",
+    "G0 Z+0.5 ; move Z up a tiny bit",
+    "G90 ; absolute positioning",
+    "G0 X135 Y105 F12000 ; move extruder to center position",
+    "G0 Z190.5 F960 ; lower the plattform to Z min",
+    "M84 ; steppers off",
+    "G90 ; absolute positioning",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "83706d3b9f421deadbd8c643633a6ddf597cc1c2269593e8f02abddf9c915b3f",
+    "end": "252295bbaf0dc8e23c15c14d9b070e41dcb1353e49c12dc442cb6abb918ae4b6"
+   }
+  },
+  "vendors/AnycubicSlicerNext_Anycubic/models/Anycubic_Chiron.json#0.4": {
+   "printer": "Anycubic Chiron 0.4 nozzle",
+   "vendor": "AnycubicSlicerNext_Anycubic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ANYCUBIC-3D/AnycubicSlicerNext",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Anycubic Chiron",
+    "filament": [
+     "Anycubic Generic PLA"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S140;start the nozzle preheat and don't wait",
+    "G21;metric values",
+    "G90;absolute positioning",
+    "M82;set extruder to absolute mode",
+    "M107       ;start with the fan off",
+    "G28;home all",
+    "M190 S35; set wait for bed temp",
+    "M109 S220 ; wait for extruder temp",
+    "G1 Z15.0 F3600 ;move the platform down 15mm",
+    "G92 E0;zero the extruded length",
+    "G1 F200 E40;extrude 40mm of feed stock",
+    "G92 E0;zero the extruded length again",
+    "G1 F3600",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "M104 S0;extruder heater off",
+    "M140 S0  ;heated bed heater off (if you have it)",
+    "G91;relative positioning",
+    "G1 E-4 F300;retract the filament a bit before lifting the nozzle, to release some of the pressure",
+    "G1 Z+10 F3600 ;move Z up a bit",
+    "G90;absolute positioning",
+    "G1 X-10 F3000; get the head off the bed",
+    "G1 F3000 Y400;kick the bed out",
+    "M84;steppers off",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "aff49fa7de078727aea191b65a149d7e8d720eb7ffd172e567eff4106a8d1bc8",
+    "end": "91827d7e928b27e5d10d7cef2f444bd690d60b47b5d8500d4d32f70f592edde7"
+   }
+  },
+  "vendors/AnycubicSlicerNext_Anycubic/models/Anycubic_Kobra.json#0.4": {
+   "printer": "Anycubic Kobra 0.4 nozzle",
+   "vendor": "AnycubicSlicerNext_Anycubic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ANYCUBIC-3D/AnycubicSlicerNext",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Anycubic Kobra",
+    "filament": [
+     "Anycubic Generic PLA"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M204 P1000 R1000 T1000",
+    "M104 S220 ; set extruder temp",
+    "M140 S35 ; set bed temp",
+    "G28 ; home all",
+    "G1 Y1.0 Z0.3 F10800 ; move print head up",
+    "M190 S35 ; wait for bed temp",
+    "M109 S220 ; wait for extruder temp",
+    "G92 E0.0",
+    "; initial load",
+    "G1 X205.0 E19 F1000",
+    "G1 Y1.6",
+    "M73 P1 R19",
+    "G1 X5.0 E19 F1000",
+    "G92 E0.0",
+    "; intro line",
+    "G1 Y2.0 Z0.2 F1000",
+    "M73 P2 R19",
+    "G1 X65.0 E9.0 F1000",
+    "G1 X105.0 E12.5 F1000",
+    "G92 E0.0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G1 E-1.0 F2100 ; retract",
+    "G92 E0.0",
+    "G1 X0 Z50 E-34.0 F10800 ; move print head up & retract filament",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 X0 Y105 F10800 ; park print head",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "05631ef6ee375a224598f195d11afe06edc5679f94f278597ddcdb3d4bcb4d87",
+    "end": "e310fae9ae64ad9ca078edba8befad959cab732f512acdfa77940ebe45fcaafe"
+   }
+  },
+  "vendors/AnycubicSlicerNext_Anycubic/models/Anycubic_Kobra_2.json#0.4": {
+   "printer": "Anycubic Kobra 2 0.4 nozzle",
+   "vendor": "AnycubicSlicerNext_Anycubic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ANYCUBIC-3D/AnycubicSlicerNext",
+   "messages": [
+    "0.20mm Standard @Anycubic Kobra2 / Anycubic Generic PLA: run found error, return -51, exit... | Relative extruder addressing requires resetting the extruder position at each layer to prevent loss of floating point accuracy. Add \"G92 E0\" to layer_gcode."
+   ],
+   "status": "not sliced"
+  },
+  "vendors/AnycubicSlicerNext_Anycubic/models/Anycubic_Kobra_2_Max.json#0.4": {
+   "printer": "Anycubic Kobra 2 Max 0.4 nozzle",
+   "vendor": "AnycubicSlicerNext_Anycubic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ANYCUBIC-3D/AnycubicSlicerNext",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Anycubic Kobra 2 Max 0.4 nozzle",
+    "filament": [
+     "Anycubic PLA @Anycubic Kobra 2 Max 0.4 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "230x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M140 S35 ; set bed temp",
+    "M190 S35 ; wait for bed temp",
+    "M104 S220 ; set extruder temp",
+    "M109 S220 ; wait for extruder temp",
+    "G28                                        ; move X/Y/Z to min endstops",
+    "G1 Z0.28                                   ; lift nozzle a bit ",
+    "G92 E0 ",
+    "G1 Y3 F2400                                    ; zero the extruded length ",
+    "G1 X180  E40 F500                       ; Extrude 25mm of filament in a 5cm line. ",
+    "G92 E0                                     ; zero the extruded length again ",
+    "G1 E-2 F3000                                ; Retract a little ",
+    "G1 X181 F4000                              ; Quickly wipe away from the filament line",
+    "M117",
+    "M900 K0.07",
+    "G90",
+    "G21",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y357 F18000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z300 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84; disable motors                    ; disable stepper motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "6928ad2482e52f24aa3b579d09f723d00b15db5f7ccc71d51382875b001dd5a6",
+    "end": "624e2458cc6808d6c3b39d71503fae5a6d266065b602591df4f092b96b23e0dd"
+   }
+  },
+  "vendors/AnycubicSlicerNext_Anycubic/models/Anycubic_Kobra_2_Neo.json#0.4": {
+   "printer": "Anycubic Kobra 2 Neo 0.4 nozzle",
+   "vendor": "AnycubicSlicerNext_Anycubic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ANYCUBIC-3D/AnycubicSlicerNext",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Anycubic Kobra 2 Neo 0.4 nozzle",
+    "filament": [
+     "Anycubic PLA @Anycubic Kobra 2 Neo 0.4 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "230x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "G21 ; metric values",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M104 S220 ; set extruder temp",
+    "M140 S35 ; set bed temp",
+    "G28; move X/Y/Z to min endstops",
+    "M420 S1",
+    "M300 S1318 P266",
+    "G1 Z5 F5000 ; lift nozzle",
+    "G1 X0 Y0  F3000",
+    "G1 Z0.3; lift nozzle a bit",
+    "G92 E0 ; zero after lift",
+    "G1 X10 Y5 F1800 ; move to purge line start position",
+    "M190 S35 ; wait for bed temp",
+    "M109 S220 ; wait for extruder temp",
+    "G1 X60 Y5 E20 F500 ; Extrude 20mm of filament in a 5cm line. ",
+    "G92 E0 ; zero the extruded length again ",
+    "G1 E-4.5 F4000 ; Retract a little ",
+    "G92 E0 ; zero the extruded length again",
+    "G1 X120 F4000 ; Quickly wipe away from the filament line",
+    "M117 Printing... ; Display status message",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "M140 S0; Heatbed off",
+    "M107; Fan off ",
+    "G91; relative positioning ",
+    "M83 ; extruder relative mode",
+    "G1 E-3 F3000 ;retract the filament a bit before lifting the nozzle, to release some of the pressure",
+    "G1 Z+0.5 F3000 ;move Z up a bit and retract filament even more",
+    "M104 S0; Extruder off",
+    "G28 X Y;move X/Y to min endstops, so the head is out of the way",
+    "G90; absolute positioning ",
+    "G1 Y220 F3000",
+    "M84 ;steppers off",
+    "M300 S1318 P266"
+   ],
+   "pack_templates_sha256": {
+    "start": "f7323c4ffa8c67decb69778a2e54c36c71c0d20bff7389e4d910baa294a4d2b6",
+    "end": "a79ae7522b44d6b79f40250a6111ad2bc488d6d23edf5e6e0174c6af47634788"
+   }
+  },
+  "vendors/AnycubicSlicerNext_Anycubic/models/Anycubic_Kobra_2_Plus.json#0.4": {
+   "printer": "Anycubic Kobra 2 Plus 0.4 nozzle",
+   "vendor": "AnycubicSlicerNext_Anycubic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ANYCUBIC-3D/AnycubicSlicerNext",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Anycubic Kobra 2 Plus 0.4 nozzle",
+    "filament": [
+     "Anycubic PLA @Anycubic Kobra 2 Plus 0.4 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "230x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M140 S35 ; set bed temp",
+    "M190 S35 ; wait for bed temp",
+    "M104 S220 ; set extruder temp",
+    "M109 S220 ; wait for extruder temp",
+    "G28 ; move X/Y/Z to min endstops",
+    "G1 Z0.28 ; lift nozzle a bit",
+    "G92 E0",
+    "G1 Y3 F2400 ; zero the extruded length",
+    "G1 X180  E40 F500 ; Extrude 25mm of filament in a 5cm line.",
+    "G92 E0 ; zero the extruded length again",
+    "G1 E-2 F3000 ; Retract a little",
+    "G1 X181 F4000 ; Quickly wipe away from the filament line",
+    "M117",
+    "G90",
+    "G21",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; filament start gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.04; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y272 F18000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z240 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84; disable motors ; disable stepper motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "43857259668e86673f4fde0e5a91169c9dedc7e2ad34d3a208b4edad00596c79",
+    "end": "605beb79e3dc28ee7b842d680b0fcb191a862d527c7f2f364c588f0fc5a59b75"
+   }
+  },
+  "vendors/AnycubicSlicerNext_Anycubic/models/Anycubic_Kobra_2_Pro.json#0.4": {
+   "printer": "Anycubic Kobra 2 Pro 0.4 nozzle",
+   "vendor": "AnycubicSlicerNext_Anycubic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ANYCUBIC-3D/AnycubicSlicerNext",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.16mm Optimal @Anycubic Kobra 2 Pro 0.4 nozzle",
+    "filament": [
+     "Anycubic PLA @Anycubic Kobra 2 Pro 0.4 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "230x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G90 ;Use absolute coordinates",
+    "M83 ;Extruder relative mode",
+    "M140 S35 ;Set bed temp",
+    "M190 S35 ;Wait for bed temp",
+    "M104 S220 ;Set extruder temp",
+    "M109 S220 ;Wait for extruder temp",
+    "G28 ;Move X/Y/Z to min endstops",
+    "G1 Z0.28 ;Lift nozzle a bit",
+    "G92 E0 ;Specify current extruder position as zero",
+    "G1 Y226 F1800 ;Move Y to purge point",
+    "G1 X180 E25 F500 ;Extrude 25mm of filament in a 5cm line",
+    "G92 E0 ;Zero the extruded length again",
+    "G1 E-0.2 F500 ;Retract a little",
+    "G1 X181 F4000 ;Quickly wipe away from the filament line",
+    "M117",
+    "M900 K0.07",
+    "G90",
+    "G21",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; filament start gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.07; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G1 Z21.92 F600 ; Move print head up",
+    "G1 X5 Y209 F18000 ; present print",
+    "G1 Z89.92 F600 ; Move print head further up",
+    "G1 Z150 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M84; disable stepper motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "0e9398a13ae148a01f6e4b1b67f420509d24da009af383c0969f17429c910645",
+    "end": "229c27df4898f1aa5848795b9d355a610861ad91ed703987f9e49d6e0ef84c6c"
+   }
+  },
+  "vendors/AnycubicSlicerNext_Anycubic/models/Anycubic_Kobra_3.json#0.2": {
+   "printer": "Anycubic Kobra 3 0.2 nozzle",
+   "vendor": "AnycubicSlicerNext_Anycubic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ANYCUBIC-3D/AnycubicSlicerNext",
+   "messages": [
+    "0.10mm Detail @Anycubic Kobra 3 0.2 nozzle / Anycubic PLA @Anycubic Kobra 3 0.2 nozzle: run found error, return -64, exit... | cube.stl is too close to exclusion area. There may be collisions when printing."
+   ],
+   "status": "not sliced"
+  },
+  "vendors/AnycubicSlicerNext_Anycubic/models/Anycubic_Kobra_3.json#0.4": {
+   "printer": "Anycubic Kobra 3 0.4 nozzle",
+   "vendor": "AnycubicSlicerNext_Anycubic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ANYCUBIC-3D/AnycubicSlicerNext",
+   "messages": [
+    "0.16mm Optimal @Anycubic Kobra 3 0.4 nozzle / Anycubic PLA @Anycubic Kobra 3 0.4 nozzle: run found error, return -64, exit... | cube.stl is too close to exclusion area. There may be collisions when printing."
+   ],
+   "status": "not sliced"
+  },
+  "vendors/AnycubicSlicerNext_Anycubic/models/Anycubic_Kobra_3.json#0.6": {
+   "printer": "Anycubic Kobra 3 0.6 nozzle",
+   "vendor": "AnycubicSlicerNext_Anycubic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ANYCUBIC-3D/AnycubicSlicerNext",
+   "messages": [
+    "0.30mm Standard @Anycubic Kobra 3 0.6 nozzle / Anycubic PLA @Anycubic Kobra 3 0.6 nozzle: run found error, return -64, exit... | cube.stl is too close to exclusion area. There may be collisions when printing."
+   ],
+   "status": "not sliced"
+  },
+  "vendors/AnycubicSlicerNext_Anycubic/models/Anycubic_Kobra_3.json#0.8": {
+   "printer": "Anycubic Kobra 3 0.8 nozzle",
+   "vendor": "AnycubicSlicerNext_Anycubic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ANYCUBIC-3D/AnycubicSlicerNext",
+   "messages": [
+    "0.40mm Standard @Anycubic Kobra 3 0.8 nozzle / Anycubic PLA @Anycubic Kobra 3 0.8 nozzle: run found error, return -64, exit... | cube.stl is too close to exclusion area. There may be collisions when printing."
+   ],
+   "status": "not sliced"
+  },
+  "vendors/AnycubicSlicerNext_Anycubic/models/Anycubic_Kobra_Max.json#0.4": {
+   "printer": "Anycubic Kobra Max 0.4 nozzle",
+   "vendor": "AnycubicSlicerNext_Anycubic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ANYCUBIC-3D/AnycubicSlicerNext",
+   "messages": [
+    "0.20mm Standard @Anycubic KobraMax / Anycubic Generic PLA: run found error, return -51, exit... | Relative extruder addressing requires resetting the extruder position at each layer to prevent loss of floating point accuracy. Add \"G92 E0\" to layer_gcode."
+   ],
+   "status": "not sliced"
+  },
+  "vendors/AnycubicSlicerNext_Anycubic/models/Anycubic_Kobra_Plus.json#0.4": {
+   "printer": "Anycubic Kobra Plus 0.4 nozzle",
+   "vendor": "AnycubicSlicerNext_Anycubic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ANYCUBIC-3D/AnycubicSlicerNext",
+   "messages": [
+    "0.20mm Standard @Anycubic KobraPlus / Anycubic Generic PLA: run found error, return -51, exit... | Relative extruder addressing requires resetting the extruder position at each layer to prevent loss of floating point accuracy. Add \"G92 E0\" to layer_gcode.",
+    "0.20mm Standard @Anycubic KobraMax / Anycubic Generic PLA: run found error, return -17, exit..."
+   ],
+   "status": "not sliced"
+  },
+  "vendors/AnycubicSlicerNext_Anycubic/models/Anycubic_Kobra_S1.json#0.4": {
+   "printer": "Anycubic Kobra S1 0.4 nozzle",
+   "vendor": "AnycubicSlicerNext_Anycubic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ANYCUBIC-3D/AnycubicSlicerNext",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Anycubic Kobra S1 0.4 nozzle",
+    "filament": [
+     "Anycubic PLA @Anycubic Kobra S1 0.4 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "230x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G9111 bedTemp=35 extruderTemp=215",
+    "M117",
+    "M106 P3 S153",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.035; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G92 E0",
+    "G1 E-2 F3000",
+    "G1 Z22 F900 ; Move print head further up ",
+    "G1 F12000; present print",
+    "G1 X44;  throw_position_x",
+    "G1 Y270; throw_position_y",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M106 P1 S0 ; turn off fan",
+    "M106 P2 S0",
+    "M106 P3 S0",
+    "M84; disable motors                  ",
+    "; disable stepper motors",
+    "M106 P3 S204"
+   ],
+   "pack_templates_sha256": {
+    "start": "5dab73564b90a2168ddb5d8431a57a2464bd610f5e8e90c9dcc09e6719481185",
+    "end": "5b99b156ea440f8fd6500449ed5ebc760d75cd5d8c8554c833cbcf74c5ff2a4d"
+   }
+  },
+  "vendors/AnycubicSlicerNext_Anycubic/models/Anycubic_Vyper.json#0.4": {
+   "printer": "Anycubic Vyper 0.4 nozzle",
+   "vendor": "AnycubicSlicerNext_Anycubic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ANYCUBIC-3D/AnycubicSlicerNext",
+   "messages": [
+    "0.20mm Standard @Anycubic Vyper / Anycubic Generic PLA: run found error, return -51, exit... | Relative extruder addressing requires resetting the extruder position at each layer to prevent loss of floating point accuracy. Add \"G92 E0\" to layer_gcode.",
+    "0.20mm Standard @Anycubic KobraMax / Anycubic Generic PLA: run found error, return -17, exit..."
+   ],
+   "status": "not sliced"
+  }
+ }
+}

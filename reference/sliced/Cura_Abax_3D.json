@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Abax_3D/models/Abax_PRi3.json#0.4": {
+   "printer": "Abax PRi3 0.4 nozzle",
+   "vendor": "Cura_Abax_3D",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

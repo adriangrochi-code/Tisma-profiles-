@@ -1,0 +1,4378 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Geeetech/models/Geeetech_A10_M.json#0.4": {
+   "printer": "Geeetech A10M",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20 mm NORMAL @Multi-extruder",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y176 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_A10_Pro.json#0.2": {
+   "printer": "Geeetech A10Pro (0.2 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.08 mm SUPERDETAIL (0.2mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S110",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y176 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_A10_Pro.json#0.3": {
+   "printer": "Geeetech A10Pro (0.3 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.12 mm DETAIL (0.3mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S110",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z21.98 F600 ; Move print head up",
+    "G1 X5 Y176 F9000 ; present print",
+    "G1 Z89.98 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_A10_Pro.json#0.4": {
+   "printer": "Geeetech A10Pro",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20 mm NORMAL @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y176 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_A10_Pro.json#0.5": {
+   "printer": "Geeetech A10Pro (0.5 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.28 mm SUPERDRAFT (0.5mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z21.9 F600 ; Move print head up",
+    "G1 X5 Y176 F9000 ; present print",
+    "G1 Z89.9 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_A10_Pro.json#0.6": {
+   "printer": "Geeetech A10Pro (0.6 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.36 mm CHUNKY (0.6mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.16 F600 ; Move print head up",
+    "G1 X5 Y176 F9000 ; present print",
+    "G1 Z90.16 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_A10_Pro.json#0.8": {
+   "printer": "Geeetech A10Pro (0.8 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.44 mm SUPERCHUNKY (0.8mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z21.8 F600 ; Move print head up",
+    "G1 X5 Y176 F9000 ; present print",
+    "G1 Z89.8 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_A10_T.json#0.4": {
+   "printer": "Geeetech A10T",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20 mm NORMAL @Multi-extruder",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y176 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_A20.json#0.2": {
+   "printer": "Geeetech A20 (0.2 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.08 mm SUPERDETAIL (0.2mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S110",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y200 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z150 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_A20.json#0.3": {
+   "printer": "Geeetech A20 (0.3 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.12 mm DETAIL (0.3mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S110",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z21.98 F600 ; Move print head up",
+    "G1 X5 Y200 F9000 ; present print",
+    "G1 Z89.98 F600 ; Move print head further up",
+    "G1 Z150 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_A20.json#0.4": {
+   "printer": "Geeetech A20",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20 mm NORMAL @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y200 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z150 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_A20.json#0.5": {
+   "printer": "Geeetech A20 (0.5 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.28 mm SUPERDRAFT (0.5mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z21.9 F600 ; Move print head up",
+    "G1 X5 Y200 F9000 ; present print",
+    "G1 Z89.9 F600 ; Move print head further up",
+    "G1 Z150 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_A20.json#0.6": {
+   "printer": "Geeetech A20 (0.6 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.36 mm CHUNKY (0.6mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.16 F600 ; Move print head up",
+    "G1 X5 Y200 F9000 ; present print",
+    "G1 Z90.16 F600 ; Move print head further up",
+    "G1 Z150 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_A20.json#0.8": {
+   "printer": "Geeetech A20 (0.8 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.44 mm SUPERCHUNKY (0.8mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z21.8 F600 ; Move print head up",
+    "G1 X5 Y200 F9000 ; present print",
+    "G1 Z89.8 F600 ; Move print head further up",
+    "G1 Z150 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_A20_M.json#0.4": {
+   "printer": "Geeetech A20M",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20 mm NORMAL @Multi-extruder",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y200 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z150 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_A20_T.json#0.4": {
+   "printer": "Geeetech A20T",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20 mm NORMAL @Multi-extruder",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y200 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z150 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_A30_M.json#0.4": {
+   "printer": "Geeetech A30M",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20 mm NORMAL @Multi-extruder",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y256 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z252 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_A30_Pro.json#0.2": {
+   "printer": "Geeetech A30Pro (0.2 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.08 mm SUPERDETAIL (0.2mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S110",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y256 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z252 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_A30_Pro.json#0.3": {
+   "printer": "Geeetech A30Pro (0.3 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.12 mm DETAIL (0.3mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S110",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z21.98 F600 ; Move print head up",
+    "G1 X5 Y256 F9000 ; present print",
+    "G1 Z89.98 F600 ; Move print head further up",
+    "G1 Z252 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_A30_Pro.json#0.4": {
+   "printer": "Geeetech A30Pro",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20 mm NORMAL @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y256 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z252 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_A30_Pro.json#0.5": {
+   "printer": "Geeetech A30Pro (0.5 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.28 mm SUPERDRAFT (0.5mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z21.9 F600 ; Move print head up",
+    "G1 X5 Y256 F9000 ; present print",
+    "G1 Z89.9 F600 ; Move print head further up",
+    "G1 Z252 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_A30_Pro.json#0.6": {
+   "printer": "Geeetech A30Pro (0.6 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.36 mm CHUNKY (0.6mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.16 F600 ; Move print head up",
+    "G1 X5 Y256 F9000 ; present print",
+    "G1 Z90.16 F600 ; Move print head further up",
+    "G1 Z252 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_A30_Pro.json#0.8": {
+   "printer": "Geeetech A30Pro (0.8 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.44 mm SUPERCHUNKY (0.8mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z21.8 F600 ; Move print head up",
+    "G1 X5 Y256 F9000 ; present print",
+    "G1 Z89.8 F600 ; Move print head further up",
+    "G1 Z252 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_A30_T.json#0.4": {
+   "printer": "Geeetech A30T",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20 mm NORMAL @Multi-extruder",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y256 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z252 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_E180.json#0.2": {
+   "printer": "Geeetech E180 (0.2 mm nozzle)",
+   "vendor": "Geeetech",
+   "decision": "owner, 2026-12-11: Geeetech.ini's shared start G-code draws its purge line to Y200, past the bed of this printer; Cura's definition of the same machine has a purge line that fits its bed",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Geeetech/models/Geeetech_E180.json#0.3": {
+   "printer": "Geeetech E180 (0.3 mm nozzle)",
+   "vendor": "Geeetech",
+   "decision": "owner, 2026-12-11: Geeetech.ini's shared start G-code draws its purge line to Y200, past the bed of this printer; Cura's definition of the same machine has a purge line that fits its bed",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Geeetech/models/Geeetech_E180.json#0.4": {
+   "printer": "Geeetech E180",
+   "vendor": "Geeetech",
+   "decision": "owner, 2026-12-11: Geeetech.ini's shared start G-code draws its purge line to Y200, past the bed of this printer; Cura's definition of the same machine has a purge line that fits its bed",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Geeetech/models/Geeetech_E180.json#0.5": {
+   "printer": "Geeetech E180 (0.5 mm nozzle)",
+   "vendor": "Geeetech",
+   "decision": "owner, 2026-12-11: Geeetech.ini's shared start G-code draws its purge line to Y200, past the bed of this printer; Cura's definition of the same machine has a purge line that fits its bed",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Geeetech/models/Geeetech_E180.json#0.6": {
+   "printer": "Geeetech E180 (0.6 mm nozzle)",
+   "vendor": "Geeetech",
+   "decision": "owner, 2026-12-11: Geeetech.ini's shared start G-code draws its purge line to Y200, past the bed of this printer; Cura's definition of the same machine has a purge line that fits its bed",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Geeetech/models/Geeetech_E180.json#0.8": {
+   "printer": "Geeetech E180 (0.8 mm nozzle)",
+   "vendor": "Geeetech",
+   "decision": "owner, 2026-12-11: Geeetech.ini's shared start G-code draws its purge line to Y200, past the bed of this printer; Cura's definition of the same machine has a purge line that fits its bed",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Geeetech/models/Geeetech_GiantArmD200.json#0.2": {
+   "printer": "Geeetech GiantArmD200 (0.2 mm nozzle)",
+   "vendor": "Geeetech",
+   "decision": "owner, 2026-12-11: Geeetech.ini's shared start G-code draws its purge line to Y200, past the bed of this printer; Cura's definition of the same machine has a purge line that fits its bed",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Geeetech/models/Geeetech_GiantArmD200.json#0.3": {
+   "printer": "Geeetech GiantArmD200 (0.3 mm nozzle)",
+   "vendor": "Geeetech",
+   "decision": "owner, 2026-12-11: Geeetech.ini's shared start G-code draws its purge line to Y200, past the bed of this printer; Cura's definition of the same machine has a purge line that fits its bed",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Geeetech/models/Geeetech_GiantArmD200.json#0.4": {
+   "printer": "Geeetech GiantArmD200",
+   "vendor": "Geeetech",
+   "decision": "owner, 2026-12-11: Geeetech.ini's shared start G-code draws its purge line to Y200, past the bed of this printer; Cura's definition of the same machine has a purge line that fits its bed",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Geeetech/models/Geeetech_GiantArmD200.json#0.5": {
+   "printer": "Geeetech GiantArmD200 (0.5 mm nozzle)",
+   "vendor": "Geeetech",
+   "decision": "owner, 2026-12-11: Geeetech.ini's shared start G-code draws its purge line to Y200, past the bed of this printer; Cura's definition of the same machine has a purge line that fits its bed",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Geeetech/models/Geeetech_GiantArmD200.json#0.6": {
+   "printer": "Geeetech GiantArmD200 (0.6 mm nozzle)",
+   "vendor": "Geeetech",
+   "decision": "owner, 2026-12-11: Geeetech.ini's shared start G-code draws its purge line to Y200, past the bed of this printer; Cura's definition of the same machine has a purge line that fits its bed",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Geeetech/models/Geeetech_GiantArmD200.json#0.8": {
+   "printer": "Geeetech GiantArmD200 (0.8 mm nozzle)",
+   "vendor": "Geeetech",
+   "decision": "owner, 2026-12-11: Geeetech.ini's shared start G-code draws its purge line to Y200, past the bed of this printer; Cura's definition of the same machine has a purge line that fits its bed",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Geeetech/models/Geeetech_I3_ProB.json#0.2": {
+   "printer": "Geeetech I3ProB (0.2 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.08 mm SUPERDETAIL (0.2mm nozzle) @Geeetech / Generic PLA @Geeetech: Error while loading config from profiles:  | Material profile 'Generic PLA @Geeetech' is not compatible with printer profile Geeetech I3ProB (0.2 mm nozzle).",
+    "0.08 mm SUPERDETAIL (0.2mm nozzle) @Geeetech / AliZ PLA @Orca: Error while loading config from profiles:  | Material profile 'AliZ PLA @Orca' wasn't found."
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Geeetech/models/Geeetech_I3_ProB.json#0.3": {
+   "printer": "Geeetech I3ProB (0.3 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.12 mm DETAIL (0.3mm nozzle) @Geeetech / Generic PLA @Geeetech: Error while loading config from profiles:  | Material profile 'Generic PLA @Geeetech' is not compatible with printer profile Geeetech I3ProB (0.3 mm nozzle).",
+    "0.12 mm DETAIL (0.3mm nozzle) @Geeetech / AliZ PLA @Orca: Error while loading config from profiles:  | Material profile 'AliZ PLA @Orca' wasn't found."
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Geeetech/models/Geeetech_I3_ProB.json#0.4": {
+   "printer": "Geeetech I3ProB",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20 mm NORMAL @Geeetech / Generic PLA @Geeetech: Error while loading config from profiles:  | Material profile 'Generic PLA @Geeetech' is not compatible with printer profile Geeetech I3ProB.",
+    "0.20 mm NORMAL @Geeetech / AliZ PLA @Orca: Error while loading config from profiles:  | Material profile 'AliZ PLA @Orca' wasn't found."
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Geeetech/models/Geeetech_I3_ProB.json#0.5": {
+   "printer": "Geeetech I3ProB (0.5 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.28 mm SUPERDRAFT (0.5mm nozzle) @Geeetech / Generic PLA @Geeetech: Error while loading config from profiles:  | Material profile 'Generic PLA @Geeetech' is not compatible with printer profile Geeetech I3ProB (0.5 mm nozzle).",
+    "0.28 mm SUPERDRAFT (0.5mm nozzle) @Geeetech / AliZ PLA @Orca: Error while loading config from profiles:  | Material profile 'AliZ PLA @Orca' wasn't found."
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Geeetech/models/Geeetech_I3_ProB.json#0.6": {
+   "printer": "Geeetech I3ProB (0.6 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.36 mm CHUNKY (0.6mm nozzle) @Geeetech / Generic PLA @Geeetech: Error while loading config from profiles:  | Material profile 'Generic PLA @Geeetech' is not compatible with printer profile Geeetech I3ProB (0.6 mm nozzle).",
+    "0.36 mm CHUNKY (0.6mm nozzle) @Geeetech / AliZ PLA @Orca: Error while loading config from profiles:  | Material profile 'AliZ PLA @Orca' wasn't found."
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Geeetech/models/Geeetech_I3_ProB.json#0.8": {
+   "printer": "Geeetech I3ProB (0.8 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.44 mm SUPERCHUNKY (0.8mm nozzle) @Geeetech / Generic PLA @Geeetech: Error while loading config from profiles:  | Material profile 'Generic PLA @Geeetech' is not compatible with printer profile Geeetech I3ProB (0.8 mm nozzle).",
+    "0.44 mm SUPERCHUNKY (0.8mm nozzle) @Geeetech / AliZ PLA @Orca: Error while loading config from profiles:  | Material profile 'AliZ PLA @Orca' wasn't found."
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Geeetech/models/Geeetech_I3_ProC.json#0.4": {
+   "printer": "Geeetech I3ProC",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20 mm NORMAL @Multi-extruder / Generic PLA @Geeetech: Error while loading config from profiles:  | Material profile 'Generic PLA @Geeetech' is not compatible with printer profile Geeetech I3ProC.",
+    "0.20 mm NORMAL @Multi-extruder / AliZ PLA @Orca: Error while loading config from profiles:  | Material profile 'AliZ PLA @Orca' wasn't found."
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Geeetech/models/Geeetech_I3_ProW.json#0.2": {
+   "printer": "Geeetech I3ProW (0.2 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.08 mm SUPERDETAIL (0.2mm nozzle) @Geeetech / Generic PLA @Geeetech: Error while loading config from profiles:  | Material profile 'Generic PLA @Geeetech' is not compatible with printer profile Geeetech I3ProW (0.2 mm nozzle).",
+    "0.08 mm SUPERDETAIL (0.2mm nozzle) @Geeetech / AliZ PLA @Orca: Error while loading config from profiles:  | Material profile 'AliZ PLA @Orca' wasn't found."
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Geeetech/models/Geeetech_I3_ProW.json#0.3": {
+   "printer": "Geeetech I3ProW (0.3 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.12 mm DETAIL (0.3mm nozzle) @Geeetech / Generic PLA @Geeetech: Error while loading config from profiles:  | Material profile 'Generic PLA @Geeetech' is not compatible with printer profile Geeetech I3ProW (0.3 mm nozzle).",
+    "0.12 mm DETAIL (0.3mm nozzle) @Geeetech / AliZ PLA @Orca: Error while loading config from profiles:  | Material profile 'AliZ PLA @Orca' wasn't found."
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Geeetech/models/Geeetech_I3_ProW.json#0.4": {
+   "printer": "Geeetech I3ProW",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20 mm NORMAL @Geeetech / Generic PLA @Geeetech: Error while loading config from profiles:  | Material profile 'Generic PLA @Geeetech' is not compatible with printer profile Geeetech I3ProW.",
+    "0.20 mm NORMAL @Geeetech / AliZ PLA @Orca: Error while loading config from profiles:  | Material profile 'AliZ PLA @Orca' wasn't found."
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Geeetech/models/Geeetech_I3_ProW.json#0.5": {
+   "printer": "Geeetech I3ProW (0.5 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.28 mm SUPERDRAFT (0.5mm nozzle) @Geeetech / Generic PLA @Geeetech: Error while loading config from profiles:  | Material profile 'Generic PLA @Geeetech' is not compatible with printer profile Geeetech I3ProW (0.5 mm nozzle).",
+    "0.28 mm SUPERDRAFT (0.5mm nozzle) @Geeetech / AliZ PLA @Orca: Error while loading config from profiles:  | Material profile 'AliZ PLA @Orca' wasn't found."
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Geeetech/models/Geeetech_I3_ProW.json#0.6": {
+   "printer": "Geeetech I3ProW (0.6 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.36 mm CHUNKY (0.6mm nozzle) @Geeetech / Generic PLA @Geeetech: Error while loading config from profiles:  | Material profile 'Generic PLA @Geeetech' is not compatible with printer profile Geeetech I3ProW (0.6 mm nozzle).",
+    "0.36 mm CHUNKY (0.6mm nozzle) @Geeetech / AliZ PLA @Orca: Error while loading config from profiles:  | Material profile 'AliZ PLA @Orca' wasn't found."
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Geeetech/models/Geeetech_I3_ProW.json#0.8": {
+   "printer": "Geeetech I3ProW (0.8 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.44 mm SUPERCHUNKY (0.8mm nozzle) @Geeetech / Generic PLA @Geeetech: Error while loading config from profiles:  | Material profile 'Generic PLA @Geeetech' is not compatible with printer profile Geeetech I3ProW (0.8 mm nozzle).",
+    "0.44 mm SUPERCHUNKY (0.8mm nozzle) @Geeetech / AliZ PLA @Orca: Error while loading config from profiles:  | Material profile 'AliZ PLA @Orca' wasn't found."
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Geeetech/models/Geeetech_M1.json#0.2": {
+   "printer": "Geeetech M1 (0.2 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.10 mm HIGHDETAIL (0.2mm nozzle) @M1_speed",
+    "filament": [
+     "Geeetech PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Geeetech M1 official wiki URL：https://www.geeetech.com/wiki/index.php/Geeetech_M1_3D_printer ",
+    "M104 S205 ; Set Hotend Temperature",
+    "M190 S60 ; Wait for Bed Temperature",
+    "M109 S205  ; Wait for Hotend Temperature",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Main Fan",
+    "M300 S2500 P1000 ;Play a short tune",
+    "G1 Z0.28 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G92 E0 ;Reset Extruder",
+    "G1 Y3 F2400 ;Move to start position",
+    "G1 X75 E40 F500 ;Draw a filament line",
+    "G92 E0 ;Reset Extruder",
+    ";G1 E-0.2 F3000 ;Retract a little",
+    "G1 Z2.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X70 Y3 Z0.27 F3000 ;Quickly wipe away from the filament line",
+    "G92 E0 ;Reset Extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z21.95 F600 ; Move print head up",
+    "G1 X5 Y84 F15000 ; present print",
+    "G1 Z85 F600 ; Move print head further up",
+    "G1 Z57 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "bba8f3c1746dbcb594075d54c7c37164fc0080add33f34327e63b68d07738205",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_M1.json#0.4": {
+   "printer": "Geeetech M1",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20 mm NORMAL @M1_speed",
+    "filament": [
+     "Geeetech PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Geeetech M1 official wiki URL：https://www.geeetech.com/wiki/index.php/Geeetech_M1_3D_printer ",
+    "M104 S205 ; Set Hotend Temperature",
+    "M190 S60 ; Wait for Bed Temperature",
+    "M109 S205  ; Wait for Hotend Temperature",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Main Fan",
+    "M300 S2500 P1000 ;Play a short tune",
+    "G1 Z0.28 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G92 E0 ;Reset Extruder",
+    "G1 Y3 F2400 ;Move to start position",
+    "G1 X75 E40 F500 ;Draw a filament line",
+    "G92 E0 ;Reset Extruder",
+    ";G1 E-0.2 F3000 ;Retract a little",
+    "G1 Z2.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X70 Y3 Z0.27 F3000 ;Quickly wipe away from the filament line",
+    "G92 E0 ;Reset Extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.1 F600 ; Move print head up",
+    "G1 X5 Y84 F15000 ; present print",
+    "G1 Z85 F600 ; Move print head further up",
+    "G1 Z57 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "bba8f3c1746dbcb594075d54c7c37164fc0080add33f34327e63b68d07738205",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_M1.json#0.6": {
+   "printer": "Geeetech M1 (0.6 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.28 mm SUPERDRAFT (0.6mm nozzle) @M1_speed",
+    "filament": [
+     "Geeetech PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Geeetech M1 official wiki URL：https://www.geeetech.com/wiki/index.php/Geeetech_M1_3D_printer ",
+    "M104 S205 ; Set Hotend Temperature",
+    "M190 S60 ; Wait for Bed Temperature",
+    "M109 S205  ; Wait for Hotend Temperature",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Main Fan",
+    "M300 S2500 P1000 ;Play a short tune",
+    "G1 Z0.28 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G92 E0 ;Reset Extruder",
+    "G1 Y3 F2400 ;Move to start position",
+    "G1 X75 E40 F500 ;Draw a filament line",
+    "G92 E0 ;Reset Extruder",
+    ";G1 E-0.2 F3000 ;Retract a little",
+    "G1 Z2.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X70 Y3 Z0.27 F3000 ;Quickly wipe away from the filament line",
+    "G92 E0 ;Reset Extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z21.9 F600 ; Move print head up",
+    "G1 X5 Y84 F15000 ; present print",
+    "G1 Z85 F600 ; Move print head further up",
+    "G1 Z57 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "bba8f3c1746dbcb594075d54c7c37164fc0080add33f34327e63b68d07738205",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_M1.json#0.8": {
+   "printer": "Geeetech M1 (0.8 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.36 mm CHUNKY (0.8mm nozzle) @M1_speed",
+    "filament": [
+     "Geeetech PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Geeetech M1 official wiki URL：https://www.geeetech.com/wiki/index.php/Geeetech_M1_3D_printer ",
+    "M104 S205 ; Set Hotend Temperature",
+    "M190 S60 ; Wait for Bed Temperature",
+    "M109 S205  ; Wait for Hotend Temperature",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Main Fan",
+    "M300 S2500 P1000 ;Play a short tune",
+    "G1 Z0.28 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G92 E0 ;Reset Extruder",
+    "G1 Y3 F2400 ;Move to start position",
+    "G1 X75 E40 F500 ;Draw a filament line",
+    "G92 E0 ;Reset Extruder",
+    ";G1 E-0.2 F3000 ;Retract a little",
+    "G1 Z2.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X70 Y3 Z0.27 F3000 ;Quickly wipe away from the filament line",
+    "G92 E0 ;Reset Extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.16 F600 ; Move print head up",
+    "G1 X5 Y84 F15000 ; present print",
+    "G1 Z85 F600 ; Move print head further up",
+    "G1 Z57 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "bba8f3c1746dbcb594075d54c7c37164fc0080add33f34327e63b68d07738205",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Me_Creator.json#0.2": {
+   "printer": "Geeetech MeCreator (0.2 mm nozzle)",
+   "vendor": "Geeetech",
+   "decision": "owner, 2026-12-11: Geeetech.ini's shared start G-code draws its purge line to Y200, past the bed of this printer; Cura's definition of the same machine has a purge line that fits its bed",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Geeetech/models/Geeetech_Me_Creator.json#0.3": {
+   "printer": "Geeetech MeCreator (0.3 mm nozzle)",
+   "vendor": "Geeetech",
+   "decision": "owner, 2026-12-11: Geeetech.ini's shared start G-code draws its purge line to Y200, past the bed of this printer; Cura's definition of the same machine has a purge line that fits its bed",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Geeetech/models/Geeetech_Me_Creator.json#0.4": {
+   "printer": "Geeetech MeCreator",
+   "vendor": "Geeetech",
+   "decision": "owner, 2026-12-11: Geeetech.ini's shared start G-code draws its purge line to Y200, past the bed of this printer; Cura's definition of the same machine has a purge line that fits its bed",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Geeetech/models/Geeetech_Me_Creator.json#0.5": {
+   "printer": "Geeetech MeCreator (0.5 mm nozzle)",
+   "vendor": "Geeetech",
+   "decision": "owner, 2026-12-11: Geeetech.ini's shared start G-code draws its purge line to Y200, past the bed of this printer; Cura's definition of the same machine has a purge line that fits its bed",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Geeetech/models/Geeetech_Me_Creator.json#0.6": {
+   "printer": "Geeetech MeCreator (0.6 mm nozzle)",
+   "vendor": "Geeetech",
+   "decision": "owner, 2026-12-11: Geeetech.ini's shared start G-code draws its purge line to Y200, past the bed of this printer; Cura's definition of the same machine has a purge line that fits its bed",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Geeetech/models/Geeetech_Me_Creator.json#0.8": {
+   "printer": "Geeetech MeCreator (0.8 mm nozzle)",
+   "vendor": "Geeetech",
+   "decision": "owner, 2026-12-11: Geeetech.ini's shared start G-code draws its purge line to Y200, past the bed of this printer; Cura's definition of the same machine has a purge line that fits its bed",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Geeetech/models/Geeetech_Me_Creator2.json#0.2": {
+   "printer": "Geeetech MeCreator2 (0.2 mm nozzle)",
+   "vendor": "Geeetech",
+   "decision": "owner, 2026-12-11: Geeetech.ini's shared start G-code draws its purge line to Y200, past the bed of this printer; Cura's definition of the same machine has a purge line that fits its bed",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Geeetech/models/Geeetech_Me_Creator2.json#0.3": {
+   "printer": "Geeetech MeCreator2 (0.3 mm nozzle)",
+   "vendor": "Geeetech",
+   "decision": "owner, 2026-12-11: Geeetech.ini's shared start G-code draws its purge line to Y200, past the bed of this printer; Cura's definition of the same machine has a purge line that fits its bed",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Geeetech/models/Geeetech_Me_Creator2.json#0.4": {
+   "printer": "Geeetech MeCreator2",
+   "vendor": "Geeetech",
+   "decision": "owner, 2026-12-11: Geeetech.ini's shared start G-code draws its purge line to Y200, past the bed of this printer; Cura's definition of the same machine has a purge line that fits its bed",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Geeetech/models/Geeetech_Me_Creator2.json#0.5": {
+   "printer": "Geeetech MeCreator2 (0.5 mm nozzle)",
+   "vendor": "Geeetech",
+   "decision": "owner, 2026-12-11: Geeetech.ini's shared start G-code draws its purge line to Y200, past the bed of this printer; Cura's definition of the same machine has a purge line that fits its bed",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Geeetech/models/Geeetech_Me_Creator2.json#0.6": {
+   "printer": "Geeetech MeCreator2 (0.6 mm nozzle)",
+   "vendor": "Geeetech",
+   "decision": "owner, 2026-12-11: Geeetech.ini's shared start G-code draws its purge line to Y200, past the bed of this printer; Cura's definition of the same machine has a purge line that fits its bed",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Geeetech/models/Geeetech_Me_Creator2.json#0.8": {
+   "printer": "Geeetech MeCreator2 (0.8 mm nozzle)",
+   "vendor": "Geeetech",
+   "decision": "owner, 2026-12-11: Geeetech.ini's shared start G-code draws its purge line to Y200, past the bed of this printer; Cura's definition of the same machine has a purge line that fits its bed",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Geeetech/models/Geeetech_Me_Ducer.json#0.2": {
+   "printer": "Geeetech MeDucer (0.2 mm nozzle)",
+   "vendor": "Geeetech",
+   "decision": "owner, 2026-12-11: Geeetech.ini's shared start G-code draws its purge line to Y200, past the bed of this printer; Cura's definition of the same machine has a purge line that fits its bed",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Geeetech/models/Geeetech_Me_Ducer.json#0.3": {
+   "printer": "Geeetech MeDucer (0.3 mm nozzle)",
+   "vendor": "Geeetech",
+   "decision": "owner, 2026-12-11: Geeetech.ini's shared start G-code draws its purge line to Y200, past the bed of this printer; Cura's definition of the same machine has a purge line that fits its bed",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Geeetech/models/Geeetech_Me_Ducer.json#0.4": {
+   "printer": "Geeetech MeDucer",
+   "vendor": "Geeetech",
+   "decision": "owner, 2026-12-11: Geeetech.ini's shared start G-code draws its purge line to Y200, past the bed of this printer; Cura's definition of the same machine has a purge line that fits its bed",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Geeetech/models/Geeetech_Me_Ducer.json#0.5": {
+   "printer": "Geeetech MeDucer (0.5 mm nozzle)",
+   "vendor": "Geeetech",
+   "decision": "owner, 2026-12-11: Geeetech.ini's shared start G-code draws its purge line to Y200, past the bed of this printer; Cura's definition of the same machine has a purge line that fits its bed",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Geeetech/models/Geeetech_Me_Ducer.json#0.6": {
+   "printer": "Geeetech MeDucer (0.6 mm nozzle)",
+   "vendor": "Geeetech",
+   "decision": "owner, 2026-12-11: Geeetech.ini's shared start G-code draws its purge line to Y200, past the bed of this printer; Cura's definition of the same machine has a purge line that fits its bed",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Geeetech/models/Geeetech_Me_Ducer.json#0.8": {
+   "printer": "Geeetech MeDucer (0.8 mm nozzle)",
+   "vendor": "Geeetech",
+   "decision": "owner, 2026-12-11: Geeetech.ini's shared start G-code draws its purge line to Y200, past the bed of this printer; Cura's definition of the same machine has a purge line that fits its bed",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Geeetech/models/Geeetech_Mizar.json#0.2": {
+   "printer": "Geeetech Mizar (0.2 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.08 mm SUPERDETAIL (0.2mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S110",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y176 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Mizar.json#0.3": {
+   "printer": "Geeetech Mizar (0.3 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.12 mm DETAIL (0.3mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S110",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z21.98 F600 ; Move print head up",
+    "G1 X5 Y176 F9000 ; present print",
+    "G1 Z89.98 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Mizar.json#0.4": {
+   "printer": "Geeetech Mizar",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20 mm NORMAL @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y176 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Mizar.json#0.5": {
+   "printer": "Geeetech Mizar (0.5 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.28 mm SUPERDRAFT (0.5mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z21.9 F600 ; Move print head up",
+    "G1 X5 Y176 F9000 ; present print",
+    "G1 Z89.9 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Mizar.json#0.6": {
+   "printer": "Geeetech Mizar (0.6 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.36 mm CHUNKY (0.6mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.16 F600 ; Move print head up",
+    "G1 X5 Y176 F9000 ; present print",
+    "G1 Z90.16 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Mizar.json#0.8": {
+   "printer": "Geeetech Mizar (0.8 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.44 mm SUPERCHUNKY (0.8mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z21.8 F600 ; Move print head up",
+    "G1 X5 Y176 F9000 ; present print",
+    "G1 Z89.8 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Mizar_M.json#0.4": {
+   "printer": "Geeetech MizarM",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20 mm NORMAL @Multi-extruder",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y204 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Mizar_Max.json#0.2": {
+   "printer": "Geeetech MizarMax (0.2 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.08 mm SUPERDETAIL (0.2mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S110",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y256 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z240 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Mizar_Max.json#0.3": {
+   "printer": "Geeetech MizarMax (0.3 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.12 mm DETAIL (0.3mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S110",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z21.98 F600 ; Move print head up",
+    "G1 X5 Y256 F9000 ; present print",
+    "G1 Z89.98 F600 ; Move print head further up",
+    "G1 Z240 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Mizar_Max.json#0.4": {
+   "printer": "Geeetech MizarMax",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20 mm NORMAL @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y256 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z240 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Mizar_Max.json#0.5": {
+   "printer": "Geeetech MizarMax (0.5 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.28 mm SUPERDRAFT (0.5mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z21.9 F600 ; Move print head up",
+    "G1 X5 Y256 F9000 ; present print",
+    "G1 Z89.9 F600 ; Move print head further up",
+    "G1 Z240 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Mizar_Max.json#0.6": {
+   "printer": "Geeetech MizarMax (0.6 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.36 mm CHUNKY (0.6mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.16 F600 ; Move print head up",
+    "G1 X5 Y256 F9000 ; present print",
+    "G1 Z90.16 F600 ; Move print head further up",
+    "G1 Z240 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Mizar_Max.json#0.8": {
+   "printer": "Geeetech MizarMax (0.8 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.44 mm SUPERCHUNKY (0.8mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z21.8 F600 ; Move print head up",
+    "G1 X5 Y256 F9000 ; present print",
+    "G1 Z89.8 F600 ; Move print head further up",
+    "G1 Z240 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Mizar_Pro.json#0.2": {
+   "printer": "Geeetech MizarPro (0.2 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.08 mm SUPERDETAIL (0.2mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S110",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y176 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Mizar_Pro.json#0.3": {
+   "printer": "Geeetech MizarPro (0.3 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.12 mm DETAIL (0.3mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S110",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z21.98 F600 ; Move print head up",
+    "G1 X5 Y176 F9000 ; present print",
+    "G1 Z89.98 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Mizar_Pro.json#0.4": {
+   "printer": "Geeetech MizarPro",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20 mm NORMAL @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y176 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Mizar_Pro.json#0.5": {
+   "printer": "Geeetech MizarPro (0.5 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.28 mm SUPERDRAFT (0.5mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z21.9 F600 ; Move print head up",
+    "G1 X5 Y176 F9000 ; present print",
+    "G1 Z89.9 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Mizar_Pro.json#0.6": {
+   "printer": "Geeetech MizarPro (0.6 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.36 mm CHUNKY (0.6mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.16 F600 ; Move print head up",
+    "G1 X5 Y176 F9000 ; present print",
+    "G1 Z90.16 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Mizar_Pro.json#0.8": {
+   "printer": "Geeetech MizarPro (0.8 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.44 mm SUPERCHUNKY (0.8mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z21.8 F600 ; Move print head up",
+    "G1 X5 Y176 F9000 ; present print",
+    "G1 Z89.8 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Mizar_S.json#0.2": {
+   "printer": "Geeetech MizarS (0.2 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.08 mm SUPERDETAIL (0.2mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S110",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y204 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Mizar_S.json#0.3": {
+   "printer": "Geeetech MizarS (0.3 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.12 mm DETAIL (0.3mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S110",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z21.98 F600 ; Move print head up",
+    "G1 X5 Y204 F9000 ; present print",
+    "G1 Z89.98 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Mizar_S.json#0.4": {
+   "printer": "Geeetech MizarS",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20 mm NORMAL @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y204 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Mizar_S.json#0.5": {
+   "printer": "Geeetech MizarS (0.5 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.28 mm SUPERDRAFT (0.5mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z21.9 F600 ; Move print head up",
+    "G1 X5 Y204 F9000 ; present print",
+    "G1 Z89.9 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Mizar_S.json#0.6": {
+   "printer": "Geeetech MizarS (0.6 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.36 mm CHUNKY (0.6mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.16 F600 ; Move print head up",
+    "G1 X5 Y204 F9000 ; present print",
+    "G1 Z90.16 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Mizar_S.json#0.8": {
+   "printer": "Geeetech MizarS (0.8 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.44 mm SUPERCHUNKY (0.8mm nozzle) @Geeetech",
+    "filament": [
+     "Generic PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";Custom Start G-code",
+    "M104 S210 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S210 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Fan",
+    "G1 Z5.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X0.1 Y20 Z0.8 F5000 ; Move to start position",
+    "G1 X0.1 Y200.0 Z1.2 F1500 E30 ; Draw the first line",
+    "G92 E0 ; Reset Extruder",
+    "G1 X0.4 Y200.0 Z1.2 F3000 ; Move to side a little",
+    "G1 X0.4 Y20 Z1.2 F1500 E25 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X5 Y20 Z0.4 F3000.0 ; Move over to prevent blob squish",
+    "",
+    "M221 S100",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z21.8 F600 ; Move print head up",
+    "G1 X5 Y204 F9000 ; present print",
+    "G1 Z89.8 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "fccbdac58f73da340681b575ebe1edaeec31827709ceb7098deacc79d9d31c65",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Thunder.json#0.2": {
+   "printer": "Geeetech Thunder (0.2 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.10 mm HIGHDETAIL (0.2mm nozzle) @High-speed",
+    "filament": [
+     "Thunder HS-PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M104 S210 ; Set Hotend Temperature",
+    "M190 S60 ; Wait for Bed Temperature",
+    "M109 S210  ; Wait for Hotend Temperature",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Main Fan",
+    "M300 S2500 P1000 ;Play a short tune",
+    "G1 Z0.28 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G92 E0 ;Reset Extruder",
+    "G1 Y3 F2400 ;Move to start position",
+    "G1 X75 E40 F500 ;Draw a filament line",
+    "G92 E0 ;Reset Extruder",
+    ";G1 E-0.2 F3000 ;Retract a little",
+    "G1 Z2.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X70 Y3 Z0.27 F3000 ;Quickly wipe away from the filament line",
+    "G92 E0 ;Reset Extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z21.95 F600 ; Move print head up",
+    "G1 X5 Y200 F15600 ; present print",
+    "G1 Z89.95 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "84826927ba9903b8e67c7bdcc55a0eee12e991d71434b5856a91b51bfac06a7c",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Thunder.json#0.4": {
+   "printer": "Geeetech Thunder",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20 mm NORMAL @High-speed",
+    "filament": [
+     "Thunder HS-PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M104 S210 ; Set Hotend Temperature",
+    "M190 S60 ; Wait for Bed Temperature",
+    "M109 S210  ; Wait for Hotend Temperature",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Main Fan",
+    "M300 S2500 P1000 ;Play a short tune",
+    "G1 Z0.28 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G92 E0 ;Reset Extruder",
+    "G1 Y3 F2400 ;Move to start position",
+    "G1 X75 E40 F500 ;Draw a filament line",
+    "G92 E0 ;Reset Extruder",
+    ";G1 E-0.2 F3000 ;Retract a little",
+    "G1 Z2.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X70 Y3 Z0.27 F3000 ;Quickly wipe away from the filament line",
+    "G92 E0 ;Reset Extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.1 F600 ; Move print head up",
+    "G1 X5 Y200 F15600 ; present print",
+    "G1 Z90.1 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "84826927ba9903b8e67c7bdcc55a0eee12e991d71434b5856a91b51bfac06a7c",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Thunder.json#0.6": {
+   "printer": "Geeetech Thunder (0.6 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.28 mm SUPERDRAFT (0.6mm nozzle) @High-speed",
+    "filament": [
+     "Thunder HS-PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M104 S210 ; Set Hotend Temperature",
+    "M190 S60 ; Wait for Bed Temperature",
+    "M109 S210  ; Wait for Hotend Temperature",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Main Fan",
+    "M300 S2500 P1000 ;Play a short tune",
+    "G1 Z0.28 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G92 E0 ;Reset Extruder",
+    "G1 Y3 F2400 ;Move to start position",
+    "G1 X75 E40 F500 ;Draw a filament line",
+    "G92 E0 ;Reset Extruder",
+    ";G1 E-0.2 F3000 ;Retract a little",
+    "G1 Z2.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X70 Y3 Z0.27 F3000 ;Quickly wipe away from the filament line",
+    "G92 E0 ;Reset Extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z21.9 F600 ; Move print head up",
+    "G1 X5 Y200 F15600 ; present print",
+    "G1 Z89.9 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "84826927ba9903b8e67c7bdcc55a0eee12e991d71434b5856a91b51bfac06a7c",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Thunder.json#0.8": {
+   "printer": "Geeetech Thunder (0.8 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.36 mm CHUNKY (0.8mm nozzle) @High-speed",
+    "filament": [
+     "Thunder HS-PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M104 S210 ; Set Hotend Temperature",
+    "M190 S60 ; Wait for Bed Temperature",
+    "M109 S210  ; Wait for Hotend Temperature",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Main Fan",
+    "M300 S2500 P1000 ;Play a short tune",
+    "G1 Z0.28 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G92 E0 ;Reset Extruder",
+    "G1 Y3 F2400 ;Move to start position",
+    "G1 X75 E40 F500 ;Draw a filament line",
+    "G92 E0 ;Reset Extruder",
+    ";G1 E-0.2 F3000 ;Retract a little",
+    "G1 Z2.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X70 Y3 Z0.27 F3000 ;Quickly wipe away from the filament line",
+    "G92 E0 ;Reset Extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.16 F600 ; Move print head up",
+    "G1 X5 Y200 F15600 ; present print",
+    "G1 Z90.16 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "84826927ba9903b8e67c7bdcc55a0eee12e991d71434b5856a91b51bfac06a7c",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Thunder_Pro.json#0.2": {
+   "printer": "Geeetech ThunderPro (0.2 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.10 mm HIGHDETAIL (0.2mm nozzle) @High-speed",
+    "filament": [
+     "Thunder HS-PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M104 S210 ; Set Hotend Temperature",
+    "M190 S60 ; Wait for Bed Temperature",
+    "M109 S210  ; Wait for Hotend Temperature",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Main Fan",
+    "M300 S2500 P1000 ;Play a short tune",
+    "G1 Z0.28 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G92 E0 ;Reset Extruder",
+    "G1 Y3 F2400 ;Move to start position",
+    "G1 X75 E40 F500 ;Draw a filament line",
+    "G92 E0 ;Reset Extruder",
+    ";G1 E-0.2 F3000 ;Retract a little",
+    "G1 Z2.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X70 Y3 Z0.27 F3000 ;Quickly wipe away from the filament line",
+    "G92 E0 ;Reset Extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z21.95 F600 ; Move print head up",
+    "G1 X5 Y200 F15600 ; present print",
+    "G1 Z89.95 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "84826927ba9903b8e67c7bdcc55a0eee12e991d71434b5856a91b51bfac06a7c",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Thunder_Pro.json#0.4": {
+   "printer": "Geeetech ThunderPro",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20 mm NORMAL @High-speed",
+    "filament": [
+     "Thunder HS-PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M104 S210 ; Set Hotend Temperature",
+    "M190 S60 ; Wait for Bed Temperature",
+    "M109 S210  ; Wait for Hotend Temperature",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Main Fan",
+    "M300 S2500 P1000 ;Play a short tune",
+    "G1 Z0.28 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G92 E0 ;Reset Extruder",
+    "G1 Y3 F2400 ;Move to start position",
+    "G1 X75 E40 F500 ;Draw a filament line",
+    "G92 E0 ;Reset Extruder",
+    ";G1 E-0.2 F3000 ;Retract a little",
+    "G1 Z2.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X70 Y3 Z0.27 F3000 ;Quickly wipe away from the filament line",
+    "G92 E0 ;Reset Extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.1 F600 ; Move print head up",
+    "G1 X5 Y200 F15600 ; present print",
+    "G1 Z90.1 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "84826927ba9903b8e67c7bdcc55a0eee12e991d71434b5856a91b51bfac06a7c",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Thunder_Pro.json#0.6": {
+   "printer": "Geeetech ThunderPro (0.6 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.28 mm SUPERDRAFT (0.6mm nozzle) @High-speed",
+    "filament": [
+     "Thunder HS-PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M104 S210 ; Set Hotend Temperature",
+    "M190 S60 ; Wait for Bed Temperature",
+    "M109 S210  ; Wait for Hotend Temperature",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Main Fan",
+    "M300 S2500 P1000 ;Play a short tune",
+    "G1 Z0.28 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G92 E0 ;Reset Extruder",
+    "G1 Y3 F2400 ;Move to start position",
+    "G1 X75 E40 F500 ;Draw a filament line",
+    "G92 E0 ;Reset Extruder",
+    ";G1 E-0.2 F3000 ;Retract a little",
+    "G1 Z2.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X70 Y3 Z0.27 F3000 ;Quickly wipe away from the filament line",
+    "G92 E0 ;Reset Extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z21.9 F600 ; Move print head up",
+    "G1 X5 Y200 F15600 ; present print",
+    "G1 Z89.9 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "84826927ba9903b8e67c7bdcc55a0eee12e991d71434b5856a91b51bfac06a7c",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Geeetech/models/Geeetech_Thunder_Pro.json#0.8": {
+   "printer": "Geeetech ThunderPro (0.8 mm nozzle)",
+   "vendor": "Geeetech",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.36 mm CHUNKY (0.8mm nozzle) @High-speed",
+    "filament": [
+     "Thunder HS-PLA @Geeetech"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M104 S210 ; Set Hotend Temperature",
+    "M190 S60 ; Wait for Bed Temperature",
+    "M109 S210  ; Wait for Hotend Temperature",
+    "G92 E0 ; Reset Extruder",
+    "G28 ; Home all axes",
+    "M107 ;Off Main Fan",
+    "M300 S2500 P1000 ;Play a short tune",
+    "G1 Z0.28 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G92 E0 ;Reset Extruder",
+    "G1 Y3 F2400 ;Move to start position",
+    "G1 X75 E40 F500 ;Draw a filament line",
+    "G92 E0 ;Reset Extruder",
+    ";G1 E-0.2 F3000 ;Retract a little",
+    "G1 Z2.0 F3000 ;Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X70 Y3 Z0.27 F3000 ;Quickly wipe away from the filament line",
+    "G92 E0 ;Reset Extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.16 F600 ; Move print head up",
+    "G1 X5 Y200 F15600 ; present print",
+    "G1 Z90.16 F600 ; Move print head further up",
+    "G1 Z156 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "84826927ba9903b8e67c7bdcc55a0eee12e991d71434b5856a91b51bfac06a7c",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Z_Bolt/models/Z-Bolt_Classic.json#0.4": {
+   "printer": "Z-Bolt Classic 0.4 nozzle",
+   "vendor": "Cura_Z_Bolt",
+   "decision": "end: owner, 2026-11-17: Cura 22f7d30 moved this expression from value to default_value, so Cura sends it as text; evaluated as the value it was when the printer was added (c270b94)",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

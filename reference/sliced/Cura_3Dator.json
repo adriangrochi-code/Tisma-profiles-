@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_3Dator/models/3Dator.json#0.5": {
+   "printer": "3Dator 0.5 nozzle",
+   "vendor": "Cura_3Dator",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

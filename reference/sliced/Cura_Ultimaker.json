@@ -1,0 +1,15 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Ultimaker/models/MakerBot_Sketch_Sprint.json#0.4": {
+   "printer": "MakerBot Sketch Sprint 0.4 nozzle",
+   "vendor": "Cura_Ultimaker",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Ultimaker/models/Ultimaker_Original.json#0.4": {
+   "printer": "Ultimaker Original 0.4 nozzle",
+   "vendor": "Cura_Ultimaker",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

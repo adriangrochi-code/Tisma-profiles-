@@ -1,0 +1,25 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Winbo_Smart_Tech_Co/models/Winbo_Dragon_L_4.json#0.8": {
+   "printer": "Winbo Dragon(L)4 0.8 nozzle",
+   "vendor": "Cura_Winbo_Smart_Tech_Co",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Winbo_Smart_Tech_Co/models/Winbo_Mini2.json#0.4": {
+   "printer": "Winbo Mini2 0.4 nozzle",
+   "vendor": "Cura_Winbo_Smart_Tech_Co",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Winbo_Smart_Tech_Co/models/Winbo_Super_Helper_105.json#0.4": {
+   "printer": "Winbo Super Helper 105 0.4 nozzle",
+   "vendor": "Cura_Winbo_Smart_Tech_Co",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Winbo_Smart_Tech_Co/models/Winbo_Super_Helper_155.json#0.4": {
+   "printer": "Winbo Super Helper 155 0.4 nozzle",
+   "vendor": "Cura_Winbo_Smart_Tech_Co",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

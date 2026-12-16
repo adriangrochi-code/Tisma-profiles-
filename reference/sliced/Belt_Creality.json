@@ -1,0 +1,14 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Belt_Creality/models/CR-30_PrintMill.json#0.4": {
+   "printer": "Creality CR-30 PrintMill 0.4 nozzle",
+   "vendor": "Belt_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality CR-30 0.4 nozzle / Hyper PLA @Creality CR-30 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality CR-30 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the"
+   ],
+   "status": "not sliced"
+  }
+ }
+}

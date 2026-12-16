@@ -1,0 +1,14 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_Phrozen/models/Phrozen_Arco.json#0.4": {
+   "printer": "Phrozen Arco 0.4 nozzle",
+   "vendor": "Orca_Phrozen",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Phrozen Arco 0.4 nozzle / Generic PLA @Phrozen Arco 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/Phrozen/machine/Phrozen Arco 0.4 nozzle.json: boost::filesystem::directory_iterator::construct: No such file or directory [system:2]: \"system\""
+   ],
+   "status": "not sliced"
+  }
+ }
+}

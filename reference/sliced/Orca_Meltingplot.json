@@ -1,0 +1,1185 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_Meltingplot/models/Meltingplot_CHX_350.json#0.4": {
+   "printer": "Meltingplot CHX 350 0.4 nozzle",
+   "vendor": "Orca_Meltingplot",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.18mm Fine 0.4 nozzle @Meltingplot CHX 350",
+    "filament": [
+     "Meltingplot PLA @0.4 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M140 P0 S65 ; set bed temp",
+    "G10 P0 S215",
+    "M568 P0 R210 S215 A2",
+    "",
+    "M83 ; use relative distances for extrusion",
+    "G90 ; use absolute coordinates",
+    "",
+    "M98 P\"0:/sys/meltingplot/print_start\"",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G90",
+    "G1 Z25.02 F600",
+    "M98 P\"0:/sys/meltingplot/print_end\""
+   ],
+   "pack_templates_sha256": {
+    "start": "abb5a077670db9e1a812da55002b7463bd19f611092bf87dc6cc7b37fcad1cda",
+    "end": "5c58d96fc96f9f81848acbe7a85f53c449be6b6efe62eeba2796236ca260cafe"
+   }
+  },
+  "vendors/Orca_Meltingplot/models/Meltingplot_CHX_350.json#0.6": {
+   "printer": "Meltingplot CHX 350 0.6 nozzle",
+   "vendor": "Orca_Meltingplot",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Standard 0.6 nozzle @Meltingplot CHX 350",
+    "filament": [
+     "Meltingplot PLA @0.6 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M140 P0 S65 ; set bed temp",
+    "G10 P0 S215",
+    "M568 P0 R210 S215 A2",
+    "",
+    "M83 ; use relative distances for extrusion",
+    "G90 ; use absolute coordinates",
+    "",
+    "M98 P\"0:/sys/meltingplot/print_start\"",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G90",
+    "G1 Z24.9 F600",
+    "M98 P\"0:/sys/meltingplot/print_end\""
+   ],
+   "pack_templates_sha256": {
+    "start": "abb5a077670db9e1a812da55002b7463bd19f611092bf87dc6cc7b37fcad1cda",
+    "end": "5c58d96fc96f9f81848acbe7a85f53c449be6b6efe62eeba2796236ca260cafe"
+   }
+  },
+  "vendors/Orca_Meltingplot/models/Meltingplot_CHX_350.json#0.8": {
+   "printer": "Meltingplot CHX 350 0.8 nozzle",
+   "vendor": "Orca_Meltingplot",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.38mm Standard 0.8 nozzle @Meltingplot CHX 350",
+    "filament": [
+     "Meltingplot PLA @0.8 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M140 P0 S65 ; set bed temp",
+    "G10 P0 S215",
+    "M568 P0 R210 S215 A2",
+    "",
+    "M83 ; use relative distances for extrusion",
+    "G90 ; use absolute coordinates",
+    "",
+    "M98 P\"0:/sys/meltingplot/print_start\"",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G90",
+    "G1 Z24.88 F600",
+    "M98 P\"0:/sys/meltingplot/print_end\""
+   ],
+   "pack_templates_sha256": {
+    "start": "abb5a077670db9e1a812da55002b7463bd19f611092bf87dc6cc7b37fcad1cda",
+    "end": "5c58d96fc96f9f81848acbe7a85f53c449be6b6efe62eeba2796236ca260cafe"
+   }
+  },
+  "vendors/Orca_Meltingplot/models/Meltingplot_CHX_350.json#1.0": {
+   "printer": "Meltingplot CHX 350 1.0 nozzle",
+   "vendor": "Orca_Meltingplot",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.48mm Optimal 1.0 nozzle @Meltingplot CHX 350",
+    "filament": [
+     "Meltingplot PLA @1.0 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M140 P0 S65 ; set bed temp",
+    "G10 P0 S215",
+    "M568 P0 R210 S215 A2",
+    "",
+    "M83 ; use relative distances for extrusion",
+    "G90 ; use absolute coordinates",
+    "",
+    "M98 P\"0:/sys/meltingplot/print_start\"",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G90",
+    "G1 Z25.18 F600",
+    "M98 P\"0:/sys/meltingplot/print_end\""
+   ],
+   "pack_templates_sha256": {
+    "start": "abb5a077670db9e1a812da55002b7463bd19f611092bf87dc6cc7b37fcad1cda",
+    "end": "5c58d96fc96f9f81848acbe7a85f53c449be6b6efe62eeba2796236ca260cafe"
+   }
+  },
+  "vendors/Orca_Meltingplot/models/Meltingplot_CHX_350.json#1.2": {
+   "printer": "Meltingplot CHX 350 1.2 nozzle",
+   "vendor": "Orca_Meltingplot",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.56mm Optimal 1.2 nozzle @Meltingplot CHX 350",
+    "filament": [
+     "Meltingplot PLA"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M140 P0 S65 ; set bed temp",
+    "G10 P0 S215",
+    "M568 P0 R210 S215 A2",
+    "",
+    "M83 ; use relative distances for extrusion",
+    "G90 ; use absolute coordinates",
+    "",
+    "M98 P\"0:/sys/meltingplot/print_start\"",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G90",
+    "G1 Z25.1 F600",
+    "M98 P\"0:/sys/meltingplot/print_end\""
+   ],
+   "pack_templates_sha256": {
+    "start": "abb5a077670db9e1a812da55002b7463bd19f611092bf87dc6cc7b37fcad1cda",
+    "end": "5c58d96fc96f9f81848acbe7a85f53c449be6b6efe62eeba2796236ca260cafe"
+   }
+  },
+  "vendors/Orca_Meltingplot/models/Meltingplot_MBL_133.json#0.4": {
+   "printer": "Meltingplot MBL 133 0.4 nozzle",
+   "vendor": "Orca_Meltingplot",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.18mm Fine 0.4 nozzle @Meltingplot MBL",
+    "filament": [
+     "Meltingplot PLA @0.4 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M140 P0 S65 ; set bed temp",
+    "G10 P0 R115 S215",
+    "",
+    "M83 ; use relative distances for extrusion",
+    "G90 ; use absolute coordinates",
+    "",
+    "M98 P\"0:/sys/meltingplot/print_start\"",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G90",
+    "G1 Z24.92 F600",
+    "M98 P\"0:/sys/meltingplot/print_end\""
+   ],
+   "pack_templates_sha256": {
+    "start": "af97b81bf26c3e28eb17f2593eb5e82ea1251c9dcf5b189cf0588319ab25666a",
+    "end": "5c58d96fc96f9f81848acbe7a85f53c449be6b6efe62eeba2796236ca260cafe"
+   }
+  },
+  "vendors/Orca_Meltingplot/models/Meltingplot_MBL_133.json#0.6": {
+   "printer": "Meltingplot MBL 133 0.6 nozzle",
+   "vendor": "Orca_Meltingplot",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Standard 0.6 nozzle @Meltingplot MBL",
+    "filament": [
+     "Meltingplot PLA @0.6 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M140 P0 S65 ; set bed temp",
+    "G10 P0 R115 S215",
+    "",
+    "M83 ; use relative distances for extrusion",
+    "G90 ; use absolute coordinates",
+    "",
+    "M98 P\"0:/sys/meltingplot/print_start\"",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G90",
+    "G1 Z24.9 F600",
+    "M98 P\"0:/sys/meltingplot/print_end\""
+   ],
+   "pack_templates_sha256": {
+    "start": "af97b81bf26c3e28eb17f2593eb5e82ea1251c9dcf5b189cf0588319ab25666a",
+    "end": "5c58d96fc96f9f81848acbe7a85f53c449be6b6efe62eeba2796236ca260cafe"
+   }
+  },
+  "vendors/Orca_Meltingplot/models/Meltingplot_MBL_133.json#0.8": {
+   "printer": "Meltingplot MBL 133 0.8 nozzle",
+   "vendor": "Orca_Meltingplot",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.38mm Standard 0.8 nozzle @Meltingplot MBL",
+    "filament": [
+     "Meltingplot PLA @0.8 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M140 P0 S65 ; set bed temp",
+    "G10 P0 R115 S215",
+    "",
+    "M83 ; use relative distances for extrusion",
+    "G90 ; use absolute coordinates",
+    "",
+    "M98 P\"0:/sys/meltingplot/print_start\"",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G90",
+    "G1 Z24.88 F600",
+    "M98 P\"0:/sys/meltingplot/print_end\""
+   ],
+   "pack_templates_sha256": {
+    "start": "af97b81bf26c3e28eb17f2593eb5e82ea1251c9dcf5b189cf0588319ab25666a",
+    "end": "5c58d96fc96f9f81848acbe7a85f53c449be6b6efe62eeba2796236ca260cafe"
+   }
+  },
+  "vendors/Orca_Meltingplot/models/Meltingplot_MBL_133.json#1.0": {
+   "printer": "Meltingplot MBL 133 1.0 nozzle",
+   "vendor": "Orca_Meltingplot",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.48mm Optimal 1.0 nozzle @Meltingplot MBL",
+    "filament": [
+     "Meltingplot PLA @1.0 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M140 P0 S65 ; set bed temp",
+    "G10 P0 R115 S215",
+    "",
+    "M83 ; use relative distances for extrusion",
+    "G90 ; use absolute coordinates",
+    "",
+    "M98 P\"0:/sys/meltingplot/print_start\"",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G90",
+    "G1 Z25.18 F600",
+    "M98 P\"0:/sys/meltingplot/print_end\""
+   ],
+   "pack_templates_sha256": {
+    "start": "af97b81bf26c3e28eb17f2593eb5e82ea1251c9dcf5b189cf0588319ab25666a",
+    "end": "5c58d96fc96f9f81848acbe7a85f53c449be6b6efe62eeba2796236ca260cafe"
+   }
+  },
+  "vendors/Orca_Meltingplot/models/Meltingplot_MBL_133.json#1.2": {
+   "printer": "Meltingplot MBL 133 1.2 nozzle",
+   "vendor": "Orca_Meltingplot",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.56mm Optimal 1.2 nozzle @Meltingplot MBL",
+    "filament": [
+     "Meltingplot PLA"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M140 P0 S65 ; set bed temp",
+    "G10 P0 R115 S215",
+    "",
+    "M83 ; use relative distances for extrusion",
+    "G90 ; use absolute coordinates",
+    "",
+    "M98 P\"0:/sys/meltingplot/print_start\"",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G90",
+    "G1 Z25.1 F600",
+    "M98 P\"0:/sys/meltingplot/print_end\""
+   ],
+   "pack_templates_sha256": {
+    "start": "af97b81bf26c3e28eb17f2593eb5e82ea1251c9dcf5b189cf0588319ab25666a",
+    "end": "5c58d96fc96f9f81848acbe7a85f53c449be6b6efe62eeba2796236ca260cafe"
+   }
+  },
+  "vendors/Orca_Meltingplot/models/Meltingplot_MBL_136.json#0.4": {
+   "printer": "Meltingplot MBL 136 0.4 nozzle",
+   "vendor": "Orca_Meltingplot",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.18mm Fine 0.4 nozzle @Meltingplot MBL",
+    "filament": [
+     "Meltingplot PLA @0.4 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M140 P0 S65 ; set bed temp",
+    "G10 P0 R115 S215",
+    "",
+    "M83 ; use relative distances for extrusion",
+    "G90 ; use absolute coordinates",
+    "",
+    "M98 P\"0:/sys/meltingplot/print_start\"",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G90",
+    "G1 Z24.92 F600",
+    "M98 P\"0:/sys/meltingplot/print_end\""
+   ],
+   "pack_templates_sha256": {
+    "start": "af97b81bf26c3e28eb17f2593eb5e82ea1251c9dcf5b189cf0588319ab25666a",
+    "end": "5c58d96fc96f9f81848acbe7a85f53c449be6b6efe62eeba2796236ca260cafe"
+   }
+  },
+  "vendors/Orca_Meltingplot/models/Meltingplot_MBL_136.json#0.6": {
+   "printer": "Meltingplot MBL 136 0.6 nozzle",
+   "vendor": "Orca_Meltingplot",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Standard 0.6 nozzle @Meltingplot MBL",
+    "filament": [
+     "Meltingplot PLA @0.6 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M140 P0 S65 ; set bed temp",
+    "G10 P0 R115 S215",
+    "",
+    "M83 ; use relative distances for extrusion",
+    "G90 ; use absolute coordinates",
+    "",
+    "M98 P\"0:/sys/meltingplot/print_start\"",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G90",
+    "G1 Z24.9 F600",
+    "M98 P\"0:/sys/meltingplot/print_end\""
+   ],
+   "pack_templates_sha256": {
+    "start": "af97b81bf26c3e28eb17f2593eb5e82ea1251c9dcf5b189cf0588319ab25666a",
+    "end": "5c58d96fc96f9f81848acbe7a85f53c449be6b6efe62eeba2796236ca260cafe"
+   }
+  },
+  "vendors/Orca_Meltingplot/models/Meltingplot_MBL_136.json#0.8": {
+   "printer": "Meltingplot MBL 136 0.8 nozzle",
+   "vendor": "Orca_Meltingplot",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.38mm Standard 0.8 nozzle @Meltingplot MBL",
+    "filament": [
+     "Meltingplot PLA @0.8 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M140 P0 S65 ; set bed temp",
+    "G10 P0 R115 S215",
+    "",
+    "M83 ; use relative distances for extrusion",
+    "G90 ; use absolute coordinates",
+    "",
+    "M98 P\"0:/sys/meltingplot/print_start\"",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G90",
+    "G1 Z24.88 F600",
+    "M98 P\"0:/sys/meltingplot/print_end\""
+   ],
+   "pack_templates_sha256": {
+    "start": "af97b81bf26c3e28eb17f2593eb5e82ea1251c9dcf5b189cf0588319ab25666a",
+    "end": "5c58d96fc96f9f81848acbe7a85f53c449be6b6efe62eeba2796236ca260cafe"
+   }
+  },
+  "vendors/Orca_Meltingplot/models/Meltingplot_MBL_136.json#1.0": {
+   "printer": "Meltingplot MBL 136 1.0 nozzle",
+   "vendor": "Orca_Meltingplot",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.48mm Optimal 1.0 nozzle @Meltingplot MBL",
+    "filament": [
+     "Meltingplot PLA @1.0 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M140 P0 S65 ; set bed temp",
+    "G10 P0 R115 S215",
+    "",
+    "M83 ; use relative distances for extrusion",
+    "G90 ; use absolute coordinates",
+    "",
+    "M98 P\"0:/sys/meltingplot/print_start\"",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G90",
+    "G1 Z25.18 F600",
+    "M98 P\"0:/sys/meltingplot/print_end\""
+   ],
+   "pack_templates_sha256": {
+    "start": "af97b81bf26c3e28eb17f2593eb5e82ea1251c9dcf5b189cf0588319ab25666a",
+    "end": "5c58d96fc96f9f81848acbe7a85f53c449be6b6efe62eeba2796236ca260cafe"
+   }
+  },
+  "vendors/Orca_Meltingplot/models/Meltingplot_MBL_136.json#1.2": {
+   "printer": "Meltingplot MBL 136 1.2 nozzle",
+   "vendor": "Orca_Meltingplot",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.56mm Optimal 1.2 nozzle @Meltingplot MBL",
+    "filament": [
+     "Meltingplot PLA"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M140 P0 S65 ; set bed temp",
+    "G10 P0 R115 S215",
+    "",
+    "M83 ; use relative distances for extrusion",
+    "G90 ; use absolute coordinates",
+    "",
+    "M98 P\"0:/sys/meltingplot/print_start\"",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G90",
+    "G1 Z25.1 F600",
+    "M98 P\"0:/sys/meltingplot/print_end\""
+   ],
+   "pack_templates_sha256": {
+    "start": "af97b81bf26c3e28eb17f2593eb5e82ea1251c9dcf5b189cf0588319ab25666a",
+    "end": "5c58d96fc96f9f81848acbe7a85f53c449be6b6efe62eeba2796236ca260cafe"
+   }
+  },
+  "vendors/Orca_Meltingplot/models/Meltingplot_MBL_308.json#0.4": {
+   "printer": "Meltingplot MBL 308 0.4 nozzle",
+   "vendor": "Orca_Meltingplot",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.18mm Fine 0.4 nozzle @Meltingplot MBL",
+    "filament": [
+     "Meltingplot PLA @0.4 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M140 P0 S65 ; set bed temp",
+    "G10 P0 R115 S215",
+    "",
+    "M83 ; use relative distances for extrusion",
+    "G90 ; use absolute coordinates",
+    "",
+    "M98 P\"0:/sys/meltingplot/print_start\"",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G90",
+    "G1 Z24.92 F600",
+    "M98 P\"0:/sys/meltingplot/print_end\""
+   ],
+   "pack_templates_sha256": {
+    "start": "af97b81bf26c3e28eb17f2593eb5e82ea1251c9dcf5b189cf0588319ab25666a",
+    "end": "5c58d96fc96f9f81848acbe7a85f53c449be6b6efe62eeba2796236ca260cafe"
+   }
+  },
+  "vendors/Orca_Meltingplot/models/Meltingplot_MBL_308.json#0.6": {
+   "printer": "Meltingplot MBL 308 0.6 nozzle",
+   "vendor": "Orca_Meltingplot",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Standard 0.6 nozzle @Meltingplot MBL",
+    "filament": [
+     "Meltingplot PLA @0.6 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M140 P0 S65 ; set bed temp",
+    "G10 P0 R115 S215",
+    "",
+    "M83 ; use relative distances for extrusion",
+    "G90 ; use absolute coordinates",
+    "",
+    "M98 P\"0:/sys/meltingplot/print_start\"",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G90",
+    "G1 Z24.9 F600",
+    "M98 P\"0:/sys/meltingplot/print_end\""
+   ],
+   "pack_templates_sha256": {
+    "start": "af97b81bf26c3e28eb17f2593eb5e82ea1251c9dcf5b189cf0588319ab25666a",
+    "end": "5c58d96fc96f9f81848acbe7a85f53c449be6b6efe62eeba2796236ca260cafe"
+   }
+  },
+  "vendors/Orca_Meltingplot/models/Meltingplot_MBL_308.json#0.8": {
+   "printer": "Meltingplot MBL 308 0.8 nozzle",
+   "vendor": "Orca_Meltingplot",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.38mm Standard 0.8 nozzle @Meltingplot MBL",
+    "filament": [
+     "Meltingplot PLA @0.8 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M140 P0 S65 ; set bed temp",
+    "G10 P0 R115 S215",
+    "",
+    "M83 ; use relative distances for extrusion",
+    "G90 ; use absolute coordinates",
+    "",
+    "M98 P\"0:/sys/meltingplot/print_start\"",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G90",
+    "G1 Z24.88 F600",
+    "M98 P\"0:/sys/meltingplot/print_end\""
+   ],
+   "pack_templates_sha256": {
+    "start": "af97b81bf26c3e28eb17f2593eb5e82ea1251c9dcf5b189cf0588319ab25666a",
+    "end": "5c58d96fc96f9f81848acbe7a85f53c449be6b6efe62eeba2796236ca260cafe"
+   }
+  },
+  "vendors/Orca_Meltingplot/models/Meltingplot_MBL_308.json#1.0": {
+   "printer": "Meltingplot MBL 308 1.0 nozzle",
+   "vendor": "Orca_Meltingplot",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.48mm Optimal 1.0 nozzle @Meltingplot MBL",
+    "filament": [
+     "Meltingplot PLA @1.0 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M140 P0 S65 ; set bed temp",
+    "G10 P0 R115 S215",
+    "",
+    "M83 ; use relative distances for extrusion",
+    "G90 ; use absolute coordinates",
+    "",
+    "M98 P\"0:/sys/meltingplot/print_start\"",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G90",
+    "G1 Z25.18 F600",
+    "M98 P\"0:/sys/meltingplot/print_end\""
+   ],
+   "pack_templates_sha256": {
+    "start": "af97b81bf26c3e28eb17f2593eb5e82ea1251c9dcf5b189cf0588319ab25666a",
+    "end": "5c58d96fc96f9f81848acbe7a85f53c449be6b6efe62eeba2796236ca260cafe"
+   }
+  },
+  "vendors/Orca_Meltingplot/models/Meltingplot_MBL_308.json#1.2": {
+   "printer": "Meltingplot MBL 308 1.2 nozzle",
+   "vendor": "Orca_Meltingplot",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.56mm Optimal 1.2 nozzle @Meltingplot MBL",
+    "filament": [
+     "Meltingplot PLA"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M140 P0 S65 ; set bed temp",
+    "G10 P0 R115 S215",
+    "",
+    "M83 ; use relative distances for extrusion",
+    "G90 ; use absolute coordinates",
+    "",
+    "M98 P\"0:/sys/meltingplot/print_start\"",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G90",
+    "G1 Z25.1 F600",
+    "M98 P\"0:/sys/meltingplot/print_end\""
+   ],
+   "pack_templates_sha256": {
+    "start": "af97b81bf26c3e28eb17f2593eb5e82ea1251c9dcf5b189cf0588319ab25666a",
+    "end": "5c58d96fc96f9f81848acbe7a85f53c449be6b6efe62eeba2796236ca260cafe"
+   }
+  },
+  "vendors/Orca_Meltingplot/models/Meltingplot_MBL_480.json#0.4": {
+   "printer": "Meltingplot MBL 480 0.4 nozzle",
+   "vendor": "Orca_Meltingplot",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.18mm Fine 0.4 nozzle @Meltingplot MBL",
+    "filament": [
+     "Meltingplot PLA @0.4 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M140 P0 S65 ; set bed temp",
+    "G10 P0 R115 S215",
+    "",
+    "M83 ; use relative distances for extrusion",
+    "G90 ; use absolute coordinates",
+    "",
+    "M98 P\"0:/sys/meltingplot/print_start\"",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G90",
+    "G1 Z24.92 F600",
+    "M98 P\"0:/sys/meltingplot/print_end\""
+   ],
+   "pack_templates_sha256": {
+    "start": "af97b81bf26c3e28eb17f2593eb5e82ea1251c9dcf5b189cf0588319ab25666a",
+    "end": "5c58d96fc96f9f81848acbe7a85f53c449be6b6efe62eeba2796236ca260cafe"
+   }
+  },
+  "vendors/Orca_Meltingplot/models/Meltingplot_MBL_480.json#0.6": {
+   "printer": "Meltingplot MBL 480 0.6 nozzle",
+   "vendor": "Orca_Meltingplot",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Standard 0.6 nozzle @Meltingplot MBL",
+    "filament": [
+     "Meltingplot PLA @0.6 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M140 P0 S65 ; set bed temp",
+    "G10 P0 R115 S215",
+    "",
+    "M83 ; use relative distances for extrusion",
+    "G90 ; use absolute coordinates",
+    "",
+    "M98 P\"0:/sys/meltingplot/print_start\"",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G90",
+    "G1 Z24.9 F600",
+    "M98 P\"0:/sys/meltingplot/print_end\""
+   ],
+   "pack_templates_sha256": {
+    "start": "af97b81bf26c3e28eb17f2593eb5e82ea1251c9dcf5b189cf0588319ab25666a",
+    "end": "5c58d96fc96f9f81848acbe7a85f53c449be6b6efe62eeba2796236ca260cafe"
+   }
+  },
+  "vendors/Orca_Meltingplot/models/Meltingplot_MBL_480.json#0.8": {
+   "printer": "Meltingplot MBL 480 0.8 nozzle",
+   "vendor": "Orca_Meltingplot",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.38mm Standard 0.8 nozzle @Meltingplot MBL",
+    "filament": [
+     "Meltingplot PLA @0.8 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M140 P0 S65 ; set bed temp",
+    "G10 P0 R115 S215",
+    "",
+    "M83 ; use relative distances for extrusion",
+    "G90 ; use absolute coordinates",
+    "",
+    "M98 P\"0:/sys/meltingplot/print_start\"",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G90",
+    "G1 Z24.88 F600",
+    "M98 P\"0:/sys/meltingplot/print_end\""
+   ],
+   "pack_templates_sha256": {
+    "start": "af97b81bf26c3e28eb17f2593eb5e82ea1251c9dcf5b189cf0588319ab25666a",
+    "end": "5c58d96fc96f9f81848acbe7a85f53c449be6b6efe62eeba2796236ca260cafe"
+   }
+  },
+  "vendors/Orca_Meltingplot/models/Meltingplot_MBL_480.json#1.0": {
+   "printer": "Meltingplot MBL 480 1.0 nozzle",
+   "vendor": "Orca_Meltingplot",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.48mm Optimal 1.0 nozzle @Meltingplot MBL",
+    "filament": [
+     "Meltingplot PLA @1.0 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M140 P0 S65 ; set bed temp",
+    "G10 P0 R115 S215",
+    "",
+    "M83 ; use relative distances for extrusion",
+    "G90 ; use absolute coordinates",
+    "",
+    "M98 P\"0:/sys/meltingplot/print_start\"",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G90",
+    "G1 Z25.18 F600",
+    "M98 P\"0:/sys/meltingplot/print_end\""
+   ],
+   "pack_templates_sha256": {
+    "start": "af97b81bf26c3e28eb17f2593eb5e82ea1251c9dcf5b189cf0588319ab25666a",
+    "end": "5c58d96fc96f9f81848acbe7a85f53c449be6b6efe62eeba2796236ca260cafe"
+   }
+  },
+  "vendors/Orca_Meltingplot/models/Meltingplot_MBL_480.json#1.2": {
+   "printer": "Meltingplot MBL 480 1.2 nozzle",
+   "vendor": "Orca_Meltingplot",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.56mm Optimal 1.2 nozzle @Meltingplot MBL",
+    "filament": [
+     "Meltingplot PLA"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M140 P0 S65 ; set bed temp",
+    "G10 P0 R115 S215",
+    "",
+    "M83 ; use relative distances for extrusion",
+    "G90 ; use absolute coordinates",
+    "",
+    "M98 P\"0:/sys/meltingplot/print_start\"",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G90",
+    "G1 Z25.1 F600",
+    "M98 P\"0:/sys/meltingplot/print_end\""
+   ],
+   "pack_templates_sha256": {
+    "start": "af97b81bf26c3e28eb17f2593eb5e82ea1251c9dcf5b189cf0588319ab25666a",
+    "end": "5c58d96fc96f9f81848acbe7a85f53c449be6b6efe62eeba2796236ca260cafe"
+   }
+  }
+ }
+}

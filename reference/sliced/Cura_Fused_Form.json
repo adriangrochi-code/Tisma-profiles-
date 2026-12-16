@@ -1,0 +1,30 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Fused_Form/models/FF300.json#0.4": {
+   "printer": "FF300 0.4 nozzle",
+   "vendor": "Cura_Fused_Form",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Fused_Form/models/FF600.json#0.4": {
+   "printer": "FF600 0.4 nozzle",
+   "vendor": "Cura_Fused_Form",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Fused_Form/models/FF600plus.json#0.4": {
+   "printer": "FF600plus 0.4 nozzle",
+   "vendor": "Cura_Fused_Form",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Fused_Form/models/FFSTD.json#0.4": {
+   "printer": "FFSTD 0.4 nozzle",
+   "vendor": "Cura_Fused_Form",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Fused_Form/models/FFmini.json#0.4": {
+   "printer": "FFmini 0.4 nozzle",
+   "vendor": "Cura_Fused_Form",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

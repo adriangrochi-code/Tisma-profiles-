@@ -1,0 +1,45 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_Ginger_Additive/models/Ginger_G1.json#1.2": {
+   "printer": "Ginger G1 1.2 nozzle",
+   "vendor": "Orca_Ginger_Additive",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "1.50mm Standard @Ginger G1 / Generic PLA @Ginger: not in the index of Ginger Additive",
+    "0.60mm Standard / Generic PLA @Ginger: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/Ginger Additive/machine/Ginger G1 1.2 nozzle.json's from  unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ginger_Additive/models/Ginger_G1.json#3.0": {
+   "printer": "Ginger G1 3.0 nozzle",
+   "vendor": "Orca_Ginger_Additive",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "1.50mm Standard @Ginger G1 / Generic PLA @Ginger: not in the index of Ginger Additive",
+    "1.80mm Vasemode / Generic PLA @Ginger: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/Ginger Additive/machine/Ginger G1 3.0 nozzle.json's from  unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ginger_Additive/models/Ginger_G1.json#5.0": {
+   "printer": "Ginger G1 5.0 nozzle",
+   "vendor": "Orca_Ginger_Additive",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "1.50mm Standard @Ginger G1 / Generic PLA @Ginger: not in the index of Ginger Additive",
+    "2.50mm Standard / Generic PLA @Ginger: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/Ginger Additive/machine/Ginger G1 5.0 nozzle.json's from  unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ginger_Additive/models/Ginger_G1.json#8.0": {
+   "printer": "Ginger G1 8.0 nozzle",
+   "vendor": "Orca_Ginger_Additive",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "1.50mm Standard @Ginger G1 / Generic PLA @Ginger: not in the index of Ginger Additive",
+    "4.00mm Standard / Generic PLA @Ginger: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/Ginger Additive/machine/Ginger G1 8.0 nozzle.json's from  unsupported"
+   ],
+   "status": "not sliced"
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_TinyBoy/models/TinyBoy_Fabrikator_Mini_1.5.json#0.4": {
+   "printer": "TinyBoy Fabrikator Mini 1.5 0.4 nozzle",
+   "vendor": "Cura_TinyBoy",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_TinyBoy/models/TinyBoy_RA20.json#0.3": {
+   "printer": "TinyBoy RA20 0.3 nozzle",
+   "vendor": "Cura_TinyBoy",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

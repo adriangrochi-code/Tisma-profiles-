@@ -1,0 +1,30 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Printrbot/models/Printrbot_Play.json#0.4": {
+   "printer": "Printrbot Play 0.4 nozzle",
+   "vendor": "Cura_Printrbot",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Printrbot/models/Printrbot_Play_Heated_Bed.json#0.4": {
+   "printer": "Printrbot Play (Heated Bed) 0.4 nozzle",
+   "vendor": "Cura_Printrbot",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Printrbot/models/Printrbot_Simple.json#0.4": {
+   "printer": "Printrbot Simple 0.4 nozzle",
+   "vendor": "Cura_Printrbot",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Printrbot/models/Printrbot_Simple_Maker_s_Kit_1405.json#0.4": {
+   "printer": "Printrbot Simple Maker's Kit (1405) 0.4 nozzle",
+   "vendor": "Cura_Printrbot",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Printrbot/models/Printrbot_Simple_Metal_Extended.json#0.4": {
+   "printer": "Printrbot Simple Metal Extended 0.4 nozzle",
+   "vendor": "Cura_Printrbot",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

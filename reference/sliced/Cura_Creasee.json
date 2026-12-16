@@ -1,0 +1,30 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Creasee/models/Creasee_CS20.json#0.4": {
+   "printer": "Creasee CS20 0.4 nozzle",
+   "vendor": "Cura_Creasee",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Creasee/models/Creasee_CS30.json#0.4": {
+   "printer": "Creasee CS30 0.4 nozzle",
+   "vendor": "Cura_Creasee",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Creasee/models/Creasee_CS50s_Pro.json#0.4": {
+   "printer": "Creasee CS50s Pro 0.4 nozzle",
+   "vendor": "Cura_Creasee",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Creasee/models/Creasee_Phoenix.json#0.4": {
+   "printer": "Creasee Phoenix 0.4 nozzle",
+   "vendor": "Cura_Creasee",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Creasee/models/Creasee_Skywalker.json#0.4": {
+   "printer": "Creasee Skywalker 0.4 nozzle",
+   "vendor": "Cura_Creasee",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

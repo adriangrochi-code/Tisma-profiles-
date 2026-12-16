@@ -63,17 +63,20 @@ jobs:
           TISMA_CONVERTER: source/tools/profiles/convert_orca_profiles.py
         run: python3 -m unittest discover -s tools -p 'test_*.py'
 
-      - name: Fetch the programs the bundles were converted from
+      - name: Fetch the original programs and build the bundles from them (no bundle of Tisma Slicer is read)
         run: python3 tools/fetch_sources.py sources.json upstream source/tools/profiles/convert_orca_profiles.py > upstream.args
 
       - name: Convert
-        run: python3 tools/convert.py "source/${{ steps.src.outputs.dir }}" pack --source-commit "${{ steps.src.outputs.commit }}" --uvtools uvtools --uvtools-commit "${{ steps.src.outputs.uv_commit }}" --prusa-config source/src/libslic3r/PrintConfig.cpp --tisma-converter source/tools/profiles/convert_orca_profiles.py $(cat upstream.args)
+        run: python3 tools/convert.py upstream/bundles pack --source-commit "${{ steps.src.outputs.commit }}" --uvtools uvtools --uvtools-commit "${{ steps.src.outputs.uv_commit }}" --prusa-config source/src/libslic3r/PrintConfig.cpp --tisma-converter source/tools/profiles/convert_orca_profiles.py $(cat upstream.args)
 
       - name: Check the pack
         run: python3 tools/check_pack.py pack --report pack/check.json --community community
 
       - name: Every printer's G-code as its source has it
-        run: python3 tools/check_gcode_sources.py pack upstream.args "source/${{ steps.src.outputs.dir }}" source/src/libslic3r/PrintConfig.cpp
+        run: python3 tools/check_gcode_sources.py pack upstream.args upstream/bundles upstream/prusaslicer/PrusaSlicer/src/libslic3r/PrintConfig.cpp
+
+      - name: Converted start and end G-code against the reference sliced with the original programs
+        run: python3 tools/slice_originals.py pack upstream.args upstream/bundles sliced --check-reference reference/sliced
 
       - name: Safety audit of every printer's start and end G-code (report)
         run: python3 tools/audit_gcode_safety.py pack

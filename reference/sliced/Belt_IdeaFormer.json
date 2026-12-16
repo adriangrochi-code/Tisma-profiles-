@@ -1,0 +1,15 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Belt_IdeaFormer/models/IR3_V2.json#0.4": {
+   "printer": "IdeaFormer IR3 V2 0.4 nozzle",
+   "vendor": "Belt_IdeaFormer",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/kdho77/VertexSlice",
+   "messages": [
+    "0.20mm Standard @IdeaFormer IR3 V2 / Generic PLA @IdeaFormer: not in the index of IdeaFormer",
+    "0.20mm Standard @IdeaFormer IR3 V2 / Generic PLA @IdeaFormer IR3 V2: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/VertexSlice/resources/profiles/IdeaFormer/machine/IdeaFormer IR3 V2 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/VertexSlice/resources/profiles/OrcaFilamentLibrary/filament/base/fdm_filament_common.json | Suggest cleaning t"
+   ],
+   "status": "not sliced"
+  }
+ }
+}

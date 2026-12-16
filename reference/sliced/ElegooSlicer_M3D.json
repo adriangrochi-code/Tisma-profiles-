@@ -1,0 +1,14 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/ElegooSlicer_M3D/models/M3D_Enabler_D8500_MM_Model.json#0.4": {
+   "printer": "M3D Enabler D8500 MM",
+   "vendor": "ElegooSlicer_M3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ELEGOO-3D/ElegooSlicer",
+   "messages": [
+    "0.20mm MM @D8500 / AliZ PA-CF @Orca: not in the index of M3D"
+   ],
+   "status": "not sliced"
+  }
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Magicfirm/models/MBot3D_Grid_4.json#0.4": {
+   "printer": "MBot3D Grid 4 0.4 nozzle",
+   "vendor": "Cura_Magicfirm",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

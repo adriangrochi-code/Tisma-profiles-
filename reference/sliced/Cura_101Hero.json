@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_101Hero/models/101Hero.json#0.4": {
+   "printer": "101Hero 0.4 nozzle",
+   "vendor": "Cura_101Hero",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

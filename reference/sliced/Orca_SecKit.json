@@ -1,0 +1,93 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_SecKit/models/SecKit_SK-Tank.json#0.4": {
+   "printer": "SecKit SK-Tank 0.4 nozzle",
+   "vendor": "Orca_SecKit",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @SecKit",
+    "filament": [
+     "Generic PETG @SecKit"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=240 BED_TEMP=60",
+    "G90",
+    "G92 E0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.045; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fc42f498440065dc4d02cd73adef3ef05de2f0847a25ab05a93dcda3c36d2139",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_SecKit/models/Seckit_Go3.json#0.4": {
+   "printer": "SecKit Go3 0.4 nozzle",
+   "vendor": "Orca_SecKit",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @SecKit",
+    "filament": [
+     "Generic PETG @SecKit"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=240 BED_TEMP=60",
+    "G90",
+    "G92 E0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.045; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fc42f498440065dc4d02cd73adef3ef05de2f0847a25ab05a93dcda3c36d2139",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  }
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/PapapiuLab/models/Papapiu_N1S.json#0.4": {
+   "printer": "Papapiu N1S",
+   "vendor": "PapapiuLab",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm NORMAL @Papapiu",
+    "filament": [
+     "Generic PLA @Papapiu"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64,400x300",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S0",
+    "M140 S0",
+    "PRINT_START BED=68 EXTRUDER=205",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "5850b40a4d081cef60472ecc6556c3c52885713014a816020c360cb55b28e1bc",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Two_Trees/models/Two_Trees_Bluer.json#0.4": {
+   "printer": "Two Trees Bluer 0.4 nozzle",
+   "vendor": "Cura_Two_Trees",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Two_Trees/models/Two_Trees_Bluer_Plus.json#0.4": {
+   "printer": "Two Trees Bluer Plus 0.4 nozzle",
+   "vendor": "Cura_Two_Trees",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Two_Trees/models/Two_Trees_Sapphire_Pro.json#0.4": {
+   "printer": "Two Trees Sapphire Pro 0.4 nozzle",
+   "vendor": "Cura_Two_Trees",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

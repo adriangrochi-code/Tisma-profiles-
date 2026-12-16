@@ -1,0 +1,45 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_GooFoo/models/Goofoo_Cube.json#0.4": {
+   "printer": "Goofoo Cube 0.4 nozzle",
+   "vendor": "Cura_GooFoo",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_GooFoo/models/Goofoo_E-one.json#0.4": {
+   "printer": "Goofoo E-one 0.4 nozzle",
+   "vendor": "Cura_GooFoo",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_GooFoo/models/Goofoo_Giant.json#0.4": {
+   "printer": "Goofoo Giant 0.4 nozzle",
+   "vendor": "Cura_GooFoo",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_GooFoo/models/Goofoo_Max.json#0.4": {
+   "printer": "Goofoo Max 0.4 nozzle",
+   "vendor": "Cura_GooFoo",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_GooFoo/models/Goofoo_Mido.json#0.4": {
+   "printer": "Goofoo Mido 0.4 nozzle",
+   "vendor": "Cura_GooFoo",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_GooFoo/models/Goofoo_Nova.json#0.4": {
+   "printer": "Goofoo Nova 0.4 nozzle",
+   "vendor": "Cura_GooFoo",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_GooFoo/models/Goofoo_Plus.json#0.4": {
+   "printer": "Goofoo Plus 0.4 nozzle",
+   "vendor": "Cura_GooFoo",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_GooFoo/models/Goofoo_Tiny.json#0.4": {
+   "printer": "Goofoo Tiny 0.4 nozzle",
+   "vendor": "Cura_GooFoo",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

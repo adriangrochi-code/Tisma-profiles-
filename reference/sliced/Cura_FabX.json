@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_FabX/models/FabX_Pro.json#0.4": {
+   "printer": "FabX Pro 0.4 nozzle",
+   "vendor": "Cura_FabX",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

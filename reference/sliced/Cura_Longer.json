@@ -1,0 +1,50 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Longer/models/Longer_Cube2.json#0.4": {
+   "printer": "Longer Cube2 0.4 nozzle",
+   "vendor": "Cura_Longer",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Longer/models/Longer_LK1.json#0.4": {
+   "printer": "Longer LK1 0.4 nozzle",
+   "vendor": "Cura_Longer",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Longer/models/Longer_LK1_Plus.json#0.4": {
+   "printer": "Longer LK1 Plus 0.4 nozzle",
+   "vendor": "Cura_Longer",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Longer/models/Longer_LK1_Pro.json#0.4": {
+   "printer": "Longer LK1 Pro 0.4 nozzle",
+   "vendor": "Cura_Longer",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Longer/models/Longer_LK4.json#0.4": {
+   "printer": "Longer LK4 0.4 nozzle",
+   "vendor": "Cura_Longer",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Longer/models/Longer_LK4_Pro.json#0.4": {
+   "printer": "Longer LK4 Pro 0.4 nozzle",
+   "vendor": "Cura_Longer",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Longer/models/Longer_LK4_X.json#0.4": {
+   "printer": "Longer LK4 X 0.4 nozzle",
+   "vendor": "Cura_Longer",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Longer/models/Longer_LK5.json#0.4": {
+   "printer": "Longer LK5 0.4 nozzle",
+   "vendor": "Cura_Longer",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Longer/models/Longer_LK5_Pro.json#0.4": {
+   "printer": "Longer LK5 Pro 0.4 nozzle",
+   "vendor": "Cura_Longer",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

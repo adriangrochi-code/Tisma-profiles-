@@ -1,0 +1,2534 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/RatRig/models/RatRig_V-Core-3.1_300mm.json#0.4": {
+   "printer": "RatRig V-Core-3.1-300 0.4Nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "QUALITY_0.20mm_Nozzle_0.4_VC3 / PunkFil PETG @RatRig: Error while loading config from profiles:  | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "QUALITY_0.20mm_Nozzle_0.4_VC3",
+    "filament": [
+     "GENERIC PLA @0.4 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64,400x300",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=210 EXTRUDER_OTHER_LAYER_TEMP=210 BED_TEMP=70 TOTAL_LAYER_COUNT=100 X0=129.129 Y0=129.129 X1=170.871 Y1=170.871",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "e679387863491f8232f82cad6fd4478e0fd822cf5d5b802798cefd84a3db235b",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/RatRig/models/RatRig_V-Core-3.1_300mm.json#0.5": {
+   "printer": "RatRig V-Core-3.1-300 0.5Nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "QUALITY_0.20mm_Nozzle_0.5_VC3 / PunkFil PETG @RatRig: Error while loading config from profiles:  | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "QUALITY_0.20mm_Nozzle_0.5_VC3",
+    "filament": [
+     "GENERIC PLA @0.5 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64,400x300",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=210 EXTRUDER_OTHER_LAYER_TEMP=220 BED_TEMP=70 TOTAL_LAYER_COUNT=100 X0=128.729 Y0=128.729 X1=171.271 Y1=171.271",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "e679387863491f8232f82cad6fd4478e0fd822cf5d5b802798cefd84a3db235b",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/RatRig/models/RatRig_V-Core-3.1_300mm.json#0.6": {
+   "printer": "RatRig V-Core-3.1-300 0.6Nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "QUALITY_SPEED_0.25mm_Nozzle_0.6_VC3 / PunkFil PETG @RatRig: Error while loading config from profiles:  | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "QUALITY_SPEED_0.25mm_Nozzle_0.6_VC3",
+    "filament": [
+     "GENERIC PLA @0.6 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64,400x300",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=210 EXTRUDER_OTHER_LAYER_TEMP=210 BED_TEMP=70 TOTAL_LAYER_COUNT=80 X0=128.47 Y0=128.47 X1=171.53 Y1=171.53",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "e679387863491f8232f82cad6fd4478e0fd822cf5d5b802798cefd84a3db235b",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/RatRig/models/RatRig_V-Core-3.1_400mm.json#0.4": {
+   "printer": "RatRig V-Core-3.1-400 0.4Nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "QUALITY_0.20mm_Nozzle_0.4_VC3 / PunkFil PETG @RatRig: Error while loading config from profiles:  | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "QUALITY_0.20mm_Nozzle_0.4_VC3",
+    "filament": [
+     "GENERIC PLA @0.4 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64,400x300",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=210 EXTRUDER_OTHER_LAYER_TEMP=210 BED_TEMP=70 TOTAL_LAYER_COUNT=100 X0=179.129 Y0=179.129 X1=220.871 Y1=220.871",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "e679387863491f8232f82cad6fd4478e0fd822cf5d5b802798cefd84a3db235b",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/RatRig/models/RatRig_V-Core-3.1_400mm.json#0.5": {
+   "printer": "RatRig V-Core-3.1-400 0.5Nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "QUALITY_0.20mm_Nozzle_0.5_VC3 / PunkFil PETG @RatRig: Error while loading config from profiles:  | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "QUALITY_0.20mm_Nozzle_0.5_VC3",
+    "filament": [
+     "GENERIC PLA @0.5 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64,400x300",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=210 EXTRUDER_OTHER_LAYER_TEMP=220 BED_TEMP=70 TOTAL_LAYER_COUNT=100 X0=178.729 Y0=178.729 X1=221.271 Y1=221.271",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "e679387863491f8232f82cad6fd4478e0fd822cf5d5b802798cefd84a3db235b",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/RatRig/models/RatRig_V-Core-3.1_400mm.json#0.6": {
+   "printer": "RatRig V-Core-3.1-400 0.6Nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "QUALITY_SPEED_0.25mm_Nozzle_0.6_VC3 / PunkFil PETG @RatRig: Error while loading config from profiles:  | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "QUALITY_SPEED_0.25mm_Nozzle_0.6_VC3",
+    "filament": [
+     "GENERIC PLA @0.6 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64,400x300",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=210 EXTRUDER_OTHER_LAYER_TEMP=210 BED_TEMP=70 TOTAL_LAYER_COUNT=80 X0=178.47 Y0=178.47 X1=221.53 Y1=221.53",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "e679387863491f8232f82cad6fd4478e0fd822cf5d5b802798cefd84a3db235b",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/RatRig/models/RatRig_V-Core-3.1_500mm.json#0.4": {
+   "printer": "RatRig V-Core-3.1-500 0.4Nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "QUALITY_0.20mm_Nozzle_0.4_VC3 / PunkFil PETG @RatRig: Error while loading config from profiles:  | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "QUALITY_0.20mm_Nozzle_0.4_VC3",
+    "filament": [
+     "GENERIC PLA @0.4 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64,400x300",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=210 EXTRUDER_OTHER_LAYER_TEMP=210 BED_TEMP=70 TOTAL_LAYER_COUNT=100 X0=229.129 Y0=229.129 X1=270.871 Y1=270.871",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "e679387863491f8232f82cad6fd4478e0fd822cf5d5b802798cefd84a3db235b",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/RatRig/models/RatRig_V-Core-3.1_500mm.json#0.5": {
+   "printer": "RatRig V-Core-3.1-500 0.5Nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "QUALITY_0.20mm_Nozzle_0.5_VC3 / PunkFil PETG @RatRig: Error while loading config from profiles:  | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "QUALITY_0.20mm_Nozzle_0.5_VC3",
+    "filament": [
+     "GENERIC PLA @0.5 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64,400x300",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=210 EXTRUDER_OTHER_LAYER_TEMP=220 BED_TEMP=70 TOTAL_LAYER_COUNT=100 X0=228.729 Y0=228.729 X1=271.271 Y1=271.271",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "e679387863491f8232f82cad6fd4478e0fd822cf5d5b802798cefd84a3db235b",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/RatRig/models/RatRig_V-Core-3.1_500mm.json#0.6": {
+   "printer": "RatRig V-Core-3.1-500 0.6Nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "QUALITY_SPEED_0.25mm_Nozzle_0.6_VC3 / PunkFil PETG @RatRig: Error while loading config from profiles:  | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "QUALITY_SPEED_0.25mm_Nozzle_0.6_VC3",
+    "filament": [
+     "GENERIC PLA @0.6 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64,400x300",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=210 EXTRUDER_OTHER_LAYER_TEMP=210 BED_TEMP=70 TOTAL_LAYER_COUNT=80 X0=228.47 Y0=228.47 X1=271.53 Y1=271.53",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "e679387863491f8232f82cad6fd4478e0fd822cf5d5b802798cefd84a3db235b",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/RatRig/models/RatRig_V-Minion.json#0.4": {
+   "printer": "RatRig V-Minion-180 0.4Nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "QUALITY_0.20mm_Nozzle_0.4_VM / PunkFil PETG @RatRig: Error while loading config from profiles:  | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "QUALITY_0.20mm_Nozzle_0.4_VM",
+    "filament": [
+     "GENERIC PLA @0.4 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64,400x300",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "SET_GCODE_VARIABLE MACRO=RatOS VARIABLE=relative_extrusion VALUE=True",
+    "START_PRINT EXTRUDER_TEMP=210 BED_TEMP=70",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "e794e8a0e5e8c8aa89eb6c9577093dc927a8c06542b108964954847f04afc4ae",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/RatRig/models/RatRig_V-Minion.json#0.5": {
+   "printer": "RatRig V-Minion-180 0.5Nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "QUALITY_0.20mm_Nozzle_0.5_VM / PunkFil PETG @RatRig: Error while loading config from profiles:  | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "QUALITY_0.20mm_Nozzle_0.5_VM",
+    "filament": [
+     "GENERIC PLA @0.5 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64,400x300",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "SET_GCODE_VARIABLE MACRO=RatOS VARIABLE=relative_extrusion VALUE=True",
+    "START_PRINT EXTRUDER_TEMP=210 BED_TEMP=70",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "e794e8a0e5e8c8aa89eb6c9577093dc927a8c06542b108964954847f04afc4ae",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/RatRig/models/RatRig_V-Minion.json#RatRig V-Minion-180 0.6Nozzle": {
+   "printer": "RatRig V-Minion-180 0.6Nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "QUALITY_SPEED_0.25mm_Nozzle_0.6_VM / PunkFil PETG @RatRig: Error while loading config from profiles:  | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "QUALITY_SPEED_0.25mm_Nozzle_0.6_VM",
+    "filament": [
+     "GENERIC PLA @0.6 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64,400x300",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "SET_GCODE_VARIABLE MACRO=RatOS VARIABLE=relative_extrusion VALUE=True",
+    "START_PRINT EXTRUDER_TEMP=210 BED_TEMP=70",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "e794e8a0e5e8c8aa89eb6c9577093dc927a8c06542b108964954847f04afc4ae",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_300x300_CoreXY.json#0.4": {
+   "printer": "V-Core 4.0 300x300 CoreXY 0.4mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_300_XY 0.4",
+    "filament": [
+     "GENERIC PLA @0.4 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=210 EXTRUDER_OTHER_LAYER_TEMP=210 BED_TEMP=70 TOTAL_LAYER_COUNT=100 X0=129.129 Y0=129.129 X1=170.871 Y1=170.871",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.035",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "e679387863491f8232f82cad6fd4478e0fd822cf5d5b802798cefd84a3db235b",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_300x300_CoreXY.json#0.5": {
+   "printer": "V-Core 4.0 300x300 CoreXY 0.5mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_300_XY 0.5",
+    "filament": [
+     "GENERIC PLA @0.5 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=210 EXTRUDER_OTHER_LAYER_TEMP=220 BED_TEMP=70 TOTAL_LAYER_COUNT=100 X0=129.029 Y0=129.029 X1=170.971 Y1=170.971",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.035",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "e679387863491f8232f82cad6fd4478e0fd822cf5d5b802798cefd84a3db235b",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_300x300_CoreXY.json#0.6": {
+   "printer": "V-Core 4.0 300x300 CoreXY 0.6mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_300_XY 0.6",
+    "filament": [
+     "GENERIC PLA @0.6 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=210 EXTRUDER_OTHER_LAYER_TEMP=210 BED_TEMP=70 TOTAL_LAYER_COUNT=100 X0=128.769 Y0=128.769 X1=171.231 Y1=171.231",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.025",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "e679387863491f8232f82cad6fd4478e0fd822cf5d5b802798cefd84a3db235b",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_300x300_Hybrid.json#0.4": {
+   "printer": "V-Core 4.0 300x300 Hybrid 0.4mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_300_HY 0.4",
+    "filament": [
+     "GENERIC PLA @0.4 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=210 EXTRUDER_OTHER_LAYER_TEMP=210 BED_TEMP=70 TOTAL_LAYER_COUNT=100 X0=129.129 Y0=129.129 X1=170.871 Y1=170.871",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "e679387863491f8232f82cad6fd4478e0fd822cf5d5b802798cefd84a3db235b",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_300x300_Hybrid.json#0.5": {
+   "printer": "V-Core 4.0 300x300 Hybrid 0.5mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_300_HY 0.5",
+    "filament": [
+     "GENERIC PLA @0.5 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=210 EXTRUDER_OTHER_LAYER_TEMP=220 BED_TEMP=70 TOTAL_LAYER_COUNT=100 X0=129.029 Y0=129.029 X1=170.971 Y1=170.971",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "e679387863491f8232f82cad6fd4478e0fd822cf5d5b802798cefd84a3db235b",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_300x300_Hybrid.json#0.6": {
+   "printer": "V-Core 4.0 300x300 Hybrid 0.6mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_300_HY 0.6",
+    "filament": [
+     "GENERIC PLA @0.6 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=210 EXTRUDER_OTHER_LAYER_TEMP=210 BED_TEMP=70 TOTAL_LAYER_COUNT=100 X0=128.769 Y0=128.769 X1=171.231 Y1=171.231",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.023",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "e679387863491f8232f82cad6fd4478e0fd822cf5d5b802798cefd84a3db235b",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_300x300_IDEX.json#0.4": {
+   "printer": "V-Core 4.0 300x300 IDEX 0.4mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_300_IDEX 0.4",
+    "filament": [
+     "GENERIC PLA @0.4 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    ";RATOS_HINT:ALREADY_POSITIONED_FOR_IDEX",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "START_PRINT EXTRUDER_TEMP=210,210 EXTRUDER_OTHER_LAYER_TEMP=210,210 BED_TEMP=70 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=129.129 Y0=129.129 X1=170.871 Y1=170.871",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.035",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    ";Filament-specific end gcode",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f5b067814bd991d0ea5a1f85b19c48cf982d0c0519dc0430d15542dceea5a041",
+    "end": "1ebfe83fd83240fec1e1fbc68f16676f127d37e51adc7e870a3ec59fde3c769e"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_300x300_IDEX.json#0.5": {
+   "printer": "V-Core 4.0 300x300 IDEX 0.5mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_300_IDEX 0.5",
+    "filament": [
+     "GENERIC PLA @0.5 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    ";RATOS_HINT:ALREADY_POSITIONED_FOR_IDEX",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "START_PRINT EXTRUDER_TEMP=210,210 EXTRUDER_OTHER_LAYER_TEMP=220,220 BED_TEMP=70 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=129.029 Y0=129.029 X1=170.971 Y1=170.971",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.035",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f5b067814bd991d0ea5a1f85b19c48cf982d0c0519dc0430d15542dceea5a041",
+    "end": "1ebfe83fd83240fec1e1fbc68f16676f127d37e51adc7e870a3ec59fde3c769e"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_300x300_IDEX.json#0.6": {
+   "printer": "V-Core 4.0 300x300 IDEX 0.6mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_300_IDEX 0.6",
+    "filament": [
+     "GENERIC PLA @0.6 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    ";RATOS_HINT:ALREADY_POSITIONED_FOR_IDEX",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "START_PRINT EXTRUDER_TEMP=210,210 EXTRUDER_OTHER_LAYER_TEMP=210,210 BED_TEMP=70 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=128.769 Y0=128.769 X1=171.231 Y1=171.231",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.025",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    ";Filament-specific end gcode",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f5b067814bd991d0ea5a1f85b19c48cf982d0c0519dc0430d15542dceea5a041",
+    "end": "1ebfe83fd83240fec1e1fbc68f16676f127d37e51adc7e870a3ec59fde3c769e"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_300x300_IDEX_Copy.json#0.4": {
+   "printer": "V-Core 4.0 300x300 IDEX Copy 0.4mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_300_IDEX 0.4",
+    "filament": [
+     "GENERIC PLA @0.4 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "MAYBE_HOME",
+    "IDEX_COPY",
+    "START_PRINT EXTRUDER_TEMP=210,210 EXTRUDER_OTHER_LAYER_TEMP=210,210 BED_TEMP=70 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=54.1288 Y0=129.129 X1=95.8712 Y1=170.871",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.035",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "0b54a9f8bac5a347ed7f210d0a2629fba374c99a2a004d8bf38425f0f2b6dc4f",
+    "end": "1ebfe83fd83240fec1e1fbc68f16676f127d37e51adc7e870a3ec59fde3c769e"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_300x300_IDEX_Copy.json#0.5": {
+   "printer": "V-Core 4.0 300x300 IDEX Copy 0.5mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_300_IDEX 0.5",
+    "filament": [
+     "GENERIC PLA @0.5 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "MAYBE_HOME",
+    "IDEX_COPY",
+    "START_PRINT EXTRUDER_TEMP=210,210 EXTRUDER_OTHER_LAYER_TEMP=220,220 BED_TEMP=70 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=54.0288 Y0=129.029 X1=95.9712 Y1=170.971",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.035",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "0b54a9f8bac5a347ed7f210d0a2629fba374c99a2a004d8bf38425f0f2b6dc4f",
+    "end": "1ebfe83fd83240fec1e1fbc68f16676f127d37e51adc7e870a3ec59fde3c769e"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_300x300_IDEX_Copy.json#0.6": {
+   "printer": "V-Core 4.0 300x300 IDEX Copy 0.6mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_300_IDEX 0.6",
+    "filament": [
+     "GENERIC PLA @0.6 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "MAYBE_HOME",
+    "IDEX_COPY",
+    "START_PRINT EXTRUDER_TEMP=210,210 EXTRUDER_OTHER_LAYER_TEMP=210,210 BED_TEMP=70 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=53.7688 Y0=128.769 X1=96.2312 Y1=171.231",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.025",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "0b54a9f8bac5a347ed7f210d0a2629fba374c99a2a004d8bf38425f0f2b6dc4f",
+    "end": "1ebfe83fd83240fec1e1fbc68f16676f127d37e51adc7e870a3ec59fde3c769e"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_300x300_IDEX_Mirror.json#0.4": {
+   "printer": "V-Core 4.0 300x300 IDEX Mirror 0.4mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_300_IDEX 0.4",
+    "filament": [
+     "GENERIC PLA @0.4 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "MAYBE_HOME",
+    "IDEX_MIRROR",
+    "START_PRINT EXTRUDER_TEMP=210,210 EXTRUDER_OTHER_LAYER_TEMP=210,210 BED_TEMP=70 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=40.3788 Y0=129.129 X1=82.1212 Y1=170.871",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.035",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "766c80c56c73f749e719a354cc1a9cbffcd94bf55c2621c953c1da7e6c675eba",
+    "end": "1ebfe83fd83240fec1e1fbc68f16676f127d37e51adc7e870a3ec59fde3c769e"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_300x300_IDEX_Mirror.json#0.5": {
+   "printer": "V-Core 4.0 300x300 IDEX Mirror 0.5mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_300_IDEX 0.5",
+    "filament": [
+     "GENERIC PLA @0.5 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "MAYBE_HOME",
+    "IDEX_MIRROR",
+    "START_PRINT EXTRUDER_TEMP=210,210 EXTRUDER_OTHER_LAYER_TEMP=220,220 BED_TEMP=70 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=40.2788 Y0=129.029 X1=82.2212 Y1=170.971",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.035",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "766c80c56c73f749e719a354cc1a9cbffcd94bf55c2621c953c1da7e6c675eba",
+    "end": "1ebfe83fd83240fec1e1fbc68f16676f127d37e51adc7e870a3ec59fde3c769e"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_300x300_IDEX_Mirror.json#0.6": {
+   "printer": "V-Core 4.0 300x300 IDEX Mirror 0.6mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_300_IDEX 0.6",
+    "filament": [
+     "GENERIC PLA @0.6 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "MAYBE_HOME",
+    "IDEX_MIRROR",
+    "START_PRINT EXTRUDER_TEMP=210,210 EXTRUDER_OTHER_LAYER_TEMP=210,210 BED_TEMP=70 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=40.0188 Y0=128.769 X1=82.4812 Y1=171.231",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.025",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "766c80c56c73f749e719a354cc1a9cbffcd94bf55c2621c953c1da7e6c675eba",
+    "end": "1ebfe83fd83240fec1e1fbc68f16676f127d37e51adc7e870a3ec59fde3c769e"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_400x400_CoreXY.json#0.4": {
+   "printer": "V-Core 4.0 400x400 CoreXY 0.4mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_400_XY 0.4",
+    "filament": [
+     "GENERIC PLA @0.4 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=210 EXTRUDER_OTHER_LAYER_TEMP=210 BED_TEMP=70 TOTAL_LAYER_COUNT=100 X0=179.129 Y0=179.129 X1=220.871 Y1=220.871",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.038",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "e679387863491f8232f82cad6fd4478e0fd822cf5d5b802798cefd84a3db235b",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_400x400_CoreXY.json#0.5": {
+   "printer": "V-Core 4.0 400x400 CoreXY 0.5mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_400_XY 0.5",
+    "filament": [
+     "GENERIC PLA @0.5 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=210 EXTRUDER_OTHER_LAYER_TEMP=220 BED_TEMP=70 TOTAL_LAYER_COUNT=100 X0=179.029 Y0=179.029 X1=220.971 Y1=220.971",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.038",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "e679387863491f8232f82cad6fd4478e0fd822cf5d5b802798cefd84a3db235b",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_400x400_CoreXY.json#0.6": {
+   "printer": "V-Core 4.0 400x400 CoreXY 0.6mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_400_XY 0.6",
+    "filament": [
+     "GENERIC PLA @0.6 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=210 EXTRUDER_OTHER_LAYER_TEMP=210 BED_TEMP=70 TOTAL_LAYER_COUNT=100 X0=178.769 Y0=178.769 X1=221.231 Y1=221.231",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "e679387863491f8232f82cad6fd4478e0fd822cf5d5b802798cefd84a3db235b",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_400x400_Hybrid.json#0.4": {
+   "printer": "V-Core 4.0 400x400 Hybrid 0.4mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_400_HY 0.4",
+    "filament": [
+     "GENERIC PLA @0.4 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=210 EXTRUDER_OTHER_LAYER_TEMP=210 BED_TEMP=70 TOTAL_LAYER_COUNT=100 X0=179.129 Y0=179.129 X1=220.871 Y1=220.871",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.035",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "e679387863491f8232f82cad6fd4478e0fd822cf5d5b802798cefd84a3db235b",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_400x400_Hybrid.json#0.5": {
+   "printer": "V-Core 4.0 400x400 Hybrid 0.5mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_400_HY 0.5",
+    "filament": [
+     "GENERIC PLA @0.5 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=210 EXTRUDER_OTHER_LAYER_TEMP=220 BED_TEMP=70 TOTAL_LAYER_COUNT=100 X0=179.029 Y0=179.029 X1=220.971 Y1=220.971",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.035",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "e679387863491f8232f82cad6fd4478e0fd822cf5d5b802798cefd84a3db235b",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_400x400_Hybrid.json#0.6": {
+   "printer": "V-Core 4.0 400x400 Hybrid 0.6mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_400_HY 0.6",
+    "filament": [
+     "GENERIC PLA @0.6 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=210 EXTRUDER_OTHER_LAYER_TEMP=210 BED_TEMP=70 TOTAL_LAYER_COUNT=100 X0=178.769 Y0=178.769 X1=221.231 Y1=221.231",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.025",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "e679387863491f8232f82cad6fd4478e0fd822cf5d5b802798cefd84a3db235b",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_400x400_IDEX.json#0.4": {
+   "printer": "V-Core 4.0 400x400 IDEX 0.4mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_400_IDEX 0.4",
+    "filament": [
+     "GENERIC PLA @0.4 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    ";RATOS_HINT:ALREADY_POSITIONED_FOR_IDEX",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "START_PRINT EXTRUDER_TEMP=210,210 EXTRUDER_OTHER_LAYER_TEMP=210,210 BED_TEMP=70 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=179.129 Y0=179.129 X1=220.871 Y1=220.871",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.038",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    ";Filament-specific end gcode",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f5b067814bd991d0ea5a1f85b19c48cf982d0c0519dc0430d15542dceea5a041",
+    "end": "1ebfe83fd83240fec1e1fbc68f16676f127d37e51adc7e870a3ec59fde3c769e"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_400x400_IDEX.json#0.5": {
+   "printer": "V-Core 4.0 400x400 IDEX 0.5mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_400_IDEX 0.5",
+    "filament": [
+     "GENERIC PLA @0.5 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    ";RATOS_HINT:ALREADY_POSITIONED_FOR_IDEX",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "START_PRINT EXTRUDER_TEMP=210,210 EXTRUDER_OTHER_LAYER_TEMP=220,220 BED_TEMP=70 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=179.029 Y0=179.029 X1=220.971 Y1=220.971",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.038",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f5b067814bd991d0ea5a1f85b19c48cf982d0c0519dc0430d15542dceea5a041",
+    "end": "1ebfe83fd83240fec1e1fbc68f16676f127d37e51adc7e870a3ec59fde3c769e"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_400x400_IDEX.json#0.6": {
+   "printer": "V-Core 4.0 400x400 IDEX 0.6mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_400_IDEX 0.6",
+    "filament": [
+     "GENERIC PLA @0.6 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    ";RATOS_HINT:ALREADY_POSITIONED_FOR_IDEX",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "START_PRINT EXTRUDER_TEMP=210,210 EXTRUDER_OTHER_LAYER_TEMP=210,210 BED_TEMP=70 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=178.769 Y0=178.769 X1=221.231 Y1=221.231",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    ";Filament-specific end gcode",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f5b067814bd991d0ea5a1f85b19c48cf982d0c0519dc0430d15542dceea5a041",
+    "end": "1ebfe83fd83240fec1e1fbc68f16676f127d37e51adc7e870a3ec59fde3c769e"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_400x400_IDEX_Copy.json#0.4": {
+   "printer": "V-Core 4.0 400x400 IDEX Copy 0.4mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_400_IDEX 0.4",
+    "filament": [
+     "GENERIC PLA @0.4 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "MAYBE_HOME",
+    "IDEX_COPY",
+    "START_PRINT EXTRUDER_TEMP=210,210 EXTRUDER_OTHER_LAYER_TEMP=210,210 BED_TEMP=70 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=79.1288 Y0=179.129 X1=120.871 Y1=220.871",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.038",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "0b54a9f8bac5a347ed7f210d0a2629fba374c99a2a004d8bf38425f0f2b6dc4f",
+    "end": "1ebfe83fd83240fec1e1fbc68f16676f127d37e51adc7e870a3ec59fde3c769e"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_400x400_IDEX_Copy.json#0.5": {
+   "printer": "V-Core 4.0 400x400 IDEX Copy 0.5mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_400_IDEX 0.5",
+    "filament": [
+     "GENERIC PLA @0.5 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "MAYBE_HOME",
+    "IDEX_COPY",
+    "START_PRINT EXTRUDER_TEMP=210,210 EXTRUDER_OTHER_LAYER_TEMP=220,220 BED_TEMP=70 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=79.0288 Y0=179.029 X1=120.971 Y1=220.971",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.038",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "0b54a9f8bac5a347ed7f210d0a2629fba374c99a2a004d8bf38425f0f2b6dc4f",
+    "end": "1ebfe83fd83240fec1e1fbc68f16676f127d37e51adc7e870a3ec59fde3c769e"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_400x400_IDEX_Copy.json#0.6": {
+   "printer": "V-Core 4.0 400x400 IDEX Copy 0.6mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_400_IDEX 0.6",
+    "filament": [
+     "GENERIC PLA @0.6 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "MAYBE_HOME",
+    "IDEX_COPY",
+    "START_PRINT EXTRUDER_TEMP=210,210 EXTRUDER_OTHER_LAYER_TEMP=210,210 BED_TEMP=70 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=78.7688 Y0=178.769 X1=121.231 Y1=221.231",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "0b54a9f8bac5a347ed7f210d0a2629fba374c99a2a004d8bf38425f0f2b6dc4f",
+    "end": "1ebfe83fd83240fec1e1fbc68f16676f127d37e51adc7e870a3ec59fde3c769e"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_400x400_IDEX_Mirror.json#0.4": {
+   "printer": "V-Core 4.0 400x400 IDEX Mirror 0.4mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_400_IDEX 0.4",
+    "filament": [
+     "GENERIC PLA @0.4 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "MAYBE_HOME",
+    "IDEX_MIRROR",
+    "START_PRINT EXTRUDER_TEMP=210,210 EXTRUDER_OTHER_LAYER_TEMP=210,210 BED_TEMP=70 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=65.3788 Y0=179.129 X1=107.121 Y1=220.871",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.038",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "766c80c56c73f749e719a354cc1a9cbffcd94bf55c2621c953c1da7e6c675eba",
+    "end": "1ebfe83fd83240fec1e1fbc68f16676f127d37e51adc7e870a3ec59fde3c769e"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_400x400_IDEX_Mirror.json#0.5": {
+   "printer": "V-Core 4.0 400x400 IDEX Mirror 0.5mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_400_IDEX 0.5",
+    "filament": [
+     "GENERIC PLA @0.5 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "MAYBE_HOME",
+    "IDEX_MIRROR",
+    "START_PRINT EXTRUDER_TEMP=210,210 EXTRUDER_OTHER_LAYER_TEMP=220,220 BED_TEMP=70 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=65.2788 Y0=179.029 X1=107.221 Y1=220.971",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.038",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "766c80c56c73f749e719a354cc1a9cbffcd94bf55c2621c953c1da7e6c675eba",
+    "end": "1ebfe83fd83240fec1e1fbc68f16676f127d37e51adc7e870a3ec59fde3c769e"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_400x400_IDEX_Mirror.json#0.6": {
+   "printer": "V-Core 4.0 400x400 IDEX Mirror 0.6mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_400_IDEX 0.6",
+    "filament": [
+     "GENERIC PLA @0.6 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "MAYBE_HOME",
+    "IDEX_MIRROR",
+    "START_PRINT EXTRUDER_TEMP=210,210 EXTRUDER_OTHER_LAYER_TEMP=210,210 BED_TEMP=70 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=65.0188 Y0=178.769 X1=107.481 Y1=221.231",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "766c80c56c73f749e719a354cc1a9cbffcd94bf55c2621c953c1da7e6c675eba",
+    "end": "1ebfe83fd83240fec1e1fbc68f16676f127d37e51adc7e870a3ec59fde3c769e"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_500x500_CoreXY.json#0.4": {
+   "printer": "V-Core 4.0 500x500 CoreXY 0.4mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_500_XY 0.4",
+    "filament": [
+     "GENERIC PLA @0.4 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=210 EXTRUDER_OTHER_LAYER_TEMP=210 BED_TEMP=70 TOTAL_LAYER_COUNT=100 X0=229.129 Y0=229.129 X1=270.871 Y1=270.871",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.04",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "e679387863491f8232f82cad6fd4478e0fd822cf5d5b802798cefd84a3db235b",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_500x500_CoreXY.json#0.5": {
+   "printer": "V-Core 4.0 500x500 CoreXY 0.5mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_500_XY 0.5",
+    "filament": [
+     "GENERIC PLA @0.5 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=210 EXTRUDER_OTHER_LAYER_TEMP=220 BED_TEMP=70 TOTAL_LAYER_COUNT=100 X0=229.029 Y0=229.029 X1=270.971 Y1=270.971",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.04",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "e679387863491f8232f82cad6fd4478e0fd822cf5d5b802798cefd84a3db235b",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_500x500_CoreXY.json#0.6": {
+   "printer": "V-Core 4.0 500x500 CoreXY 0.6mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_500_XY 0.6",
+    "filament": [
+     "GENERIC PLA @0.6 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=210 EXTRUDER_OTHER_LAYER_TEMP=210 BED_TEMP=70 TOTAL_LAYER_COUNT=100 X0=228.769 Y0=228.769 X1=271.231 Y1=271.231",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.035",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "e679387863491f8232f82cad6fd4478e0fd822cf5d5b802798cefd84a3db235b",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_500x500_Hybrid.json#0.4": {
+   "printer": "V-Core 4.0 500x500 Hybrid 0.4mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_500_HY 0.4",
+    "filament": [
+     "GENERIC PLA @0.4 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=210 EXTRUDER_OTHER_LAYER_TEMP=210 BED_TEMP=70 TOTAL_LAYER_COUNT=100 X0=229.129 Y0=229.129 X1=270.871 Y1=270.871",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.037",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "e679387863491f8232f82cad6fd4478e0fd822cf5d5b802798cefd84a3db235b",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_500x500_Hybrid.json#0.5": {
+   "printer": "V-Core 4.0 500x500 Hybrid 0.5mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_500_HY 0.5",
+    "filament": [
+     "GENERIC PLA @0.5 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=210 EXTRUDER_OTHER_LAYER_TEMP=220 BED_TEMP=70 TOTAL_LAYER_COUNT=100 X0=229.029 Y0=229.029 X1=270.971 Y1=270.971",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.037",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "e679387863491f8232f82cad6fd4478e0fd822cf5d5b802798cefd84a3db235b",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_500x500_Hybrid.json#0.6": {
+   "printer": "V-Core 4.0 500x500 Hybrid 0.6mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_500_HY 0.6",
+    "filament": [
+     "GENERIC PLA @0.6 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=210 EXTRUDER_OTHER_LAYER_TEMP=210 BED_TEMP=70 TOTAL_LAYER_COUNT=100 X0=228.769 Y0=228.769 X1=271.231 Y1=271.231",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.025",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "e679387863491f8232f82cad6fd4478e0fd822cf5d5b802798cefd84a3db235b",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_500x500_IDEX.json#0.4": {
+   "printer": "V-Core 4.0 500x500 IDEX 0.4mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_500_IDEX 0.4",
+    "filament": [
+     "GENERIC PLA @0.4 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    ";RATOS_HINT:ALREADY_POSITIONED_FOR_IDEX",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "START_PRINT EXTRUDER_TEMP=210,210 EXTRUDER_OTHER_LAYER_TEMP=210,210 BED_TEMP=70 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=229.129 Y0=229.129 X1=270.871 Y1=270.871",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.04",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    ";Filament-specific end gcode",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f5b067814bd991d0ea5a1f85b19c48cf982d0c0519dc0430d15542dceea5a041",
+    "end": "1ebfe83fd83240fec1e1fbc68f16676f127d37e51adc7e870a3ec59fde3c769e"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_500x500_IDEX.json#0.5": {
+   "printer": "V-Core 4.0 500x500 IDEX 0.5mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_500_IDEX 0.5",
+    "filament": [
+     "GENERIC PLA @0.5 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    ";RATOS_HINT:ALREADY_POSITIONED_FOR_IDEX",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "START_PRINT EXTRUDER_TEMP=210,210 EXTRUDER_OTHER_LAYER_TEMP=220,220 BED_TEMP=70 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=229.029 Y0=229.029 X1=270.971 Y1=270.971",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.04",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f5b067814bd991d0ea5a1f85b19c48cf982d0c0519dc0430d15542dceea5a041",
+    "end": "1ebfe83fd83240fec1e1fbc68f16676f127d37e51adc7e870a3ec59fde3c769e"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_500x500_IDEX.json#0.6": {
+   "printer": "V-Core 4.0 500x500 IDEX 0.6mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_500_IDEX 0.6",
+    "filament": [
+     "GENERIC PLA @0.6 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    ";RATOS_HINT:ALREADY_POSITIONED_FOR_IDEX",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "START_PRINT EXTRUDER_TEMP=210,210 EXTRUDER_OTHER_LAYER_TEMP=210,210 BED_TEMP=70 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=228.769 Y0=228.769 X1=271.231 Y1=271.231",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.035",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    ";Filament-specific end gcode",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f5b067814bd991d0ea5a1f85b19c48cf982d0c0519dc0430d15542dceea5a041",
+    "end": "1ebfe83fd83240fec1e1fbc68f16676f127d37e51adc7e870a3ec59fde3c769e"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_500x500_IDEX_Copy.json#0.4": {
+   "printer": "V-Core 4.0 500x500 IDEX Copy 0.4mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_500_IDEX 0.4",
+    "filament": [
+     "GENERIC PLA @0.4 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "MAYBE_HOME",
+    "IDEX_COPY",
+    "START_PRINT EXTRUDER_TEMP=210,210 EXTRUDER_OTHER_LAYER_TEMP=210,210 BED_TEMP=70 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=104.129 Y0=229.129 X1=145.871 Y1=270.871",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.04",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "0b54a9f8bac5a347ed7f210d0a2629fba374c99a2a004d8bf38425f0f2b6dc4f",
+    "end": "1ebfe83fd83240fec1e1fbc68f16676f127d37e51adc7e870a3ec59fde3c769e"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_500x500_IDEX_Copy.json#0.5": {
+   "printer": "V-Core 4.0 500x500 IDEX Copy 0.5mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_500_IDEX 0.5",
+    "filament": [
+     "GENERIC PLA @0.5 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "MAYBE_HOME",
+    "IDEX_COPY",
+    "START_PRINT EXTRUDER_TEMP=210,210 EXTRUDER_OTHER_LAYER_TEMP=220,220 BED_TEMP=70 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=104.029 Y0=229.029 X1=145.971 Y1=270.971",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.04",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "0b54a9f8bac5a347ed7f210d0a2629fba374c99a2a004d8bf38425f0f2b6dc4f",
+    "end": "1ebfe83fd83240fec1e1fbc68f16676f127d37e51adc7e870a3ec59fde3c769e"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_500x500_IDEX_Copy.json#0.6": {
+   "printer": "V-Core 4.0 500x500 IDEX Copy 0.6mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_500_IDEX 0.6",
+    "filament": [
+     "GENERIC PLA @0.6 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "MAYBE_HOME",
+    "IDEX_COPY",
+    "START_PRINT EXTRUDER_TEMP=210,210 EXTRUDER_OTHER_LAYER_TEMP=210,210 BED_TEMP=70 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=103.769 Y0=228.769 X1=146.231 Y1=271.231",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.035",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "0b54a9f8bac5a347ed7f210d0a2629fba374c99a2a004d8bf38425f0f2b6dc4f",
+    "end": "1ebfe83fd83240fec1e1fbc68f16676f127d37e51adc7e870a3ec59fde3c769e"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_500x500_IDEX_Mirror.json#0.4": {
+   "printer": "V-Core 4.0 500x500 IDEX Mirror 0.4mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_500_IDEX 0.4",
+    "filament": [
+     "GENERIC PLA @0.4 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "MAYBE_HOME",
+    "IDEX_MIRROR",
+    "START_PRINT EXTRUDER_TEMP=210,210 EXTRUDER_OTHER_LAYER_TEMP=210,210 BED_TEMP=70 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=90.3788 Y0=229.129 X1=132.121 Y1=270.871",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.04",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "766c80c56c73f749e719a354cc1a9cbffcd94bf55c2621c953c1da7e6c675eba",
+    "end": "1ebfe83fd83240fec1e1fbc68f16676f127d37e51adc7e870a3ec59fde3c769e"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_500x500_IDEX_Mirror.json#0.5": {
+   "printer": "V-Core 4.0 500x500 IDEX Mirror 0.5mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_500_IDEX 0.5",
+    "filament": [
+     "GENERIC PLA @0.5 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "MAYBE_HOME",
+    "IDEX_MIRROR",
+    "START_PRINT EXTRUDER_TEMP=210,210 EXTRUDER_OTHER_LAYER_TEMP=220,220 BED_TEMP=70 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=90.2788 Y0=229.029 X1=132.221 Y1=270.971",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.04",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "766c80c56c73f749e719a354cc1a9cbffcd94bf55c2621c953c1da7e6c675eba",
+    "end": "1ebfe83fd83240fec1e1fbc68f16676f127d37e51adc7e870a3ec59fde3c769e"
+   }
+  },
+  "vendors/RatRig/models/V-Core_4.0_500x500_IDEX_Mirror.json#0.6": {
+   "printer": "V-Core 4.0 500x500 IDEX Mirror 0.6mm nozzle",
+   "vendor": "RatRig",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 QUALITY / PunkFil PETG @RatRig: Error while loading config from profiles:  | Print profile '0.2 QUALITY' wasn't found. | Material profile 'PunkFil PETG @RatRig' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2 QUALITY @ VC4_500_IDEX 0.6",
+    "filament": [
+     "GENERIC PLA @0.6 V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "MAYBE_HOME",
+    "IDEX_MIRROR",
+    "START_PRINT EXTRUDER_TEMP=210,210 EXTRUDER_OTHER_LAYER_TEMP=210,210 BED_TEMP=70 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=90.0188 Y0=228.769 X1=132.481 Y1=271.231",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.035",
+    "M107"
+   ],
+   "end": [
+    ";Filament-specific end gcode",
+    "SET_GCODE_OFFSET X=0 MOVE=0",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "766c80c56c73f749e719a354cc1a9cbffcd94bf55c2621c953c1da7e6c675eba",
+    "end": "1ebfe83fd83240fec1e1fbc68f16676f127d37e51adc7e870a3ec59fde3c769e"
+   }
+  }
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Anet/models/Anet_A2.json#0.4": {
+   "printer": "Anet A2 0.4 nozzle",
+   "vendor": "Cura_Anet",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Anet/models/Anet_A2_Plus.json#0.4": {
+   "printer": "Anet A2 Plus 0.4 nozzle",
+   "vendor": "Cura_Anet",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Anet/models/Anet_A6.json#0.4": {
+   "printer": "Anet A6 0.4 nozzle",
+   "vendor": "Cura_Anet",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Anet/models/Anet_A8.json#0.4": {
+   "printer": "Anet A8 0.4 nozzle",
+   "vendor": "Cura_Anet",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Anet/models/Anet_A8_Plus.json#0.4": {
+   "printer": "Anet A8 Plus 0.4 nozzle",
+   "vendor": "Cura_Anet",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Anet/models/Anet_E10.json#0.4": {
+   "printer": "Anet E10 0.4 nozzle",
+   "vendor": "Cura_Anet",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Anet/models/Anet_E12.json#0.4": {
+   "printer": "Anet E12 0.4 nozzle",
+   "vendor": "Cura_Anet",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Anet/models/Anet_E16.json#0.4": {
+   "printer": "Anet E16 0.4 nozzle",
+   "vendor": "Cura_Anet",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Anet/models/Anet_ET4.json#0.4": {
+   "printer": "Anet ET4 0.4 nozzle",
+   "vendor": "Cura_Anet",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Anet/models/Anet_ET4_Pro.json#0.4": {
+   "printer": "Anet ET4 Pro 0.4 nozzle",
+   "vendor": "Cura_Anet",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Anet/models/Anet_ET4_X.json#0.4": {
+   "printer": "Anet ET4 X 0.4 nozzle",
+   "vendor": "Cura_Anet",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Anet/models/Anet_ET5.json#0.4": {
+   "printer": "Anet ET5 0.4 nozzle",
+   "vendor": "Cura_Anet",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Anet/models/Anet_ET5_X.json#0.4": {
+   "printer": "Anet ET5 X 0.4 nozzle",
+   "vendor": "Cura_Anet",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

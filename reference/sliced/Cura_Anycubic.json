@@ -1,0 +1,20 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Anycubic/models/Anycubic_4Max.json#0.4": {
+   "printer": "Anycubic 4Max 0.4 nozzle",
+   "vendor": "Cura_Anycubic",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Anycubic/models/Anycubic_Kobra_Go.json#0.4": {
+   "printer": "Anycubic Kobra Go 0.4 nozzle",
+   "vendor": "Cura_Anycubic",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Anycubic/models/Anycubic_Kossel_Pulley.json#0.4": {
+   "printer": "Anycubic Kossel Pulley 0.4 nozzle",
+   "vendor": "Cura_Anycubic",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

@@ -1,0 +1,349 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/FLSun/models/FLSun_Q5.json#0.4": {
+   "printer": "FLSun Q5",
+   "vendor": "FLSun",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm QUALITY @FLSUN",
+    "filament": [
+     "Generic PLA @FLSUN"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,200x200",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    ";STARTGCODE",
+    "M117 Initializing",
+    "; G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M107",
+    "G28 ;Home",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M104 S205 ; set extruder temp",
+    "M109 S205 ; wait for extruder temp",
+    "",
+    "G92 E0",
+    "G1 X-98 Y0 Z0.2 F4000 ; move to arc start",
+    "G3 X0 Y-98 I98 Z0.2 E40 F400 ; lay arc stripe 90deg",
+    "G0 Z1 ",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    ";M900 K0.22 ; Linear Advance 1.5",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "M107",
+    "M104 S0",
+    "M140 S0",
+    "G92 E1",
+    "G1 E-1 F300",
+    "G28 X0 Y0",
+    ";M84",
+    "M18 S180 ;disable motors after 180s"
+   ],
+   "pack_templates_sha256": {
+    "start": "cf78d186e2bfea365200a3ef5defac37fd145b4da1c3299db13fd9c3167b86a6",
+    "end": "f798a7e9ba920242b4f494491c42fb38fc417b7fe22313767987f8662a6e86b0"
+   }
+  },
+  "vendors/FLSun/models/FLSun_Q5.json#0.6": {
+   "printer": "FLSun Q5 0.6 nozzle",
+   "vendor": "FLSun",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm QUALITY @0.6 nozzle FLSUN",
+    "filament": [
+     "Generic PLA @FLSUN"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,200x200",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    ";STARTGCODE",
+    "M117 Initializing",
+    "; G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M107",
+    "G28 ;Home",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M104 S205 ; set extruder temp",
+    "M109 S205 ; wait for extruder temp",
+    "",
+    "G92 E0",
+    "G1 X-98 Y0 Z0.2 F4000 ; move to arc start",
+    "G3 X0 Y-98 I98 Z0.2 E40 F400 ; lay arc stripe 90deg",
+    "G0 Z1 ",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    ";M900 K0.12 ; Linear Advance 1.5",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "M107",
+    "M104 S0",
+    "M140 S0",
+    "G92 E1",
+    "G1 E-1 F300",
+    "G28 X0 Y0",
+    ";M84",
+    "M18 S180 ;disable motors after 180s"
+   ],
+   "pack_templates_sha256": {
+    "start": "cf78d186e2bfea365200a3ef5defac37fd145b4da1c3299db13fd9c3167b86a6",
+    "end": "f798a7e9ba920242b4f494491c42fb38fc417b7fe22313767987f8662a6e86b0"
+   }
+  },
+  "vendors/FLSun/models/FLSun_QQS_Pro.json#0.4": {
+   "printer": "FLSun QQS Pro",
+   "vendor": "FLSun",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm QUALITY @FLSUN",
+    "filament": [
+     "Generic PLA @FLSUN"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,260x260",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";STARTGCODE",
+    "M117 Initializing",
+    "; Set coordinate modes",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "; Reset speed and extrusion rates",
+    "M200 D0 ; disable volumetric E",
+    "M220 S100 ; reset speed",
+    "; Set initial warmup temps",
+    "M117 Nozzle preheat",
+    "M104 S100 ; preheat extruder to no ooze temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed final temp",
+    "M300 S40 P10 ; Bip",
+    "; Home",
+    "M117 Homing",
+    "G28 ; home all with default mesh bed level",
+    "; For ABL users put G29 for a leveling request",
+    "; Final warmup routine",
+    "M117 Final warmup",
+    "M104 S205 ; set extruder final temp",
+    "M109 S205 ; wait for extruder final temp",
+    "M190 S60 ; wait for bed final temp",
+    "M300 S440 P200     ; 1st beep for printer ready and allow some time to clean nozzle",
+    "M300 S0 P250       ; wait between dual beep",
+    "M300 S440 P200     ; 2nd beep for printer ready",
+    "G4 S10             ; wait to clean the nozzle",
+    "M300 S440 P200     ; 3rd beep for ready to start printing",
+    "; Prime line routine",
+    "M117 Printing prime line",
+    ";M900 K0; Disable Linear Advance (Marlin) for prime line",
+    "G92 E0.0; reset extrusion distance",
+    "G1 X-54.672 Y-95.203 Z0.3 F4000; go outside print area",
+    "G92 E0.0; reset extrusion distance",
+    "G1 E2 F1000 ; de-retract and push ooze",
+    "G3 X38.904 Y-102.668 I54.672 J95.105 E20.999",
+    "G3 X54.671 Y-95.203 I-38.815 J102.373 E5.45800",
+    "G92 E0.0",
+    "G1 E-5 F3000 ; retract 5mm",
+    "G1 X52.931 Y-96.185 F1000 ; wipe",
+    "G1 X50.985 Y-97.231 F1000 ; wipe",
+    "G1 X49.018 Y-98.238 F1000 ; wipe",
+    "G1 X0 Y-109.798 F1000",
+    "G1 E4.8 F1500; de-retract",
+    "G92 E0.0 ; reset extrusion distance",
+    "; Final print adjustments",
+    "M117 Preparing to print",
+    ";M82 ; extruder absolute mode",
+    "M221 S95",
+    "M300 S40 P10 ; chirp",
+    "M117 Print",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    ";M900 K0.22 ; Linear Advance 1.5",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "; printing object ENDGCODE",
+    "G92 E0.0 ; prepare to retract",
+    "G1 E-6 F3000; retract to avoid stringing",
+    "; Anti-stringing end wiggle",
+    "G1 Z120 F4000 ; Move print head up",
+    "G1 X0 Y120 F3000 ; present print",
+    "; Reset print setting overrides",
+    "G92 E0",
+    "M200 D0 ; disable volumetric e",
+    "M220 S100 ; reset speed factor to 100%",
+    "M221 S100 ; reset extruder factor to 100%",
+    ";M900 K0 ; reset linear acceleration(Marlin)",
+    "; Shut down printer",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "M18 S180 ;disable motors after 180s",
+    "M300 S40 P10 ; Bip",
+    "M117 Print finish."
+   ],
+   "pack_templates_sha256": {
+    "start": "3e8af947966d44037c105278c24172500da70c57d19ba5ab2a73593fbc73af5e",
+    "end": "7a4979214a3691d7626cb9ac8a2c690cec11ba570549fce72dadbe30598eb48d"
+   }
+  },
+  "vendors/FLSun/models/FLSun_QQS_Pro.json#0.6": {
+   "printer": "FLSun QQS Pro 0.6 nozzle",
+   "vendor": "FLSun",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm QUALITY @0.6 nozzle FLSUN",
+    "filament": [
+     "Generic PLA @FLSUN"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,260x260",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";STARTGCODE",
+    "M117 Initializing",
+    "; Set coordinate modes",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "; Reset speed and extrusion rates",
+    "M200 D0 ; disable volumetric E",
+    "M220 S100 ; reset speed",
+    "; Set initial warmup temps",
+    "M117 Nozzle preheat",
+    "M104 S100 ; preheat extruder to no ooze temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed final temp",
+    "M300 S40 P10 ; Bip",
+    "; Home",
+    "M117 Homing",
+    "G28 ; home all with default mesh bed level",
+    "; For ABL users put G29 for a leveling request",
+    "; Final warmup routine",
+    "M117 Final warmup",
+    "M104 S205 ; set extruder final temp",
+    "M109 S205 ; wait for extruder final temp",
+    "M190 S60 ; wait for bed final temp",
+    "M300 S440 P200     ; 1st beep for printer ready and allow some time to clean nozzle",
+    "M300 S0 P250       ; wait between dual beep",
+    "M300 S440 P200     ; 2nd beep for printer ready",
+    "G4 S10             ; wait to clean the nozzle",
+    "M300 S440 P200     ; 3rd beep for ready to start printing",
+    "; Prime line routine",
+    "M117 Printing prime line",
+    ";M900 K0; Disable Linear Advance (Marlin) for prime line",
+    "G92 E0.0; reset extrusion distance",
+    "G1 X-54.672 Y-95.203 Z0.3 F4000; go outside print area",
+    "G92 E0.0; reset extrusion distance",
+    "G1 E2 F1000 ; de-retract and push ooze",
+    "G3 X38.904 Y-102.668 I54.672 J95.105 E20.999",
+    "G3 X54.671 Y-95.203 I-38.815 J102.373 E5.45800",
+    "G92 E0.0",
+    "G1 E-5 F3000 ; retract 5mm",
+    "G1 X52.931 Y-96.185 F1000 ; wipe",
+    "G1 X50.985 Y-97.231 F1000 ; wipe",
+    "G1 X49.018 Y-98.238 F1000 ; wipe",
+    "G1 X0 Y-109.798 F1000",
+    "G1 E4.8 F1500; de-retract",
+    "G92 E0.0 ; reset extrusion distance",
+    "; Final print adjustments",
+    "M117 Preparing to print",
+    ";M82 ; extruder absolute mode",
+    "M221 S95",
+    "M300 S40 P10 ; chirp",
+    "M117 Print",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    ";M900 K0.12 ; Linear Advance 1.5",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "; printing object ENDGCODE",
+    "G92 E0.0 ; prepare to retract",
+    "G1 E-6 F3000; retract to avoid stringing",
+    "; Anti-stringing end wiggle",
+    "G1 Z120 F4000 ; Move print head up",
+    "G1 X0 Y120 F3000 ; present print",
+    "; Reset print setting overrides",
+    "G92 E0",
+    "M200 D0 ; disable volumetric e",
+    "M220 S100 ; reset speed factor to 100%",
+    "M221 S100 ; reset extruder factor to 100%",
+    ";M900 K0 ; reset linear acceleration(Marlin)",
+    "; Shut down printer",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "M18 S180 ;disable motors after 180s",
+    "M300 S40 P10 ; Bip",
+    "M117 Print finish."
+   ],
+   "pack_templates_sha256": {
+    "start": "3e8af947966d44037c105278c24172500da70c57d19ba5ab2a73593fbc73af5e",
+    "end": "7a4979214a3691d7626cb9ac8a2c690cec11ba570549fce72dadbe30598eb48d"
+   }
+  }
+ }
+}

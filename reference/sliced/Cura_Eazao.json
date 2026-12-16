@@ -1,0 +1,25 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Eazao/models/Eazao_M500.json#2.3": {
+   "printer": "Eazao M500 2.3 nozzle",
+   "vendor": "Cura_Eazao",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Eazao/models/Eazao_M600.json#2.3": {
+   "printer": "Eazao M600 2.3 nozzle",
+   "vendor": "Cura_Eazao",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Eazao/models/Eazao_M700.json#2.3": {
+   "printer": "Eazao M700 2.3 nozzle",
+   "vendor": "Cura_Eazao",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Eazao/models/Eazao_Potter.json#1.6": {
+   "printer": "Eazao Potter 1.6 nozzle",
+   "vendor": "Cura_Eazao",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

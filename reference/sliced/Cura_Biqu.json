@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Biqu/models/Biqu_B1_ABL.json#0.4": {
+   "printer": "Biqu B1 ABL 0.4 nozzle",
+   "vendor": "Cura_Biqu",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

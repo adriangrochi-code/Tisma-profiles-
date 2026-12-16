@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_TheCoolTool/models/Uni-Print-3D.json#0.4": {
+   "printer": "Uni-Print-3D 0.4 nozzle",
+   "vendor": "Cura_TheCoolTool",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

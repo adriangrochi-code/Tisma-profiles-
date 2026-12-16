@@ -1,0 +1,156 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_RolohaunDesign/models/Rolohaun_Delta_Flyer_Refit.json#0.4": {
+   "printer": "Rolohaun Delta Flyer Refit 0.4 nozzle",
+   "vendor": "Orca_RolohaunDesign",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Rook MK1 LDO / Generic PLA @System: run found error, return -17, exit...",
+    "0.20mm Standard @Rook MK1 LDO / Generic PLA @Orca @Template: not in the index of RolohaunDesign",
+    "0.08mm Super Fine @Delta Flyer Refit / Generic PLA @Orca: not in the index of RolohaunDesign"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_RolohaunDesign/models/Rook_MK1_LDO.json#0.2": {
+   "printer": "Rook MK1 LDO 0.2 nozzle",
+   "vendor": "Orca_RolohaunDesign",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Rook MK1 LDO / Generic PLA @System: run found error, return -17, exit...",
+    "0.16mm Optimal @Rook MK1 LDO / Generic PLA @Orca @Template: not in the index of RolohaunDesign",
+    "0.16mm Optimal @Rook MK1 LDO / Generic PLA @Orca: not in the index of RolohaunDesign"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_RolohaunDesign/models/Rook_MK1_LDO.json#0.4": {
+   "printer": "Rook MK1 LDO 0.4 nozzle",
+   "vendor": "Orca_RolohaunDesign",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Rook MK1 LDO",
+    "filament": [
+     "Generic PLA @System"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M190 S35",
+    "M109 S220",
+    "PRINT_START EXTRUDER=220 BED=35",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bfb8885f40d3479c5193ca1b10a36d21dbdffef9a474d0e92b6713db9ba4d3d5",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  },
+  "vendors/Orca_RolohaunDesign/models/Rook_MK1_LDO.json#0.6": {
+   "printer": "Rook MK1 LDO 0.6 nozzle",
+   "vendor": "Orca_RolohaunDesign",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Rook MK1 LDO",
+    "filament": [
+     "Generic PLA @System"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M190 S35",
+    "M109 S220",
+    "PRINT_START EXTRUDER=220 BED=35",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bfb8885f40d3479c5193ca1b10a36d21dbdffef9a474d0e92b6713db9ba4d3d5",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  },
+  "vendors/Orca_RolohaunDesign/models/Rook_MK1_LDO.json#0.8": {
+   "printer": "Rook MK1 LDO 0.8 nozzle",
+   "vendor": "Orca_RolohaunDesign",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Rook MK1 LDO",
+    "filament": [
+     "Generic PLA @System"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M190 S35",
+    "M109 S220",
+    "PRINT_START EXTRUDER=220 BED=35",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bfb8885f40d3479c5193ca1b10a36d21dbdffef9a474d0e92b6713db9ba4d3d5",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  }
+ }
+}

@@ -1,0 +1,437 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Anker/models/AnkerMake_M5.json#0.2": {
+   "printer": "Anker M5 0.2 nozzle",
+   "vendor": "Anker",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.10mm Standard 0.2mm nozzle @Anker / Generic PLA+ @Anker: not in the index of Anker"
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.15mm Draft 0.2 nozzle @Anker",
+    "filament": [
+     "Generic PLA+ @Anker"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M4899 T3 ; Enable v3 jerk and S-curve acceleration ",
+    "M104 S150 ; Set hotend temp to 150 degrees to prevent ooze",
+    "M190 S35 ; set and wait for bed temp to stabilize",
+    "M109 S220 ; set final nozzle temp to stabilize",
+    "G28 ;Home",
+    ";LAYER_COUNT:133",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "M104 S0",
+    "M140 S0",
+    ";Retract the filament",
+    "G92 E1",
+    "G1 E-1 F300",
+    "G28 X0 Y0",
+    "M18",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "1674267c5222ae2db79124e6f3c4b35f59169bdb6f053a54887ebe6038c5824d",
+    "end": "f12aa859054e2d4c9ee23ab2260b654afaee7d96018bb331d43bbd94fcb593d5"
+   }
+  },
+  "vendors/Anker/models/AnkerMake_M5.json#0.25": {
+   "printer": "Anker M5 0.25 nozzle",
+   "vendor": "Anker",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.10mm Standard 0.25mm nozzle @Anker / Generic PLA+ @Anker: not in the index of Anker"
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.15mm Draft 0.25 nozzle @Anker",
+    "filament": [
+     "Generic PLA+ @Anker"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M4899 T3 ; Enable v3 jerk and S-curve acceleration ",
+    "M104 S150 ; Set hotend temp to 150 degrees to prevent ooze",
+    "M190 S35 ; set and wait for bed temp to stabilize",
+    "M109 S220 ; set final nozzle temp to stabilize",
+    "G28 ;Home",
+    ";LAYER_COUNT:133",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "M104 S0",
+    "M140 S0",
+    ";Retract the filament",
+    "G92 E1",
+    "G1 E-1 F300",
+    "G28 X0 Y0",
+    "M18",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "1674267c5222ae2db79124e6f3c4b35f59169bdb6f053a54887ebe6038c5824d",
+    "end": "f12aa859054e2d4c9ee23ab2260b654afaee7d96018bb331d43bbd94fcb593d5"
+   }
+  },
+  "vendors/Anker/models/AnkerMake_M5.json#0.4": {
+   "printer": "AnkerMake M5 (0.4 mm nozzle)",
+   "vendor": "Anker",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 mm OPTIMAL (0.4 mm nozzle) @ANKER / Generic PLA+ @ANKER: Error while loading config from profiles:  | Print profile '0.2 mm OPTIMAL (0.4 mm nozzle) @ANKER' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.10 mm HIGHDETAIL (0.4 mm nozzle) @ANKER",
+    "filament": [
+     "Generic PLA+ @ANKER"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "256x256",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S230 ; set final nozzle temp",
+    "M190 S65 ; set and wait for bed temp to stabilize",
+    "M109 S230 ; wait for nozzle temp to stabilize",
+    "G28 ;Home",
+    ";LAYER_COUNT:200",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 S0",
+    "M140 S0",
+    ";Retract the filament",
+    "G92 E1",
+    "G1 E-1 F300",
+    "G28 X0 Y0",
+    "M84",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "c38e5337acd29725d0a53f1627623ec54e282efc8ff06bb6212c81664582c382",
+    "end": "97d96fff5f11c2237ceb6a890a8ce328266c20973e2b7c9c49be63e173a6a43f"
+   }
+  },
+  "vendors/Anker/models/AnkerMake_M5.json#0.6": {
+   "printer": "Anker M5 0.6 nozzle",
+   "vendor": "Anker",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.30mm Standard 0.6 nozzle @Anker / Generic PLA+ @Anker: not in the index of Anker"
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm Superdraft 0.6mm nozzle @Anker",
+    "filament": [
+     "Generic PLA+ @Anker"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M4899 T3 ; Enable v3 jerk and S-curve acceleration ",
+    "M104 S150 ; Set hotend temp to 150 degrees to prevent ooze",
+    "M190 S35 ; set and wait for bed temp to stabilize",
+    "M109 S220 ; set final nozzle temp to stabilize",
+    "G28 ;Home",
+    ";LAYER_COUNT:50",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "M104 S0",
+    "M140 S0",
+    ";Retract the filament",
+    "G92 E1",
+    "G1 E-1 F300",
+    "G28 X0 Y0",
+    "M18",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "1674267c5222ae2db79124e6f3c4b35f59169bdb6f053a54887ebe6038c5824d",
+    "end": "f12aa859054e2d4c9ee23ab2260b654afaee7d96018bb331d43bbd94fcb593d5"
+   }
+  },
+  "vendors/Anker/models/AnkerMake_M5C.json#0.2": {
+   "printer": "Anker M5C 0.2 nozzle",
+   "vendor": "Anker",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.10mm Standard 0.2mm nozzle @Anker / Generic PLA+ @Anker: not in the index of Anker"
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.15mm Draft 0.2 nozzle @Anker",
+    "filament": [
+     "Generic PLA+ @Anker"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M4899 T3 ; Enable v3 jerk and S-curve acceleration ",
+    "M104 S150 ; Set hotend temp to 150 degrees to prevent ooze",
+    "M190 S35 ; set and wait for bed temp to stabilize",
+    "M109 S220 ; set final nozzle temp to stabilize",
+    "G28 ;Home",
+    ";LAYER_COUNT:133",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "M104 S0",
+    "M140 S0",
+    ";Retract the filament",
+    "G92 E1",
+    "G1 E-1 F300",
+    "G28 X0 Y0",
+    "M18",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "1674267c5222ae2db79124e6f3c4b35f59169bdb6f053a54887ebe6038c5824d",
+    "end": "f12aa859054e2d4c9ee23ab2260b654afaee7d96018bb331d43bbd94fcb593d5"
+   }
+  },
+  "vendors/Anker/models/AnkerMake_M5C.json#0.25": {
+   "printer": "Anker M5C 0.25 nozzle",
+   "vendor": "Anker",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.10mm Standard 0.25mm nozzle @Anker / Generic PLA+ @Anker: not in the index of Anker"
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.15mm Draft 0.25 nozzle @Anker",
+    "filament": [
+     "Generic PLA+ @Anker"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M4899 T3 ; Enable v3 jerk and S-curve acceleration ",
+    "M104 S150 ; Set hotend temp to 150 degrees to prevent ooze",
+    "M190 S35 ; set and wait for bed temp to stabilize",
+    "M109 S220 ; set final nozzle temp to stabilize",
+    "G28 ;Home",
+    ";LAYER_COUNT:133",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "M104 S0",
+    "M140 S0",
+    ";Retract the filament",
+    "G92 E1",
+    "G1 E-1 F300",
+    "G28 X0 Y0",
+    "M18",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "1674267c5222ae2db79124e6f3c4b35f59169bdb6f053a54887ebe6038c5824d",
+    "end": "f12aa859054e2d4c9ee23ab2260b654afaee7d96018bb331d43bbd94fcb593d5"
+   }
+  },
+  "vendors/Anker/models/AnkerMake_M5C.json#0.4": {
+   "printer": "AnkerMake M5C (0.4 mm nozzle)",
+   "vendor": "Anker",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.2 mm OPTIMAL (0.4 mm nozzle) @ANKER / Generic PLA+ @ANKER: Error while loading config from profiles:  | Print profile '0.2 mm OPTIMAL (0.4 mm nozzle) @ANKER' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "Precision - M5C (0.4 mm nozzle) @ANKER",
+    "filament": [
+     "Generic PLA+ @ANKER"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "256x256",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S230 ; set final nozzle temp",
+    "M190 S65 ; set and wait for bed temp to stabilize",
+    "M109 S230 ; wait for nozzle temp to stabilize",
+    "G28 ;Home",
+    ";LAYER_COUNT:125",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 S0",
+    "M140 S0",
+    ";Retract the filament",
+    "G92 E1",
+    "G1 E-1 F300",
+    "G28 X0 Y0",
+    "M84",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "c38e5337acd29725d0a53f1627623ec54e282efc8ff06bb6212c81664582c382",
+    "end": "97d96fff5f11c2237ceb6a890a8ce328266c20973e2b7c9c49be63e173a6a43f"
+   }
+  },
+  "vendors/Anker/models/AnkerMake_M5C.json#0.6": {
+   "printer": "Anker M5C 0.6 nozzle",
+   "vendor": "Anker",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.30mm Standard 0.6 nozzle @Anker / Generic PLA+ @Anker: not in the index of Anker"
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm Superdraft 0.6mm nozzle @Anker",
+    "filament": [
+     "Generic PLA+ @Anker"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M4899 T3 ; Enable v3 jerk and S-curve acceleration ",
+    "M104 S150 ; Set hotend temp to 150 degrees to prevent ooze",
+    "M190 S35 ; set and wait for bed temp to stabilize",
+    "M109 S220 ; set final nozzle temp to stabilize",
+    "G28 ;Home",
+    ";LAYER_COUNT:50",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "M104 S0",
+    "M140 S0",
+    ";Retract the filament",
+    "G92 E1",
+    "G1 E-1 F300",
+    "G28 X0 Y0",
+    "M18",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "1674267c5222ae2db79124e6f3c4b35f59169bdb6f053a54887ebe6038c5824d",
+    "end": "f12aa859054e2d4c9ee23ab2260b654afaee7d96018bb331d43bbd94fcb593d5"
+   }
+  }
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Velleman/models/Vertex_K8400.json#0.35": {
+   "printer": "Vertex K8400 0.35 nozzle",
+   "vendor": "Cura_Velleman",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

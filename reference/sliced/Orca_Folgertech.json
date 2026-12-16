@@ -1,0 +1,71 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_Folgertech/models/Folgertech_FT-5.json#0.4": {
+   "printer": "Folgertech FT-5 0.4 nozzle",
+   "vendor": "Orca_Folgertech",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @FT / Generic PLA @System: not in the index of Folgertech",
+    "0.28mm Extra Draft @FT 0.4 nozzle / Generic PLA @Orca @Template: not in the index of Folgertech",
+    "0.28mm Extra Draft @FT 0.4 nozzle / Generic PLA @Orca: not in the index of Folgertech"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Folgertech/models/Folgertech_FT-5.json#0.6": {
+   "printer": "Folgertech FT-5 0.6 nozzle",
+   "vendor": "Orca_Folgertech",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.30mm Standard @FT 0.6 Nozzle / Generic PLA @System: not in the index of Folgertech",
+    "0.42mm Extra Draft @FT 0.6 nozzle / Generic PLA @Orca @Template: not in the index of Folgertech",
+    "0.42mm Extra Draft @FT 0.6 nozzle / Generic PLA @Orca: not in the index of Folgertech"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Folgertech/models/Folgertech_FT-6.json#0.4": {
+   "printer": "Folgertech FT-6 0.4 nozzle",
+   "vendor": "Orca_Folgertech",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @FT / Generic PLA @System: not in the index of Folgertech",
+    "0.28mm Extra Draft @FT 0.4 nozzle / Generic PLA @Orca @Template: not in the index of Folgertech",
+    "0.28mm Extra Draft @FT 0.4 nozzle / Generic PLA @Orca: not in the index of Folgertech"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Folgertech/models/Folgertech_FT-6.json#0.6": {
+   "printer": "Folgertech FT-6 0.6 nozzle",
+   "vendor": "Orca_Folgertech",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.30mm Standard @FT 0.6 Nozzle / Generic PLA @System: not in the index of Folgertech",
+    "0.42mm Extra Draft @FT 0.6 nozzle / Generic PLA @Orca @Template: not in the index of Folgertech",
+    "0.42mm Extra Draft @FT 0.6 nozzle / Generic PLA @Orca: not in the index of Folgertech"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Folgertech/models/Folgertech_i3.json#0.4": {
+   "printer": "Folgertech i3 0.4 nozzle",
+   "vendor": "Orca_Folgertech",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @FT / Generic PLA @System: not in the index of Folgertech",
+    "0.28mm Extra Draft @FT 0.4 nozzle / Generic PLA @Orca @Template: not in the index of Folgertech",
+    "0.28mm Extra Draft @FT 0.4 nozzle / Generic PLA @Orca: not in the index of Folgertech"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Folgertech/models/Folgertech_i3.json#0.6": {
+   "printer": "Folgertech i3 0.6 nozzle",
+   "vendor": "Orca_Folgertech",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.30mm Standard @FT 0.6 Nozzle / Generic PLA @System: not in the index of Folgertech",
+    "0.42mm Extra Draft @FT 0.6 nozzle / Generic PLA @Orca @Template: not in the index of Folgertech",
+    "0.42mm Extra Draft @FT 0.6 nozzle / Generic PLA @Orca: not in the index of Folgertech"
+   ],
+   "status": "not sliced"
+  }
+ }
+}

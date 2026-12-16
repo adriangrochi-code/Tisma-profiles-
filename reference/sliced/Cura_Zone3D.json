@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Zone3D/models/Zone3d_Printer.json#0.4": {
+   "printer": "Zone3d Printer 0.4 nozzle",
+   "vendor": "Cura_Zone3D",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

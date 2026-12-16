@@ -1,0 +1,3523 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Sovol/models/SV01_PRO.json#0.3": {
+   "printer": "SV01 PRO 0.3 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.10mm DETAIL @0.3 nozzle SV01",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "//M85 S180 ; For use with raspberry only, it kills the printer if it loses the USB connection and remains inactive for 3 minutes. It works in Marlin 1.1.6",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G28 ; Home all axes",
+    "G29 ; Auto bed-level (BL-Touch) // Comment if you don't like the automatic level in each print",
+    "M104 S215 ; set extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G1 X5 Y20 Z2.0 F3000.0 ; Move to start position",
+    "M109 S215 ; wait for extruder temp",
+    "G1 X5 Y200.0 Z0.3 F1500.0 E15 ; Draw the first line",
+    "G1 X5 Y200.0 Z0.3 F5000.0 ; Move to side a little",
+    "G1 X5.4 Y20 Z0.3 F1500.0 E30 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z1.0 F3000 ;",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 X5 Y200  F1000 ; ",
+    "M104 S0 ; kill extruder temperature",
+    "M140 S0 ; kill bed temperature",
+    "M107; kill fan",
+    "M84 ; disable motors",
+    "M300; beep"
+   ],
+   "pack_templates_sha256": {
+    "start": "b7c42339314ebd3db558ff17fcf40e4d9173cbd390649010bbacfa36f1347a3c",
+    "end": "f0feae9a08525788160d76f2d6eb25157159b4955f7c8563fc4550b497e47233"
+   }
+  },
+  "vendors/Sovol/models/SV01_PRO.json#0.4": {
+   "printer": "SV01 PRO",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm SPEED @SV01",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "//M85 S180 ; For use with raspberry only, it kills the printer if it loses the USB connection and remains inactive for 3 minutes. It works in Marlin 1.1.6",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G28 ; Home all axes",
+    "G29 ; Auto bed-level (BL-Touch) // Comment if you don't like the automatic level in each print",
+    "M104 S215 ; set extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G1 X5 Y20 Z2.0 F3000.0 ; Move to start position",
+    "M109 S215 ; wait for extruder temp",
+    "G1 X5 Y200.0 Z0.3 F1500.0 E15 ; Draw the first line",
+    "G1 X5 Y200.0 Z0.3 F5000.0 ; Move to side a little",
+    "G1 X5.4 Y20 Z0.3 F1500.0 E30 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z1.0 F3000 ;",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 X5 Y200  F1000 ; ",
+    "M104 S0 ; kill extruder temperature",
+    "M140 S0 ; kill bed temperature",
+    "M107; kill fan",
+    "M84 ; disable motors",
+    "M300; beep"
+   ],
+   "pack_templates_sha256": {
+    "start": "b7c42339314ebd3db558ff17fcf40e4d9173cbd390649010bbacfa36f1347a3c",
+    "end": "f0feae9a08525788160d76f2d6eb25157159b4955f7c8563fc4550b497e47233"
+   }
+  },
+  "vendors/Sovol/models/SV01_PRO.json#0.6": {
+   "printer": "SV01 PRO 0.6 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm QUALITY @0.6 nozzle SV01",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "//M85 S180 ; For use with raspberry only, it kills the printer if it loses the USB connection and remains inactive for 3 minutes. It works in Marlin 1.1.6",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G28 ; Home all axes",
+    "G29 ; Auto bed-level (BL-Touch) // Comment if you don't like the automatic level in each print",
+    "M104 S215 ; set extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G1 X5 Y20 Z2.0 F3000.0 ; Move to start position",
+    "M109 S215 ; wait for extruder temp",
+    "G1 X5 Y200.0 Z0.3 F1500.0 E15 ; Draw the first line",
+    "G1 X5 Y200.0 Z0.3 F5000.0 ; Move to side a little",
+    "G1 X5.4 Y20 Z0.3 F1500.0 E30 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z1.0 F3000 ;",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 X5 Y200  F1000 ; ",
+    "M104 S0 ; kill extruder temperature",
+    "M140 S0 ; kill bed temperature",
+    "M107; kill fan",
+    "M84 ; disable motors",
+    "M300; beep"
+   ],
+   "pack_templates_sha256": {
+    "start": "b7c42339314ebd3db558ff17fcf40e4d9173cbd390649010bbacfa36f1347a3c",
+    "end": "f0feae9a08525788160d76f2d6eb25157159b4955f7c8563fc4550b497e47233"
+   }
+  },
+  "vendors/Sovol/models/SV01_PRO.json#0.8": {
+   "printer": "SV01 PRO 0.8 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm QUALITY @0.8 nozzle SV01",
+    "filament": [
+     "Generic PLA 0.8 @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "//M85 S180 ; For use with raspberry only, it kills the printer if it loses the USB connection and remains inactive for 3 minutes. It works in Marlin 1.1.6",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G28 ; Home all axes",
+    "G29 ; Auto bed-level (BL-Touch) // Comment if you don't like the automatic level in each print",
+    "M104 S220 ; set extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G1 X5 Y20 Z2.0 F3000.0 ; Move to start position",
+    "M109 S220 ; wait for extruder temp",
+    "G1 X5 Y200.0 Z0.3 F1500.0 E15 ; Draw the first line",
+    "G1 X5 Y200.0 Z0.3 F5000.0 ; Move to side a little",
+    "G1 X5.4 Y20 Z0.3 F1500.0 E30 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z1.0 F3000 ;",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 X5 Y200  F1000 ; ",
+    "M104 S0 ; kill extruder temperature",
+    "M140 S0 ; kill bed temperature",
+    "M107; kill fan",
+    "M84 ; disable motors",
+    "M300; beep"
+   ],
+   "pack_templates_sha256": {
+    "start": "b7c42339314ebd3db558ff17fcf40e4d9173cbd390649010bbacfa36f1347a3c",
+    "end": "f0feae9a08525788160d76f2d6eb25157159b4955f7c8563fc4550b497e47233"
+   }
+  },
+  "vendors/Sovol/models/SV01_SV01_BLTOUCH.json#0.3": {
+   "printer": "SV01 0.3 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.10mm DETAIL @0.3 nozzle SV01",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 X5 Y200  F1000 ; ",
+    "M104 S0 ; kill extruder temperature",
+    "M140 S0 ; kill bed temperature",
+    "M107; kill fan",
+    "M84 ; disable motors",
+    "M300; beep"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "f0feae9a08525788160d76f2d6eb25157159b4955f7c8563fc4550b497e47233"
+   }
+  },
+  "vendors/Sovol/models/SV01_SV01_BLTOUCH.json#0.4": {
+   "printer": "SV01",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm SPEED @SV01",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "G28 ; home all",
+    "M104 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z2.0 F3000 ; ",
+    "G1 X5.1 Y10 Z0.3 F5000.0 ; Move to start position",
+    "G1 X5.1 Y200 Z0.3 F1500.0 E15 ; Draw the first line",
+    "G1 X5.4 Y200 Z0.3 F5000.0 ; Move to side a little",
+    "G1 X5.4 Y10 Z0.3 F1500.0 E30 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z1.0 F3000 ;",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 X5 Y200  F1000 ; ",
+    "M104 S0 ; kill extruder temperature",
+    "M140 S0 ; kill bed temperature",
+    "M107; kill fan",
+    "M84 ; disable motors",
+    "M300; beep"
+   ],
+   "pack_templates_sha256": {
+    "start": "ecbbf01c33c61c1d95484becaff796febb6402ae1e6e18d16b20081c6c6ecb67",
+    "end": "f0feae9a08525788160d76f2d6eb25157159b4955f7c8563fc4550b497e47233"
+   }
+  },
+  "vendors/Sovol/models/SV01_SV01_BLTOUCH.json#0.6": {
+   "printer": "SV01 0.6 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm QUALITY @0.6 nozzle SV01",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 X5 Y200  F1000 ; ",
+    "M104 S0 ; kill extruder temperature",
+    "M140 S0 ; kill bed temperature",
+    "M107; kill fan",
+    "M84 ; disable motors",
+    "M300; beep"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "f0feae9a08525788160d76f2d6eb25157159b4955f7c8563fc4550b497e47233"
+   }
+  },
+  "vendors/Sovol/models/SV01_SV01_BLTOUCH.json#0.8": {
+   "printer": "SV01 0.8 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm QUALITY @0.8 nozzle SV01",
+    "filament": [
+     "Generic PLA 0.8 @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S220 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S220 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 X5 Y200  F1000 ; ",
+    "M104 S0 ; kill extruder temperature",
+    "M140 S0 ; kill bed temperature",
+    "M107; kill fan",
+    "M84 ; disable motors",
+    "M300; beep"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "f0feae9a08525788160d76f2d6eb25157159b4955f7c8563fc4550b497e47233"
+   }
+  },
+  "vendors/Sovol/models/SV01_SV01_BLTOUCH.json#SV01_BLTouch": {
+   "printer": "SV01_BLTouch",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm SPEED @SV01",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "//M85 S180 ; For use with raspberry only, it kills the printer if it loses the USB connection and remains inactive for 3 minutes. It works in Marlin 1.1.6",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G28 ; Home all axes",
+    "G29 ; Auto bed-level (BL-Touch) // Comment if you don't like the automatic level in each print",
+    "M104 S215 ; set extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G1 X5 Y20 Z2.0 F3000.0 ; Move to start position",
+    "M109 S215 ; wait for extruder temp",
+    "G1 X5 Y200.0 Z0.3 F1500.0 E15 ; Draw the first line",
+    "G1 X5 Y200.0 Z0.3 F5000.0 ; Move to side a little",
+    "G1 X5.4 Y20 Z0.3 F1500.0 E30 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z1.0 F3000 ;",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 X5 Y200  F1000 ; ",
+    "M104 S0 ; kill extruder temperature",
+    "M140 S0 ; kill bed temperature",
+    "M107; kill fan",
+    "M84 ; disable motors",
+    "M300; beep",
+    "//M85 S0 ; For use with raspberry."
+   ],
+   "pack_templates_sha256": {
+    "start": "b7c42339314ebd3db558ff17fcf40e4d9173cbd390649010bbacfa36f1347a3c",
+    "end": "5d0fad025be8348339b821c52ed76057afc800867deeca5dabac4d90b3e442c3"
+   }
+  },
+  "vendors/Sovol/models/SV02_SV02_BLTOUCH.json#0.3": {
+   "printer": "SV02 0.3 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.10mm DETAIL @0.3 nozzle SV02",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV02_SV02_BLTOUCH.json#0.4": {
+   "printer": "SV02",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm SPEED @SV02",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV02_SV02_BLTOUCH.json#0.6": {
+   "printer": "SV02 0.6 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm QUALITY @0.6 nozzle SV02",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "M73 P1 R18",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV02_SV02_BLTOUCH.json#0.8": {
+   "printer": "SV02 0.8 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm QUALITY @0.8 nozzle SV02",
+    "filament": [
+     "Generic PLA 0.8 @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S220 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S220 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "M73 P1 R13",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV02_SV02_BLTOUCH.json#SV02_BLTouch": {
+   "printer": "SV02_BLTouch",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm SPEED @SV02",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "//M85 S180 ; For use with raspberry only, it kills the printer if it loses the USB connection and remains inactive for 3 minutes. It works in Marlin 1.1.6",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G28 ; Home all axes",
+    "G29 ; Auto bed-level (BL-Touch) // Comment if you don't like the automatic level in each print",
+    "M104 S215 ; set extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G1 X5 Y20 Z2.0 F3000.0 ; Move to start position",
+    "M109 S215 ; wait for extruder temp",
+    "G1 X5 Y200.0 Z0.3 F1500.0 E15 ; Draw the first line",
+    "G1 X5 Y200.0 Z0.3 F5000.0 ; Move to side a little",
+    "G1 X5.4 Y20 Z0.3 F1500.0 E30 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z1.0 F3000 ;",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 X5 Y200  F1000 ; ",
+    "M104 S0 ; kill extruder temperature",
+    "M140 S0 ; kill bed temperature",
+    "M107; kill fan",
+    "M84 ; disable motors",
+    "M300; beep",
+    "//M85 S0 ; For use with raspberry.",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "b7c42339314ebd3db558ff17fcf40e4d9173cbd390649010bbacfa36f1347a3c",
+    "end": "5d0fad025be8348339b821c52ed76057afc800867deeca5dabac4d90b3e442c3"
+   }
+  },
+  "vendors/Sovol/models/SV03_SV03_BLTOUCH.json#0.3": {
+   "printer": "SV03 0.3 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.10mm DETAIL @0.3 nozzle SV03",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV03_SV03_BLTOUCH.json#0.4": {
+   "printer": "SV03",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm SPEED @SV03",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV03_SV03_BLTOUCH.json#0.6": {
+   "printer": "SV03 0.6 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm QUALITY @0.6 nozzle SV03",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "M73 P1 R18",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV03_SV03_BLTOUCH.json#0.8": {
+   "printer": "SV03 0.8 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm QUALITY @0.8 nozzle SV03",
+    "filament": [
+     "Generic PLA 0.8 @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S220 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S220 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "M73 P1 R13",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV03_SV03_BLTOUCH.json#SV03_BLTouch": {
+   "printer": "SV03_BLTouch",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm SPEED @SV03",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "//M85 S180 ; For use with raspberry only, it kills the printer if it loses the USB connection and remains inactive for 3 minutes. It works in Marlin 1.1.6",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G28 ; Home all axes",
+    "G29 ; Auto bed-level (BL-Touch) // Comment if you don't like the automatic level in each print",
+    "M104 S215 ; set extruder temp",
+    "G92 E0 ; Reset Extruder",
+    "G1 X5 Y20 Z2.0 F3000.0 ; Move to start position",
+    "M109 S215 ; wait for extruder temp",
+    "G1 X5 Y200.0 Z0.3 F1500.0 E15 ; Draw the first line",
+    "G1 X5 Y200.0 Z0.3 F5000.0 ; Move to side a little",
+    "G1 X5.4 Y20 Z0.3 F1500.0 E30 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "G1 Z1.0 F3000 ;",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 X5 Y200  F1000 ; ",
+    "M104 S0 ; kill extruder temperature",
+    "M140 S0 ; kill bed temperature",
+    "M107; kill fan",
+    "M84 ; disable motors",
+    "M300; beep",
+    "//M85 S0 ; For use with raspberry.",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "b7c42339314ebd3db558ff17fcf40e4d9173cbd390649010bbacfa36f1347a3c",
+    "end": "5d0fad025be8348339b821c52ed76057afc800867deeca5dabac4d90b3e442c3"
+   }
+  },
+  "vendors/Sovol/models/SV04.json#0.3": {
+   "printer": "SV04 0.3 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.10mm DETAIL @0.3 nozzle SV04 / Generic PLA 0.8 @SOVOL: Error while loading config from profiles:  | Material profile 'Generic PLA 0.8 @SOVOL' is not compatible with printer profile SV04 0.3 nozzle."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.10mm DETAIL @0.3 nozzle SV04",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV04.json#0.4": {
+   "printer": "SV04",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20mm SPEED @SV04 / Generic PLA 0.8 @SOVOL: Error while loading config from profiles:  | Material profile 'Generic PLA 0.8 @SOVOL' is not compatible with printer profile SV04."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm SPEED @SV04",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV04.json#0.6": {
+   "printer": "SV04 0.6 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.30mm QUALITY @0.6 nozzle SV04 / Generic PLA 0.8 @SOVOL: Error while loading config from profiles:  | Material profile 'Generic PLA 0.8 @SOVOL' is not compatible with printer profile SV04 0.6 nozzle."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm QUALITY @0.6 nozzle SV04",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "M73 P1 R18",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV04.json#0.8": {
+   "printer": "SV04 0.8 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm QUALITY @0.8 nozzle SV04",
+    "filament": [
+     "Generic PLA 0.8 @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S220 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S220 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "M73 P1 R13",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV04.json#SV04 Copy Mode": {
+   "printer": "SV04 Copy Mode",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20mm SPEED @SV04 Copy Mode / Generic PLA 0.8 @SOVOL: Error while loading config from profiles:  | Print profile '0.20mm SPEED @SV04 Copy Mode' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL @SV04",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV04.json#SV04 Copy Mode 0.3 nozzle": {
+   "printer": "SV04 Copy Mode 0.3 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.10mm DETAIL @0.3 nozzle SV04 Copy Mode / Generic PLA 0.8 @SOVOL: Error while loading config from profiles:  | Print profile '0.10mm DETAIL @0.3 nozzle SV04 Copy Mode' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL @0.3 nozzle SV04",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV04.json#SV04 Copy Mode 0.6 nozzle": {
+   "printer": "SV04 Copy Mode 0.6 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.30mm QUALITY @0.6 nozzle SV04 Copy Mode / Generic PLA 0.8 @SOVOL: Error while loading config from profiles:  | Print profile '0.30mm QUALITY @0.6 nozzle SV04 Copy Mode' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.15mm DETAIL @0.6 nozzle SV04",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "M73 P0 R35",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV04.json#SV04 Copy Mode 0.8 nozzle": {
+   "printer": "SV04 Copy Mode 0.8 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.40mm QUALITY @0.8 nozzle SV04 Copy Mode / Generic PLA 0.8 @SOVOL: Error while loading config from profiles:  | Print profile '0.40mm QUALITY @0.8 nozzle SV04 Copy Mode' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm DETAIL @0.8 nozzle SV04",
+    "filament": [
+     "Generic PLA 0.8 @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S220 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S220 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "M73 P1 R18",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV04.json#SV04 Dual Mode": {
+   "printer": "SV04 Dual Mode",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20mm SPEED @SV04 Dual Mode / Generic PLA @SOVOL: Error while loading config from profiles:  | Print profile '0.20mm SPEED @SV04 Dual Mode' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL @SV04",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV04.json#SV04 Dual Mode 0.3 nozzle": {
+   "printer": "SV04 Dual Mode 0.3 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.10mm DETAIL @0.3 nozzle SV04 Dual Mode / Generic PLA @SOVOL: Error while loading config from profiles:  | Print profile '0.10mm DETAIL @0.3 nozzle SV04 Dual Mode' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL @0.3 nozzle SV04",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV04.json#SV04 Dual Mode 0.6 nozzle": {
+   "printer": "SV04 Dual Mode 0.6 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.30mm QUALITY @0.6 nozzle SV04 Dual Mode / Generic PLA @SOVOL: Error while loading config from profiles:  | Print profile '0.30mm QUALITY @0.6 nozzle SV04 Dual Mode' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.15mm DETAIL @0.6 nozzle SV04",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV04.json#SV04 Dual Mode 0.8 nozzle": {
+   "printer": "SV04 Dual Mode 0.8 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.40mm QUALITY @0.8 nozzle SV04 Dual Mode / Generic PLA 0.8 @SOVOL: Error while loading config from profiles:  | Print profile '0.40mm QUALITY @0.8 nozzle SV04 Dual Mode' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm DETAIL @0.8 nozzle SV04",
+    "filament": [
+     "Generic PLA 0.8 @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S220 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S220 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "M73 P1 R18",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV04.json#SV04 Mirror Mode": {
+   "printer": "SV04 Mirror Mode",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20mm SPEED @SV04 Mirror Mode / Generic PLA 0.8 @SOVOL: Error while loading config from profiles:  | Print profile '0.20mm SPEED @SV04 Mirror Mode' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL @SV04",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV04.json#SV04 Mirror Mode 0.3 nozzle": {
+   "printer": "SV04 Mirror Mode 0.3 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.10mm DETAIL @0.3 nozzle SV04 Mirror Mode / Generic PLA 0.8 @SOVOL: Error while loading config from profiles:  | Print profile '0.10mm DETAIL @0.3 nozzle SV04 Mirror Mode' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL @0.3 nozzle SV04",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV04.json#SV04 Mirror Mode 0.6 nozzle": {
+   "printer": "SV04 Mirror Mode 0.6 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.30mm QUALITY @0.6 nozzle SV04 Mirror Mode / Generic PLA 0.8 @SOVOL: Error while loading config from profiles:  | Print profile '0.30mm QUALITY @0.6 nozzle SV04 Mirror Mode' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.15mm DETAIL @0.6 nozzle SV04",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "M73 P0 R35",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV04.json#SV04 Mirror Mode 0.8 nozzle": {
+   "printer": "SV04 Mirror Mode 0.8 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.40mm QUALITY @0.8 nozzle SV04 Mirror Mode / Generic PLA 0.8 @SOVOL: Error while loading config from profiles:  | Print profile '0.40mm QUALITY @0.8 nozzle SV04 Mirror Mode' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm DETAIL @0.8 nozzle SV04",
+    "filament": [
+     "Generic PLA 0.8 @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S220 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S220 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "M73 P1 R18",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV04.json#SV04 Single Mode 01": {
+   "printer": "SV04 Single Mode 01",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20mm SPEED @SV04 Single Mode 01 / Generic PLA 0.8 @SOVOL: Error while loading config from profiles:  | Print profile '0.20mm SPEED @SV04 Single Mode 01' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL @SV04",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 T0 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 T0 S215 ; wait for extruder temp",
+    "G28;",
+    "M420 S1;",
+    "T0;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "1c155efee3cd15896ebe954235c8b2d27f1024efa6d08105731fefcc305a0300",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV04.json#SV04 Single Mode 01 0.3 nozzle": {
+   "printer": "SV04 Single Mode 01 0.3 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.10mm DETAIL @0.3 nozzle SV04 Single Mode 01 / Generic PLA 0.8 @SOVOL: Error while loading config from profiles:  | Print profile '0.10mm DETAIL @0.3 nozzle SV04 Single Mode 01' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL @0.3 nozzle SV04",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 T0 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 T0 S215 ; wait for extruder temp",
+    "G28;",
+    "M420 S1;",
+    "T0;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "1c155efee3cd15896ebe954235c8b2d27f1024efa6d08105731fefcc305a0300",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV04.json#SV04 Single Mode 01 0.6 nozzle": {
+   "printer": "SV04 Single Mode 01 0.6 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.30mm QUALITY @0.6 nozzle SV04 Single Mode 01 / Generic PLA 0.8 @SOVOL: Error while loading config from profiles:  | Print profile '0.30mm QUALITY @0.6 nozzle SV04 Single Mode 01' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.15mm DETAIL @0.6 nozzle SV04",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 T0 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 T0 S215 ; wait for extruder temp",
+    "G28;",
+    "M420 S1;",
+    "T0;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "1c155efee3cd15896ebe954235c8b2d27f1024efa6d08105731fefcc305a0300",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV04.json#SV04 Single Mode 01 0.8 nozzle": {
+   "printer": "SV04 Single Mode 01 0.8 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.40mm QUALITY @0.8 nozzle SV04 Single Mode 01 / Generic PLA 0.8 @SOVOL: Error while loading config from profiles:  | Print profile '0.40mm QUALITY @0.8 nozzle SV04 Single Mode 01' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm DETAIL @0.8 nozzle SV04",
+    "filament": [
+     "Generic PLA 0.8 @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 T0 S220 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 T0 S220 ; wait for extruder temp",
+    "G28;",
+    "M420 S1;",
+    "T0;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "M73 P1 R18",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "1c155efee3cd15896ebe954235c8b2d27f1024efa6d08105731fefcc305a0300",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV04.json#SV04 Single Mode 02": {
+   "printer": "SV04 Single Mode 02",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20mm SPEED @SV04 Single Mode 02 / Generic PLA 0.8 @SOVOL: Error while loading config from profiles:  | Print profile '0.20mm SPEED @SV04 Single Mode 02' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL @SV04",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 T1 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 T1 S215 ; wait for extruder temp",
+    "G28;",
+    "M420 S1;",
+    "T1;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "4bd938006971e72ad1f70faf888e6e7d758cb6b15ec64ade72480ae82855cc3f",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV04.json#SV04 Single Mode 02 0.3 nozzle": {
+   "printer": "SV04 Single Mode 02 0.3 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.10mm DETAIL @0.3 nozzle SV04 Single Mode 02 / Generic PLA 0.8 @SOVOL: Error while loading config from profiles:  | Print profile '0.10mm DETAIL @0.3 nozzle SV04 Single Mode 02' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL @0.3 nozzle SV04",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 T1 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 T1 S215 ; wait for extruder temp",
+    "G28;",
+    "M420 S1;",
+    "T1;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "4bd938006971e72ad1f70faf888e6e7d758cb6b15ec64ade72480ae82855cc3f",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV04.json#SV04 Single Mode 02 0.6 nozzle": {
+   "printer": "SV04 Single Mode 02 0.6 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.30mm QUALITY @0.6 nozzle SV04 Single Mode 02 / Generic PLA 0.8 @SOVOL: Error while loading config from profiles:  | Print profile '0.30mm QUALITY @0.6 nozzle SV04 Single Mode 02' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.15mm DETAIL @0.6 nozzle SV04",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 T1 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 T1 S215 ; wait for extruder temp",
+    "G28;",
+    "M420 S1;",
+    "T1;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "4bd938006971e72ad1f70faf888e6e7d758cb6b15ec64ade72480ae82855cc3f",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV04.json#SV04 Single Mode 02 0.8 nozzle": {
+   "printer": "SV04 Single Mode 02 0.8 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.40mm QUALITY @0.8 nozzle SV04 Single Mode 02 / Generic PLA 0.8 @SOVOL: Error while loading config from profiles:  | Print profile '0.40mm QUALITY @0.8 nozzle SV04 Single Mode 02' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm DETAIL @0.8 nozzle SV04",
+    "filament": [
+     "Generic PLA 0.8 @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 T1 S220 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 T1 S220 ; wait for extruder temp",
+    "G28;",
+    "M420 S1;",
+    "T1;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "M73 P1 R18",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "4bd938006971e72ad1f70faf888e6e7d758cb6b15ec64ade72480ae82855cc3f",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV05.json#0.3": {
+   "printer": "SV05 0.3 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.10mm DETAIL @0.3 nozzle SV05",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV05.json#0.4": {
+   "printer": "SV05",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm SPEED @SV05",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV05.json#0.6": {
+   "printer": "SV05 0.6 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm QUALITY @0.6 nozzle SV05",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "M73 P1 R18",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV05.json#0.8": {
+   "printer": "SV05 0.8 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm QUALITY @0.8 nozzle SV05",
+    "filament": [
+     "Generic PLA 0.8 @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S220 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S220 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "M73 P1 R13",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV06.json#0.3": {
+   "printer": "SV06 0.3 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.10mm DETAIL @0.3 nozzle SV06",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV06.json#0.4": {
+   "printer": "SV06",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm SPEED @SV06",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "M73 P0 R28",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV06.json#0.6": {
+   "printer": "SV06 0.6 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm QUALITY @0.6 nozzle SV06",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "M73 P1 R18",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV06.json#0.8": {
+   "printer": "SV06 0.8 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm QUALITY @0.8 nozzle SV06",
+    "filament": [
+     "Generic PLA 0.8 @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S220 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S220 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "M73 P1 R13",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV06_PLUS.json#0.3": {
+   "printer": "SV06 PLUS 0.3 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.10mm DETAIL @0.3 nozzle SV06",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV06_PLUS.json#0.4": {
+   "printer": "SV06 PLUS",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm SPEED @SV06",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV06_PLUS.json#0.6": {
+   "printer": "SV06 PLUS 0.6 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm QUALITY @0.6 nozzle SV06",
+    "filament": [
+     "Generic PLA @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S215 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "M73 P1 R18",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  },
+  "vendors/Sovol/models/SV06_PLUS.json#0.8": {
+   "printer": "SV06 PLUS 0.8 nozzle",
+   "vendor": "Sovol",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm QUALITY @0.8 nozzle SV06",
+    "filament": [
+     "Generic PLA 0.8 @SOVOL"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x120",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S220 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S220 ; wait for extruder temp",
+    "G28;",
+    "G1 Z4.0 F3000 ;Move Z Axis up",
+    "G92 E0 ;Reset Extruder",
+    "G1 X5.1 Y20 Z0.28 F5000.0 ;Move to start position",
+    "G1 X5.1 Y30.0 Z0.28 F1500.0 E1 ;Draw a short bit in case the extruder turns in the wrong direction",
+    "G1 X5.1 Y200.0 Z0.28 F1500.0 E15 ;Draw the first line",
+    "G1 X5.4 Y200.0 Z0.28 F5000.0 ;Move to side a little",
+    "G1 X5.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G1 Z2.0 F3000 ;Move Z Axis up",
+    "M73 P1 R14",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z more",
+    "G90 ;Absolute positioning",
+    "G1 X10 Y220 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "bc36e479ee82d6d0196985eadc23044b7f40391aa03a8686e6dccbb3abb1f2f8",
+    "end": "27e94e5fdb3b682d7c8caf3bdd098b7d6cd90a72fc6ef643372912713c32f567"
+   }
+  }
+ }
+}

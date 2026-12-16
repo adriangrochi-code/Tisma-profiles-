@@ -1,0 +1,1345 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/LNL3D/models/LNL3D_D3.json#0.2": {
+   "printer": "LNL3D D3 (0.2 mm nozzle)",
+   "vendor": "LNL3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.12 mm DETAIL (0.2 mm nozzle) @LNL3D",
+    "filament": [
+     "Generic PLA @LNL3D"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G21                                        ; Metric values",
+    "G90                                        ; Absolute positioning",
+    "M82                                        ; Set extruder to absolute mode",
+    "M107                                       ; Start with the fan off",
+    "G28                                        ; Move to min endstops",
+    "G92 E0                                     ; Reset extruder",
+    "G1 Z15.0 F3000                             ; Move the header up 15mm",
+    "M117 Final warmup                          ; LCD message",
+    "M140 S60        ; Set bed temp",
+    "M190 S55 ; Wait for bed temp-5",
+    "M104 S210            ; Heat extruder rest of the way after heatbed",
+    "M109 S210            ; Wait for extruder temp",
+    "G1 X40 Y5 Z4 F5000.0                       ; Move to position to prevent hitting clamps or bed",
+    "G1 X50 Y5 Z0.3 F5000.0                     ; Move to start position",
+    "G1 X110 Y5 Z0.3 F1500.0 E15                ; First purge line",
+    "G1 X70 Y5 Z0.3 F1500.0 E8                  ; Second pass",
+    "M117 Printing...                           ; LCD message",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 T0 S0                   ;left extruder heater off",
+    "M104 T1 S0                   ;right extruder heater off",
+    "M140 S0                      ;heated bed heater off (if you have it)",
+    "G91                          ;relative positioning",
+    "G1 E-1 F300                  ;retract the filament a bit before lifting the nozzle, to release some of the pressure",
+    "G1 Z+0.5 E-5 X-20 Y-20 F9000 ;move Z up a bit and retract filament even more",
+    "G28 X0 Y0                    ;move X/Y to min endstops, so the head is out of the way",
+    "M84                          ;steppers off",
+    "G90                          ;absolute positioning"
+   ],
+   "pack_templates_sha256": {
+    "start": "196daa90ffc190a9351946bc995e323d6e10109533afc770a828009464a13ddd",
+    "end": "dbc312144ce797f15211a3cbfee36d4426bec8689062856f975bab5f3b59aa07"
+   }
+  },
+  "vendors/LNL3D/models/LNL3D_D3.json#0.4": {
+   "printer": "LNL3D D3 (0.4 mm nozzle)",
+   "vendor": "LNL3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.16 mm OPTIMAL (0.4 mm nozzle) @LNL3D",
+    "filament": [
+     "Generic PLA @LNL3D"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G21                                        ; Metric values",
+    "G90                                        ; Absolute positioning",
+    "M82                                        ; Set extruder to absolute mode",
+    "M107                                       ; Start with the fan off",
+    "G28                                        ; Move to min endstops",
+    "G92 E0                                     ; Reset extruder",
+    "G1 Z15.0 F3000                             ; Move the header up 15mm",
+    "M117 Final warmup                          ; LCD message",
+    "M140 S60        ; Set bed temp",
+    "M190 S55 ; Wait for bed temp-5",
+    "M104 S210            ; Heat extruder rest of the way after heatbed",
+    "M109 S210            ; Wait for extruder temp",
+    "G1 X40 Y5 Z4 F5000.0                       ; Move to position to prevent hitting clamps or bed",
+    "G1 X50 Y5 Z0.3 F5000.0                     ; Move to start position",
+    "G1 X110 Y5 Z0.3 F1500.0 E15                ; First purge line",
+    "G1 X70 Y5 Z0.3 F1500.0 E8                  ; Second pass",
+    "M117 Printing...                           ; LCD message",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 T0 S0                   ;left extruder heater off",
+    "M104 T1 S0                   ;right extruder heater off",
+    "M140 S0                      ;heated bed heater off (if you have it)",
+    "G91                          ;relative positioning",
+    "G1 E-1 F300                  ;retract the filament a bit before lifting the nozzle, to release some of the pressure",
+    "G1 Z+0.5 E-5 X-20 Y-20 F9000 ;move Z up a bit and retract filament even more",
+    "G28 X0 Y0                    ;move X/Y to min endstops, so the head is out of the way",
+    "M84                          ;steppers off",
+    "G90                          ;absolute positioning"
+   ],
+   "pack_templates_sha256": {
+    "start": "196daa90ffc190a9351946bc995e323d6e10109533afc770a828009464a13ddd",
+    "end": "dbc312144ce797f15211a3cbfee36d4426bec8689062856f975bab5f3b59aa07"
+   }
+  },
+  "vendors/LNL3D/models/LNL3D_D3.json#0.6": {
+   "printer": "LNL3D D3 (0.6 mm nozzle)",
+   "vendor": "LNL3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.24 mm DRAFT (0.6 mm nozzle) @LNL3D",
+    "filament": [
+     "Generic PLA @LNL3D"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G21                                        ; Metric values",
+    "G90                                        ; Absolute positioning",
+    "M82                                        ; Set extruder to absolute mode",
+    "M107                                       ; Start with the fan off",
+    "G28                                        ; Move to min endstops",
+    "G92 E0                                     ; Reset extruder",
+    "G1 Z15.0 F3000                             ; Move the header up 15mm",
+    "M117 Final warmup                          ; LCD message",
+    "M140 S60        ; Set bed temp",
+    "M190 S55 ; Wait for bed temp-5",
+    "M104 S210            ; Heat extruder rest of the way after heatbed",
+    "M109 S210            ; Wait for extruder temp",
+    "G1 X40 Y5 Z4 F5000.0                       ; Move to position to prevent hitting clamps or bed",
+    "G1 X50 Y5 Z0.3 F5000.0                     ; Move to start position",
+    "G1 X110 Y5 Z0.3 F1500.0 E15                ; First purge line",
+    "G1 X70 Y5 Z0.3 F1500.0 E8                  ; Second pass",
+    "M117 Printing...                           ; LCD message",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 T0 S0                   ;left extruder heater off",
+    "M104 T1 S0                   ;right extruder heater off",
+    "M140 S0                      ;heated bed heater off (if you have it)",
+    "G91                          ;relative positioning",
+    "G1 E-1 F300                  ;retract the filament a bit before lifting the nozzle, to release some of the pressure",
+    "G1 Z+0.5 E-5 X-20 Y-20 F9000 ;move Z up a bit and retract filament even more",
+    "G28 X0 Y0                    ;move X/Y to min endstops, so the head is out of the way",
+    "M84                          ;steppers off",
+    "G90                          ;absolute positioning"
+   ],
+   "pack_templates_sha256": {
+    "start": "196daa90ffc190a9351946bc995e323d6e10109533afc770a828009464a13ddd",
+    "end": "dbc312144ce797f15211a3cbfee36d4426bec8689062856f975bab5f3b59aa07"
+   }
+  },
+  "vendors/LNL3D/models/LNL3D_D3.json#0.8": {
+   "printer": "LNL3D D3 (0.8 mm nozzle)",
+   "vendor": "LNL3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.36 mm CHUNKY (0.8 mm nozzle) @LNL3D",
+    "filament": [
+     "Generic PLA @LNL3D"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G21                                        ; Metric values",
+    "G90                                        ; Absolute positioning",
+    "M82                                        ; Set extruder to absolute mode",
+    "M107                                       ; Start with the fan off",
+    "G28                                        ; Move to min endstops",
+    "G92 E0                                     ; Reset extruder",
+    "G1 Z15.0 F3000                             ; Move the header up 15mm",
+    "M117 Final warmup                          ; LCD message",
+    "M140 S60        ; Set bed temp",
+    "M190 S55 ; Wait for bed temp-5",
+    "M104 S210            ; Heat extruder rest of the way after heatbed",
+    "M109 S210            ; Wait for extruder temp",
+    "G1 X40 Y5 Z4 F5000.0                       ; Move to position to prevent hitting clamps or bed",
+    "G1 X50 Y5 Z0.3 F5000.0                     ; Move to start position",
+    "G1 X110 Y5 Z0.3 F1500.0 E15                ; First purge line",
+    "G1 X70 Y5 Z0.3 F1500.0 E8                  ; Second pass",
+    "M117 Printing...                           ; LCD message",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 T0 S0                   ;left extruder heater off",
+    "M104 T1 S0                   ;right extruder heater off",
+    "M140 S0                      ;heated bed heater off (if you have it)",
+    "G91                          ;relative positioning",
+    "G1 E-1 F300                  ;retract the filament a bit before lifting the nozzle, to release some of the pressure",
+    "G1 Z+0.5 E-5 X-20 Y-20 F9000 ;move Z up a bit and retract filament even more",
+    "G28 X0 Y0                    ;move X/Y to min endstops, so the head is out of the way",
+    "M84                          ;steppers off",
+    "G90                          ;absolute positioning"
+   ],
+   "pack_templates_sha256": {
+    "start": "196daa90ffc190a9351946bc995e323d6e10109533afc770a828009464a13ddd",
+    "end": "dbc312144ce797f15211a3cbfee36d4426bec8689062856f975bab5f3b59aa07"
+   }
+  },
+  "vendors/LNL3D/models/LNL3D_D3_V2.json#0.2": {
+   "printer": "LNL3D D3 V2 (0.2 mm nozzle)",
+   "vendor": "LNL3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.12 mm DETAIL (0.2 mm nozzle) @LNL3D",
+    "filament": [
+     "Generic PLA @LNL3D"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G21                                        ; Metric values",
+    "G90                                        ; Absolute positioning",
+    "M82                                        ; Set extruder to absolute mode",
+    "M107                                       ; Start with the fan off",
+    "G28                                        ; Move to min endstops",
+    "G92 E0                                     ; Reset extruder",
+    "G1 Z15.0 F3000                             ; Move the header up 15mm",
+    "M117 Final warmup                          ; LCD message",
+    "M140 S60        ; Set bed temp",
+    "M190 S55 ; Wait for bed temp-5",
+    "M104 S210            ; Heat extruder rest of the way after heatbed",
+    "M109 S210            ; Wait for extruder temp",
+    "G1 X40 Y5 Z4 F5000.0                       ; Move to position to prevent hitting clamps or bed",
+    "G1 X50 Y5 Z0.3 F5000.0                     ; Move to start position",
+    "G1 X110 Y5 Z0.3 F1500.0 E15                ; First purge line",
+    "G1 X70 Y5 Z0.3 F1500.0 E8                  ; Second pass",
+    "M117 Printing...                           ; LCD message",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 T0 S0                   ;left extruder heater off",
+    "M104 T1 S0                   ;right extruder heater off",
+    "M140 S0                      ;heated bed heater off (if you have it)",
+    "G91                          ;relative positioning",
+    "G1 E-1 F300                  ;retract the filament a bit before lifting the nozzle, to release some of the pressure",
+    "G1 Z+0.5 E-5 X-20 Y-20 F9000 ;move Z up a bit and retract filament even more",
+    "G28 X0 Y0                    ;move X/Y to min endstops, so the head is out of the way",
+    "M84                          ;steppers off",
+    "G90                          ;absolute positioning"
+   ],
+   "pack_templates_sha256": {
+    "start": "196daa90ffc190a9351946bc995e323d6e10109533afc770a828009464a13ddd",
+    "end": "dbc312144ce797f15211a3cbfee36d4426bec8689062856f975bab5f3b59aa07"
+   }
+  },
+  "vendors/LNL3D/models/LNL3D_D3_V2.json#0.4": {
+   "printer": "LNL3D D3 V2 (0.4 mm nozzle)",
+   "vendor": "LNL3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.16 mm OPTIMAL (0.4 mm nozzle) @LNL3D",
+    "filament": [
+     "Generic PLA @LNL3D"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G21                                        ; Metric values",
+    "G90                                        ; Absolute positioning",
+    "M82                                        ; Set extruder to absolute mode",
+    "M107                                       ; Start with the fan off",
+    "G28                                        ; Move to min endstops",
+    "G92 E0                                     ; Reset extruder",
+    "G1 Z15.0 F3000                             ; Move the header up 15mm",
+    "M117 Final warmup                          ; LCD message",
+    "M140 S60        ; Set bed temp",
+    "M190 S55 ; Wait for bed temp-5",
+    "M104 S210            ; Heat extruder rest of the way after heatbed",
+    "M109 S210            ; Wait for extruder temp",
+    "G1 X40 Y5 Z4 F5000.0                       ; Move to position to prevent hitting clamps or bed",
+    "G1 X50 Y5 Z0.3 F5000.0                     ; Move to start position",
+    "G1 X110 Y5 Z0.3 F1500.0 E15                ; First purge line",
+    "G1 X70 Y5 Z0.3 F1500.0 E8                  ; Second pass",
+    "M117 Printing...                           ; LCD message",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 T0 S0                   ;left extruder heater off",
+    "M104 T1 S0                   ;right extruder heater off",
+    "M140 S0                      ;heated bed heater off (if you have it)",
+    "G91                          ;relative positioning",
+    "G1 E-1 F300                  ;retract the filament a bit before lifting the nozzle, to release some of the pressure",
+    "G1 Z+0.5 E-5 X-20 Y-20 F9000 ;move Z up a bit and retract filament even more",
+    "G28 X0 Y0                    ;move X/Y to min endstops, so the head is out of the way",
+    "M84                          ;steppers off",
+    "G90                          ;absolute positioning"
+   ],
+   "pack_templates_sha256": {
+    "start": "196daa90ffc190a9351946bc995e323d6e10109533afc770a828009464a13ddd",
+    "end": "dbc312144ce797f15211a3cbfee36d4426bec8689062856f975bab5f3b59aa07"
+   }
+  },
+  "vendors/LNL3D/models/LNL3D_D3_V2.json#0.6": {
+   "printer": "LNL3D D3 V2 (0.6 mm nozzle)",
+   "vendor": "LNL3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.24 mm DRAFT (0.6 mm nozzle) @LNL3D",
+    "filament": [
+     "Generic PLA @LNL3D"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G21                                        ; Metric values",
+    "G90                                        ; Absolute positioning",
+    "M82                                        ; Set extruder to absolute mode",
+    "M107                                       ; Start with the fan off",
+    "G28                                        ; Move to min endstops",
+    "G92 E0                                     ; Reset extruder",
+    "G1 Z15.0 F3000                             ; Move the header up 15mm",
+    "M117 Final warmup                          ; LCD message",
+    "M140 S60        ; Set bed temp",
+    "M190 S55 ; Wait for bed temp-5",
+    "M104 S210            ; Heat extruder rest of the way after heatbed",
+    "M109 S210            ; Wait for extruder temp",
+    "G1 X40 Y5 Z4 F5000.0                       ; Move to position to prevent hitting clamps or bed",
+    "G1 X50 Y5 Z0.3 F5000.0                     ; Move to start position",
+    "G1 X110 Y5 Z0.3 F1500.0 E15                ; First purge line",
+    "G1 X70 Y5 Z0.3 F1500.0 E8                  ; Second pass",
+    "M117 Printing...                           ; LCD message",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 T0 S0                   ;left extruder heater off",
+    "M104 T1 S0                   ;right extruder heater off",
+    "M140 S0                      ;heated bed heater off (if you have it)",
+    "G91                          ;relative positioning",
+    "G1 E-1 F300                  ;retract the filament a bit before lifting the nozzle, to release some of the pressure",
+    "G1 Z+0.5 E-5 X-20 Y-20 F9000 ;move Z up a bit and retract filament even more",
+    "G28 X0 Y0                    ;move X/Y to min endstops, so the head is out of the way",
+    "M84                          ;steppers off",
+    "G90                          ;absolute positioning"
+   ],
+   "pack_templates_sha256": {
+    "start": "196daa90ffc190a9351946bc995e323d6e10109533afc770a828009464a13ddd",
+    "end": "dbc312144ce797f15211a3cbfee36d4426bec8689062856f975bab5f3b59aa07"
+   }
+  },
+  "vendors/LNL3D/models/LNL3D_D3_V2.json#0.8": {
+   "printer": "LNL3D D3 V2 (0.8 mm nozzle)",
+   "vendor": "LNL3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.36 mm CHUNKY (0.8 mm nozzle) @LNL3D",
+    "filament": [
+     "Generic PLA @LNL3D"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G21                                        ; Metric values",
+    "G90                                        ; Absolute positioning",
+    "M82                                        ; Set extruder to absolute mode",
+    "M107                                       ; Start with the fan off",
+    "G28                                        ; Move to min endstops",
+    "G92 E0                                     ; Reset extruder",
+    "G1 Z15.0 F3000                             ; Move the header up 15mm",
+    "M117 Final warmup                          ; LCD message",
+    "M140 S60        ; Set bed temp",
+    "M190 S55 ; Wait for bed temp-5",
+    "M104 S210            ; Heat extruder rest of the way after heatbed",
+    "M109 S210            ; Wait for extruder temp",
+    "G1 X40 Y5 Z4 F5000.0                       ; Move to position to prevent hitting clamps or bed",
+    "G1 X50 Y5 Z0.3 F5000.0                     ; Move to start position",
+    "G1 X110 Y5 Z0.3 F1500.0 E15                ; First purge line",
+    "G1 X70 Y5 Z0.3 F1500.0 E8                  ; Second pass",
+    "M117 Printing...                           ; LCD message",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 T0 S0                   ;left extruder heater off",
+    "M104 T1 S0                   ;right extruder heater off",
+    "M140 S0                      ;heated bed heater off (if you have it)",
+    "G91                          ;relative positioning",
+    "G1 E-1 F300                  ;retract the filament a bit before lifting the nozzle, to release some of the pressure",
+    "G1 Z+0.5 E-5 X-20 Y-20 F9000 ;move Z up a bit and retract filament even more",
+    "G28 X0 Y0                    ;move X/Y to min endstops, so the head is out of the way",
+    "M84                          ;steppers off",
+    "G90                          ;absolute positioning"
+   ],
+   "pack_templates_sha256": {
+    "start": "196daa90ffc190a9351946bc995e323d6e10109533afc770a828009464a13ddd",
+    "end": "dbc312144ce797f15211a3cbfee36d4426bec8689062856f975bab5f3b59aa07"
+   }
+  },
+  "vendors/LNL3D/models/LNL3D_D3_Vulcan.json#0.2": {
+   "printer": "LNL3D D3 Vulcan (0.2 mm nozzle)",
+   "vendor": "LNL3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.12 mm DETAIL (0.2 mm nozzle) @LNL3D",
+    "filament": [
+     "Generic PLA @LNL3D"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G21                                        ; Metric values",
+    "G90                                        ; Absolute positioning",
+    "M82                                        ; Set extruder to absolute mode",
+    "M107                                       ; Start with the fan off",
+    "G28                                        ; Move to min endstops",
+    "G92 E0                                     ; Reset extruder",
+    "G1 Z15.0 F3000                             ; Move the header up 15mm",
+    "M117 Final warmup                          ; LCD message",
+    "M140 S60        ; Set bed temp",
+    "M190 S55 ; Wait for bed temp-5",
+    "M104 S210            ; Heat extruder rest of the way after heatbed",
+    "M109 S210            ; Wait for extruder temp",
+    "G1 X40 Y5 Z4 F5000.0                       ; Move to position to prevent hitting clamps or bed",
+    "G1 X50 Y5 Z0.3 F5000.0                     ; Move to start position",
+    "G1 X110 Y5 Z0.3 F1500.0 E15                ; First purge line",
+    "G1 X70 Y5 Z0.3 F1500.0 E8                  ; Second pass",
+    "M117 Printing...                           ; LCD message",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 T0 S0                   ;left extruder heater off",
+    "M104 T1 S0                   ;right extruder heater off",
+    "M140 S0                      ;heated bed heater off (if you have it)",
+    "G91                          ;relative positioning",
+    "G1 E-1 F300                  ;retract the filament a bit before lifting the nozzle, to release some of the pressure",
+    "G1 Z+0.5 E-5 X-20 Y-20 F9000 ;move Z up a bit and retract filament even more",
+    "G28 X0 Y0                    ;move X/Y to min endstops, so the head is out of the way",
+    "M84                          ;steppers off",
+    "G90                          ;absolute positioning"
+   ],
+   "pack_templates_sha256": {
+    "start": "196daa90ffc190a9351946bc995e323d6e10109533afc770a828009464a13ddd",
+    "end": "dbc312144ce797f15211a3cbfee36d4426bec8689062856f975bab5f3b59aa07"
+   }
+  },
+  "vendors/LNL3D/models/LNL3D_D3_Vulcan.json#0.4": {
+   "printer": "LNL3D D3 Vulcan (0.4 mm nozzle)",
+   "vendor": "LNL3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.16 mm OPTIMAL (0.4 mm nozzle) @LNL3D",
+    "filament": [
+     "Generic PLA @LNL3D"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G21                                        ; Metric values",
+    "G90                                        ; Absolute positioning",
+    "M82                                        ; Set extruder to absolute mode",
+    "M107                                       ; Start with the fan off",
+    "G28                                        ; Move to min endstops",
+    "G92 E0                                     ; Reset extruder",
+    "G1 Z15.0 F3000                             ; Move the header up 15mm",
+    "M117 Final warmup                          ; LCD message",
+    "M140 S60        ; Set bed temp",
+    "M190 S55 ; Wait for bed temp-5",
+    "M104 S210            ; Heat extruder rest of the way after heatbed",
+    "M109 S210            ; Wait for extruder temp",
+    "G1 X40 Y5 Z4 F5000.0                       ; Move to position to prevent hitting clamps or bed",
+    "G1 X50 Y5 Z0.3 F5000.0                     ; Move to start position",
+    "G1 X110 Y5 Z0.3 F1500.0 E15                ; First purge line",
+    "G1 X70 Y5 Z0.3 F1500.0 E8                  ; Second pass",
+    "M117 Printing...                           ; LCD message",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 T0 S0                   ;left extruder heater off",
+    "M104 T1 S0                   ;right extruder heater off",
+    "M140 S0                      ;heated bed heater off (if you have it)",
+    "G91                          ;relative positioning",
+    "G1 E-1 F300                  ;retract the filament a bit before lifting the nozzle, to release some of the pressure",
+    "G1 Z+0.5 E-5 X-20 Y-20 F9000 ;move Z up a bit and retract filament even more",
+    "G28 X0 Y0                    ;move X/Y to min endstops, so the head is out of the way",
+    "M84                          ;steppers off",
+    "G90                          ;absolute positioning"
+   ],
+   "pack_templates_sha256": {
+    "start": "196daa90ffc190a9351946bc995e323d6e10109533afc770a828009464a13ddd",
+    "end": "dbc312144ce797f15211a3cbfee36d4426bec8689062856f975bab5f3b59aa07"
+   }
+  },
+  "vendors/LNL3D/models/LNL3D_D3_Vulcan.json#0.6": {
+   "printer": "LNL3D D3 Vulcan (0.6 mm nozzle)",
+   "vendor": "LNL3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.24 mm DRAFT (0.6 mm nozzle) @LNL3D",
+    "filament": [
+     "Generic PLA @LNL3D"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G21                                        ; Metric values",
+    "G90                                        ; Absolute positioning",
+    "M82                                        ; Set extruder to absolute mode",
+    "M107                                       ; Start with the fan off",
+    "G28                                        ; Move to min endstops",
+    "G92 E0                                     ; Reset extruder",
+    "G1 Z15.0 F3000                             ; Move the header up 15mm",
+    "M117 Final warmup                          ; LCD message",
+    "M140 S60        ; Set bed temp",
+    "M190 S55 ; Wait for bed temp-5",
+    "M104 S210            ; Heat extruder rest of the way after heatbed",
+    "M109 S210            ; Wait for extruder temp",
+    "G1 X40 Y5 Z4 F5000.0                       ; Move to position to prevent hitting clamps or bed",
+    "G1 X50 Y5 Z0.3 F5000.0                     ; Move to start position",
+    "G1 X110 Y5 Z0.3 F1500.0 E15                ; First purge line",
+    "G1 X70 Y5 Z0.3 F1500.0 E8                  ; Second pass",
+    "M117 Printing...                           ; LCD message",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 T0 S0                   ;left extruder heater off",
+    "M104 T1 S0                   ;right extruder heater off",
+    "M140 S0                      ;heated bed heater off (if you have it)",
+    "G91                          ;relative positioning",
+    "G1 E-1 F300                  ;retract the filament a bit before lifting the nozzle, to release some of the pressure",
+    "G1 Z+0.5 E-5 X-20 Y-20 F9000 ;move Z up a bit and retract filament even more",
+    "G28 X0 Y0                    ;move X/Y to min endstops, so the head is out of the way",
+    "M84                          ;steppers off",
+    "G90                          ;absolute positioning"
+   ],
+   "pack_templates_sha256": {
+    "start": "196daa90ffc190a9351946bc995e323d6e10109533afc770a828009464a13ddd",
+    "end": "dbc312144ce797f15211a3cbfee36d4426bec8689062856f975bab5f3b59aa07"
+   }
+  },
+  "vendors/LNL3D/models/LNL3D_D3_Vulcan.json#0.8": {
+   "printer": "LNL3D D3 Vulcan (0.8 mm nozzle)",
+   "vendor": "LNL3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.36 mm CHUNKY (0.8 mm nozzle) @LNL3D",
+    "filament": [
+     "Generic PLA @LNL3D"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G21                                        ; Metric values",
+    "G90                                        ; Absolute positioning",
+    "M82                                        ; Set extruder to absolute mode",
+    "M107                                       ; Start with the fan off",
+    "G28                                        ; Move to min endstops",
+    "G92 E0                                     ; Reset extruder",
+    "G1 Z15.0 F3000                             ; Move the header up 15mm",
+    "M117 Final warmup                          ; LCD message",
+    "M140 S60        ; Set bed temp",
+    "M190 S55 ; Wait for bed temp-5",
+    "M104 S210            ; Heat extruder rest of the way after heatbed",
+    "M109 S210            ; Wait for extruder temp",
+    "G1 X40 Y5 Z4 F5000.0                       ; Move to position to prevent hitting clamps or bed",
+    "G1 X50 Y5 Z0.3 F5000.0                     ; Move to start position",
+    "G1 X110 Y5 Z0.3 F1500.0 E15                ; First purge line",
+    "G1 X70 Y5 Z0.3 F1500.0 E8                  ; Second pass",
+    "M117 Printing...                           ; LCD message",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 T0 S0                   ;left extruder heater off",
+    "M104 T1 S0                   ;right extruder heater off",
+    "M140 S0                      ;heated bed heater off (if you have it)",
+    "G91                          ;relative positioning",
+    "G1 E-1 F300                  ;retract the filament a bit before lifting the nozzle, to release some of the pressure",
+    "G1 Z+0.5 E-5 X-20 Y-20 F9000 ;move Z up a bit and retract filament even more",
+    "G28 X0 Y0                    ;move X/Y to min endstops, so the head is out of the way",
+    "M84                          ;steppers off",
+    "G90                          ;absolute positioning"
+   ],
+   "pack_templates_sha256": {
+    "start": "196daa90ffc190a9351946bc995e323d6e10109533afc770a828009464a13ddd",
+    "end": "dbc312144ce797f15211a3cbfee36d4426bec8689062856f975bab5f3b59aa07"
+   }
+  },
+  "vendors/LNL3D/models/LNL3D_D5.json#0.2": {
+   "printer": "LNL3D D5 (0.2 mm nozzle)",
+   "vendor": "LNL3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.12 mm DETAIL (0.2 mm nozzle) @LNL3D",
+    "filament": [
+     "Generic PLA @LNL3D"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G21                                        ; Metric values",
+    "G90                                        ; Absolute positioning",
+    "M82                                        ; Set extruder to absolute mode",
+    "M107                                       ; Start with the fan off",
+    "G28                                        ; Move to min endstops",
+    "G92 E0                                     ; Reset extruder",
+    "G1 Z15.0 F3000                             ; Move the header up 15mm",
+    "M117 Final warmup                          ; LCD message",
+    "M140 S60        ; Set bed temp",
+    "M190 S55 ; Wait for bed temp-5",
+    "M104 S210            ; Heat extruder rest of the way after heatbed",
+    "M109 S210            ; Wait for extruder temp",
+    "G1 X40 Y5 Z4 F5000.0                       ; Move to position to prevent hitting clamps or bed",
+    "G1 X50 Y5 Z0.3 F5000.0                     ; Move to start position",
+    "G1 X110 Y5 Z0.3 F1500.0 E15                ; First purge line",
+    "G1 X70 Y5 Z0.3 F1500.0 E8                  ; Second pass",
+    "M117 Printing...                           ; LCD message",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 T0 S0                   ;left extruder heater off",
+    "M104 T1 S0                   ;right extruder heater off",
+    "M140 S0                      ;heated bed heater off (if you have it)",
+    "G91                          ;relative positioning",
+    "G1 E-1 F300                  ;retract the filament a bit before lifting the nozzle, to release some of the pressure",
+    "G1 Z+0.5 E-5 X-20 Y-20 F9000 ;move Z up a bit and retract filament even more",
+    "G28 X0 Y0                    ;move X/Y to min endstops, so the head is out of the way",
+    "M84                          ;steppers off",
+    "G90                          ;absolute positioning"
+   ],
+   "pack_templates_sha256": {
+    "start": "196daa90ffc190a9351946bc995e323d6e10109533afc770a828009464a13ddd",
+    "end": "dbc312144ce797f15211a3cbfee36d4426bec8689062856f975bab5f3b59aa07"
+   }
+  },
+  "vendors/LNL3D/models/LNL3D_D5.json#0.4": {
+   "printer": "LNL3D D5 (0.4 mm nozzle)",
+   "vendor": "LNL3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.16 mm OPTIMAL (0.4 mm nozzle) @LNL3D",
+    "filament": [
+     "Generic PLA @LNL3D"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G21                                        ; Metric values",
+    "G90                                        ; Absolute positioning",
+    "M82                                        ; Set extruder to absolute mode",
+    "M107                                       ; Start with the fan off",
+    "G28                                        ; Move to min endstops",
+    "G92 E0                                     ; Reset extruder",
+    "G1 Z15.0 F3000                             ; Move the header up 15mm",
+    "M117 Final warmup                          ; LCD message",
+    "M140 S60        ; Set bed temp",
+    "M190 S55 ; Wait for bed temp-5",
+    "M104 S210            ; Heat extruder rest of the way after heatbed",
+    "M109 S210            ; Wait for extruder temp",
+    "G1 X40 Y5 Z4 F5000.0                       ; Move to position to prevent hitting clamps or bed",
+    "G1 X50 Y5 Z0.3 F5000.0                     ; Move to start position",
+    "G1 X110 Y5 Z0.3 F1500.0 E15                ; First purge line",
+    "G1 X70 Y5 Z0.3 F1500.0 E8                  ; Second pass",
+    "M117 Printing...                           ; LCD message",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 T0 S0                   ;left extruder heater off",
+    "M104 T1 S0                   ;right extruder heater off",
+    "M140 S0                      ;heated bed heater off (if you have it)",
+    "G91                          ;relative positioning",
+    "G1 E-1 F300                  ;retract the filament a bit before lifting the nozzle, to release some of the pressure",
+    "G1 Z+0.5 E-5 X-20 Y-20 F9000 ;move Z up a bit and retract filament even more",
+    "G28 X0 Y0                    ;move X/Y to min endstops, so the head is out of the way",
+    "M84                          ;steppers off",
+    "G90                          ;absolute positioning"
+   ],
+   "pack_templates_sha256": {
+    "start": "196daa90ffc190a9351946bc995e323d6e10109533afc770a828009464a13ddd",
+    "end": "dbc312144ce797f15211a3cbfee36d4426bec8689062856f975bab5f3b59aa07"
+   }
+  },
+  "vendors/LNL3D/models/LNL3D_D5.json#0.6": {
+   "printer": "LNL3D D5 (0.6 mm nozzle)",
+   "vendor": "LNL3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.24 mm DRAFT (0.6 mm nozzle) @LNL3D",
+    "filament": [
+     "Generic PLA @LNL3D"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G21                                        ; Metric values",
+    "G90                                        ; Absolute positioning",
+    "M82                                        ; Set extruder to absolute mode",
+    "M107                                       ; Start with the fan off",
+    "G28                                        ; Move to min endstops",
+    "G92 E0                                     ; Reset extruder",
+    "G1 Z15.0 F3000                             ; Move the header up 15mm",
+    "M117 Final warmup                          ; LCD message",
+    "M140 S60        ; Set bed temp",
+    "M190 S55 ; Wait for bed temp-5",
+    "M104 S210            ; Heat extruder rest of the way after heatbed",
+    "M109 S210            ; Wait for extruder temp",
+    "G1 X40 Y5 Z4 F5000.0                       ; Move to position to prevent hitting clamps or bed",
+    "G1 X50 Y5 Z0.3 F5000.0                     ; Move to start position",
+    "G1 X110 Y5 Z0.3 F1500.0 E15                ; First purge line",
+    "G1 X70 Y5 Z0.3 F1500.0 E8                  ; Second pass",
+    "M117 Printing...                           ; LCD message",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 T0 S0                   ;left extruder heater off",
+    "M104 T1 S0                   ;right extruder heater off",
+    "M140 S0                      ;heated bed heater off (if you have it)",
+    "G91                          ;relative positioning",
+    "G1 E-1 F300                  ;retract the filament a bit before lifting the nozzle, to release some of the pressure",
+    "G1 Z+0.5 E-5 X-20 Y-20 F9000 ;move Z up a bit and retract filament even more",
+    "G28 X0 Y0                    ;move X/Y to min endstops, so the head is out of the way",
+    "M84                          ;steppers off",
+    "G90                          ;absolute positioning"
+   ],
+   "pack_templates_sha256": {
+    "start": "196daa90ffc190a9351946bc995e323d6e10109533afc770a828009464a13ddd",
+    "end": "dbc312144ce797f15211a3cbfee36d4426bec8689062856f975bab5f3b59aa07"
+   }
+  },
+  "vendors/LNL3D/models/LNL3D_D5.json#0.8": {
+   "printer": "LNL3D D5 (0.8 mm nozzle)",
+   "vendor": "LNL3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.36 mm CHUNKY (0.8 mm nozzle) @LNL3D",
+    "filament": [
+     "Generic PLA @LNL3D"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G21                                        ; Metric values",
+    "G90                                        ; Absolute positioning",
+    "M82                                        ; Set extruder to absolute mode",
+    "M107                                       ; Start with the fan off",
+    "G28                                        ; Move to min endstops",
+    "G92 E0                                     ; Reset extruder",
+    "G1 Z15.0 F3000                             ; Move the header up 15mm",
+    "M117 Final warmup                          ; LCD message",
+    "M140 S60        ; Set bed temp",
+    "M190 S55 ; Wait for bed temp-5",
+    "M104 S210            ; Heat extruder rest of the way after heatbed",
+    "M109 S210            ; Wait for extruder temp",
+    "G1 X40 Y5 Z4 F5000.0                       ; Move to position to prevent hitting clamps or bed",
+    "G1 X50 Y5 Z0.3 F5000.0                     ; Move to start position",
+    "G1 X110 Y5 Z0.3 F1500.0 E15                ; First purge line",
+    "G1 X70 Y5 Z0.3 F1500.0 E8                  ; Second pass",
+    "M117 Printing...                           ; LCD message",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 T0 S0                   ;left extruder heater off",
+    "M104 T1 S0                   ;right extruder heater off",
+    "M140 S0                      ;heated bed heater off (if you have it)",
+    "G91                          ;relative positioning",
+    "G1 E-1 F300                  ;retract the filament a bit before lifting the nozzle, to release some of the pressure",
+    "G1 Z+0.5 E-5 X-20 Y-20 F9000 ;move Z up a bit and retract filament even more",
+    "G28 X0 Y0                    ;move X/Y to min endstops, so the head is out of the way",
+    "M84                          ;steppers off",
+    "G90                          ;absolute positioning"
+   ],
+   "pack_templates_sha256": {
+    "start": "196daa90ffc190a9351946bc995e323d6e10109533afc770a828009464a13ddd",
+    "end": "dbc312144ce797f15211a3cbfee36d4426bec8689062856f975bab5f3b59aa07"
+   }
+  },
+  "vendors/LNL3D/models/LNL3D_D6.json#0.2": {
+   "printer": "LNL3D D6 (0.2 mm nozzle)",
+   "vendor": "LNL3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.12 mm DETAIL (0.2 mm nozzle) @LNL3D",
+    "filament": [
+     "Generic PLA @LNL3D"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G21                                        ; Metric values",
+    "G90                                        ; Absolute positioning",
+    "M82                                        ; Set extruder to absolute mode",
+    "M107                                       ; Start with the fan off",
+    "G28                                        ; Move to min endstops",
+    "G92 E0                                     ; Reset extruder",
+    "G1 Z15.0 F3000                             ; Move the header up 15mm",
+    "M117 Final warmup                          ; LCD message",
+    "M140 S60        ; Set bed temp",
+    "M190 S55 ; Wait for bed temp-5",
+    "M104 S210            ; Heat extruder rest of the way after heatbed",
+    "M109 S210            ; Wait for extruder temp",
+    "G1 X40 Y5 Z4 F5000.0                       ; Move to position to prevent hitting clamps or bed",
+    "G1 X50 Y5 Z0.3 F5000.0                     ; Move to start position",
+    "G1 X110 Y5 Z0.3 F1500.0 E15                ; First purge line",
+    "G1 X70 Y5 Z0.3 F1500.0 E8                  ; Second pass",
+    "M117 Printing...                           ; LCD message",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 T0 S0                   ;left extruder heater off",
+    "M104 T1 S0                   ;right extruder heater off",
+    "M140 S0                      ;heated bed heater off (if you have it)",
+    "G91                          ;relative positioning",
+    "G1 E-1 F300                  ;retract the filament a bit before lifting the nozzle, to release some of the pressure",
+    "G1 Z+0.5 E-5 X-20 Y-20 F9000 ;move Z up a bit and retract filament even more",
+    "G28 X0 Y0                    ;move X/Y to min endstops, so the head is out of the way",
+    "M84                          ;steppers off",
+    "G90                          ;absolute positioning"
+   ],
+   "pack_templates_sha256": {
+    "start": "196daa90ffc190a9351946bc995e323d6e10109533afc770a828009464a13ddd",
+    "end": "dbc312144ce797f15211a3cbfee36d4426bec8689062856f975bab5f3b59aa07"
+   }
+  },
+  "vendors/LNL3D/models/LNL3D_D6.json#0.4": {
+   "printer": "LNL3D D6 (0.4 mm nozzle)",
+   "vendor": "LNL3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.16 mm OPTIMAL (0.4 mm nozzle) @LNL3D",
+    "filament": [
+     "Generic PLA @LNL3D"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G21                                        ; Metric values",
+    "G90                                        ; Absolute positioning",
+    "M82                                        ; Set extruder to absolute mode",
+    "M107                                       ; Start with the fan off",
+    "G28                                        ; Move to min endstops",
+    "G92 E0                                     ; Reset extruder",
+    "G1 Z15.0 F3000                             ; Move the header up 15mm",
+    "M117 Final warmup                          ; LCD message",
+    "M140 S60        ; Set bed temp",
+    "M190 S55 ; Wait for bed temp-5",
+    "M104 S210            ; Heat extruder rest of the way after heatbed",
+    "M109 S210            ; Wait for extruder temp",
+    "G1 X40 Y5 Z4 F5000.0                       ; Move to position to prevent hitting clamps or bed",
+    "G1 X50 Y5 Z0.3 F5000.0                     ; Move to start position",
+    "G1 X110 Y5 Z0.3 F1500.0 E15                ; First purge line",
+    "G1 X70 Y5 Z0.3 F1500.0 E8                  ; Second pass",
+    "M117 Printing...                           ; LCD message",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 T0 S0                   ;left extruder heater off",
+    "M104 T1 S0                   ;right extruder heater off",
+    "M140 S0                      ;heated bed heater off (if you have it)",
+    "G91                          ;relative positioning",
+    "G1 E-1 F300                  ;retract the filament a bit before lifting the nozzle, to release some of the pressure",
+    "G1 Z+0.5 E-5 X-20 Y-20 F9000 ;move Z up a bit and retract filament even more",
+    "G28 X0 Y0                    ;move X/Y to min endstops, so the head is out of the way",
+    "M84                          ;steppers off",
+    "G90                          ;absolute positioning"
+   ],
+   "pack_templates_sha256": {
+    "start": "196daa90ffc190a9351946bc995e323d6e10109533afc770a828009464a13ddd",
+    "end": "dbc312144ce797f15211a3cbfee36d4426bec8689062856f975bab5f3b59aa07"
+   }
+  },
+  "vendors/LNL3D/models/LNL3D_D6.json#0.6": {
+   "printer": "LNL3D D6 (0.6 mm nozzle)",
+   "vendor": "LNL3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.24 mm DRAFT (0.6 mm nozzle) @LNL3D",
+    "filament": [
+     "Generic PLA @LNL3D"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G21                                        ; Metric values",
+    "G90                                        ; Absolute positioning",
+    "M82                                        ; Set extruder to absolute mode",
+    "M107                                       ; Start with the fan off",
+    "G28                                        ; Move to min endstops",
+    "G92 E0                                     ; Reset extruder",
+    "G1 Z15.0 F3000                             ; Move the header up 15mm",
+    "M117 Final warmup                          ; LCD message",
+    "M140 S60        ; Set bed temp",
+    "M190 S55 ; Wait for bed temp-5",
+    "M104 S210            ; Heat extruder rest of the way after heatbed",
+    "M109 S210            ; Wait for extruder temp",
+    "G1 X40 Y5 Z4 F5000.0                       ; Move to position to prevent hitting clamps or bed",
+    "G1 X50 Y5 Z0.3 F5000.0                     ; Move to start position",
+    "G1 X110 Y5 Z0.3 F1500.0 E15                ; First purge line",
+    "G1 X70 Y5 Z0.3 F1500.0 E8                  ; Second pass",
+    "M117 Printing...                           ; LCD message",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 T0 S0                   ;left extruder heater off",
+    "M104 T1 S0                   ;right extruder heater off",
+    "M140 S0                      ;heated bed heater off (if you have it)",
+    "G91                          ;relative positioning",
+    "G1 E-1 F300                  ;retract the filament a bit before lifting the nozzle, to release some of the pressure",
+    "G1 Z+0.5 E-5 X-20 Y-20 F9000 ;move Z up a bit and retract filament even more",
+    "G28 X0 Y0                    ;move X/Y to min endstops, so the head is out of the way",
+    "M84                          ;steppers off",
+    "G90                          ;absolute positioning"
+   ],
+   "pack_templates_sha256": {
+    "start": "196daa90ffc190a9351946bc995e323d6e10109533afc770a828009464a13ddd",
+    "end": "dbc312144ce797f15211a3cbfee36d4426bec8689062856f975bab5f3b59aa07"
+   }
+  },
+  "vendors/LNL3D/models/LNL3D_D6.json#0.8": {
+   "printer": "LNL3D D6 (0.8 mm nozzle)",
+   "vendor": "LNL3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.36 mm CHUNKY (0.8 mm nozzle) @LNL3D",
+    "filament": [
+     "Generic PLA @LNL3D"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G21                                        ; Metric values",
+    "G90                                        ; Absolute positioning",
+    "M82                                        ; Set extruder to absolute mode",
+    "M107                                       ; Start with the fan off",
+    "G28                                        ; Move to min endstops",
+    "G92 E0                                     ; Reset extruder",
+    "G1 Z15.0 F3000                             ; Move the header up 15mm",
+    "M117 Final warmup                          ; LCD message",
+    "M140 S60        ; Set bed temp",
+    "M190 S55 ; Wait for bed temp-5",
+    "M104 S210            ; Heat extruder rest of the way after heatbed",
+    "M109 S210            ; Wait for extruder temp",
+    "G1 X40 Y5 Z4 F5000.0                       ; Move to position to prevent hitting clamps or bed",
+    "G1 X50 Y5 Z0.3 F5000.0                     ; Move to start position",
+    "G1 X110 Y5 Z0.3 F1500.0 E15                ; First purge line",
+    "G1 X70 Y5 Z0.3 F1500.0 E8                  ; Second pass",
+    "M117 Printing...                           ; LCD message",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 T0 S0                   ;left extruder heater off",
+    "M104 T1 S0                   ;right extruder heater off",
+    "M140 S0                      ;heated bed heater off (if you have it)",
+    "G91                          ;relative positioning",
+    "G1 E-1 F300                  ;retract the filament a bit before lifting the nozzle, to release some of the pressure",
+    "G1 Z+0.5 E-5 X-20 Y-20 F9000 ;move Z up a bit and retract filament even more",
+    "G28 X0 Y0                    ;move X/Y to min endstops, so the head is out of the way",
+    "M84                          ;steppers off",
+    "G90                          ;absolute positioning"
+   ],
+   "pack_templates_sha256": {
+    "start": "196daa90ffc190a9351946bc995e323d6e10109533afc770a828009464a13ddd",
+    "end": "dbc312144ce797f15211a3cbfee36d4426bec8689062856f975bab5f3b59aa07"
+   }
+  }
+ }
+}

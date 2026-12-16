@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_PBR_Research/models/PBR_3D_Gen-I.json#0.4": {
+   "printer": "PBR 3D Gen-I 0.4 nozzle",
+   "vendor": "Cura_PBR_Research",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

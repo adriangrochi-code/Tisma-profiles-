@@ -1,0 +1,78 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_Dremel/models/Dremel_3D20.json#0.4": {
+   "printer": "Dremel 3D20 0.4 nozzle",
+   "vendor": "Orca_Dremel",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": ".20mm Standard @Dremel 3D20 0.4",
+    "filament": [
+     "Generic PLA @Dremel 3D20 all"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "96x96/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "G90",
+    "G28",
+    "M132 X Y Z A",
+    "G1 Z100 F3300",
+    "G1 X-110.5 Y-74 F6000",
+    "M6 T0",
+    "M907 X100 Y100 Z60 A100",
+    "G1 Z0.6 F3300",
+    "G4 P2000",
+    "M108 T0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "M104 S0 T0",
+    "G1 Z140 F3300",
+    "G28 X0 Y0",
+    "M132 X Y Z A",
+    "G91",
+    "M18",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "c5124a770fef52d6dfc1691dbfa934692360b56d70875a669d50463e19f82bbb",
+    "end": "c8b1941b0c20eb32b1c8dd03848de4b58abc3f518fd2436680d7e7c73b67c5ce"
+   }
+  },
+  "vendors/Orca_Dremel/models/Dremel_3D40.json#0.4": {
+   "printer": "Dremel 3D40 0.4 nozzle",
+   "vendor": "Orca_Dremel",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    ".20mm Standard @Dremel 3D40 0.4 / Generic PLA @Dremel 3D40 all: run found error, return -51, exit... | \"G92 E0\" was found in before_layer_change_gcode, which is incompatible with absolute extruder addressing."
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Dremel/models/Dremel_3D45.json#0.4": {
+   "printer": "Dremel 3D45 0.4 nozzle",
+   "vendor": "Orca_Dremel",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    ".20mm Standard @Dremel 3D45 0.4 / Generic PLA @Dremel 3D45 all: run found error, return -51, exit... | \"G92 E0\" was found in before_layer_change_gcode, which is incompatible with absolute extruder addressing."
+   ],
+   "status": "not sliced"
+  }
+ }
+}

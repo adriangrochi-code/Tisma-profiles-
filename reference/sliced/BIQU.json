@@ -1,0 +1,101 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/BIQU/models/BIQU_BX.json#0.4": {
+   "printer": "BIQU BX",
+   "vendor": "BIQU",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm NORMAL @BIQU",
+    "filament": [
+     "Generic PLA @BIQU"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,220x124",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M117 Initial homing sequence. ; Home so that the probe is positioned to heat",
+    "G28",
+    "",
+    "M117 Probe heating position",
+    "G0 X65 Y5 Z1 ; Move the probe to the heating position.",
+    "",
+    "M117 Getting the heaters up to temp!",
+    "M104 S140 ; Set Extruder temperature, no wait",
+    "M140 S60 ; Set Heat Bed temperature",
+    "M190 S60 ; Wait for Heat Bed temperature",
+    "",
+    "M117 Waiting for probe to warm!",
+    "G4 S90 ; Wait another 90s for the probe to absorb heat.",
+    "",
+    "M117 Post warming re-home",
+    "G28 ; Home all axes again after warming",
+    "",
+    "M117 Z-Align",
+    "G34",
+    "",
+    "M117 ABL Probing",
+    "G29",
+    "",
+    "M900 K0 L0 T0 ; Edit the K and L values if you have calibrated a k factor for your filament",
+    "M900 T0 S0",
+    "",
+    "G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed",
+    "G1 X4.1 Y10 Z0.3 F5000.0 ; Move to start position",
+    "",
+    "M117 Getting the extruder up to temp",
+    "M140 S60 ; Set Heat Bed temperature",
+    "M104 S210 ; Set Extruder temperature",
+    "M109 S210 ; Wait for Extruder temperature",
+    "M190 S60 ; Wait for Heat Bed temperature",
+    "",
+    "G92 E0 ; Reset Extruder",
+    "M117 Purging",
+    "G1 X4.1 Y200.0 Z0.3 F1500.0 E15 ; Draw the first line",
+    "G1 X4.4 Y200.0 Z0.3 F5000.0 ; Move to side a little",
+    "G1 X4.4 Y20 Z0.3 F1500.0 E30 ; Draw the second line",
+    "G92 E0 ; Reset Extruder",
+    "M117 Printing...",
+    "G1 X8 Y20 Z0.3 F5000.0 ; Move over to prevent blob squish",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G91 ;Relative positioning",
+    "G1 E-2 F2700 ;Retract a bit",
+    "G1 E-2 Z0.2 F2400 ;Retract a bit more and raise Z",
+    "G1 X5 Y5 F3000 ;Wipe out",
+    "G1 Z10 ;Raise Z by 10mm",
+    "G90 ;Return to absolute positioning",
+    "",
+    "G1 X0 Y200 ;TaDaaaa",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "",
+    "M84 X Y E ;Disable all steppers but Z"
+   ],
+   "pack_templates_sha256": {
+    "start": "245ee3f4212bf5ace7ed25841b91cc13d4ac448be99fea0b3c986fca1b203843",
+    "end": "a448de48e81bd61ee0d1ab93cafffd5b5e108319fa4cd65d509476d5ed008627"
+   }
+  }
+ }
+}

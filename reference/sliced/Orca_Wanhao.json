@@ -1,0 +1,910 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_Wanhao/models/Wanhao_D12-300.json#0.4": {
+   "printer": "Wanhao D12-300 0.4 nozzle",
+   "vendor": "Orca_Wanhao",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.15mm Optimal @Wanhao D12-300 / Generic PLA @System: run found error, return -51, exit... | Relative extruder addressing requires resetting the extruder position at each layer to prevent loss of floating point accuracy. Add \"G92 E0\" to layer_gcode.",
+    "0.15mm Optimal @Wanhao D12-300 / Generic PLA @Orca @Template: not in the index of Wanhao",
+    "0.15mm Optimal @Wanhao D12-300 / Generic PLA @Orca: not in the index of Wanhao"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Wanhao/models/Wanhao_D9-300_MK1.json#0.4": {
+   "printer": "Wanhao D9-300 MK1 0.4 nozzle",
+   "vendor": "Orca_Wanhao",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Wanhao D9 MK1",
+    "filament": [
+     "Generic PLA @System"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "; Wanhao Duplicator 9 start G-code, for the Marlin 2.1 firmwares at github.com/Le-Syl21/WANHAO-Duplicator-9",
+    "G21 ; millimetres",
+    "G90 ; absolute coordinates",
+    "M83 ; relative extrusion",
+    "M140 S35 ; heat the bed",
+    "M104 S150 ; warm the nozzle without letting it ooze",
+    "G91 ; a print stopped by hand can leave the nozzle down on the bed",
+    "G1 Z10 F300 ; clear the bed before homing",
+    "G90",
+    "G28 ; home all axes (this turns bed levelling off)",
+    "M420 S1 ; turn the bed mesh saved from the screen back on",
+    "G1 Z10 F300",
+    "M104 S220 ; start the nozzle now, the bed is still heating",
+    "M190 S35 ; wait for the bed",
+    "M109 S220 ; and confirm the nozzle",
+    "G92 E0",
+    "G1 X15 Y20 Z0.3 F3000 ; start of the priming line",
+    "G1 Y140 E9.0 F1200 ; draw a line of filament",
+    "G1 X15.5 F3000",
+    "G1 Y20 E9.0 F1200 ; and back, next to it",
+    "G92 E0",
+    "G1 X22 F6000 ; wipe sideways to snap the string",
+    "M73 P1 R23",
+    "G1 Z2 F300 ; lift, so the line does not stick to the nozzle",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "; Wanhao Duplicator 9 end G-code",
+    "M104 S0 ; nozzle heater off",
+    "M140 S0 ; bed heater off",
+    "M107 ; fan off",
+    "G91 ; relative moves",
+    "G1 E-2 F1500 ; release the pressure in the nozzle",
+    "G1 Z10 F300 ; lift the nozzle",
+    "G90 ; absolute moves",
+    "G1 X5 Y290 F3000 ; bring the bed to the front",
+    "M84 X Y E ; motors off, Z keeps its position",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "3bc06ce961a0a3766202171b5a2f167158246250d2bd618b955bab5a8a3e6f2e",
+    "end": "40a20c2d939e44db08dd3d9e865aaf7368d7fa439bc3c2cef2eb95993bc5edb2"
+   }
+  },
+  "vendors/Orca_Wanhao/models/Wanhao_D9-300_MK1_BLTouch_kit.json#0.4": {
+   "printer": "Wanhao D9-300 MK1 BLTouch kit 0.4 nozzle",
+   "vendor": "Orca_Wanhao",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Wanhao D9",
+    "filament": [
+     "Generic PLA @System"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "; Wanhao Duplicator 9 start G-code, for the Marlin 2.1 firmwares at github.com/Le-Syl21/WANHAO-Duplicator-9",
+    "G21 ; millimetres",
+    "G90 ; absolute coordinates",
+    "M83 ; relative extrusion",
+    "M140 S35 ; heat the bed",
+    "M104 S150 ; warm the nozzle without letting it ooze",
+    "G91 ; a print stopped by hand can leave the nozzle down on the bed",
+    "G1 Z10 F300 ; so raise it before homing: a BLTouch needs 10 mm to deploy",
+    "G90",
+    "M280 P0 S160 ; BLTouch: clear an alarm and stow the pin",
+    "G28 ; home all axes (this turns bed levelling off)",
+    "M420 S1 ; turn the bed mesh saved from the screen back on",
+    "G1 Z10 F300",
+    "M73 P0 R19",
+    "M104 S220 ; start the nozzle now, the bed is still heating",
+    "M190 S35 ; wait for the bed",
+    "M109 S220 ; and confirm the nozzle",
+    "G92 E0",
+    "G1 X15 Y20 Z0.3 F3000 ; start of the priming line",
+    "G1 Y140 E9.0 F1200 ; draw a line of filament",
+    "G1 X15.5 F3000",
+    "M73 P1 R19",
+    "G1 Y20 E9.0 F1200 ; and back, next to it",
+    "G92 E0",
+    "G1 X22 F6000 ; wipe sideways to snap the string",
+    "G1 Z2 F300 ; lift, so the line does not stick to the nozzle",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "; Wanhao Duplicator 9 end G-code",
+    "M104 S0 ; nozzle heater off",
+    "M140 S0 ; bed heater off",
+    "M107 ; fan off",
+    "G91 ; relative moves",
+    "G1 E-2 F1500 ; release the pressure in the nozzle",
+    "G1 Z10 F300 ; lift the nozzle",
+    "G90 ; absolute moves",
+    "G1 X5 Y290 F3000 ; bring the bed to the front",
+    "M84 X Y E ; motors off, Z keeps its position",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f928f93812583cf012064dfbc7f79ecdb5f8a153293f8bfc9b0cd7906fd2dc66",
+    "end": "40a20c2d939e44db08dd3d9e865aaf7368d7fa439bc3c2cef2eb95993bc5edb2"
+   }
+  },
+  "vendors/Orca_Wanhao/models/Wanhao_D9-300_MK2.json#0.4": {
+   "printer": "Wanhao D9-300 MK2 0.4 nozzle",
+   "vendor": "Orca_Wanhao",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Wanhao D9",
+    "filament": [
+     "Generic PLA @System"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "; Wanhao Duplicator 9 start G-code, for the Marlin 2.1 firmwares at github.com/Le-Syl21/WANHAO-Duplicator-9",
+    "G21 ; millimetres",
+    "G90 ; absolute coordinates",
+    "M83 ; relative extrusion",
+    "M140 S35 ; heat the bed",
+    "M104 S150 ; warm the nozzle without letting it ooze",
+    "G91 ; a print stopped by hand can leave the nozzle down on the bed",
+    "G1 Z10 F300 ; so raise it before homing: a BLTouch needs 10 mm to deploy",
+    "G90",
+    "M280 P0 S160 ; BLTouch: clear an alarm and stow the pin",
+    "G28 ; home all axes (this turns bed levelling off)",
+    "M420 S1 ; turn the bed mesh saved from the screen back on",
+    "G1 Z10 F300",
+    "M73 P0 R19",
+    "M104 S220 ; start the nozzle now, the bed is still heating",
+    "M190 S35 ; wait for the bed",
+    "M109 S220 ; and confirm the nozzle",
+    "G92 E0",
+    "G1 X15 Y20 Z0.3 F3000 ; start of the priming line",
+    "G1 Y140 E9.0 F1200 ; draw a line of filament",
+    "G1 X15.5 F3000",
+    "M73 P1 R19",
+    "G1 Y20 E9.0 F1200 ; and back, next to it",
+    "G92 E0",
+    "G1 X22 F6000 ; wipe sideways to snap the string",
+    "G1 Z2 F300 ; lift, so the line does not stick to the nozzle",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "; Wanhao Duplicator 9 end G-code",
+    "M104 S0 ; nozzle heater off",
+    "M140 S0 ; bed heater off",
+    "M107 ; fan off",
+    "G91 ; relative moves",
+    "G1 E-2 F1500 ; release the pressure in the nozzle",
+    "G1 Z10 F300 ; lift the nozzle",
+    "G90 ; absolute moves",
+    "G1 X5 Y290 F3000 ; bring the bed to the front",
+    "M84 X Y E ; motors off, Z keeps its position",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f928f93812583cf012064dfbc7f79ecdb5f8a153293f8bfc9b0cd7906fd2dc66",
+    "end": "40a20c2d939e44db08dd3d9e865aaf7368d7fa439bc3c2cef2eb95993bc5edb2"
+   }
+  },
+  "vendors/Orca_Wanhao/models/Wanhao_D9-300_MK3.json#0.4": {
+   "printer": "Wanhao D9-300 MK3 0.4 nozzle",
+   "vendor": "Orca_Wanhao",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Wanhao D9",
+    "filament": [
+     "Generic PLA @System"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "; Wanhao Duplicator 9 start G-code, for the Marlin 2.1 firmwares at github.com/Le-Syl21/WANHAO-Duplicator-9",
+    "G21 ; millimetres",
+    "G90 ; absolute coordinates",
+    "M83 ; relative extrusion",
+    "M140 S35 ; heat the bed",
+    "M104 S150 ; warm the nozzle without letting it ooze",
+    "G91 ; a print stopped by hand can leave the nozzle down on the bed",
+    "G1 Z10 F300 ; so raise it before homing: a BLTouch needs 10 mm to deploy",
+    "G90",
+    "M280 P0 S160 ; BLTouch: clear an alarm and stow the pin",
+    "G28 ; home all axes (this turns bed levelling off)",
+    "M420 S1 ; turn the bed mesh saved from the screen back on",
+    "G1 Z10 F300",
+    "M73 P0 R19",
+    "M104 S220 ; start the nozzle now, the bed is still heating",
+    "M190 S35 ; wait for the bed",
+    "M109 S220 ; and confirm the nozzle",
+    "G92 E0",
+    "G1 X15 Y20 Z0.3 F3000 ; start of the priming line",
+    "G1 Y140 E9.0 F1200 ; draw a line of filament",
+    "G1 X15.5 F3000",
+    "M73 P1 R19",
+    "G1 Y20 E9.0 F1200 ; and back, next to it",
+    "G92 E0",
+    "G1 X22 F6000 ; wipe sideways to snap the string",
+    "G1 Z2 F300 ; lift, so the line does not stick to the nozzle",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "; Wanhao Duplicator 9 end G-code",
+    "M104 S0 ; nozzle heater off",
+    "M140 S0 ; bed heater off",
+    "M107 ; fan off",
+    "G91 ; relative moves",
+    "G1 E-2 F1500 ; release the pressure in the nozzle",
+    "G1 Z10 F300 ; lift the nozzle",
+    "G90 ; absolute moves",
+    "G1 X5 Y290 F3000 ; bring the bed to the front",
+    "M84 X Y E ; motors off, Z keeps its position",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f928f93812583cf012064dfbc7f79ecdb5f8a153293f8bfc9b0cd7906fd2dc66",
+    "end": "40a20c2d939e44db08dd3d9e865aaf7368d7fa439bc3c2cef2eb95993bc5edb2"
+   }
+  },
+  "vendors/Orca_Wanhao/models/Wanhao_D9-400_MK1.json#0.4": {
+   "printer": "Wanhao D9-400 MK1 0.4 nozzle",
+   "vendor": "Orca_Wanhao",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Wanhao D9 MK1",
+    "filament": [
+     "Generic PLA @System"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "; Wanhao Duplicator 9 start G-code, for the Marlin 2.1 firmwares at github.com/Le-Syl21/WANHAO-Duplicator-9",
+    "G21 ; millimetres",
+    "G90 ; absolute coordinates",
+    "M83 ; relative extrusion",
+    "M140 S35 ; heat the bed",
+    "M104 S150 ; warm the nozzle without letting it ooze",
+    "G91 ; a print stopped by hand can leave the nozzle down on the bed",
+    "G1 Z10 F300 ; clear the bed before homing",
+    "G90",
+    "G28 ; home all axes (this turns bed levelling off)",
+    "M420 S1 ; turn the bed mesh saved from the screen back on",
+    "G1 Z10 F300",
+    "M104 S220 ; start the nozzle now, the bed is still heating",
+    "M190 S35 ; wait for the bed",
+    "M109 S220 ; and confirm the nozzle",
+    "G92 E0",
+    "G1 X15 Y20 Z0.3 F3000 ; start of the priming line",
+    "G1 Y140 E9.0 F1200 ; draw a line of filament",
+    "G1 X15.5 F3000",
+    "G1 Y20 E9.0 F1200 ; and back, next to it",
+    "G92 E0",
+    "G1 X22 F6000 ; wipe sideways to snap the string",
+    "M73 P1 R23",
+    "G1 Z2 F300 ; lift, so the line does not stick to the nozzle",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "; Wanhao Duplicator 9 end G-code",
+    "M104 S0 ; nozzle heater off",
+    "M140 S0 ; bed heater off",
+    "M107 ; fan off",
+    "G91 ; relative moves",
+    "G1 E-2 F1500 ; release the pressure in the nozzle",
+    "G1 Z10 F300 ; lift the nozzle",
+    "G90 ; absolute moves",
+    "G1 X5 Y390 F3000 ; bring the bed to the front",
+    "M84 X Y E ; motors off, Z keeps its position",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "3bc06ce961a0a3766202171b5a2f167158246250d2bd618b955bab5a8a3e6f2e",
+    "end": "40a20c2d939e44db08dd3d9e865aaf7368d7fa439bc3c2cef2eb95993bc5edb2"
+   }
+  },
+  "vendors/Orca_Wanhao/models/Wanhao_D9-400_MK1_BLTouch_kit.json#0.4": {
+   "printer": "Wanhao D9-400 MK1 BLTouch kit 0.4 nozzle",
+   "vendor": "Orca_Wanhao",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Wanhao D9",
+    "filament": [
+     "Generic PLA @System"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "; Wanhao Duplicator 9 start G-code, for the Marlin 2.1 firmwares at github.com/Le-Syl21/WANHAO-Duplicator-9",
+    "G21 ; millimetres",
+    "G90 ; absolute coordinates",
+    "M83 ; relative extrusion",
+    "M140 S35 ; heat the bed",
+    "M104 S150 ; warm the nozzle without letting it ooze",
+    "G91 ; a print stopped by hand can leave the nozzle down on the bed",
+    "G1 Z10 F300 ; so raise it before homing: a BLTouch needs 10 mm to deploy",
+    "G90",
+    "M280 P0 S160 ; BLTouch: clear an alarm and stow the pin",
+    "G28 ; home all axes (this turns bed levelling off)",
+    "M420 S1 ; turn the bed mesh saved from the screen back on",
+    "G1 Z10 F300",
+    "M73 P0 R19",
+    "M104 S220 ; start the nozzle now, the bed is still heating",
+    "M190 S35 ; wait for the bed",
+    "M109 S220 ; and confirm the nozzle",
+    "G92 E0",
+    "G1 X15 Y20 Z0.3 F3000 ; start of the priming line",
+    "G1 Y140 E9.0 F1200 ; draw a line of filament",
+    "G1 X15.5 F3000",
+    "M73 P1 R19",
+    "G1 Y20 E9.0 F1200 ; and back, next to it",
+    "G92 E0",
+    "G1 X22 F6000 ; wipe sideways to snap the string",
+    "G1 Z2 F300 ; lift, so the line does not stick to the nozzle",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "; Wanhao Duplicator 9 end G-code",
+    "M104 S0 ; nozzle heater off",
+    "M140 S0 ; bed heater off",
+    "M107 ; fan off",
+    "G91 ; relative moves",
+    "G1 E-2 F1500 ; release the pressure in the nozzle",
+    "G1 Z10 F300 ; lift the nozzle",
+    "G90 ; absolute moves",
+    "G1 X5 Y390 F3000 ; bring the bed to the front",
+    "M84 X Y E ; motors off, Z keeps its position",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f928f93812583cf012064dfbc7f79ecdb5f8a153293f8bfc9b0cd7906fd2dc66",
+    "end": "40a20c2d939e44db08dd3d9e865aaf7368d7fa439bc3c2cef2eb95993bc5edb2"
+   }
+  },
+  "vendors/Orca_Wanhao/models/Wanhao_D9-400_MK2.json#0.4": {
+   "printer": "Wanhao D9-400 MK2 0.4 nozzle",
+   "vendor": "Orca_Wanhao",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Wanhao D9",
+    "filament": [
+     "Generic PLA @System"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "; Wanhao Duplicator 9 start G-code, for the Marlin 2.1 firmwares at github.com/Le-Syl21/WANHAO-Duplicator-9",
+    "G21 ; millimetres",
+    "G90 ; absolute coordinates",
+    "M83 ; relative extrusion",
+    "M140 S35 ; heat the bed",
+    "M104 S150 ; warm the nozzle without letting it ooze",
+    "G91 ; a print stopped by hand can leave the nozzle down on the bed",
+    "G1 Z10 F300 ; so raise it before homing: a BLTouch needs 10 mm to deploy",
+    "G90",
+    "M280 P0 S160 ; BLTouch: clear an alarm and stow the pin",
+    "G28 ; home all axes (this turns bed levelling off)",
+    "M420 S1 ; turn the bed mesh saved from the screen back on",
+    "G1 Z10 F300",
+    "M73 P0 R19",
+    "M104 S220 ; start the nozzle now, the bed is still heating",
+    "M190 S35 ; wait for the bed",
+    "M109 S220 ; and confirm the nozzle",
+    "G92 E0",
+    "G1 X15 Y20 Z0.3 F3000 ; start of the priming line",
+    "G1 Y140 E9.0 F1200 ; draw a line of filament",
+    "G1 X15.5 F3000",
+    "M73 P1 R19",
+    "G1 Y20 E9.0 F1200 ; and back, next to it",
+    "G92 E0",
+    "G1 X22 F6000 ; wipe sideways to snap the string",
+    "G1 Z2 F300 ; lift, so the line does not stick to the nozzle",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "; Wanhao Duplicator 9 end G-code",
+    "M104 S0 ; nozzle heater off",
+    "M140 S0 ; bed heater off",
+    "M107 ; fan off",
+    "G91 ; relative moves",
+    "G1 E-2 F1500 ; release the pressure in the nozzle",
+    "G1 Z10 F300 ; lift the nozzle",
+    "G90 ; absolute moves",
+    "G1 X5 Y390 F3000 ; bring the bed to the front",
+    "M84 X Y E ; motors off, Z keeps its position",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f928f93812583cf012064dfbc7f79ecdb5f8a153293f8bfc9b0cd7906fd2dc66",
+    "end": "40a20c2d939e44db08dd3d9e865aaf7368d7fa439bc3c2cef2eb95993bc5edb2"
+   }
+  },
+  "vendors/Orca_Wanhao/models/Wanhao_D9-400_MK3.json#0.4": {
+   "printer": "Wanhao D9-400 MK3 0.4 nozzle",
+   "vendor": "Orca_Wanhao",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Wanhao D9",
+    "filament": [
+     "Generic PLA @System"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "; Wanhao Duplicator 9 start G-code, for the Marlin 2.1 firmwares at github.com/Le-Syl21/WANHAO-Duplicator-9",
+    "G21 ; millimetres",
+    "G90 ; absolute coordinates",
+    "M83 ; relative extrusion",
+    "M140 S35 ; heat the bed",
+    "M104 S150 ; warm the nozzle without letting it ooze",
+    "G91 ; a print stopped by hand can leave the nozzle down on the bed",
+    "G1 Z10 F300 ; so raise it before homing: a BLTouch needs 10 mm to deploy",
+    "G90",
+    "M280 P0 S160 ; BLTouch: clear an alarm and stow the pin",
+    "G28 ; home all axes (this turns bed levelling off)",
+    "M420 S1 ; turn the bed mesh saved from the screen back on",
+    "G1 Z10 F300",
+    "M73 P0 R19",
+    "M104 S220 ; start the nozzle now, the bed is still heating",
+    "M190 S35 ; wait for the bed",
+    "M109 S220 ; and confirm the nozzle",
+    "G92 E0",
+    "G1 X15 Y20 Z0.3 F3000 ; start of the priming line",
+    "G1 Y140 E9.0 F1200 ; draw a line of filament",
+    "G1 X15.5 F3000",
+    "M73 P1 R19",
+    "G1 Y20 E9.0 F1200 ; and back, next to it",
+    "G92 E0",
+    "G1 X22 F6000 ; wipe sideways to snap the string",
+    "G1 Z2 F300 ; lift, so the line does not stick to the nozzle",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "; Wanhao Duplicator 9 end G-code",
+    "M104 S0 ; nozzle heater off",
+    "M140 S0 ; bed heater off",
+    "M107 ; fan off",
+    "G91 ; relative moves",
+    "G1 E-2 F1500 ; release the pressure in the nozzle",
+    "G1 Z10 F300 ; lift the nozzle",
+    "G90 ; absolute moves",
+    "G1 X5 Y390 F3000 ; bring the bed to the front",
+    "M84 X Y E ; motors off, Z keeps its position",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f928f93812583cf012064dfbc7f79ecdb5f8a153293f8bfc9b0cd7906fd2dc66",
+    "end": "40a20c2d939e44db08dd3d9e865aaf7368d7fa439bc3c2cef2eb95993bc5edb2"
+   }
+  },
+  "vendors/Orca_Wanhao/models/Wanhao_D9-500_MK1.json#0.4": {
+   "printer": "Wanhao D9-500 MK1 0.4 nozzle",
+   "vendor": "Orca_Wanhao",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Wanhao D9 MK1",
+    "filament": [
+     "Generic PLA @System"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "; Wanhao Duplicator 9 start G-code, for the Marlin 2.1 firmwares at github.com/Le-Syl21/WANHAO-Duplicator-9",
+    "G21 ; millimetres",
+    "G90 ; absolute coordinates",
+    "M83 ; relative extrusion",
+    "M140 S35 ; heat the bed",
+    "M104 S150 ; warm the nozzle without letting it ooze",
+    "G91 ; a print stopped by hand can leave the nozzle down on the bed",
+    "G1 Z10 F300 ; clear the bed before homing",
+    "G90",
+    "G28 ; home all axes (this turns bed levelling off)",
+    "M420 S1 ; turn the bed mesh saved from the screen back on",
+    "G1 Z10 F300",
+    "M104 S220 ; start the nozzle now, the bed is still heating",
+    "M190 S35 ; wait for the bed",
+    "M109 S220 ; and confirm the nozzle",
+    "G92 E0",
+    "G1 X15 Y20 Z0.3 F3000 ; start of the priming line",
+    "G1 Y140 E9.0 F1200 ; draw a line of filament",
+    "G1 X15.5 F3000",
+    "G1 Y20 E9.0 F1200 ; and back, next to it",
+    "G92 E0",
+    "G1 X22 F6000 ; wipe sideways to snap the string",
+    "M73 P1 R23",
+    "G1 Z2 F300 ; lift, so the line does not stick to the nozzle",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "; Wanhao Duplicator 9 end G-code",
+    "M104 S0 ; nozzle heater off",
+    "M140 S0 ; bed heater off",
+    "M107 ; fan off",
+    "G91 ; relative moves",
+    "G1 E-2 F1500 ; release the pressure in the nozzle",
+    "G1 Z10 F300 ; lift the nozzle",
+    "G90 ; absolute moves",
+    "G1 X5 Y490 F3000 ; bring the bed to the front",
+    "M84 X Y E ; motors off, Z keeps its position",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "3bc06ce961a0a3766202171b5a2f167158246250d2bd618b955bab5a8a3e6f2e",
+    "end": "40a20c2d939e44db08dd3d9e865aaf7368d7fa439bc3c2cef2eb95993bc5edb2"
+   }
+  },
+  "vendors/Orca_Wanhao/models/Wanhao_D9-500_MK1_BLTouch_kit.json#0.4": {
+   "printer": "Wanhao D9-500 MK1 BLTouch kit 0.4 nozzle",
+   "vendor": "Orca_Wanhao",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Wanhao D9",
+    "filament": [
+     "Generic PLA @System"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "; Wanhao Duplicator 9 start G-code, for the Marlin 2.1 firmwares at github.com/Le-Syl21/WANHAO-Duplicator-9",
+    "G21 ; millimetres",
+    "G90 ; absolute coordinates",
+    "M83 ; relative extrusion",
+    "M140 S35 ; heat the bed",
+    "M104 S150 ; warm the nozzle without letting it ooze",
+    "G91 ; a print stopped by hand can leave the nozzle down on the bed",
+    "G1 Z10 F300 ; so raise it before homing: a BLTouch needs 10 mm to deploy",
+    "G90",
+    "M280 P0 S160 ; BLTouch: clear an alarm and stow the pin",
+    "G28 ; home all axes (this turns bed levelling off)",
+    "M420 S1 ; turn the bed mesh saved from the screen back on",
+    "G1 Z10 F300",
+    "M104 S220 ; start the nozzle now, the bed is still heating",
+    "M190 S35 ; wait for the bed",
+    "M109 S220 ; and confirm the nozzle",
+    "G92 E0",
+    "G1 X15 Y20 Z0.3 F3000 ; start of the priming line",
+    "M73 P0 R19",
+    "G1 Y140 E9.0 F1200 ; draw a line of filament",
+    "G1 X15.5 F3000",
+    "M73 P1 R19",
+    "G1 Y20 E9.0 F1200 ; and back, next to it",
+    "G92 E0",
+    "G1 X22 F6000 ; wipe sideways to snap the string",
+    "G1 Z2 F300 ; lift, so the line does not stick to the nozzle",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "; Wanhao Duplicator 9 end G-code",
+    "M104 S0 ; nozzle heater off",
+    "M140 S0 ; bed heater off",
+    "M107 ; fan off",
+    "G91 ; relative moves",
+    "G1 E-2 F1500 ; release the pressure in the nozzle",
+    "G1 Z10 F300 ; lift the nozzle",
+    "G90 ; absolute moves",
+    "G1 X5 Y490 F3000 ; bring the bed to the front",
+    "M84 X Y E ; motors off, Z keeps its position",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f928f93812583cf012064dfbc7f79ecdb5f8a153293f8bfc9b0cd7906fd2dc66",
+    "end": "40a20c2d939e44db08dd3d9e865aaf7368d7fa439bc3c2cef2eb95993bc5edb2"
+   }
+  },
+  "vendors/Orca_Wanhao/models/Wanhao_D9-500_MK2.json#0.4": {
+   "printer": "Wanhao D9-500 MK2 0.4 nozzle",
+   "vendor": "Orca_Wanhao",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Wanhao D9",
+    "filament": [
+     "Generic PLA @System"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "; Wanhao Duplicator 9 start G-code, for the Marlin 2.1 firmwares at github.com/Le-Syl21/WANHAO-Duplicator-9",
+    "G21 ; millimetres",
+    "G90 ; absolute coordinates",
+    "M83 ; relative extrusion",
+    "M140 S35 ; heat the bed",
+    "M104 S150 ; warm the nozzle without letting it ooze",
+    "G91 ; a print stopped by hand can leave the nozzle down on the bed",
+    "G1 Z10 F300 ; so raise it before homing: a BLTouch needs 10 mm to deploy",
+    "G90",
+    "M280 P0 S160 ; BLTouch: clear an alarm and stow the pin",
+    "G28 ; home all axes (this turns bed levelling off)",
+    "M420 S1 ; turn the bed mesh saved from the screen back on",
+    "G1 Z10 F300",
+    "M104 S220 ; start the nozzle now, the bed is still heating",
+    "M190 S35 ; wait for the bed",
+    "M109 S220 ; and confirm the nozzle",
+    "G92 E0",
+    "G1 X15 Y20 Z0.3 F3000 ; start of the priming line",
+    "M73 P0 R19",
+    "G1 Y140 E9.0 F1200 ; draw a line of filament",
+    "G1 X15.5 F3000",
+    "M73 P1 R19",
+    "G1 Y20 E9.0 F1200 ; and back, next to it",
+    "G92 E0",
+    "G1 X22 F6000 ; wipe sideways to snap the string",
+    "G1 Z2 F300 ; lift, so the line does not stick to the nozzle",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "; Wanhao Duplicator 9 end G-code",
+    "M104 S0 ; nozzle heater off",
+    "M140 S0 ; bed heater off",
+    "M107 ; fan off",
+    "G91 ; relative moves",
+    "G1 E-2 F1500 ; release the pressure in the nozzle",
+    "G1 Z10 F300 ; lift the nozzle",
+    "G90 ; absolute moves",
+    "G1 X5 Y490 F3000 ; bring the bed to the front",
+    "M84 X Y E ; motors off, Z keeps its position",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f928f93812583cf012064dfbc7f79ecdb5f8a153293f8bfc9b0cd7906fd2dc66",
+    "end": "40a20c2d939e44db08dd3d9e865aaf7368d7fa439bc3c2cef2eb95993bc5edb2"
+   }
+  },
+  "vendors/Orca_Wanhao/models/Wanhao_D9-500_MK3.json#0.4": {
+   "printer": "Wanhao D9-500 MK3 0.4 nozzle",
+   "vendor": "Orca_Wanhao",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Wanhao D9",
+    "filament": [
+     "Generic PLA @System"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "; Wanhao Duplicator 9 start G-code, for the Marlin 2.1 firmwares at github.com/Le-Syl21/WANHAO-Duplicator-9",
+    "G21 ; millimetres",
+    "G90 ; absolute coordinates",
+    "M83 ; relative extrusion",
+    "M140 S35 ; heat the bed",
+    "M104 S150 ; warm the nozzle without letting it ooze",
+    "G91 ; a print stopped by hand can leave the nozzle down on the bed",
+    "G1 Z10 F300 ; so raise it before homing: a BLTouch needs 10 mm to deploy",
+    "G90",
+    "M280 P0 S160 ; BLTouch: clear an alarm and stow the pin",
+    "G28 ; home all axes (this turns bed levelling off)",
+    "M420 S1 ; turn the bed mesh saved from the screen back on",
+    "G1 Z10 F300",
+    "M104 S220 ; start the nozzle now, the bed is still heating",
+    "M190 S35 ; wait for the bed",
+    "M109 S220 ; and confirm the nozzle",
+    "G92 E0",
+    "G1 X15 Y20 Z0.3 F3000 ; start of the priming line",
+    "M73 P0 R19",
+    "G1 Y140 E9.0 F1200 ; draw a line of filament",
+    "G1 X15.5 F3000",
+    "M73 P1 R19",
+    "G1 Y20 E9.0 F1200 ; and back, next to it",
+    "G92 E0",
+    "G1 X22 F6000 ; wipe sideways to snap the string",
+    "G1 Z2 F300 ; lift, so the line does not stick to the nozzle",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "; Wanhao Duplicator 9 end G-code",
+    "M104 S0 ; nozzle heater off",
+    "M140 S0 ; bed heater off",
+    "M107 ; fan off",
+    "G91 ; relative moves",
+    "G1 E-2 F1500 ; release the pressure in the nozzle",
+    "G1 Z10 F300 ; lift the nozzle",
+    "G90 ; absolute moves",
+    "G1 X5 Y490 F3000 ; bring the bed to the front",
+    "M84 X Y E ; motors off, Z keeps its position",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f928f93812583cf012064dfbc7f79ecdb5f8a153293f8bfc9b0cd7906fd2dc66",
+    "end": "40a20c2d939e44db08dd3d9e865aaf7368d7fa439bc3c2cef2eb95993bc5edb2"
+   }
+  }
+ }
+}

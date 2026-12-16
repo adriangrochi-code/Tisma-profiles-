@@ -1,0 +1,20 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Kingroon/models/Kingroon_KP3.json#0.4": {
+   "printer": "Kingroon KP3 0.4 nozzle",
+   "vendor": "Cura_Kingroon",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Kingroon/models/Kingroon_KP3S.json#0.4": {
+   "printer": "Kingroon KP3S 0.4 nozzle",
+   "vendor": "Cura_Kingroon",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Kingroon/models/Kingroon_KP3S_Pro.json#0.4": {
+   "printer": "Kingroon KP3S Pro 0.4 nozzle",
+   "vendor": "Cura_Kingroon",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

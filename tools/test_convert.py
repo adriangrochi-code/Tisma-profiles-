@@ -962,5 +962,24 @@ class Quotes(unittest.TestCase):
         self.assertEqual(convert.first_text('PLA'), 'PLA')
 
 
+
+class NestedLegacyVariable(unittest.TestCase):
+    """The old "[option[initial_extruder]]" form is the option of the extruder in use, never half a replacement."""
+
+    def test_filament_variable_of_the_extruder_in_use(self):
+        text = 'PRINT_START EXTRUDER=[first_layer_temperature[initial_extruder]] BED=[first_layer_bed_temperature]'
+        self.assertEqual(convert.engine_gcode(text, {}),
+                         ('PRINT_START EXTRUDER={first_layer_temperature} BED={first_layer_bed_temperature}', None))
+
+    def test_underscore_form(self):
+        self.assertEqual(convert.engine_gcode('M109 S[first_layer_temperature_[current_extruder]]', {}),
+                         ('M109 S{first_layer_temperature}', None))
+
+    def test_no_variable_is_left_inside_another(self):
+        out, reason = convert.engine_gcode('M104 S[unknown_option[initial_extruder]]', {})
+        self.assertIsNone(out)
+        self.assertTrue(reason)
+
+
 if __name__ == '__main__':
     unittest.main()

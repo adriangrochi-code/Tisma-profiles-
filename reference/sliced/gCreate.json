@@ -1,0 +1,866 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/gCreate/models/gMax_1.5XT_Plus.json#0.3": {
+   "printer": "gMax 1.5XT Plus - 0.3mm nozzle",
+   "vendor": "gCreate",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm - Standard Layers @GCREATE",
+    "filament": [
+     "Prusament PLA @GCREATE"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "95x95",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 ; home all axes",
+    "G1 Z5 F5000 ; lift nozzle",
+    "M109 S215 ; set temperature and wait for it to be reached",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 S0 ; turn off temperature",
+    "G28 X0  ; home X axis",
+    "M84     ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "a0f4e4a808f09edbe1b6623706b3221e7fc68082385854458e6e7dd92dfa9f2a",
+    "end": "45ae4f8664a87969fb4f7052aaa287b4eaecb1db9964024f7e683a1e86bfe996"
+   }
+  },
+  "vendors/gCreate/models/gMax_1.5XT_Plus.json#0.4": {
+   "printer": "gMax 1.5XT Plus - 0.4mm nozzle",
+   "vendor": "gCreate",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm - Standard Layers @GCREATE",
+    "filament": [
+     "Prusament PLA @GCREATE"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "95x95",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 ; home all axes",
+    "G1 Z5 F5000 ; lift nozzle",
+    "M109 S215 ; set temperature and wait for it to be reached",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 S0 ; turn off temperature",
+    "G28 X0  ; home X axis",
+    "M84     ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "a0f4e4a808f09edbe1b6623706b3221e7fc68082385854458e6e7dd92dfa9f2a",
+    "end": "45ae4f8664a87969fb4f7052aaa287b4eaecb1db9964024f7e683a1e86bfe996"
+   }
+  },
+  "vendors/gCreate/models/gMax_1.5XT_Plus.json#0.5": {
+   "printer": "gMax 1.5XT Plus - 0.5mm nozzle",
+   "vendor": "gCreate",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm - Standard Layers @GCREATE",
+    "filament": [
+     "Prusament PLA @GCREATE"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "95x95",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 ; home all axes",
+    "G1 Z5 F5000 ; lift nozzle",
+    "M109 S215 ; set temperature and wait for it to be reached",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 S0 ; turn off temperature",
+    "G28 X0  ; home X axis",
+    "M84     ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "a0f4e4a808f09edbe1b6623706b3221e7fc68082385854458e6e7dd92dfa9f2a",
+    "end": "45ae4f8664a87969fb4f7052aaa287b4eaecb1db9964024f7e683a1e86bfe996"
+   }
+  },
+  "vendors/gCreate/models/gMax_1.5XT_Plus.json#0.8": {
+   "printer": "gMax 1.5XT Plus - 0.8mm nozzle",
+   "vendor": "gCreate",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm - High Output Layers @GCREATE",
+    "filament": [
+     "Prusament PLA @GCREATE"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "95x95",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 ; home all axes",
+    "G1 Z5 F5000 ; lift nozzle",
+    "M109 S215 ; set temperature and wait for it to be reached",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 S0 ; turn off temperature",
+    "G28 X0  ; home X axis",
+    "M84     ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "a0f4e4a808f09edbe1b6623706b3221e7fc68082385854458e6e7dd92dfa9f2a",
+    "end": "45ae4f8664a87969fb4f7052aaa287b4eaecb1db9964024f7e683a1e86bfe996"
+   }
+  },
+  "vendors/gCreate/models/gMax_1.5XT_Plus.json#1.0": {
+   "printer": "gMax 1.5XT Plus - 1.0mm nozzle",
+   "vendor": "gCreate",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm - High Output Layers @GCREATE",
+    "filament": [
+     "Prusament PLA @GCREATE"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "95x95",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 ; home all axes",
+    "G1 Z5 F5000 ; lift nozzle",
+    "M109 S215 ; set temperature and wait for it to be reached",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 S0 ; turn off temperature",
+    "G28 X0  ; home X axis",
+    "M84     ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "a0f4e4a808f09edbe1b6623706b3221e7fc68082385854458e6e7dd92dfa9f2a",
+    "end": "45ae4f8664a87969fb4f7052aaa287b4eaecb1db9964024f7e683a1e86bfe996"
+   }
+  },
+  "vendors/gCreate/models/gMax_2.json#0.3": {
+   "printer": "gMax 2 - 0.3mm nozzle",
+   "vendor": "gCreate",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm - Standard Layers @GCREATE",
+    "filament": [
+     "Prusament PLA @GCREATE"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "95x95",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M420 Z20",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M104 S215 ; set extruder temp",
+    "M140 S50 ; set bed temp",
+    "M190 S50 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28 ; home all",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 S0 T0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z25.05 F600 ; Move print head up",
+    "G1 X5 Y170 F3000 ; present print",
+    "G1 Z90.05 F600 ; Move print head up",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "6251283b303fdc9908d0108a5005f776ca5c85ce2ae9972dcac39bb262b7efeb",
+    "end": "15e0af350e362f353ffd1298ad7b1aa2ef796a745a4ac4726662b97407deac75"
+   }
+  },
+  "vendors/gCreate/models/gMax_2.json#0.4": {
+   "printer": "gMax 2 - 0.4mm nozzle",
+   "vendor": "gCreate",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm - Standard Layers @GCREATE",
+    "filament": [
+     "Prusament PLA @GCREATE"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "95x95",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M420 Z20",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M104 S215 ; set extruder temp",
+    "M140 S50 ; set bed temp",
+    "M190 S50 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28 ; home all",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 S0 T0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z25.05 F600 ; Move print head up",
+    "G1 X5 Y170 F3000 ; present print",
+    "G1 Z90.05 F600 ; Move print head up",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "6251283b303fdc9908d0108a5005f776ca5c85ce2ae9972dcac39bb262b7efeb",
+    "end": "15e0af350e362f353ffd1298ad7b1aa2ef796a745a4ac4726662b97407deac75"
+   }
+  },
+  "vendors/gCreate/models/gMax_2.json#0.5": {
+   "printer": "gMax 2 - 0.5mm nozzle",
+   "vendor": "gCreate",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm - Standard Layers @GCREATE",
+    "filament": [
+     "Prusament PLA @GCREATE"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "95x95",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M420 Z20",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M104 S215 ; set extruder temp",
+    "M140 S50 ; set bed temp",
+    "M190 S50 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28 ; home all",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 S0 T0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z25.05 F600 ; Move print head up",
+    "G1 X5 Y170 F3000 ; present print",
+    "G1 Z90.05 F600 ; Move print head up",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "6251283b303fdc9908d0108a5005f776ca5c85ce2ae9972dcac39bb262b7efeb",
+    "end": "15e0af350e362f353ffd1298ad7b1aa2ef796a745a4ac4726662b97407deac75"
+   }
+  },
+  "vendors/gCreate/models/gMax_2.json#0.8": {
+   "printer": "gMax 2 - 0.8mm nozzle",
+   "vendor": "gCreate",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm - High Output Layers @GCREATE",
+    "filament": [
+     "Prusament PLA @GCREATE"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "95x95",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M420 Z20",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M104 S215 ; set extruder temp",
+    "M140 S50 ; set bed temp",
+    "M190 S50 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28 ; home all",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 S0 T0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z25 F600 ; Move print head up",
+    "G1 X5 Y170 F3000 ; present print",
+    "G1 Z90 F600 ; Move print head up",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "6251283b303fdc9908d0108a5005f776ca5c85ce2ae9972dcac39bb262b7efeb",
+    "end": "15e0af350e362f353ffd1298ad7b1aa2ef796a745a4ac4726662b97407deac75"
+   }
+  },
+  "vendors/gCreate/models/gMax_2.json#1.0": {
+   "printer": "gMax 2 - 1.0mm nozzle",
+   "vendor": "gCreate",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm - High Output Layers @GCREATE",
+    "filament": [
+     "Prusament PLA @GCREATE"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "95x95",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M420 Z20",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M104 S215 ; set extruder temp",
+    "M140 S50 ; set bed temp",
+    "M190 S50 ; wait for bed temp",
+    "M109 S215 ; wait for extruder temp",
+    "G28 ; home all",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 S0 T0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z25 F600 ; Move print head up",
+    "G1 X5 Y170 F3000 ; present print",
+    "G1 Z90 F600 ; Move print head up",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "6251283b303fdc9908d0108a5005f776ca5c85ce2ae9972dcac39bb262b7efeb",
+    "end": "15e0af350e362f353ffd1298ad7b1aa2ef796a745a4ac4726662b97407deac75"
+   }
+  },
+  "vendors/gCreate/models/gMax_2_Dual_2in1.json#0.5": {
+   "printer": "gMax 2 Dual 2in1 - 0.5, 0.5mm nozzle",
+   "vendor": "gCreate",
+   "decision": "owner, 2026-12-11: gCreate.ini sets no end G-code for the gMax 2 Dual 2in1 (one hotend) and PrusaSlicer's default leaves the heated bed on; the end G-code of the bundle's gMax 2 is used",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm - Dual 2in1 @GCREATE",
+    "filament": [
+     "Prusament PLA @GCREATE"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "95x95",
+   "templates": {
+    "start": "equal",
+    "end": {
+     "program": "M104 S0 ; turn off temperature\nG28 X0  ; home X axis\nM84     ; disable motors\n",
+     "pack": "M104 S0 T0 ; turn off temperature\nM140 S0 ; turn off heatbed\nM107 ; turn off fan\n{if layer_z < max_print_height}G1 Z{z_offset+min(layer_z+5, max_print_height)} F600{endif} ; Move print head up\nG1 X5 Y170 F3000 ; present print\n{if layer_z < max_print_height-10}G1 Z{z_offset+min(layer_z+70, max_print_height-10)} F600{endif} ; Move print head up\nM84 X Y E ; disable motors"
+    }
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G90",
+    "G28",
+    "M420 Z20",
+    "G1 Z5 F5000",
+    "M109 S215 ; set temperature and wait for it to be reached",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 S0 ; turn off temperature",
+    "G28 X0  ; home X axis",
+    "M84     ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "65547b77fa2ae9fe8dc95e94016f81409833cf84db1673c0945de3404fb0a1d7",
+    "end": "15e0af350e362f353ffd1298ad7b1aa2ef796a745a4ac4726662b97407deac75"
+   }
+  },
+  "vendors/gCreate/models/gMax_2_Dual_Chimera.json#0.5": {
+   "printer": "gMax 2 Dual Chimera - 0.5, 0.5mm nozzle",
+   "vendor": "gCreate",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm - Dual Chimera @GCREATE",
+    "filament": [
+     "Prusament PLA @GCREATE"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "95x95",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G90",
+    "G28",
+    "M420 Z20",
+    "G1 Z5 F5000",
+    "M218 T1 X20 Y0 ; Set second extruder offset",
+    "M109 S215 ; set temperature and wait for it to be reached",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 S0 T0 ; turn off temperature",
+    "M104 S0 T1 ; turn off 2nd extruder",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z25.05 F600 ; Move print head up",
+    "G1 X5 Y170 F3000 ; present print",
+    "G1 Z90.05 F600 ; Move print head up",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "e995167f830643a976e4a87a0eee68e06051190cf08b440984aff64f38db4e17",
+    "end": "23c2d9f11db1fd24235ff9e7bb84df500cbe124409902b486f34999c20debb74"
+   }
+  },
+  "vendors/gCreate/models/gMax_2_Pro.json#0.3": {
+   "printer": "gMax 2 Pro - 0.3mm nozzle",
+   "vendor": "gCreate",
+   "decision": "owner, 2026-12-11: gCreate.ini sets no end G-code for the gMax 2 Pro and PrusaSlicer's default leaves the heated bed on; the end G-code of the bundle's gMax 2 is used",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm - Standard Layers @GCREATE",
+    "filament": [
+     "Prusament PLA @GCREATE"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "95x95",
+   "templates": {
+    "start": "equal",
+    "end": {
+     "program": "M104 S0 ; turn off temperature\nG28 X0  ; home X axis\nM84     ; disable motors\n",
+     "pack": "M104 S0 T0 ; turn off temperature\nM140 S0 ; turn off heatbed\nM107 ; turn off fan\n{if layer_z < max_print_height}G1 Z{z_offset+min(layer_z+5, max_print_height)} F600{endif} ; Move print head up\nG1 X5 Y170 F3000 ; present print\n{if layer_z < max_print_height-10}G1 Z{z_offset+min(layer_z+70, max_print_height-10)} F600{endif} ; Move print head up\nM84 X Y E ; disable motors"
+    }
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G90",
+    "G28",
+    "M420 Z20",
+    "G1 Z5 F5000",
+    "M109 S215 ; set temperature and wait for it to be reached",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 S0 ; turn off temperature",
+    "G28 X0  ; home X axis",
+    "M84     ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "65547b77fa2ae9fe8dc95e94016f81409833cf84db1673c0945de3404fb0a1d7",
+    "end": "15e0af350e362f353ffd1298ad7b1aa2ef796a745a4ac4726662b97407deac75"
+   }
+  },
+  "vendors/gCreate/models/gMax_2_Pro.json#0.4": {
+   "printer": "gMax 2 Pro - 0.4mm nozzle",
+   "vendor": "gCreate",
+   "decision": "owner, 2026-12-11: gCreate.ini sets no end G-code for the gMax 2 Pro and PrusaSlicer's default leaves the heated bed on; the end G-code of the bundle's gMax 2 is used",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm - Standard Layers @GCREATE",
+    "filament": [
+     "Prusament PLA @GCREATE"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "95x95",
+   "templates": {
+    "start": "equal",
+    "end": {
+     "program": "M104 S0 ; turn off temperature\nG28 X0  ; home X axis\nM84     ; disable motors\n",
+     "pack": "M104 S0 T0 ; turn off temperature\nM140 S0 ; turn off heatbed\nM107 ; turn off fan\n{if layer_z < max_print_height}G1 Z{z_offset+min(layer_z+5, max_print_height)} F600{endif} ; Move print head up\nG1 X5 Y170 F3000 ; present print\n{if layer_z < max_print_height-10}G1 Z{z_offset+min(layer_z+70, max_print_height-10)} F600{endif} ; Move print head up\nM84 X Y E ; disable motors"
+    }
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G90",
+    "G28",
+    "M420 Z20",
+    "G1 Z5 F5000",
+    "M109 S215 ; set temperature and wait for it to be reached",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 S0 ; turn off temperature",
+    "G28 X0  ; home X axis",
+    "M84     ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "65547b77fa2ae9fe8dc95e94016f81409833cf84db1673c0945de3404fb0a1d7",
+    "end": "15e0af350e362f353ffd1298ad7b1aa2ef796a745a4ac4726662b97407deac75"
+   }
+  },
+  "vendors/gCreate/models/gMax_2_Pro.json#0.5": {
+   "printer": "gMax 2 Pro - 0.5mm nozzle",
+   "vendor": "gCreate",
+   "decision": "owner, 2026-12-11: gCreate.ini sets no end G-code for the gMax 2 Pro and PrusaSlicer's default leaves the heated bed on; the end G-code of the bundle's gMax 2 is used",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm - Standard Layers @GCREATE",
+    "filament": [
+     "Prusament PLA @GCREATE"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "95x95",
+   "templates": {
+    "start": "equal",
+    "end": {
+     "program": "M104 S0 ; turn off temperature\nG28 X0  ; home X axis\nM84     ; disable motors\n",
+     "pack": "M104 S0 T0 ; turn off temperature\nM140 S0 ; turn off heatbed\nM107 ; turn off fan\n{if layer_z < max_print_height}G1 Z{z_offset+min(layer_z+5, max_print_height)} F600{endif} ; Move print head up\nG1 X5 Y170 F3000 ; present print\n{if layer_z < max_print_height-10}G1 Z{z_offset+min(layer_z+70, max_print_height-10)} F600{endif} ; Move print head up\nM84 X Y E ; disable motors"
+    }
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G90",
+    "G28",
+    "M420 Z20",
+    "G1 Z5 F5000",
+    "M109 S215 ; set temperature and wait for it to be reached",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 S0 ; turn off temperature",
+    "G28 X0  ; home X axis",
+    "M84     ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "65547b77fa2ae9fe8dc95e94016f81409833cf84db1673c0945de3404fb0a1d7",
+    "end": "15e0af350e362f353ffd1298ad7b1aa2ef796a745a4ac4726662b97407deac75"
+   }
+  },
+  "vendors/gCreate/models/gMax_2_Pro.json#0.8": {
+   "printer": "gMax 2 Pro - 0.8mm nozzle",
+   "vendor": "gCreate",
+   "decision": "owner, 2026-12-11: gCreate.ini sets no end G-code for the gMax 2 Pro and PrusaSlicer's default leaves the heated bed on; the end G-code of the bundle's gMax 2 is used",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm - High Output Layers @GCREATE",
+    "filament": [
+     "Prusament PLA @GCREATE"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "95x95",
+   "templates": {
+    "start": "equal",
+    "end": {
+     "program": "M104 S0 ; turn off temperature\nG28 X0  ; home X axis\nM84     ; disable motors\n",
+     "pack": "M104 S0 T0 ; turn off temperature\nM140 S0 ; turn off heatbed\nM107 ; turn off fan\n{if layer_z < max_print_height}G1 Z{z_offset+min(layer_z+5, max_print_height)} F600{endif} ; Move print head up\nG1 X5 Y170 F3000 ; present print\n{if layer_z < max_print_height-10}G1 Z{z_offset+min(layer_z+70, max_print_height-10)} F600{endif} ; Move print head up\nM84 X Y E ; disable motors"
+    }
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G90",
+    "G28",
+    "M420 Z20",
+    "G1 Z5 F5000",
+    "M109 S215 ; set temperature and wait for it to be reached",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 S0 ; turn off temperature",
+    "G28 X0  ; home X axis",
+    "M84     ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "65547b77fa2ae9fe8dc95e94016f81409833cf84db1673c0945de3404fb0a1d7",
+    "end": "15e0af350e362f353ffd1298ad7b1aa2ef796a745a4ac4726662b97407deac75"
+   }
+  },
+  "vendors/gCreate/models/gMax_2_Pro.json#1.0": {
+   "printer": "gMax 2 Pro - 1.0mm nozzle",
+   "vendor": "gCreate",
+   "decision": "owner, 2026-12-11: gCreate.ini sets no end G-code for the gMax 2 Pro and PrusaSlicer's default leaves the heated bed on; the end G-code of the bundle's gMax 2 is used",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm - High Output Layers @GCREATE",
+    "filament": [
+     "Prusament PLA @GCREATE"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "95x95",
+   "templates": {
+    "start": "equal",
+    "end": {
+     "program": "M104 S0 ; turn off temperature\nG28 X0  ; home X axis\nM84     ; disable motors\n",
+     "pack": "M104 S0 T0 ; turn off temperature\nM140 S0 ; turn off heatbed\nM107 ; turn off fan\n{if layer_z < max_print_height}G1 Z{z_offset+min(layer_z+5, max_print_height)} F600{endif} ; Move print head up\nG1 X5 Y170 F3000 ; present print\n{if layer_z < max_print_height-10}G1 Z{z_offset+min(layer_z+70, max_print_height-10)} F600{endif} ; Move print head up\nM84 X Y E ; disable motors"
+    }
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G90",
+    "G28",
+    "M420 Z20",
+    "G1 Z5 F5000",
+    "M109 S215 ; set temperature and wait for it to be reached",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M104 S0 ; turn off temperature",
+    "G28 X0  ; home X axis",
+    "M84     ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "65547b77fa2ae9fe8dc95e94016f81409833cf84db1673c0945de3404fb0a1d7",
+    "end": "15e0af350e362f353ffd1298ad7b1aa2ef796a745a4ac4726662b97407deac75"
+   }
+  }
+ }
+}

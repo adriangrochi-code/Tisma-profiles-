@@ -1,0 +1,283 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_Raise3D/models/Raise3D_Pro3.json#0.4": {
+   "printer": "Raise3D Pro3 0.4 nozzle (Dual)",
+   "vendor": "Orca_Raise3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Raise3D Pro3",
+    "filament": [
+     "Generic PLA @System"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    ";Bounding Box: 113.83 141.17 136.33 163.67",
+    "",
+    "M104 T0 S190 ; raise extruder one temp",
+    "M104 T1 S190 ; raise extruder two temp",
+    "M190 S35 ; wait for bed temp",
+    "M109 T1 S220 ; wait for extruder two temp",
+    "T1",
+    "G21",
+    "G90",
+    "M82",
+    "M107",
+    "M106 P2 S0",
+    "G1 Z0.3 F500",
+    "G92 E0",
+    "G1 Z0.3 F400",
+    "G1 X60 Y8 F1000",
+    "G1 X110 Y7 E30 F200",
+    "M73 P0 R26",
+    "G1 Z0.3 E15 F200",
+    "M73 P1 R26",
+    "G92 E0",
+    "G1 Z10 F2000 ; move up from purge line",
+    "G1 X170 F2000 ; move away from purge line",
+    "M104 T1 S190 ; lower extruder two temp",
+    "M109 T0 S220 ; wait for extruder one temp",
+    "T0",
+    "G1 Z0.3 F400",
+    "G1 X220 Y3 F1000",
+    "G1 X270 Y6 E18 F200",
+    "G1 Z5 E15 F200",
+    "M73 P2 R26",
+    "G92 E0",
+    "G1 Z10 F2000 ; move up from purge line",
+    "G1 Y30 F2000 ; move away from purge line",
+    "M104 T0 S190 ; lower extruder one temp",
+    "G92 E0",
+    "G1 X127.5 Y150 Z0.3 ; move to center of print",
+    "M117 Printing...",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "M221 T0 S100",
+    "M104 S0",
+    "M140 S0",
+    "M107",
+    "M106 P2 S0",
+    "G91",
+    "G1 E-1 F300",
+    "G1 Z+0.5 E-5 X-20 Y-20 F9000.00",
+    "G28 X0 Y0",
+    "M84",
+    "G90",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "98b9735fa0d8205dcf9dc62fb60403e634f6fa0025beba12044a28593ed8d151",
+    "end": "1efabd04fec33f869d40a486f52ad6d1b01e20674b6107b8e86e6d7476422c20"
+   }
+  },
+  "vendors/Orca_Raise3D/models/Raise3D_Pro3.json#Raise3D Pro3 0.4 nozzle (Left)": {
+   "printer": "Raise3D Pro3 0.4 nozzle (Left)",
+   "vendor": "Orca_Raise3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Raise3D Pro3",
+    "filament": [
+     "Generic PLA @System"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    ";Bounding Box: 136.33 163.67 136.33 163.67",
+    "",
+    "M104 T0 S200 ; raise left extruder temp",
+    "M140 S35 ; raise bed temp",
+    "M190 S35 ; wait for bed temp",
+    "M109 T0 S200 ; wait for left extruder temp",
+    "M104 T0 S220 ; set left extruder temp",
+    "M109 T0 S220 ; wait for left extruder temp",
+    "T0",
+    "G21",
+    "G90",
+    "M82",
+    "M107",
+    "M106 P2 S0",
+    "G1 Z0.3 F500",
+    "G92 E0",
+    "G1 Z0.3 F400",
+    "G1 X100 Y7 F1000",
+    "G1 X170 Y5 E15 F200",
+    "G1 Z5 E15 F200",
+    "M73 P1 R26",
+    "G92 E0",
+    "G1 Z10 F2000 ; move up from purge line",
+    "G1 Y30 F2000 ; move away from purge line",
+    "G1 X150 Y150 Z0.3 ; move to center of print",
+    "M117 Printing...",
+    "M1001",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "M1002",
+    "M221 T0 S100",
+    "M104 S0",
+    "M140 S0",
+    "M107",
+    "M106 P2 S0",
+    "G91",
+    "G1 E-1 F300",
+    "G1 Z+0.5 E-5 X-20 Y-20 F9000.00",
+    "G28 X0 Y0",
+    "M84",
+    "G90",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "6bfd4ad9f4110cbe0a75553033006bd609fbfadc5f8e1723c73f13ecacb38d1d",
+    "end": "9327472e0df41c32092dcc75783cc02e85b51175ec8fa43ef06ba3a36fc4bcb8"
+   }
+  },
+  "vendors/Orca_Raise3D/models/Raise3D_Pro3.json#Raise3D Pro3 0.4 nozzle (Right)": {
+   "printer": "Raise3D Pro3 0.4 nozzle (Right)",
+   "vendor": "Orca_Raise3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Raise3D Pro3",
+    "filament": [
+     "Generic PLA @System"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    ";Bounding Box: 136.33 163.67 136.33 163.67",
+    "",
+    "M104 T1 S200 ; raise right extruder temp",
+    "M140 S35 ; raise bed temp",
+    "M190 S35 ; wait for bed temp",
+    "M109 T1 S200 ; wait for right extruder temp",
+    "M104 T1 S220 ; set right extruder temp",
+    "M109 T1 S220 ; wait for right extruder temp",
+    "T1",
+    "G21",
+    "G90",
+    "M82",
+    "M107",
+    "M106 P2 S0",
+    "G1 Z0.3 F500",
+    "G92 E0",
+    "G1 Z0.3 F400",
+    "G1 X100 Y2 F1000",
+    "G1 X170 Y8 E15 F200",
+    "G1 Z5 E15 F200",
+    "M73 P1 R26",
+    "G92 E0",
+    "G1 Z10 F2000 ; move up from purge line",
+    "G1 Y30 F2000 ; move away from purge line",
+    "G1 X150 Y150 Z0.3 ; move to center of print",
+    "M117 Printing...",
+    "M1001",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "M1002",
+    "M221 T0 S100",
+    "M104 S0",
+    "M140 S0",
+    "M107",
+    "M106 P2 S0",
+    "G91",
+    "G1 E-1 F300",
+    "G1 Z+0.5 E-5 X-20 Y-20 F9000.00",
+    "G28 X0 Y0",
+    "M84",
+    "G90",
+    "M106 P2 S0",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "e332eb9e27d64722d247497f4adc5efeac6889fa97f6a3070013111b3835b8b6",
+    "end": "a57c4d04403f46e7012b46f7dee514ff854e00ca07712a283fac85d81998eacb"
+   }
+  },
+  "vendors/Orca_Raise3D/models/Raise3D_Pro3_Plus.json#0.4": {
+   "printer": "Raise3D Pro3 Plus 0.4 nozzle (Dual)",
+   "vendor": "Orca_Raise3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Raise3D Pro3Plus / Generic PLA @System: run found error, return -51, exit... | Relative extruder addressing requires resetting the extruder position at each layer to prevent loss of floating point accuracy. Add \"G92 E0\" to layer_gcode.",
+    "0.20mm Standard @Raise3D Pro3 / Generic PLA @Orca @Template: not in the index of Raise3D",
+    "0.20mm Standard @Raise3D Pro3 / Generic PLA @Orca: not in the index of Raise3D"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Raise3D/models/Raise3D_Pro3_Plus.json#Raise3D Pro3 Plus 0.4 nozzle (Left)": {
+   "printer": "Raise3D Pro3 Plus 0.4 nozzle (Left)",
+   "vendor": "Orca_Raise3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Raise3D Pro3Plus / Generic PLA @System: run found error, return -51, exit... | Relative extruder addressing requires resetting the extruder position at each layer to prevent loss of floating point accuracy. Add \"G92 E0\" to layer_gcode.",
+    "0.20mm Standard @Raise3D Pro3 / Generic PLA @Orca @Template: not in the index of Raise3D",
+    "0.20mm Standard @Raise3D Pro3 / Generic PLA @Orca: not in the index of Raise3D"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Raise3D/models/Raise3D_Pro3_Plus.json#Raise3D Pro3 Plus 0.4 nozzle (Right)": {
+   "printer": "Raise3D Pro3 Plus 0.4 nozzle (Right)",
+   "vendor": "Orca_Raise3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Raise3D Pro3Plus / Generic PLA @System: run found error, return -51, exit... | Relative extruder addressing requires resetting the extruder position at each layer to prevent loss of floating point accuracy. Add \"G92 E0\" to layer_gcode.",
+    "0.20mm Standard @Raise3D Pro3 / Generic PLA @Orca @Template: not in the index of Raise3D",
+    "0.20mm Standard @Raise3D Pro3 / Generic PLA @Orca: not in the index of Raise3D"
+   ],
+   "status": "not sliced"
+  }
+ }
+}

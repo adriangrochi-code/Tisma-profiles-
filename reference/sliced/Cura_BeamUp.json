@@ -1,0 +1,15 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_BeamUp/models/BeamUp_L.json#0.8": {
+   "printer": "BeamUp L 0.8 nozzle",
+   "vendor": "Cura_BeamUp",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_BeamUp/models/BeamUp_S.json#0.4": {
+   "printer": "BeamUp S 0.4 nozzle",
+   "vendor": "Cura_BeamUp",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

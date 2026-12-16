@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Liquid_3D/models/Liquid.json#0.4": {
+   "printer": "Liquid 0.4 nozzle",
+   "vendor": "Cura_Liquid_3D",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

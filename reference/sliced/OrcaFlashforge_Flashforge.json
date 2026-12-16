@@ -1,0 +1,728 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_AD5X.json#0.25": {
+   "printer": "Flashforge AD5X 0.25 nozzle",
+   "vendor": "OrcaFlashforge_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/FlashForge/Orca-Flashforge",
+   "messages": [
+    "machine preset 'Flashforge AD5X 0.25 nozzle' not in the index of Flashforge"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_AD5X.json#0.4": {
+   "printer": "Flashforge AD5X 0.4 nozzle",
+   "vendor": "OrcaFlashforge_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/FlashForge/Orca-Flashforge",
+   "messages": [
+    "0.20mm Standard @Flashforge AD5M Pro 0.4 Nozzle / Flashforge Generic PLA: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/official_sources/Orca-Flashforge/resources/profiles/Flashforge/filament/Flashforge Generic PLA.json: Source file is not an instantiated preset in its vendor manifest",
+    "0.20mm Standard @Flashforge AD5M 0.4 Nozzle / *Flashforge Generic PLA @OrcaFlashforge_Flashforge*: not in the index of Flashforge",
+    "0.16mm Standard @FF AD5X / Flashforge ABS Basic @FF AD5X: run found error, return -61, exit... | Plate 1: Cool Plate does not support filament 1"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_AD5X.json#0.6": {
+   "printer": "Flashforge AD5X 0.6 nozzle",
+   "vendor": "OrcaFlashforge_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/FlashForge/Orca-Flashforge",
+   "messages": [
+    "0.30mm Standard @Flashforge AD5M Pro 0.6 Nozzle / Flashforge Generic PLA: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/official_sources/Orca-Flashforge/resources/profiles/Flashforge/filament/Flashforge Generic PLA.json: Source file is not an instantiated preset in its vendor manifest",
+    "0.30mm Standard @Flashforge AD5M 0.6 Nozzle / *Flashforge Generic PLA @OrcaFlashforge_Flashforge*: not in the index of Flashforge",
+    "0.18mm Fine @FF AD5X 0.6 nozzle / Flashforge ABS Basic @FF AD5X 0.6 nozzle: run found error, return -61, exit... | Plate 1: Cool Plate does not support filament 1"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_AD5X.json#0.8": {
+   "printer": "Flashforge AD5X 0.8 nozzle",
+   "vendor": "OrcaFlashforge_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/FlashForge/Orca-Flashforge",
+   "messages": [
+    "0.40mm Standard @Flashforge AD5M Pro 0.8 Nozzle / Flashforge Generic PLA: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/official_sources/Orca-Flashforge/resources/profiles/Flashforge/filament/Flashforge Generic PLA.json: Source file is not an instantiated preset in its vendor manifest",
+    "0.40mm Standard @Flashforge AD5M 0.8 Nozzle / *Flashforge Generic PLA @OrcaFlashforge_Flashforge*: not in the index of Flashforge",
+    "0.24mm Fine @FF AD5X 0.8 nozzle / Flashforge ABS Basic @FF AD5X 0.6 nozzle: run found error, return -61, exit... | Plate 1: Cool Plate does not support filament 1"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Adventurer_3_Series.json#0.4": {
+   "printer": "Flashforge Adventurer 3 Series 0.4 Nozzle",
+   "vendor": "OrcaFlashforge_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/FlashForge/Orca-Flashforge",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Flashforge AD3 0.4 Nozzle",
+    "filament": [
+     "Flashforge PLA"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "80x60/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "M140 S55 T0",
+    "M104 S210 T0",
+    "M104 S0 T1",
+    "M107",
+    "M900 K0 T0",
+    "G90",
+    "G28",
+    "M132 X Y Z A B",
+    "G1 Z50.000 F420",
+    "G161 X Y F3300",
+    "M7 T0",
+    "M6 T0",
+    "M651 S255",
+    ";pre-extrude",
+    "M108 T0",
+    "G1 X-37.50 Y-75.00 F6000",
+    "M73 P0 R32",
+    "M106",
+    "G1 Z0.200 F420",
+    "G1 X-37.50 Y-75.00 F6000",
+    "G1 X37.50 Y-75.00 E9.5 F1200",
+    "G90",
+    "G21",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; filament start gcode",
+    ";right_extruder_material: PLA",
+    "M900 K0; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G1 E-3 F3600",
+    "G0 X50 Y50 F9000",
+    "M104 S0 T0",
+    "M140 S0 T0",
+    "G162 Z F1800",
+    "G28 X Y",
+    "M132 X Y A B",
+    "M652",
+    "G91",
+    "M18",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "de79190d9b59089b561c82e9b9e5a291ea16baa799260989a8830719b8e3ce33",
+    "end": "61defc848c7001c29d949d5231c04d5f76366fd9de502c6405fcb2f7f4f25a3a"
+   }
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Adventurer_3_Series.json#0.6": {
+   "printer": "Flashforge Adventurer 3 Series 0.6 Nozzle",
+   "vendor": "OrcaFlashforge_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/FlashForge/Orca-Flashforge",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Standard @Flashforge AD3 0.6 Nozzle",
+    "filament": [
+     "Flashforge PLA"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "80x60/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "M140 S55 T0",
+    "M104 S210 T0",
+    "M104 S0 T1",
+    "M107",
+    "M900 K0 T0",
+    "G90",
+    "G28",
+    "M132 X Y Z A B",
+    "G1 Z50.000 F420",
+    "G161 X Y F3300",
+    "M7 T0",
+    "M6 T0",
+    "M651 S255",
+    ";pre-extrude",
+    "M108 T0",
+    "G1 X-37.50 Y-75.00 F6000",
+    "M106",
+    "G1 Z0.200 F420",
+    "G1 X-37.50 Y-75.00 F6000",
+    "M73 P1 R20",
+    "G1 X37.50 Y-75.00 E9.5 F1200",
+    "G90",
+    "G21",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; filament start gcode",
+    ";right_extruder_material: PLA",
+    "M900 K0; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G1 E-3 F3600",
+    "G0 X50 Y50 F9000",
+    "M104 S0 T0",
+    "M140 S0 T0",
+    "G162 Z F1800",
+    "G28 X Y",
+    "M132 X Y A B",
+    "M652",
+    "G91",
+    "M18",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "de79190d9b59089b561c82e9b9e5a291ea16baa799260989a8830719b8e3ce33",
+    "end": "61defc848c7001c29d949d5231c04d5f76366fd9de502c6405fcb2f7f4f25a3a"
+   }
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Adventurer_5M.json#0.25": {
+   "printer": "Flashforge Adventurer 5M 0.25 Nozzle",
+   "vendor": "OrcaFlashforge_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/FlashForge/Orca-Flashforge",
+   "messages": [
+    "0.12mm Standard @Flashforge AD5M 0.25 Nozzle / Flashforge Generic PLA: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/official_sources/Orca-Flashforge/resources/profiles/Flashforge/filament/Flashforge Generic PLA.json: Source file is not an instantiated preset in its vendor manifest",
+    "0.12mm Standard @Flashforge AD5M 0.25 Nozzle / *Flashforge Generic PLA @OrcaFlashforge_Flashforge*: not in the index of Flashforge"
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.12mm Standard @Flashforge AD5M 0.25 Nozzle",
+    "filament": [
+     "Flashforge ABS Basic @FF AD5M 0.25 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "140x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M190 S80",
+    "M104 S265",
+    "G1 Z5 F6000",
+    "G90 E0",
+    "M83",
+    "G1 E-1 F600",
+    "G1 E8 F300",
+    "G1 X85 Y110 Z0.2 F1200",
+    "G1 X-110 E15 F2400",
+    "G1 Y0 E4 F2400",
+    "G1 X-109.6 F2400",
+    "G1 Y110 E5 F2400",
+    "G92 E0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    ";right_extruder_material: ABS",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.1; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G1 E-3 F3600",
+    "G0 X50 Y50 F30000",
+    "M104 S0 ; turn off temperature",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "af7fc34f5b6fb29d9a18f95ba46b6246dcac57d0d2cedc304b065ab91bd08e91",
+    "end": "5168be4e7fa96779791bec7106c6df46640e18f7c0d0633af1e4547d2d1e61e5"
+   }
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Adventurer_5M.json#0.4": {
+   "printer": "Flashforge Adventurer 5M 0.4 Nozzle",
+   "vendor": "OrcaFlashforge_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/FlashForge/Orca-Flashforge",
+   "messages": [
+    "0.20mm Standard @Flashforge AD5M 0.4 Nozzle / Flashforge Generic PLA: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/official_sources/Orca-Flashforge/resources/profiles/Flashforge/filament/Flashforge Generic PLA.json: Source file is not an instantiated preset in its vendor manifest",
+    "0.20mm Standard @Flashforge AD5M 0.4 Nozzle / *Flashforge Generic PLA @OrcaFlashforge_Flashforge*: not in the index of Flashforge"
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Flashforge AD5M 0.4 Nozzle",
+    "filament": [
+     "Flashforge HS PETG"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "140x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M190 S85",
+    "M104 S255",
+    "G90",
+    "M83",
+    "G1 Z5 F6000",
+    "G1 E-0.2 F800",
+    "G1 X110 Y-110 F6000",
+    "G1 E2 F800",
+    "G1 Y-110 X55 Z0.25 F4800",
+    "G1 X-55 E8 F2400",
+    "G1 Y-109.6 F2400",
+    "M73 P0 R14",
+    "G1 X55 E5 F2400",
+    "G1 Y-110 X55 Z0.45 F4800",
+    "G1 X-55 E8 F2400",
+    "G1 Y-109.6 F2400",
+    "M73 P1 R14",
+    "G1 X55 E5 F2400",
+    "G92 E0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode ",
+    ";right_extruder_material:PETG",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.046; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G1 E-3 F3600",
+    "G0 X50 Y50 F30000",
+    "M104 S0 ; turn off temperature",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "da342ddd73ab1c668e4c46d324e5a0f05c85e09c074ff75b38b6539152e6fc60",
+    "end": "5168be4e7fa96779791bec7106c6df46640e18f7c0d0633af1e4547d2d1e61e5"
+   }
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Adventurer_5M.json#0.6": {
+   "printer": "Flashforge Adventurer 5M 0.6 Nozzle",
+   "vendor": "OrcaFlashforge_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/FlashForge/Orca-Flashforge",
+   "messages": [
+    "0.30mm Standard @Flashforge AD5M 0.6 Nozzle / Flashforge Generic PLA: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/official_sources/Orca-Flashforge/resources/profiles/Flashforge/filament/Flashforge Generic PLA.json: Source file is not an instantiated preset in its vendor manifest",
+    "0.30mm Standard @Flashforge AD5M 0.6 Nozzle / *Flashforge Generic PLA @OrcaFlashforge_Flashforge*: not in the index of Flashforge"
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Standard @Flashforge AD5M 0.6 Nozzle",
+    "filament": [
+     "Flashforge HS PETG"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "140x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M190 S85",
+    "M104 S255",
+    "G90",
+    "M83",
+    "G1 Z5 F6000",
+    "G1 E-0.2 F800",
+    "G1 X110 Y-110 F6000",
+    "G1 E2 F800",
+    "G1 Y-110 X55 Z0.25 F4800",
+    "G1 X-55 E8 F2400",
+    "G1 Y-109.6 F2400",
+    "G1 X55 E5 F2400",
+    "G1 Y-110 X55 Z0.45 F4800",
+    "M73 P1 R10",
+    "G1 X-55 E8 F2400",
+    "G1 Y-109.6 F2400",
+    "G1 X55 E5 F2400",
+    "G92 E0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode ",
+    ";right_extruder_material:PETG",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.046; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G1 E-3 F3600",
+    "G0 X50 Y50 F30000",
+    "M104 S0 ; turn off temperature",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "da342ddd73ab1c668e4c46d324e5a0f05c85e09c074ff75b38b6539152e6fc60",
+    "end": "5168be4e7fa96779791bec7106c6df46640e18f7c0d0633af1e4547d2d1e61e5"
+   }
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Adventurer_5M.json#0.8": {
+   "printer": "Flashforge Adventurer 5M 0.8 Nozzle",
+   "vendor": "OrcaFlashforge_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/FlashForge/Orca-Flashforge",
+   "messages": [
+    "0.40mm Standard @Flashforge AD5M 0.8 Nozzle / Flashforge Generic PLA: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/official_sources/Orca-Flashforge/resources/profiles/Flashforge/filament/Flashforge Generic PLA.json: Source file is not an instantiated preset in its vendor manifest",
+    "0.40mm Standard @Flashforge AD5M 0.8 Nozzle / *Flashforge Generic PLA @OrcaFlashforge_Flashforge*: not in the index of Flashforge"
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm Standard @Flashforge AD5M 0.8 Nozzle",
+    "filament": [
+     "Flashforge HS PETG"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "140x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M190 S85",
+    "M104 S255",
+    "G1 Z5 F6000",
+    "G1 E-1.5 F600",
+    "G1 E12 F800",
+    "G1 X85 Y110 Z0.3 F1200",
+    "G1 X-110 E30 F2400",
+    "M73 P1 R8",
+    "G1 Y0 E8 F2400",
+    "M73 P2 R7",
+    "G1 X-109.6 F2400",
+    "M73 P3 R7",
+    "G1 Y110 E10 F2400",
+    "G92 E0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode ",
+    ";right_extruder_material:PETG",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.046; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G1 E-3 F3600",
+    "G0 X50 Y50 F30000",
+    "M104 S0 ; turn off temperature",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "32490995460cb436409746a4d04bf7b48410fa56ff529ab83d408a8842e26a38",
+    "end": "5168be4e7fa96779791bec7106c6df46640e18f7c0d0633af1e4547d2d1e61e5"
+   }
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Adventurer_5M_Pro.json#0.25": {
+   "printer": "Flashforge Adventurer 5M Pro 0.25 Nozzle",
+   "vendor": "OrcaFlashforge_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/FlashForge/Orca-Flashforge",
+   "messages": [
+    "0.12mm Standard @Flashforge AD5M Pro 0.25 Nozzle / Flashforge Generic PLA: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/official_sources/Orca-Flashforge/resources/profiles/Flashforge/filament/Flashforge Generic PLA.json: Source file is not an instantiated preset in its vendor manifest",
+    "0.12mm Standard @Flashforge AD5M 0.25 Nozzle / *Flashforge Generic PLA @OrcaFlashforge_Flashforge*: not in the index of Flashforge",
+    "0.12mm Standard @Flashforge AD5M 0.25 Nozzle / Flashforge ABS Basic @FF AD5M 0.25 nozzle: run found error, return -17, exit..."
+   ],
+   "status": "not sliced"
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Adventurer_5M_Pro.json#0.4": {
+   "printer": "Flashforge Adventurer 5M Pro 0.4 Nozzle",
+   "vendor": "OrcaFlashforge_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/FlashForge/Orca-Flashforge",
+   "messages": [
+    "0.20mm Standard @Flashforge AD5M Pro 0.4 Nozzle / Flashforge Generic PLA: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/official_sources/Orca-Flashforge/resources/profiles/Flashforge/filament/Flashforge Generic PLA.json: Source file is not an instantiated preset in its vendor manifest",
+    "0.20mm Standard @Flashforge AD5M 0.4 Nozzle / *Flashforge Generic PLA @OrcaFlashforge_Flashforge*: not in the index of Flashforge",
+    "0.20mm Standard @Flashforge AD5M 0.4 Nozzle / Flashforge ABS Basic: run found error, return -17, exit..."
+   ],
+   "status": "not sliced"
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Adventurer_5M_Pro.json#0.6": {
+   "printer": "Flashforge Adventurer 5M Pro 0.6 Nozzle",
+   "vendor": "OrcaFlashforge_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/FlashForge/Orca-Flashforge",
+   "messages": [
+    "0.30mm Standard @Flashforge AD5M Pro 0.6 Nozzle / Flashforge Generic PLA: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/official_sources/Orca-Flashforge/resources/profiles/Flashforge/filament/Flashforge Generic PLA.json: Source file is not an instantiated preset in its vendor manifest",
+    "0.30mm Standard @Flashforge AD5M 0.6 Nozzle / *Flashforge Generic PLA @OrcaFlashforge_Flashforge*: not in the index of Flashforge",
+    "0.30mm Standard @Flashforge AD5M 0.6 Nozzle / Flashforge ABS Basic: run found error, return -17, exit..."
+   ],
+   "status": "not sliced"
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Adventurer_5M_Pro.json#0.8": {
+   "printer": "Flashforge Adventurer 5M Pro 0.8 Nozzle",
+   "vendor": "OrcaFlashforge_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/FlashForge/Orca-Flashforge",
+   "messages": [
+    "0.40mm Standard @Flashforge AD5M Pro 0.8 Nozzle / Flashforge Generic PLA: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/official_sources/Orca-Flashforge/resources/profiles/Flashforge/filament/Flashforge Generic PLA.json: Source file is not an instantiated preset in its vendor manifest",
+    "0.40mm Standard @Flashforge AD5M 0.8 Nozzle / *Flashforge Generic PLA @OrcaFlashforge_Flashforge*: not in the index of Flashforge",
+    "0.40mm Standard @Flashforge AD5M 0.8 Nozzle / Flashforge ABS Basic: run found error, return -17, exit..."
+   ],
+   "status": "not sliced"
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Adventurer_A5.json#0.25": {
+   "printer": "Flashforge Adventurer A5 0.25 nozzle",
+   "vendor": "OrcaFlashforge_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/FlashForge/Orca-Flashforge",
+   "messages": [
+    "0.12mm Standard @Flashforge AD5M Pro 0.25 Nozzle / Flashforge Generic PLA: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/official_sources/Orca-Flashforge/resources/profiles/Flashforge/filament/Flashforge Generic PLA.json: Source file is not an instantiated preset in its vendor manifest",
+    "0.12mm Standard @Flashforge AD5M 0.25 Nozzle / *Flashforge Generic PLA @OrcaFlashforge_Flashforge*: not in the index of Flashforge",
+    "0.06mm Standard @FF Adventurer A5 0.25 nozzle / Flashforge ABS Basic @FF Adventurer A5 0.25 nozzle: run found error, return -61, exit... | Plate 1: Cool Plate does not support filament 1"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Adventurer_A5.json#0.4": {
+   "printer": "Flashforge Adventurer A5 0.4 nozzle",
+   "vendor": "OrcaFlashforge_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/FlashForge/Orca-Flashforge",
+   "messages": [
+    "0.20mm Standard @Flashforge AD5M Pro 0.4 Nozzle / Flashforge Generic PLA: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/official_sources/Orca-Flashforge/resources/profiles/Flashforge/filament/Flashforge Generic PLA.json: Source file is not an instantiated preset in its vendor manifest",
+    "0.20mm Standard @Flashforge AD5M 0.4 Nozzle / *Flashforge Generic PLA @OrcaFlashforge_Flashforge*: not in the index of Flashforge",
+    "0.12mm Fine @FF Adventurer A5 0.4 nozzle / Flashforge ABS Basic @FF Adventurer A5: run found error, return -61, exit... | Plate 1: Cool Plate does not support filament 1"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Adventurer_A5.json#0.6": {
+   "printer": "Flashforge Adventurer A5 0.6 nozzle",
+   "vendor": "OrcaFlashforge_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/FlashForge/Orca-Flashforge",
+   "messages": [
+    "0.30mm Standard @Flashforge AD5M Pro 0.6 Nozzle / Flashforge Generic PLA: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/official_sources/Orca-Flashforge/resources/profiles/Flashforge/filament/Flashforge Generic PLA.json: Source file is not an instantiated preset in its vendor manifest",
+    "0.30mm Standard @Flashforge AD5M 0.6 Nozzle / *Flashforge Generic PLA @OrcaFlashforge_Flashforge*: not in the index of Flashforge",
+    "0.18mm Fine @FF Adventurer A5 0.6 nozzle / Flashforge ABS Basic @FF Adventurer A5: run found error, return -61, exit... | Plate 1: Cool Plate does not support filament 1"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Adventurer_A5.json#0.8": {
+   "printer": "Flashforge Adventurer A5 0.8 nozzle",
+   "vendor": "OrcaFlashforge_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/FlashForge/Orca-Flashforge",
+   "messages": [
+    "0.40mm Standard @Flashforge AD5M Pro 0.8 Nozzle / Flashforge Generic PLA: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/official_sources/Orca-Flashforge/resources/profiles/Flashforge/filament/Flashforge Generic PLA.json: Source file is not an instantiated preset in its vendor manifest",
+    "0.40mm Standard @Flashforge AD5M 0.8 Nozzle / *Flashforge Generic PLA @OrcaFlashforge_Flashforge*: not in the index of Flashforge",
+    "0.24mm Fine @FF Adventurer A5 0.8 nozzle / Flashforge ABS Basic @FF Adventurer A5: run found error, return -61, exit... | Plate 1: Cool Plate does not support filament 1"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Guider_3_Ultra.json#0.4": {
+   "printer": "Flashforge Guider 3 Ultra 0.4 Nozzle",
+   "vendor": "OrcaFlashforge_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/FlashForge/Orca-Flashforge",
+   "messages": [
+    "0.20mm Standard @Flashforge G3U 0.4 Nozzle / Flashforge Generic PLA @G3U: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/official_sources/Orca-Flashforge/resources/profiles/Flashforge/filament/Flashforge Generic PLA @G3U.json: Source file is not an instantiated preset in its vendor manifest",
+    "0.20mm Standard @Flashforge G3U 0.4 Nozzle / *Flashforge Generic PLA @G3U @OrcaFlashforge_Flashforge*: not in the index of Flashforge"
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Flashforge G3U 0.4 Nozzle",
+    "filament": [
+     "Flashforge ABS Basic @G3U"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "140x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "M190 S80",
+    "",
+    "M109 T0 S235",
+    "T0",
+    "G21",
+    "G90",
+    "M83",
+    "G1 Z0.3 F400",
+    "G1 X-145 Y-165 F4800",
+    "G1 X-95 Y-165 E30 F400",
+    "G1 X-96 E-2 F12000",
+    "M73 P1 R14",
+    "G1 Z2 F2000 ; move up from purge line",
+    "",
+    "",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.036; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G1 E-3 F3600",
+    "G0 X50 Y50 F30000",
+    "M104 S0 T0",
+    "M104 S0 T1",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "a8e98475b33481cd9470488a6953135f478fb2f598771f822470691ac29ac783",
+    "end": "11c576551d36ab8978fa77fdffdb772575cf714b5b5c194c08d182b13ead20e0"
+   }
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Guider_3_Ultra.json#0.6": {
+   "printer": "Flashforge Guider 3 Ultra 0.6 Nozzle",
+   "vendor": "OrcaFlashforge_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/FlashForge/Orca-Flashforge",
+   "messages": [
+    "0.30mm Standard @Flashforge G3U 0.6 Nozzle / Flashforge Generic PLA @G3U 0.6 Nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/official_sources/Orca-Flashforge/resources/profiles/Flashforge/filament/Flashforge Generic PLA @G3U 0.6 Nozzle.json: Source file is not an instantiated preset in its vendor manifest",
+    "0.30mm Standard @Flashforge G3U 0.6 Nozzle / *Flashforge Generic PLA @G3U 0.6 Nozzle @OrcaFlashforge_Flashforge*: not in the index of Flashforge"
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Standard @Flashforge G3U 0.6 Nozzle",
+    "filament": [
+     "FusRock Generic S-PAHT @G3U 0.6 Nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "M190 S85",
+    "",
+    "M109 T0 S275",
+    "T0",
+    "G21",
+    "G90",
+    "M83",
+    "G1 Z0.3 F400",
+    "G1 X-145 Y-165 F4800",
+    "G1 X-95 Y-165 E30 F400",
+    "G1 X-96 E-2 F12000",
+    "M73 P1 R10",
+    "G1 Z2 F2000 ; move up from purge line",
+    "",
+    "",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G1 E-3 F3600",
+    "G0 X50 Y50 F30000",
+    "M104 S0 T0",
+    "M104 S0 T1",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "a8e98475b33481cd9470488a6953135f478fb2f598771f822470691ac29ac783",
+    "end": "11c576551d36ab8978fa77fdffdb772575cf714b5b5c194c08d182b13ead20e0"
+   }
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Guider_3_Ultra.json#0.8": {
+   "printer": "Flashforge Guider 3 Ultra 0.8 Nozzle",
+   "vendor": "OrcaFlashforge_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/FlashForge/Orca-Flashforge",
+   "messages": [
+    "0.40mm Standard @Flashforge G3U 0.8 Nozzle / Flashforge Generic PLA @G3U 0.8 Nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/official_sources/Orca-Flashforge/resources/profiles/Flashforge/filament/Flashforge Generic PLA @G3U 0.8 Nozzle.json: Source file is not an instantiated preset in its vendor manifest",
+    "0.40mm Standard @Flashforge G3U 0.8 Nozzle / *Flashforge Generic PLA @G3U 0.8 Nozzle @OrcaFlashforge_Flashforge*: not in the index of Flashforge"
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm Standard @Flashforge G3U 0.8 Nozzle",
+    "filament": [
+     "Flashforge ABS Basic @G3U"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "M190 S80",
+    "",
+    "M109 T0 S235",
+    "T0",
+    "G21",
+    "G90",
+    "M83",
+    "G1 Z0.3 F400",
+    "G1 X-145 Y-165 F4800",
+    "G1 X-95 Y-165 E30 F400",
+    "G1 X-96 E-2 F12000",
+    "M73 P2 R8",
+    "G1 Z2 F2000 ; move up from purge line",
+    "",
+    "",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.036; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G1 E-3 F3600",
+    "G0 X50 Y50 F30000",
+    "M104 S0 T0",
+    "M104 S0 T1",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "a8e98475b33481cd9470488a6953135f478fb2f598771f822470691ac29ac783",
+    "end": "11c576551d36ab8978fa77fdffdb772575cf714b5b5c194c08d182b13ead20e0"
+   }
+  }
+ }
+}

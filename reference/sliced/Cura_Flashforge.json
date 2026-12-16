@@ -1,0 +1,25 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Flashforge/models/Adventurer_3C.json#0.4": {
+   "printer": "Adventurer 3C 0.4 nozzle",
+   "vendor": "Cura_Flashforge",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Flashforge/models/Adventurer_4.json#0.4": {
+   "printer": "Adventurer 4 0.4 nozzle",
+   "vendor": "Cura_Flashforge",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Flashforge/models/Adventurer_4_Lite.json#0.4": {
+   "printer": "Adventurer 4 Lite 0.4 nozzle",
+   "vendor": "Cura_Flashforge",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Flashforge/models/Dreamer_NX.json#0.4": {
+   "printer": "Dreamer NX 0.4 nozzle",
+   "vendor": "Cura_Flashforge",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

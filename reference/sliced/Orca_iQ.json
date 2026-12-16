@@ -1,0 +1,593 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_iQ/models/TiQ2.json#0.25": {
+   "printer": "iQ TiQ2 0.25 Nozzle",
+   "vendor": "Orca_iQ",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.15mm Standard @iQ TiQ2 (0.25 Nozzle)",
+    "filament": [
+     "Fiberthree PACF Pro P1 @iQ TiQ2 0.4 Nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "T0",
+    "M109 S265",
+    "G1 Z15 F900",
+    "G1 X-19 Y1 F9000",
+    "G1 X-19 Y45 F9000",
+    "G1 Y1 F9000",
+    "G1 Y45 F9000",
+    "G1 Y1 F9000",
+    "G1 Y45 F9000",
+    "G1 X0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "",
+    "G1 X-17 Y1 F9000",
+    "G1 Y45 F9000",
+    "G1 Y1 F9000",
+    "G1 Y45 F9000",
+    "G1 Z2.2",
+    "G1 X153 Y153",
+    "G1 Z0",
+    "",
+    "",
+    "",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "",
+    "G1 Z22 F900 ; safe distance for T0 while tool change",
+    "G1 X-17 Y1 F9000",
+    "G1 X-17 Y45 F9000",
+    "G1 Y1 F9000",
+    "G1 Y45 F9000",
+    "",
+    "",
+    "",
+    "G1 X-19 F3000 ; home X axis",
+    "G1 Y1 F3000 ; home Y axis",
+    "M104 S0 T0 ; turn off extruder",
+    "M104 S0 T1 ; turn off extruder",
+    "M104 S0 T2 ; turn off extruder",
+    "M140 S0 ; turn off bed",
+    "M106 S0 ; turn off fan",
+    "M806 S0 ; turn of housing fan",
+    "M84 ; disable motor"
+   ],
+   "pack_templates_sha256": {
+    "start": "c93e223d16585a35aeb5204f14ed5d832808be9f59b7f73bb6044e411d5698fc",
+    "end": "dda03e2eea2f1c69b50d05cbd93630888369371a7a747150c656fb6c815e467e"
+   }
+  },
+  "vendors/Orca_iQ/models/TiQ2.json#0.4": {
+   "printer": "iQ TiQ2 0.4 Nozzle",
+   "vendor": "Orca_iQ",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @iQ TiQ2 P1 - PACF Pro Fiberthree (0.4 Nozzle)",
+    "filament": [
+     "Fiberthree PACF Pro P1 @iQ TiQ2 0.4 Nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "T0",
+    "M109 S265",
+    "G1 Z15 F900",
+    "G1 X-19 Y1 F9000",
+    "G1 X-19 Y45 F9000",
+    "G1 Y1 F9000",
+    "G1 Y45 F9000",
+    "G1 Y1 F9000",
+    "G1 Y45 F9000",
+    "G1 X0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "",
+    "G1 X-17 Y1 F9000",
+    "G1 Y45 F9000",
+    "G1 Y1 F9000",
+    "G1 Y45 F9000",
+    "G1 Z2.2",
+    "G1 X152.126 Y152.126",
+    "G1 Z0",
+    "",
+    "",
+    "",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "",
+    "G1 Z22 F900 ; safe distance for T0 while tool change",
+    "G1 X-17 Y1 F9000",
+    "G1 X-17 Y45 F9000",
+    "G1 Y1 F9000",
+    "G1 Y45 F9000",
+    "",
+    "",
+    "",
+    "G1 X-19 F3000 ; home X axis",
+    "G1 Y1 F3000 ; home Y axis",
+    "M104 S0 T0 ; turn off extruder",
+    "M104 S0 T1 ; turn off extruder",
+    "M104 S0 T2 ; turn off extruder",
+    "M140 S0 ; turn off bed",
+    "M106 S0 ; turn off fan",
+    "M806 S0 ; turn of housing fan",
+    "M84 ; disable motor"
+   ],
+   "pack_templates_sha256": {
+    "start": "c93e223d16585a35aeb5204f14ed5d832808be9f59b7f73bb6044e411d5698fc",
+    "end": "dda03e2eea2f1c69b50d05cbd93630888369371a7a747150c656fb6c815e467e"
+   }
+  },
+  "vendors/Orca_iQ/models/TiQ2.json#0.6": {
+   "printer": "iQ TiQ2 0.6 Nozzle",
+   "vendor": "Orca_iQ",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Standard @iQ TiQ2 (0.6 Nozzle)",
+    "filament": [
+     "Fiberthree PACF Pro P1 @iQ TiQ2 0.4 Nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "T0",
+    "M109 S265",
+    "G1 Z15 F900",
+    "G1 X-19 Y1 F9000",
+    "G1 X-19 Y45 F9000",
+    "G1 Y1 F9000",
+    "G1 Y45 F9000",
+    "G1 Y1 F9000",
+    "G1 Y45 F9000",
+    "G1 X0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "",
+    "G1 X-17 Y1 F9000",
+    "G1 Y45 F9000",
+    "G1 Y1 F9000",
+    "G1 Y45 F9000",
+    "G1 Z2.3",
+    "G1 X153 Y153",
+    "G1 Z0",
+    "",
+    "",
+    "",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "",
+    "G1 Z22.1 F900 ; safe distance for T0 while tool change",
+    "G1 X-17 Y1 F9000",
+    "G1 X-17 Y45 F9000",
+    "G1 Y1 F9000",
+    "G1 Y45 F9000",
+    "",
+    "",
+    "",
+    "G1 X-19 F3000 ; home X axis",
+    "G1 Y1 F3000 ; home Y axis",
+    "M104 S0 T0 ; turn off extruder",
+    "M104 S0 T1 ; turn off extruder",
+    "M104 S0 T2 ; turn off extruder",
+    "M140 S0 ; turn off bed",
+    "M106 S0 ; turn off fan",
+    "M806 S0 ; turn of housing fan",
+    "M84 ; disable motor"
+   ],
+   "pack_templates_sha256": {
+    "start": "c93e223d16585a35aeb5204f14ed5d832808be9f59b7f73bb6044e411d5698fc",
+    "end": "dda03e2eea2f1c69b50d05cbd93630888369371a7a747150c656fb6c815e467e"
+   }
+  },
+  "vendors/Orca_iQ/models/TiQ2.json#0.8": {
+   "printer": "iQ TiQ2 0.8 Nozzle",
+   "vendor": "Orca_iQ",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm Standard @iQ TiQ2 (0.8 Nozzle)",
+    "filament": [
+     "Fiberthree PACF Pro P1 @iQ TiQ2 0.4 Nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "T0",
+    "M109 S265",
+    "G1 Z15 F900",
+    "G1 X-19 Y1 F9000",
+    "G1 X-19 Y45 F9000",
+    "G1 Y1 F9000",
+    "G1 Y45 F9000",
+    "G1 Y1 F9000",
+    "G1 Y45 F9000",
+    "G1 X0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "",
+    "G1 X-17 Y1 F9000",
+    "G1 Y45 F9000",
+    "G1 Y1 F9000",
+    "G1 Y45 F9000",
+    "G1 Z2.4",
+    "G1 X153 Y153",
+    "G1 Z0",
+    "",
+    "",
+    "",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "",
+    "G1 Z22 F900 ; safe distance for T0 while tool change",
+    "G1 X-17 Y1 F9000",
+    "G1 X-17 Y45 F9000",
+    "G1 Y1 F9000",
+    "G1 Y45 F9000",
+    "",
+    "",
+    "",
+    "G1 X-19 F3000 ; home X axis",
+    "G1 Y1 F3000 ; home Y axis",
+    "M104 S0 T0 ; turn off extruder",
+    "M104 S0 T1 ; turn off extruder",
+    "M104 S0 T2 ; turn off extruder",
+    "M140 S0 ; turn off bed",
+    "M106 S0 ; turn off fan",
+    "M806 S0 ; turn of housing fan",
+    "M84 ; disable motor"
+   ],
+   "pack_templates_sha256": {
+    "start": "c93e223d16585a35aeb5204f14ed5d832808be9f59b7f73bb6044e411d5698fc",
+    "end": "dda03e2eea2f1c69b50d05cbd93630888369371a7a747150c656fb6c815e467e"
+   }
+  },
+  "vendors/Orca_iQ/models/TiQ8.json#0.25": {
+   "printer": "iQ TiQ8 0.25 Nozzle",
+   "vendor": "Orca_iQ",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.15mm Standard @iQ TiQ8 (0.25 Nozzle)",
+    "filament": [
+     "Fiberthree PACF Pro P1 @iQ TiQ2 0.4 Nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "T0",
+    "M109 S265",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "",
+    "G1 X-17 Y1 F9000",
+    "G1 Y45 F9000",
+    "G1 Y1 F9000",
+    "G1 Y45 F9000",
+    "G1 Z2.2",
+    "G1 X238 Y188",
+    "G1 Z0",
+    "",
+    "",
+    "",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "",
+    "G1 Z22 F900 ; safe distance for T0 while tool change",
+    "G1 X-17 Y1 F9000",
+    "G1 X-17 Y45 F9000",
+    "G1 Y1 F9000",
+    "G1 Y45 F9000",
+    "",
+    "",
+    "",
+    "G1 X10 F3000 ; home X axis",
+    "G1 Y10 F3000 ; home Y axis",
+    "M104 S0 T0 ; turn off extruder",
+    "M104 S0 T1 ; turn off extruder",
+    "M104 S0 T2 ; turn off extruder",
+    "M140 S0 ; turn off bed",
+    " ; Keep bed hot for easy part removal from PEI sheet",
+    "M106 S0 ; turn off fan",
+    "M806 S0 ; turn of housing fan",
+    "M84 ; disable motor"
+   ],
+   "pack_templates_sha256": {
+    "start": "ba04d352bc974eb82988aba6765742d290a156ef4d5e20882a477b3aa281e86c",
+    "end": "109256d0ff7b04ccabe51d3fd4f3dab8985c0fb0585bbf09af72d0cf46ac430b"
+   }
+  },
+  "vendors/Orca_iQ/models/TiQ8.json#0.4": {
+   "printer": "iQ TiQ8 0.4 Nozzle",
+   "vendor": "Orca_iQ",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @iQ TiQ8 P1 - ABS Natur Material4Print (0.4 Nozzle)",
+    "filament": [
+     "Fiberthree PACF Pro P1 @iQ TiQ2 0.4 Nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "T0",
+    "M109 S265",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "",
+    "G1 X-17 Y1 F9000",
+    "G1 Y45 F9000",
+    "G1 Y1 F9000",
+    "G1 Y45 F9000",
+    "G1 Z2.2",
+    "G1 X232.705 Y182.705",
+    "G1 Z0",
+    "",
+    "",
+    "",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "",
+    "G1 Z22 F900 ; safe distance for T0 while tool change",
+    "G1 X-17 Y1 F9000",
+    "G1 X-17 Y45 F9000",
+    "G1 Y1 F9000",
+    "G1 Y45 F9000",
+    "",
+    "",
+    "",
+    "G1 X10 F3000 ; home X axis",
+    "G1 Y10 F3000 ; home Y axis",
+    "M104 S0 T0 ; turn off extruder",
+    "M104 S0 T1 ; turn off extruder",
+    "M104 S0 T2 ; turn off extruder",
+    "M140 S0 ; turn off bed",
+    " ; Keep bed hot for easy part removal from PEI sheet",
+    "M106 S0 ; turn off fan",
+    "M806 S0 ; turn of housing fan",
+    "M84 ; disable motor"
+   ],
+   "pack_templates_sha256": {
+    "start": "ba04d352bc974eb82988aba6765742d290a156ef4d5e20882a477b3aa281e86c",
+    "end": "109256d0ff7b04ccabe51d3fd4f3dab8985c0fb0585bbf09af72d0cf46ac430b"
+   }
+  },
+  "vendors/Orca_iQ/models/TiQ8.json#0.6": {
+   "printer": "iQ TiQ8 0.6 Nozzle",
+   "vendor": "Orca_iQ",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Standard @iQ TiQ8 (0.6 Nozzle)",
+    "filament": [
+     "Fiberthree PACF Pro P1 @iQ TiQ2 0.4 Nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "T0",
+    "M109 S265",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "",
+    "G1 X-17 Y1 F9000",
+    "G1 Y45 F9000",
+    "G1 Y1 F9000",
+    "G1 Y45 F9000",
+    "G1 Z2.3",
+    "G1 X238 Y188",
+    "G1 Z0",
+    "",
+    "",
+    "",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "",
+    "G1 Z22.1 F900 ; safe distance for T0 while tool change",
+    "G1 X-17 Y1 F9000",
+    "G1 X-17 Y45 F9000",
+    "G1 Y1 F9000",
+    "G1 Y45 F9000",
+    "",
+    "",
+    "",
+    "G1 X10 F3000 ; home X axis",
+    "G1 Y10 F3000 ; home Y axis",
+    "M104 S0 T0 ; turn off extruder",
+    "M104 S0 T1 ; turn off extruder",
+    "M104 S0 T2 ; turn off extruder",
+    "M140 S0 ; turn off bed",
+    " ; Keep bed hot for easy part removal from PEI sheet",
+    "M106 S0 ; turn off fan",
+    "M806 S0 ; turn of housing fan",
+    "M84 ; disable motor"
+   ],
+   "pack_templates_sha256": {
+    "start": "ba04d352bc974eb82988aba6765742d290a156ef4d5e20882a477b3aa281e86c",
+    "end": "109256d0ff7b04ccabe51d3fd4f3dab8985c0fb0585bbf09af72d0cf46ac430b"
+   }
+  },
+  "vendors/Orca_iQ/models/TiQ8.json#0.8": {
+   "printer": "iQ TiQ8 0.8 Nozzle",
+   "vendor": "Orca_iQ",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm Standard @iQ TiQ8 (0.8 Nozzle)",
+    "filament": [
+     "Fiberthree PACF Pro P1 @iQ TiQ2 0.4 Nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "T0",
+    "M109 S265",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "",
+    "G1 X-17 Y1 F9000",
+    "G1 Y45 F9000",
+    "G1 Y1 F9000",
+    "G1 Y45 F9000",
+    "G1 Z2.4",
+    "G1 X238 Y188",
+    "G1 Z0",
+    "",
+    "",
+    "",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "",
+    "G1 Z22 F900 ; safe distance for T0 while tool change",
+    "G1 X-17 Y1 F9000",
+    "G1 X-17 Y45 F9000",
+    "G1 Y1 F9000",
+    "G1 Y45 F9000",
+    "",
+    "",
+    "",
+    "G1 X10 F3000 ; home X axis",
+    "G1 Y10 F3000 ; home Y axis",
+    "M104 S0 T0 ; turn off extruder",
+    "M104 S0 T1 ; turn off extruder",
+    "M104 S0 T2 ; turn off extruder",
+    "M140 S0 ; turn off bed",
+    " ; Keep bed hot for easy part removal from PEI sheet",
+    "M106 S0 ; turn off fan",
+    "M806 S0 ; turn of housing fan",
+    "M84 ; disable motor"
+   ],
+   "pack_templates_sha256": {
+    "start": "ba04d352bc974eb82988aba6765742d290a156ef4d5e20882a477b3aa281e86c",
+    "end": "109256d0ff7b04ccabe51d3fd4f3dab8985c0fb0585bbf09af72d0cf46ac430b"
+   }
+  }
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Eryone/models/Eryone_Thinker_Series.json#0.4": {
+   "printer": "Eryone Thinker Series 0.4 nozzle",
+   "vendor": "Cura_Eryone",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Sovol_3D/models/Sovol-SV03_Legacy.json#0.4": {
+   "printer": "Sovol-SV03 (Legacy) 0.4 nozzle",
+   "vendor": "Cura_Sovol_3D",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Sovol_3D/models/Sovol_SV04_Copy_Mode.json#0.4": {
+   "printer": "Sovol SV04 Copy Mode 0.4 nozzle",
+   "vendor": "Cura_Sovol_3D",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Sovol_3D/models/Sovol_SV04_Mirror_Mode.json#0.4": {
+   "printer": "Sovol SV04 Mirror Mode 0.4 nozzle",
+   "vendor": "Cura_Sovol_3D",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Sovol_3D/models/Sovol_SV04_Single_Mode_01.json#0.4": {
+   "printer": "Sovol SV04 Single Mode 01 0.4 nozzle",
+   "vendor": "Cura_Sovol_3D",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Sovol_3D/models/Sovol_SV04_Single_Mode_02.json#0.4": {
+   "printer": "Sovol SV04 Single Mode 02 0.4 nozzle",
+   "vendor": "Cura_Sovol_3D",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

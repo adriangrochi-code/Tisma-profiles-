@@ -1,0 +1,1317 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_CR-10_SE.json#0.2": {
+   "printer": "Creality CR-10 SE 0.2 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Creality CR10SE 0.2",
+    "filament": [
+     "CR-PLA @CR-10-all"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "96x96/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M220 S100 ;Reset feed rate ",
+    "M221 S100 ;Reset flow rate ",
+    "",
+    "M140 S35 ;Set final bed temp",
+    "G28 ;Home ",
+    "G92 E0 ;Reset extruder ",
+    "G1 Z2.0 F3000 ;Move Z Axis up ",
+    "G1 X10.1 Y20 Z0.28 F5000.0 ;Move to start position ",
+    "M190 S35 ;Wait for bed temp to stabilize",
+    "M109 S200 ;Wait for nozzle temp to stabilize",
+    "G1 X10.1 Y145.0 Z0.28 F1500.0 E15 ;Draw the first line ",
+    "G1 X10.4 Y145.0 Z0.28 F5000.0 ;Move to side a little ",
+    "G1 X10.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line ",
+    "G92 E0 ;Reset extruder ",
+    "G1 E-1.0000 F1800 ;Retract a bit ",
+    "M73 P1 R16",
+    "G1 Z2.0 F3000 ;Move Z Axis up ",
+    "G1 E0.0000 F1800",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    ";filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    ";filament end gcode ",
+    "G91 ;Relative positioning ",
+    "G1 E-2 F2700 ;Retract a bit ",
+    "G1 E-2 Z0.2 F2400 ;Retract and raise Z ",
+    "G1 X5 Y5 F3000 ;Wipe out ",
+    "G1 Z3 ;Raise Z more ",
+    "G90 ;Absolute positioning ",
+    "G1 X2 Y218 F3000 ;Present print ",
+    "M106 S0 ;Turn-off fan ",
+    "M104 S0 ;Turn-off hotend ",
+    "M140 S0 ;Turn-off bed ",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "684625deceeadae8d5eb2ca8219d6aedf6d7b9dfd06b2c3f3d6c0b648aeacb74",
+    "end": "381ea087c43a0b81cd0792d6dacd8927aeb7c937a1d22e5a910a9ca4149f2e8d"
+   }
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_CR-10_SE.json#0.4": {
+   "printer": "Creality CR-10 SE 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality CR-10 SE 0.4 nozzle / Hyper PLA @Creality CR-10 SE 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality CR-10 SE 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning "
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_CR-10_SE.json#0.6": {
+   "printer": "Creality CR-10 SE 0.6 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Creality CR10SE 0.6",
+    "filament": [
+     "CR-PLA @CR-10-all"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "96x96/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M220 S100 ;Reset feed rate ",
+    "M221 S100 ;Reset flow rate ",
+    "",
+    "M140 S35 ;Set final bed temp",
+    "G28 ;Home ",
+    "G92 E0 ;Reset extruder ",
+    "G1 Z2.0 F3000 ;Move Z Axis up ",
+    "G1 X10.1 Y20 Z0.28 F5000.0 ;Move to start position ",
+    "M190 S35 ;Wait for bed temp to stabilize",
+    "M109 S200 ;Wait for nozzle temp to stabilize",
+    "G1 X10.1 Y145.0 Z0.28 F1500.0 E15 ;Draw the first line ",
+    "G1 X10.4 Y145.0 Z0.28 F5000.0 ;Move to side a little ",
+    "G1 X10.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line ",
+    "G92 E0 ;Reset extruder ",
+    "G1 E-1.0000 F1800 ;Retract a bit ",
+    "M73 P1 R14",
+    "G1 Z2.0 F3000 ;Move Z Axis up ",
+    "G1 E0.0000 F1800",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    ";filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    ";filament end gcode ",
+    "G91 ;Relative positioning ",
+    "G1 E-2 F2700 ;Retract a bit ",
+    "G1 E-2 Z0.2 F2400 ;Retract and raise Z ",
+    "G1 X5 Y5 F3000 ;Wipe out ",
+    "G1 Z3 ;Raise Z more ",
+    "G90 ;Absolute positioning ",
+    "G1 X2 Y218 F3000 ;Present print ",
+    "M106 S0 ;Turn-off fan ",
+    "M104 S0 ;Turn-off hotend ",
+    "M140 S0 ;Turn-off bed ",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "684625deceeadae8d5eb2ca8219d6aedf6d7b9dfd06b2c3f3d6c0b648aeacb74",
+    "end": "381ea087c43a0b81cd0792d6dacd8927aeb7c937a1d22e5a910a9ca4149f2e8d"
+   }
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_CR-10_SE.json#0.8": {
+   "printer": "Creality CR-10 SE 0.8 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Creality CR10SE 0.8",
+    "filament": [
+     "CR-PLA @CR-10-all"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "96x96/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M220 S100 ;Reset feed rate ",
+    "M221 S100 ;Reset flow rate ",
+    "",
+    "M140 S35 ;Set final bed temp",
+    "G28 ;Home ",
+    "G92 E0 ;Reset extruder ",
+    "G1 Z2.0 F3000 ;Move Z Axis up ",
+    "G1 X10.1 Y20 Z0.28 F5000.0 ;Move to start position ",
+    "M190 S35 ;Wait for bed temp to stabilize",
+    "M109 S200 ;Wait for nozzle temp to stabilize",
+    "G1 X10.1 Y145.0 Z0.28 F1500.0 E15 ;Draw the first line ",
+    "G1 X10.4 Y145.0 Z0.28 F5000.0 ;Move to side a little ",
+    "G1 X10.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line ",
+    "G92 E0 ;Reset extruder ",
+    "G1 E-1.0000 F1800 ;Retract a bit ",
+    "M73 P1 R14",
+    "G1 Z2.0 F3000 ;Move Z Axis up ",
+    "G1 E0.0000 F1800",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    ";filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    ";filament end gcode ",
+    "G91 ;Relative positioning ",
+    "G1 E-2 F2700 ;Retract a bit ",
+    "G1 E-2 Z0.2 F2400 ;Retract and raise Z ",
+    "G1 X5 Y5 F3000 ;Wipe out ",
+    "G1 Z3 ;Raise Z more ",
+    "G90 ;Absolute positioning ",
+    "G1 X2 Y218 F3000 ;Present print ",
+    "M106 S0 ;Turn-off fan ",
+    "M104 S0 ;Turn-off hotend ",
+    "M140 S0 ;Turn-off bed ",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "684625deceeadae8d5eb2ca8219d6aedf6d7b9dfd06b2c3f3d6c0b648aeacb74",
+    "end": "381ea087c43a0b81cd0792d6dacd8927aeb7c937a1d22e5a910a9ca4149f2e8d"
+   }
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_CR-M4.json#0.4": {
+   "printer": "Creality CR-M4 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality CR-M4 0.4 nozzle / Generic PLA @Creality CR-M4 0.4 nozzle: run found error, return -5, exit..."
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_CR-M4_SE.json#0.4": {
+   "printer": "Creality CR-M4 SE 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality CR-M4 SE 0.4 nozzle / Hyper PLA @Creality CR-M4 SE 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality CR-M4 SE 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning "
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Ender-3_V3.json#0.4": {
+   "printer": "Creality Ender-3 V3 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality Ender-3 V3 0.4 nozzle / Hyper PLA @Creality Ender-3 V3 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleanin"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Ender-3_V3.json#0.6": {
+   "printer": "Creality Ender-3 V3 0.6 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.30mm Standard @Creality Ender-3 V3 0.6 nozzle / Hyper PLA @Creality Ender-3 V3 0.6 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 0.6 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleanin"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Ender-3_V3.json#0.8": {
+   "printer": "Creality Ender-3 V3 0.8 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.40mm Standard @Creality Ender-3 V3 0.8 nozzle / Hyper PLA @Creality Ender-3 V3 0.8 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 0.8 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleanin"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Ender-3_V3_KE.json#0.2": {
+   "printer": "Creality Ender-3 V3 KE 0.2 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Creality Ender3V3KE",
+    "filament": [
+     "Generic PLA @Creality Ender-3V3-all"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "96x96/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "SET_GCODE_VARIABLE MACRO=PRINTER_PARAM VARIABLE=fan0_min VALUE=30 ;compensate for fan speed",
+    "SET_VELOCITY_LIMIT ACCEL_TO_DECEL=2500 ;revert accel_to_decel back to 2500",
+    "M220 S100 ;Reset Feedrate",
+    "M221 S100 ;Reset Flowrate",
+    "",
+    "M140 S55 ;Set bed temp",
+    "G28 X Y ;Home XY axes",
+    "M190 S55 ;Wait for bed temp to stabilize",
+    "G28 Z ;Home Z axis & load bed mesh",
+    "BED_MESH_CALIBRATE PROBE_COUNT=5,5 ;Auto bed level",
+    "",
+    "M104 S220 ;Set nozzle temp",
+    "G92 E0 ;Reset Extruder",
+    "G1 X-2.0 Y20 Z0.3 F5000.0 ;Move to start position",
+    "M109 S220 ;Wait for nozzle temp to stabilize",
+    "G1 Z0.2 ;Lower nozzle to printing height",
+    "G1 Y145.0 F1500.0 E15 ;Draw the first line",
+    "G1 X-1.7 F5000.0 ;Move to side a little",
+    "G1 Y30 F1500.0 E15 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G92 E0 ;Reset Extruder",
+    "G1 E-1.2 Z20.5 F1800 ;Retract and raise Z",
+    "",
+    "G1 Z45 F900 ;Raise Z more",
+    "",
+    "",
+    "G1 X2 Y218 F3000 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "47079b6e54e5fe5edad7af31f950a3b2b15bcdb2766a5a3bb0cea196b5ba9cd2",
+    "end": "795b9aec55ae44205842756203e7fe88a3dfa1ab6f7b083e34b0e80c8c462340"
+   }
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Ender-3_V3_KE.json#0.4": {
+   "printer": "Creality Ender-3 V3 KE 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality Ender-3 V3 KE 0.4 nozzle / Hyper PLA @Creality Ender-3 V3 KE 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 KE 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest clea"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Ender-3_V3_KE.json#0.6": {
+   "printer": "Creality Ender-3 V3 KE 0.6 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Creality Ender3V3KE",
+    "filament": [
+     "Generic PLA @Creality Ender-3V3-all"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "96x96/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "SET_GCODE_VARIABLE MACRO=PRINTER_PARAM VARIABLE=fan0_min VALUE=30 ;compensate for fan speed",
+    "SET_VELOCITY_LIMIT ACCEL_TO_DECEL=2500 ;revert accel_to_decel back to 2500",
+    "M220 S100 ;Reset Feedrate",
+    "M221 S100 ;Reset Flowrate",
+    "",
+    "M140 S55 ;Set bed temp",
+    "G28 X Y ;Home XY axes",
+    "M190 S55 ;Wait for bed temp to stabilize",
+    "G28 Z ;Home Z axis & load bed mesh",
+    "BED_MESH_CALIBRATE PROBE_COUNT=5,5 ;Auto bed level",
+    "",
+    "M104 S220 ;Set nozzle temp",
+    "G92 E0 ;Reset Extruder",
+    "G1 X-2.0 Y20 Z0.3 F5000.0 ;Move to start position",
+    "M109 S220 ;Wait for nozzle temp to stabilize",
+    "G1 Z0.2 ;Lower nozzle to printing height",
+    "G1 Y145.0 F1500.0 E15 ;Draw the first line",
+    "G1 X-1.7 F5000.0 ;Move to side a little",
+    "G1 Y30 F1500.0 E15 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G92 E0 ;Reset Extruder",
+    "G1 E-1.2 Z20.5 F1800 ;Retract and raise Z",
+    "",
+    "G1 Z45 F900 ;Raise Z more",
+    "",
+    "",
+    "G1 X2 Y218 F3000 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "47079b6e54e5fe5edad7af31f950a3b2b15bcdb2766a5a3bb0cea196b5ba9cd2",
+    "end": "795b9aec55ae44205842756203e7fe88a3dfa1ab6f7b083e34b0e80c8c462340"
+   }
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Ender-3_V3_KE.json#0.8": {
+   "printer": "Creality Ender-3 V3 KE 0.8 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Creality Ender3V3KE",
+    "filament": [
+     "Generic PLA @Creality Ender-3V3-all"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "96x96/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "SET_GCODE_VARIABLE MACRO=PRINTER_PARAM VARIABLE=fan0_min VALUE=30 ;compensate for fan speed",
+    "SET_VELOCITY_LIMIT ACCEL_TO_DECEL=2500 ;revert accel_to_decel back to 2500",
+    "M220 S100 ;Reset Feedrate",
+    "M221 S100 ;Reset Flowrate",
+    "",
+    "M140 S55 ;Set bed temp",
+    "G28 X Y ;Home XY axes",
+    "M190 S55 ;Wait for bed temp to stabilize",
+    "G28 Z ;Home Z axis & load bed mesh",
+    "BED_MESH_CALIBRATE PROBE_COUNT=5,5 ;Auto bed level",
+    "",
+    "M104 S220 ;Set nozzle temp",
+    "G92 E0 ;Reset Extruder",
+    "G1 X-2.0 Y20 Z0.3 F5000.0 ;Move to start position",
+    "M109 S220 ;Wait for nozzle temp to stabilize",
+    "G1 Z0.2 ;Lower nozzle to printing height",
+    "G1 Y145.0 F1500.0 E15 ;Draw the first line",
+    "G1 X-1.7 F5000.0 ;Move to side a little",
+    "G1 Y30 F1500.0 E15 ;Draw the second line",
+    "G92 E0 ;Reset Extruder",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G92 E0 ;Reset Extruder",
+    "G1 E-1.2 Z20.5 F1800 ;Retract and raise Z",
+    "",
+    "G1 Z45 F900 ;Raise Z more",
+    "",
+    "",
+    "G1 X2 Y218 F3000 ;Present print",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "47079b6e54e5fe5edad7af31f950a3b2b15bcdb2766a5a3bb0cea196b5ba9cd2",
+    "end": "795b9aec55ae44205842756203e7fe88a3dfa1ab6f7b083e34b0e80c8c462340"
+   }
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Ender-3_V3_Mega.json#0.4": {
+   "printer": "Creality Ender-3 V3 Mega 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality Ender-3 V3 Mega 0.4 nozzle / Hyper PLA @Creality Ender-3 V3 Mega 0.4 nozzle: run found error, return -5, exit..."
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Ender-3_V3_Plus.json#0.4": {
+   "printer": "Creality Ender-3 V3 Plus 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality Ender-3 V3 Plus 0.4 nozzle / Hyper PLA @Creality Ender-3 V3 Plus 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Plus 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cl"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Ender-3_V3_Plus.json#0.6": {
+   "printer": "Creality Ender-3 V3 Plus 0.6 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.30mm Standard @Creality Ender-3 V3 Plus 0.6 nozzle / Hyper PLA @Creality Ender-3 V3 Plus 0.6 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Plus 0.6 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cl"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Ender-3_V3_Plus.json#0.8": {
+   "printer": "Creality Ender-3 V3 Plus 0.8 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.40mm Standard @Creality Ender-3 V3 Plus 0.8 nozzle / Hyper PLA @Creality Ender-3 V3 Plus 0.8 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Plus 0.8 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cl"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Ender-3_V3_SE.json#0.2": {
+   "printer": "Creality Ender-3 V3 SE 0.2 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Creality Ender3V3SE 0.2",
+    "filament": [
+     "Generic PLA @Creality Ender-3V3-all"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M220 S100 ;Reset Feedrate ",
+    "M221 S100 ;Reset Flowrate ",
+    " ",
+    "G90 ;Absolute positioning ",
+    "M82 ;Absolute extrusion mode ",
+    " ",
+    "M104 S220 ;Set final nozzle temp ",
+    "M190 S55 ;Set and wait for bed temp to stabilize ",
+    "G28 ;Home ",
+    "G92 E0 ;Reset Extruder ",
+    "G1 Z2.0 F3000 ;Move Z Axis up ",
+    "G1 X-2.1 Y20 Z0.28 F5000.0 ;Move to start position ",
+    "M109 S220 ;Wait for nozzle temp to stabilize ",
+    "G1 X-2.1 Y145.0 Z0.28 F1500.0 E15 ;Draw the first line ",
+    "G1 X-2.4 Y145.0 Z0.28 F5000.0 ;Move to side a little ",
+    "G1 X-2.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line ",
+    "G92 E0  ;Reset Extruder ",
+    "G1 E-1.0000 F1800 ;Retract a bit ",
+    "G1 Z2.0 F3000 ;Move Z Axis up ",
+    "G1 E0.0000 F1800",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G91 ;Relative positionning ",
+    "G1 E-2 F2700 ;Retract a bit ",
+    "G1 E-2 Z0.2 F2400 ;Retract and raise Z ",
+    "G1 X5 Y5 F3000 ;Wipe out ",
+    "G1 Z10 ;Raise Z more ",
+    "G90 ;Absolute positionning ",
+    " ",
+    "G1 X0 Y220 ;Present print ",
+    "M106 S0 ;Turn-off fan ",
+    "M104 S0 ;Turn-off hotend ",
+    "M140 S0 ;Turn-off bed ",
+    " ",
+    "M84 X Y E ;Disable all steppers but Z"
+   ],
+   "pack_templates_sha256": {
+    "start": "fef897d1d2caa038adf967892778b65427fc3b63428992549f1be13c0bda7c31",
+    "end": "db977c4992b88ff699cb6b94d74ee0f2ea654aac05c7922f317fb1dbe88da527"
+   }
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Ender-3_V3_SE.json#0.4": {
+   "printer": "Creality Ender-3 V3 SE 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality Ender-3 V3 SE 0.4 nozzle / Hyper PLA @Creality Ender-3 V3 SE 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 SE 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest clea"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Ender-3_V3_SE.json#0.6": {
+   "printer": "Creality Ender-3 V3 SE 0.6 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Creality Ender3V3SE 0.6",
+    "filament": [
+     "Generic PLA @Creality Ender-3V3-all"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M220 S100 ;Reset Feedrate ",
+    "M221 S100 ;Reset Flowrate ",
+    " ",
+    "G90 ;Absolute positioning ",
+    "M82 ;Absolute extrusion mode ",
+    " ",
+    "M104 S220 ;Set final nozzle temp ",
+    "M190 S55 ;Set and wait for bed temp to stabilize ",
+    "G28 ;Home ",
+    "G92 E0 ;Reset Extruder ",
+    "G1 Z2.0 F3000 ;Move Z Axis up ",
+    "G1 X-2.1 Y20 Z0.28 F5000.0 ;Move to start position ",
+    "M109 S220 ;Wait for nozzle temp to stabilize ",
+    "G1 X-2.1 Y145.0 Z0.28 F1500.0 E15 ;Draw the first line ",
+    "G1 X-2.4 Y145.0 Z0.28 F5000.0 ;Move to side a little ",
+    "G1 X-2.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line ",
+    "G92 E0  ;Reset Extruder ",
+    "G1 E-1.0000 F1800 ;Retract a bit ",
+    "G1 Z2.0 F3000 ;Move Z Axis up ",
+    "G1 E0.0000 F1800",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G91 ;Relative positionning ",
+    "G1 E-2 F2700 ;Retract a bit ",
+    "G1 E-2 Z0.2 F2400 ;Retract and raise Z ",
+    "G1 X5 Y5 F3000 ;Wipe out ",
+    "G1 Z10 ;Raise Z more ",
+    "G90 ;Absolute positionning ",
+    " ",
+    "G1 X0 Y220 ;Present print ",
+    "M106 S0 ;Turn-off fan ",
+    "M104 S0 ;Turn-off hotend ",
+    "M140 S0 ;Turn-off bed ",
+    " ",
+    "M84 X Y E ;Disable all steppers but Z"
+   ],
+   "pack_templates_sha256": {
+    "start": "fef897d1d2caa038adf967892778b65427fc3b63428992549f1be13c0bda7c31",
+    "end": "db977c4992b88ff699cb6b94d74ee0f2ea654aac05c7922f317fb1dbe88da527"
+   }
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Ender-3_V3_SE.json#0.8": {
+   "printer": "Creality Ender-3 V3 SE 0.8 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Creality Ender3V3SE 0.8",
+    "filament": [
+     "Generic PLA @Creality Ender-3V3-all"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M220 S100 ;Reset Feedrate ",
+    "M221 S100 ;Reset Flowrate ",
+    " ",
+    "G90 ;Absolute positioning ",
+    "M82 ;Absolute extrusion mode ",
+    " ",
+    "M104 S220 ;Set final nozzle temp ",
+    "M190 S55 ;Set and wait for bed temp to stabilize ",
+    "G28 ;Home ",
+    "G92 E0 ;Reset Extruder ",
+    "G1 Z2.0 F3000 ;Move Z Axis up ",
+    "G1 X-2.1 Y20 Z0.28 F5000.0 ;Move to start position ",
+    "M109 S220 ;Wait for nozzle temp to stabilize ",
+    "G1 X-2.1 Y145.0 Z0.28 F1500.0 E15 ;Draw the first line ",
+    "G1 X-2.4 Y145.0 Z0.28 F5000.0 ;Move to side a little ",
+    "G1 X-2.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line ",
+    "G92 E0  ;Reset Extruder ",
+    "G1 E-1.0000 F1800 ;Retract a bit ",
+    "G1 Z2.0 F3000 ;Move Z Axis up ",
+    "G1 E0.0000 F1800",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G91 ;Relative positionning ",
+    "G1 E-2 F2700 ;Retract a bit ",
+    "G1 E-2 Z0.2 F2400 ;Retract and raise Z ",
+    "G1 X5 Y5 F3000 ;Wipe out ",
+    "G1 Z10 ;Raise Z more ",
+    "G90 ;Absolute positionning ",
+    " ",
+    "G1 X0 Y220 ;Present print ",
+    "M106 S0 ;Turn-off fan ",
+    "M104 S0 ;Turn-off hotend ",
+    "M140 S0 ;Turn-off bed ",
+    " ",
+    "M84 X Y E ;Disable all steppers but Z"
+   ],
+   "pack_templates_sha256": {
+    "start": "fef897d1d2caa038adf967892778b65427fc3b63428992549f1be13c0bda7c31",
+    "end": "db977c4992b88ff699cb6b94d74ee0f2ea654aac05c7922f317fb1dbe88da527"
+   }
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Ender-3_V4.json#0.4": {
+   "printer": "Creality Ender-3 V4 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality Ender-3 V4 0.4 nozzle / Hyper PLA @Creality Ender-3 V4 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V4 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleanin"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Ender-5_Max.json#0.4": {
+   "printer": "Creality Ender-5 Max 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.2mm Standard @Creality Ender-5 Max 0.4 nozzle / Hyper PLA @Creality Ender-5 Max 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-5 Max 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleani"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Ender-5_Max.json#0.6": {
+   "printer": "Creality Ender-5 Max 0.6 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.30mm Standard @Creality Ender-5 Max 0.6 nozzle / Hyper PLA @Creality Ender-5 Max 0.6 nozzle: run found error, return -5, exit..."
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Ender-5_Max.json#0.8": {
+   "printer": "Creality Ender-5 Max 0.8 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.40mm Standard @Creality Ender-5 Max 0.8 nozzle / Hyper PLA @Creality Ender-5 Max 0.8 nozzle: run found error, return -5, exit..."
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_GS-01.json#0.4": {
+   "printer": "Creality GS-01 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality GS-01 0.4 nozzle / Hyper PLA @Creality GS-01 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality GS-01 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the",
+    "0.20mm Standard @Creality GS-02 0.4 nozzle / Hyper PLA @Creality GS-02 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality GS-01 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_GS-02.json#0.4": {
+   "printer": "Creality GS-02 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality GS-02 0.4 nozzle / Hyper PLA @Creality GS-02 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality GS-02 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_GS-03.json#0.2": {
+   "printer": "Creality GS-03 0.2 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.1mm Standard @Creality GS-03 0.2 nozzle / Hyper PLA @Creality GS-03 0.2 nozzle: not in the index of Creality",
+    "0.14mm Standard @Creality GS-03 0.2 nozzle / Hyper PLA @Creality GS-03 0.2 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality GS-03 0.2 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_GS-03.json#0.4": {
+   "printer": "Creality GS-03 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality GS-03 0.4 nozzle / Hyper PLA @Creality GS-03 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality GS-03 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_GS-03.json#0.6": {
+   "printer": "Creality GS-03 0.6 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.30mm Standard @Creality GS-03 0.6 nozzle / Hyper PLA @Creality GS-03 0.6 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality GS-03 0.6 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_GS-03.json#0.8": {
+   "printer": "Creality GS-03 0.8 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.40mm Standard @Creality GS-03 0.8 nozzle / Hyper PLA @Creality GS-03 0.8 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality GS-03 0.8 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_GS-04.json#0.4": {
+   "printer": "Creality GS-04 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality GS-04 0.4 nozzle / Hyper PLA @Creality GS-04 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality GS-04 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the",
+    "0.20mm Standard @Creality Z2 0.4 nozzle / Hyper PLA @Creality Z2 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality GS-04 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Hi.json#0.2": {
+   "printer": "Creality Hi 0.2 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.1mm Standard @Creality Hi 0.2 nozzle / Hyper PLA @Creality Hi 0.2 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Hi 0.2 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the di"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Hi.json#0.4": {
+   "printer": "Creality Hi 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality Hi 0.4 nozzle / Hyper PLA @Creality Hi 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Hi 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the di"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Hi.json#0.6": {
+   "printer": "Creality Hi 0.6 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    " @Creality Hi 0.6 nozzle / Hyper PLA @Creality Hi 0.6 nozzle: not in the index of Creality",
+    "0.30mm Standard @Creality Hi 0.6 nozzle / Hyper PLA @Creality Hi 0.8 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Hi 0.6 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the di"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Hi.json#0.8": {
+   "printer": "Creality Hi 0.8 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.40mm Standard @Creality Hi 0.8 nozzle / Hyper PLA @Creality Hi 0.8 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Hi 0.8 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the di"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K1.json#0.4": {
+   "printer": "Creality K1 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality K1 0.4 nozzle / Hyper PLA @Creality K1 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K1 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the di",
+    "0.20mm Standard @Creality K1 Max 0.4 nozzle / Hyper PLA @Creality K1_CFS-C 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K1 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the di"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K1.json#0.6": {
+   "printer": "Creality K1 0.6 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.30mm Standard @Creality K1 0.6 nozzle / Hyper PLA @Creality K1 0.6 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K1 0.6 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the di"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K1.json#0.8": {
+   "printer": "Creality K1 0.8 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.40mm Standard @Creality K1 0.8 nozzle / Hyper PLA @Creality K1 0.8 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K1 0.8 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the di",
+    "0.40mm Standard @Creality K1C 0.8 nozzle / Hyper PLA @Creality K1C 0.6 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K1 0.8 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the di"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K1C.json#0.4": {
+   "printer": "Creality K1C 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality K1C 0.4 nozzle / Hyper PLA @Creality K1C 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K1C 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the d",
+    "0.20mm Standard @Creality K1C 0.4 nozzle / Hyper PLA @Creality K1C_CFS-C 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K1C 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the d"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K1C.json#0.6": {
+   "printer": "Creality K1C 0.6 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.30mm Standard @Creality K1C 0.6 nozzle / Hyper PLA @Creality K1C 0.6 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K1C 0.6 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the d"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K1C.json#0.8": {
+   "printer": "Creality K1C 0.8 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.40mm Standard @Creality K1C 0.8 nozzle / Hyper PLA @Creality K1C 0.8 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K1C 0.8 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the d"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K1C_2025_CFS-C.json#0.4": {
+   "printer": "Creality K1C 2025_CFS-C 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality K1C 2025_CFS-C 0.4 nozzle / Hyper PLA @Creality K1C 2025_CFS-C 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K1C 2025_CFS-C 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cle",
+    "0.20mm Standard @Creality K1C_CFS-C 0.4 nozzle / Hyper PLA @Creality K1C_CFS-C 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K1C 2025_CFS-C 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cle"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K1C_CFS-C.json#0.4": {
+   "printer": "Creality K1C_CFS-C 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality K1C_CFS-C 0.4 nozzle / Hyper PLA @Creality K1C_CFS-C 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K1C_CFS-C 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K1_CFS-C.json#0.4": {
+   "printer": "Creality K1_CFS-C 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality K1_CFS-C 0.4 nozzle / Hyper PLA @Creality K1_CFS-C 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K1_CFS-C 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning "
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K1_Max.json#0.4": {
+   "printer": "Creality K1 Max 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality K1 Max 0.4 nozzle / Hyper PLA @Creality K1 Max 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K1 Max 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning th",
+    "0.20mm Standard @Creality K1 Max 0.4 nozzle / Hyper PLA @Creality K1_CFS-C 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K1 Max 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning th"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K1_Max.json#0.6": {
+   "printer": "Creality K1 Max 0.6 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.30mm Standard @Creality K1 Max 0.6 nozzle / Hyper PLA @Creality K1 Max 0.6 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K1 Max 0.6 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning th"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K1_Max.json#0.8": {
+   "printer": "Creality K1 Max 0.8 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.40mm Standard @Creality K1 Max 0.8 nozzle / Hyper PLA @Creality K1 Max 0.8 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K1 Max 0.8 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning th"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K1_Max_2025_CFS-C.json#0.4": {
+   "printer": "Creality K1 Max 2025_CFS-C 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality K1 Max 2025_CFS-C 0.4 nozzle / Hyper PLA @Creality K1 Max 2025_CFS-C 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K1 Max 2025_CFS-C 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest ",
+    "0.20mm Standard @Creality K1_CFS-C 0.4 nozzle / Hyper PLA @Creality K1_CFS-C 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K1 Max 2025_CFS-C 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest "
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K1_Max_CFS-C.json#0.4": {
+   "printer": "Creality K1 Max_CFS-C 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality K1 Max_CFS-C 0.4 nozzle / Hyper PLA @Creality K1 Max_CFS-C 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K1 Max_CFS-C 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest clean",
+    "0.20mm Standard @Creality K1_CFS-C 0.4 nozzle / Hyper PLA @Creality K1_CFS-C 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K1 Max_CFS-C 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest clean"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K1_SE.json#0.4": {
+   "printer": "Creality K1 SE 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm  Standard @Creality K1 SE 0.4 nozzle / Hyper PLA @Creality K1 SE 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K1 SE 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the",
+    "0.20mm  Standard @Creality K1 SE 0.4 nozzle / Hyper PLA @Creality K1 SE_CFS-C 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K1 SE 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K1_SE.json#0.6": {
+   "printer": "Creality K1 SE 0.6 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.30mm Standard @Creality K1 SE 0.6 nozzle / Hyper PLA @Creality K1 SE 0.6 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K1 SE 0.6 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K1_SE.json#0.8": {
+   "printer": "Creality K1 SE 0.8 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.40mm Standard @Creality K1 SE 0.8 nozzle / Hyper PLA @Creality K1 SE 0.8 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K1 SE 0.8 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K1_SE_CFS-C.json#0.4": {
+   "printer": "Creality K1 SE_CFS-C 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality K1 SE_CFS-C 0.4 nozzle / Hyper PLA @Creality K1 SE_CFS-C 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K1 SE_CFS-C 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleani"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K2.json#0.2": {
+   "printer": "Creality K2 0.2 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    " @Creality K2 0.2 nozzle / Hyper PLA @Creality K2 0.2 nozzle: not in the index of Creality",
+    "0.10mm Standard @Creality K2 0.2 nozzle / Hyper PLA @Creality K2 0.2 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K2 0.2 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the di"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K2.json#0.4": {
+   "printer": "Creality K2 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality K2 0.4 nozzle / Hyper PLA @Creality K2 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K2 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the di",
+    "0.20mm Standard @Creality Z2 0.4 nozzle / Hyper PLA @Creality Z2 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K2 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the di"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K2.json#0.6": {
+   "printer": "Creality K2 0.6 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.30mm Standard @Creality K2 0.6 nozzle / Hyper PLA @Creality K2 0.6 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K2 0.6 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the di",
+    "0.30mm Standard @Creality Z2 0.6 nozzle / Hyper PLA @Creality Z2 0.8 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K2 0.6 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the di"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K2.json#0.8": {
+   "printer": "Creality K2 0.8 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.40mm Standard @Creality K2 0.8 nozzle / Hyper PLA @Creality K2 0.8 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K2 0.8 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the di",
+    "0.40mm Standard @Creality Z2 0.8 nozzle / Hyper PLA @Creality Z2 0.8 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K2 0.8 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the di"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K2_Plus.json#0.2": {
+   "printer": "Creality K2 Plus 0.2 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.10mm Standard @Creality K2 Plus 0.2 nozzle / Hyper PLA @Creality K2 Plus 0.2 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K2 Plus 0.2 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning t"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K2_Plus.json#0.4": {
+   "printer": "Creality K2 Plus 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality K2 Plus 0.4 nozzle / Hyper PLA @Creality K2 Plus 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K2 Plus 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning t"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K2_Plus.json#0.6": {
+   "printer": "Creality K2 Plus 0.6 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.30mm Standard @Creality K2 Plus 0.6 nozzle / Hyper PLA @Creality K2 Plus 0.6 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K2 Plus 0.6 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning t"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K2_Plus.json#0.8": {
+   "printer": "Creality K2 Plus 0.8 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.40mm Standard @Creality K2 Plus 0.8 nozzle / Hyper PLA @Creality K2 Plus 0.8 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K2 Plus 0.8 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning t"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K2_Pro.json#0.2": {
+   "printer": "Creality K2 Pro 0.2 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    " @Creality K2 Pro 0.2 nozzle / Hyper PLA @Creality K2 Pro 0.2 nozzle: not in the index of Creality",
+    "0.10mm Standard @Creality K2 0.2 nozzle / Hyper PLA @Creality K2 0.2 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K2 Pro 0.2 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning th"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K2_Pro.json#0.4": {
+   "printer": "Creality K2 Pro 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality K2 Pro 0.4 nozzle / Hyper PLA @Creality K2 Pro 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K2 Pro 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning th",
+    "0.20mm Standard @Creality Z2 0.4 nozzle / Hyper PLA @Creality Z2 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K2 Pro 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning th"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K2_Pro.json#0.6": {
+   "printer": "Creality K2 Pro 0.6 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.30mm Standard @Creality K2 Pro 0.6 nozzle / Hyper PLA @Creality K2 Pro 0.6 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K2 Pro 0.6 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning th",
+    "0.30mm Standard @Creality K2 Pro 0.6 nozzle / Hyper PLA @Creality Z2 0.8 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K2 Pro 0.6 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning th"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K2_Pro.json#0.8": {
+   "printer": "Creality K2 Pro 0.8 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.40mm Standard @Creality K2 Pro 0.8 nozzle / Hyper PLA : not in the index of Creality",
+    "0.40mm Standard @Creality K2 Pro 0.8 nozzle / CR-ABS @Creality Z2 0.8 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K2 Pro 0.8 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning th"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K2_SE.json#0.4": {
+   "printer": "Creality K2 SE 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality K2 SE 0.4 nozzle / Hyper PLA @Creality K2 SE 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K2 SE 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K3.json#0.4": {
+   "printer": "Creality K3",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality K3 / Hyper PLA @Creality K3: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality K3.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the directory /tm"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Sermoon_D3.json#0.4": {
+   "printer": "Creality Sermoon D3 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality Sermoon D3 0.4 nozzle / Hyper PLA @Creality Sermoon D3 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Sermoon D3 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleanin",
+    "0.20mm Standard @Creality Sermoon D3 0.4 nozzle / Hyper PLA @Creality Sermoon V1 Pro 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Sermoon D3 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleanin"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Sermoon_D3_Pro.json#0.4": {
+   "printer": "Creality Sermoon D3 Pro 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality Sermoon D3 Pro 0.4 nozzle / Hyper PLA @Creality Sermoon D3 Pro 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Sermoon D3 Pro 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cle"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Sermoon_M300.json#0.4": {
+   "printer": "Creality Sermoon M300 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality Sermoon M300 0.4 nozzle / Hyper PLA @Creality Sermoon M300 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Sermoon M300 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest clean",
+    "0.20mm Standard @Creality Z2 0.4 nozzle / Hyper PLA @Creality Sermoon M300 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Sermoon M300 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest clean"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Sermoon_M300.json#0.6": {
+   "printer": "Creality Sermoon M300 0.6 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.30mm Standard @Creality Sermoon M300 0.6 nozzle / Hyper PLA @Creality Sermoon M300 0.6 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Sermoon M300 0.6 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest clean"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Sermoon_M300.json#0.8": {
+   "printer": "Creality Sermoon M300 0.8 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.40mm Standard @Creality Sermoon M300 0.8 nozzle / Hyper PLA @Creality Sermoon M300 0.8 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Sermoon M300 0.8 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest clean"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Sonic_Ender-3_S1.json#0.4": {
+   "printer": "Creality Sonic_Ender-3 S1 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality Sonic_Ender-3 S1 0.4 nozzle / Hyper PLA @Creality Sonic_Ender-3 S1 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Sonic_Ender-3 S1 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest c"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Sonic_Ender-5_S1.json#0.4": {
+   "printer": "Creality Sonic_Ender-5 S1 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @Creality Sonic_Ender-5 S1 0.4 nozzle / Hyper PLA @Creality Sonic_Ender-5 S1 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Sonic_Ender-5 S1 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest c"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Z2.json#0.4": {
+   "printer": "Creality Z2 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    " @Creality Z2 0.4 nozzle / Hyper PLA @Creality Z2 0.4 nozzle: not in the index of Creality",
+    "0.28mm Standard @Creality Z2 0.4 nozzle / Hyper PLA @Creality Z2 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Z2 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the di"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Z2.json#0.6": {
+   "printer": "Creality Z2 0.6 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    " @Creality Z2 0.6 nozzle / Hyper PLA @Creality Z2 0.6 nozzle: not in the index of Creality",
+    "0.30mm Standard @Creality Z2 0.6 nozzle / Hyper PLA @Creality Z2 0.8 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Z2 0.6 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the di"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Z2.json#0.8": {
+   "printer": "Creality Z2 0.8 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    " @Creality Z2 0.8 nozzle / Hyper PLA @Creality Z2 0.8 nozzle: not in the index of Creality",
+    "0.40mm Standard @Creality Z2 0.8 nozzle / Hyper PLA @Creality Z2 0.8 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Z2 0.8 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the di"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/SPARKX_i7.json#0.2": {
+   "printer": "SPARKX i7 0.2 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.10mm Standard @SPARKX i7 0.2 nozzle / Hyper PLA @SPARKX i7 0.2 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/SPARKX i7 0.2 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the dire"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/SPARKX_i7.json#0.4": {
+   "printer": "SPARKX i7 0.4 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.20mm Standard @SPARKX i7 0.4 nozzle / Hyper PLA @SPARKX i7 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/SPARKX i7 0.4 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the dire"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/SPARKX_i7.json#0.6": {
+   "printer": "SPARKX i7 0.6 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.30mm Standard @SPARKX i7 0.6 nozzle / Hyper PLA @SPARKX i7 0.6 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/SPARKX i7 0.6 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the dire"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/SPARKX_i7.json#0.8": {
+   "printer": "SPARKX i7 0.8 nozzle",
+   "vendor": "CrealityPrintOfficial_Creality",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/CrealityOfficial/CrealityPrint",
+   "messages": [
+    "0.40mm Standard @SPARKX i7 0.8 nozzle / Hyper PLA @SPARKX i7 0.8 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/SPARKX i7 0.8 nozzle.json: Failed loading configuration file /tmp/claude-0/s/856106688304/scratchpad/upstream/CrealityPrint/resources/profiles/Creality/machine/Creality Ender-3 V3 Mega 0.4 nozzle.json | Suggest cleaning the dire"
+   ],
+   "status": "not sliced"
+  }
+ }
+}

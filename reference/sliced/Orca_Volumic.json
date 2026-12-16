@@ -1,0 +1,1345 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_Volumic/models/EXO42.json#0.4": {
+   "printer": "EXO42 (0.4 nozzle)",
+   "vendor": "Orca_Volumic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "Normal speed - 0.15mm",
+    "filament": [
+     "Volumic UNIVERSAL Ultra"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M117 Demarrage",
+    "M106 S0",
+    "M140 S50",
+    "M104 T0 S210",
+    "G28",
+    "G90",
+    "M82",
+    "G92 E0",
+    "G1 Z5 F600",
+    "G1 X1 Y419 F6000",
+    "M109 T0 S210",
+    "M300 P350",
+    "G92 E0",
+    "M117 Impression",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M106 S0"
+   ],
+   "end": [
+    "G90",
+    "G0 X1 Y419 F5000",
+    "G0 X1 Y419 F5000",
+    "M107",
+    "G91",
+    "T0",
+    "G1 E-1",
+    "M104 T0 S0",
+    "G92 E0",
+    "M140 S0",
+    "M84",
+    "M300",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "ebc48bf225c8217826193647ed6a698257c235db47d1329feb8d94feada5de39",
+    "end": "d6a9588e40b91aeb1828836d3cf91518a39c6358410b39cd2ff091da821f9f3c"
+   }
+  },
+  "vendors/Orca_Volumic/models/EXO42_IDRE.json#0.4": {
+   "printer": "EXO42 IDRE (0.4 nozzle)",
+   "vendor": "Orca_Volumic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "Performance 150 - 0.15mm / Volumic UNIVERSAL Ultra: not in the index of Volumic"
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "Compatible speed - 0.30mm",
+    "filament": [
+     "Volumic UNIVERSAL Ultra"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT BED=50 EXTRUDER=210 EXTRUDER1=210",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M106 S0"
+   ],
+   "end": [
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f274f05cfacabfa73e88321e656771573759728a0fab5a1f7a8f7dfd8b78eb25",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Volumic/models/EXO42_IDRE.json#EXO42 IDRE COPY MODE (0.4 nozzle)": {
+   "printer": "EXO42 IDRE COPY MODE (0.4 nozzle)",
+   "vendor": "Orca_Volumic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "Performance 150 - 0.15mm / Volumic UNIVERSAL Ultra: not in the index of Volumic"
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "Compatible speed - 0.30mm",
+    "filament": [
+     "Volumic UNIVERSAL Ultra"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT BED=50 EXTRUDER=210 EXTRUDER1=210 COPY=1",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M106 S0"
+   ],
+   "end": [
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "51114583f80094e3e86be5a474c7fe3494c0567a34ab44ea9a425b6ac1612097",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Volumic/models/EXO42_IDRE.json#EXO42 IDRE MIRROR MODE (0.4 nozzle)": {
+   "printer": "EXO42 IDRE MIRROR MODE (0.4 nozzle)",
+   "vendor": "Orca_Volumic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "Performance 150 - 0.15mm / Volumic UNIVERSAL Ultra: not in the index of Volumic"
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "Compatible speed - 0.30mm",
+    "filament": [
+     "Volumic UNIVERSAL Ultra"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT BED=50 EXTRUDER=210 EXTRUDER1=210 MIRROR=1",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M106 S0"
+   ],
+   "end": [
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "9f5f272aeff86f3e7e16917a312bdcb5eb931c55c6737f288d6c74b30628ba7e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Volumic/models/EXO42_Performance.json#0.4": {
+   "printer": "EXO42 Performance (0.4 nozzle)",
+   "vendor": "Orca_Volumic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "Performance 150 - 0.15mm / Volumic UNIVERSAL Ultra: not in the index of Volumic"
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "Compatible speed - 0.30mm",
+    "filament": [
+     "Volumic UNIVERSAL Ultra"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT BED=50 EXTRUDER=210",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M106 S0"
+   ],
+   "end": [
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "620e09c0023f9811a3396f227ac86e6ef62968d12f3caf343a34d6ce646ac25e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Volumic/models/EXO42_Stage_2.json#0.4": {
+   "printer": "EXO42 Stage 2 (0.4 nozzle)",
+   "vendor": "Orca_Volumic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "Normal speed (Stage 2) - 0.20mm",
+    "filament": [
+     "Volumic UNIVERSAL Ultra"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT BED=50 EXTRUDER=210",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M106 S0"
+   ],
+   "end": [
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "620e09c0023f9811a3396f227ac86e6ef62968d12f3caf343a34d6ce646ac25e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Volumic/models/EXO65.json#0.6": {
+   "printer": "EXO65 (0.6 nozzle)",
+   "vendor": "Orca_Volumic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "Normal speed - 0.15mm",
+    "filament": [
+     "Volumic UNIVERSAL Ultra"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M117 Demarrage",
+    "M106 S0",
+    "M140 S50",
+    "M104 T0 S210",
+    "G28",
+    "G90",
+    "M82",
+    "G92 E0",
+    "G1 Z5 F600",
+    "G1 X1 Y649 F6000",
+    "M109 T0 S210",
+    "M300 P350",
+    "G92 E0",
+    "M117 Impression",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M106 S0"
+   ],
+   "end": [
+    "G90",
+    "G0 X1 Y419 F5000",
+    "G0 X1 Y419 F5000",
+    "M107",
+    "G91",
+    "T0",
+    "G1 E-1",
+    "M104 T0 S0",
+    "G92 E0",
+    "M140 S0",
+    "M84",
+    "M300",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "af075820bef2ba629517b816be4de5f02ebe0d9b4def655483856b23305a2c5b",
+    "end": "d6a9588e40b91aeb1828836d3cf91518a39c6358410b39cd2ff091da821f9f3c"
+   }
+  },
+  "vendors/Orca_Volumic/models/EXO65_IDRE.json#0.4": {
+   "printer": "EXO65 IDRE (0.4 nozzle)",
+   "vendor": "Orca_Volumic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "Performance 150 - 0.15mm / Volumic UNIVERSAL Ultra: not in the index of Volumic"
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "Compatible speed - 0.30mm",
+    "filament": [
+     "Volumic UNIVERSAL Ultra"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT BED=50 EXTRUDER=210 EXTRUDER1=210",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M106 S0"
+   ],
+   "end": [
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f274f05cfacabfa73e88321e656771573759728a0fab5a1f7a8f7dfd8b78eb25",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Volumic/models/EXO65_IDRE.json#EXO65 IDRE COPY MODE (0.4 nozzle)": {
+   "printer": "EXO65 IDRE COPY MODE (0.4 nozzle)",
+   "vendor": "Orca_Volumic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "Performance 150 - 0.15mm / Volumic UNIVERSAL Ultra: not in the index of Volumic"
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "Compatible speed - 0.30mm",
+    "filament": [
+     "Volumic UNIVERSAL Ultra"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT BED=50 EXTRUDER=210 EXTRUDER1=210 COPY=1",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M106 S0"
+   ],
+   "end": [
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "51114583f80094e3e86be5a474c7fe3494c0567a34ab44ea9a425b6ac1612097",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Volumic/models/EXO65_IDRE.json#EXO65 IDRE MIRROR MODE (0.4 nozzle)": {
+   "printer": "EXO65 IDRE MIRROR MODE (0.4 nozzle)",
+   "vendor": "Orca_Volumic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "Performance 150 - 0.15mm / Volumic UNIVERSAL Ultra: not in the index of Volumic"
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "Compatible speed - 0.30mm",
+    "filament": [
+     "Volumic UNIVERSAL Ultra"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT BED=50 EXTRUDER=210 EXTRUDER1=210 MIRROR=1",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M106 S0"
+   ],
+   "end": [
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "9f5f272aeff86f3e7e16917a312bdcb5eb931c55c6737f288d6c74b30628ba7e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Volumic/models/EXO65_Performance.json#0.4": {
+   "printer": "EXO65 Performance (0.4 nozzle)",
+   "vendor": "Orca_Volumic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "Performance 150 - 0.15mm / Volumic UNIVERSAL Ultra: not in the index of Volumic"
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "Compatible speed - 0.30mm",
+    "filament": [
+     "Volumic UNIVERSAL Ultra"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT BED=50 EXTRUDER=210",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M106 S0"
+   ],
+   "end": [
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "620e09c0023f9811a3396f227ac86e6ef62968d12f3caf343a34d6ce646ac25e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Volumic/models/EXO65_Performance.json#0.6": {
+   "printer": "EXO65 Performance (0.6 nozzle)",
+   "vendor": "Orca_Volumic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "Performance 150 - 0.15mm / Volumic UNIVERSAL Ultra: not in the index of Volumic"
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "Compatible speed - 0.30mm",
+    "filament": [
+     "Volumic UNIVERSAL Ultra"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT BED=50 EXTRUDER=210",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M106 S0"
+   ],
+   "end": [
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "620e09c0023f9811a3396f227ac86e6ef62968d12f3caf343a34d6ce646ac25e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Volumic/models/EXO65_Performance.json#0.8": {
+   "printer": "EXO65 Performance (0.8 nozzle)",
+   "vendor": "Orca_Volumic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "Performance 150 - 0.15mm / Volumic UNIVERSAL Ultra: not in the index of Volumic"
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "Compatible speed - 0.30mm",
+    "filament": [
+     "Volumic UNIVERSAL Ultra"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT BED=50 EXTRUDER=210",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M106 S0"
+   ],
+   "end": [
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "620e09c0023f9811a3396f227ac86e6ef62968d12f3caf343a34d6ce646ac25e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Volumic/models/EXO65_Stage_2.json#0.6": {
+   "printer": "EXO65 Stage 2 (0.6 nozzle)",
+   "vendor": "Orca_Volumic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "Normal speed (Stage 2) - 0.20mm",
+    "filament": [
+     "Volumic UNIVERSAL Ultra"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT BED=50 EXTRUDER=210",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M106 S0"
+   ],
+   "end": [
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "620e09c0023f9811a3396f227ac86e6ef62968d12f3caf343a34d6ce646ac25e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Volumic/models/SH65.json#0.4": {
+   "printer": "SH65 (0.4 nozzle)",
+   "vendor": "Orca_Volumic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "Normal speed - 0.15mm",
+    "filament": [
+     "Volumic UNIVERSAL Ultra"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M117 Demarrage",
+    "M106 S0",
+    "M140 S50",
+    "M104 T0 S210",
+    "G28",
+    "G90",
+    "M82",
+    "G92 E0",
+    "G1 Z5 F600",
+    "G1 X1 Y299 F6000",
+    "M109 T0 S210",
+    "M300 P350",
+    "G92 E0",
+    "M117 Impression",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M106 S0"
+   ],
+   "end": [
+    "G90",
+    "G0 X1 Y419 F5000",
+    "G0 X1 Y419 F5000",
+    "M73 P100 R0",
+    "M107",
+    "G91",
+    "T0",
+    "G1 E-1",
+    "M104 T0 S0",
+    "G92 E0",
+    "M140 S0",
+    "M84",
+    "M300",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "8e95888f3a8fa7e8d33fd6e382ba9fbce17e9e6355b347bd030d27faf6bab086",
+    "end": "d6a9588e40b91aeb1828836d3cf91518a39c6358410b39cd2ff091da821f9f3c"
+   }
+  },
+  "vendors/Orca_Volumic/models/SH65_IDRE.json#0.4": {
+   "printer": "SH65 IDRE (0.4 nozzle)",
+   "vendor": "Orca_Volumic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "Performance 150 - 0.15mm / Volumic UNIVERSAL Ultra: not in the index of Volumic"
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "Compatible speed - 0.30mm",
+    "filament": [
+     "Volumic UNIVERSAL Ultra"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT BED=50 EXTRUDER=210 EXTRUDER1=210",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M106 S0"
+   ],
+   "end": [
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f274f05cfacabfa73e88321e656771573759728a0fab5a1f7a8f7dfd8b78eb25",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Volumic/models/SH65_IDRE.json#SH65 IDRE COPY MODE (0.4 nozzle)": {
+   "printer": "SH65 IDRE COPY MODE (0.4 nozzle)",
+   "vendor": "Orca_Volumic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "Performance 150 - 0.15mm / Volumic UNIVERSAL Ultra: not in the index of Volumic"
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "Compatible speed - 0.30mm",
+    "filament": [
+     "Volumic UNIVERSAL Ultra"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT BED=50 EXTRUDER=210 EXTRUDER1=210 COPY=1",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M106 S0"
+   ],
+   "end": [
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "51114583f80094e3e86be5a474c7fe3494c0567a34ab44ea9a425b6ac1612097",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Volumic/models/SH65_IDRE.json#SH65 IDRE MIRROR MODE (0.4 nozzle)": {
+   "printer": "SH65 IDRE MIRROR MODE (0.4 nozzle)",
+   "vendor": "Orca_Volumic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "Performance 150 - 0.15mm / Volumic UNIVERSAL Ultra: not in the index of Volumic"
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "Compatible speed - 0.30mm",
+    "filament": [
+     "Volumic UNIVERSAL Ultra"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT BED=50 EXTRUDER=210 EXTRUDER1=210 MIRROR=1",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M106 S0"
+   ],
+   "end": [
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "9f5f272aeff86f3e7e16917a312bdcb5eb931c55c6737f288d6c74b30628ba7e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Volumic/models/SH65_Performance.json#0.4": {
+   "printer": "SH65 Performance (0.4 nozzle)",
+   "vendor": "Orca_Volumic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "Performance 150 - 0.15mm / Volumic UNIVERSAL Ultra: not in the index of Volumic"
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "Compatible speed - 0.30mm",
+    "filament": [
+     "Volumic UNIVERSAL Ultra"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT BED=50 EXTRUDER=210",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M106 S0"
+   ],
+   "end": [
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "620e09c0023f9811a3396f227ac86e6ef62968d12f3caf343a34d6ce646ac25e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Volumic/models/SH65_Stage_2.json#0.4": {
+   "printer": "SH65 Stage 2 (0.4 nozzle)",
+   "vendor": "Orca_Volumic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "Normal speed (Stage 2) - 0.20mm",
+    "filament": [
+     "Volumic UNIVERSAL Ultra"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT BED=50 EXTRUDER=210",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M106 S0"
+   ],
+   "end": [
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "620e09c0023f9811a3396f227ac86e6ef62968d12f3caf343a34d6ce646ac25e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Volumic/models/VS20MK2.json#0.4": {
+   "printer": "VS20MK2 (0.4 nozzle)",
+   "vendor": "Orca_Volumic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "Compatible speed - 0.15mm",
+    "filament": [
+     "Volumic UNIVERSAL Ultra"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M117 Demarrage",
+    "M106 S0",
+    "M140 S50",
+    "M104 T0 S210",
+    "G28",
+    "G90",
+    "M82",
+    "G92 E0",
+    "G1 Z5 F600",
+    "G1 X1 Y199 F6000",
+    "M109 T0 S210",
+    "M300 P350",
+    "G92 E0",
+    "M117 Impression",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M106 S0"
+   ],
+   "end": [
+    "M107",
+    "M104 S0",
+    "M140 S0",
+    "G0 X1 Y199 F5000",
+    "M84",
+    "M300",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "dff28f5a36eb9fd9b39724d5eaa4852bc0334ab7fe01fc311ef9bfac35e43d15",
+    "end": "7997ce6ea786cdd8e71ef69ee23a0fd4b35c338753da1600befa3f86e4eb4b5b"
+   }
+  },
+  "vendors/Orca_Volumic/models/VS30MK2.json#0.4": {
+   "printer": "VS30MK2 (0.4 nozzle)",
+   "vendor": "Orca_Volumic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "Compatible speed - 0.15mm",
+    "filament": [
+     "Volumic UNIVERSAL Ultra"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M117 Demarrage",
+    "M106 S0",
+    "M140 S50",
+    "M104 T0 S210",
+    "G28",
+    "G90",
+    "M82",
+    "G92 E0",
+    "G1 Z5 F600",
+    "G1 X1 Y299 F6000",
+    "M109 T0 S210",
+    "M300 P350",
+    "G92 E0",
+    "M117 Impression",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M106 S0"
+   ],
+   "end": [
+    "M107",
+    "M104 S0",
+    "M140 S0",
+    "G0 X1 Y299 F5000",
+    "M84",
+    "M300",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "8e95888f3a8fa7e8d33fd6e382ba9fbce17e9e6355b347bd030d27faf6bab086",
+    "end": "937a2db66a882bd1fbab085e69584b8d7df0829cd6e82e033e154a62da4f898e"
+   }
+  },
+  "vendors/Orca_Volumic/models/VS30MK3.json#0.4": {
+   "printer": "VS30MK3 (0.4 nozzle)",
+   "vendor": "Orca_Volumic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "Normal speed - 0.15mm",
+    "filament": [
+     "Volumic UNIVERSAL Ultra"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M117 Demarrage",
+    "M106 S0",
+    "M140 S50",
+    "M104 T0 S210",
+    "G28",
+    "G90",
+    "M82",
+    "G92 E0",
+    "G1 Z5 F600",
+    "G1 X1 Y299 F6000",
+    "M109 T0 S210",
+    "M300 P350",
+    "G92 E0",
+    "M117 Impression",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M106 S0"
+   ],
+   "end": [
+    "M107",
+    "M104 S0",
+    "M140 S0",
+    "G0 X1 Y299 F5000",
+    "M84",
+    "M300",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "8e95888f3a8fa7e8d33fd6e382ba9fbce17e9e6355b347bd030d27faf6bab086",
+    "end": "937a2db66a882bd1fbab085e69584b8d7df0829cd6e82e033e154a62da4f898e"
+   }
+  },
+  "vendors/Orca_Volumic/models/VS30MK3_Stage_2.json#0.4": {
+   "printer": "VS30MK3 Stage 2 (0.4 nozzle)",
+   "vendor": "Orca_Volumic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "Normal speed (Stage 2) - 0.20mm",
+    "filament": [
+     "Volumic UNIVERSAL Ultra"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT BED=50 EXTRUDER=210",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M106 S0"
+   ],
+   "end": [
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "620e09c0023f9811a3396f227ac86e6ef62968d12f3caf343a34d6ce646ac25e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Volumic/models/VS30SC.json#0.4": {
+   "printer": "VS30SC (0.4 nozzle)",
+   "vendor": "Orca_Volumic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "Normal speed - 0.15mm",
+    "filament": [
+     "Volumic UNIVERSAL Ultra"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M117 Demarrage",
+    "M106 S0",
+    "M140 S50",
+    "M104 T0 S210",
+    "G28",
+    "G90",
+    "M82",
+    "G92 E0",
+    "G1 Z5 F600",
+    "G1 X1 Y199 F6000",
+    "M109 T0 S210",
+    "M300 P350",
+    "G92 E0",
+    "M117 Impression",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M106 S0"
+   ],
+   "end": [
+    "M107",
+    "M104 S0",
+    "M140 S0",
+    "G0 X1 Y199 F5000",
+    "M84",
+    "M300",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "dff28f5a36eb9fd9b39724d5eaa4852bc0334ab7fe01fc311ef9bfac35e43d15",
+    "end": "7997ce6ea786cdd8e71ef69ee23a0fd4b35c338753da1600befa3f86e4eb4b5b"
+   }
+  },
+  "vendors/Orca_Volumic/models/VS30SC2.json#0.4": {
+   "printer": "VS30SC2 (0.4 nozzle)",
+   "vendor": "Orca_Volumic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "Normal speed - 0.15mm",
+    "filament": [
+     "Volumic UNIVERSAL Ultra"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M117 Demarrage",
+    "M106 S0",
+    "M140 S50",
+    "M104 T0 S210",
+    "G28",
+    "G90",
+    "M82",
+    "G92 E0",
+    "G1 Z5 F600",
+    "G1 X1 Y199 F6000",
+    "M109 T0 S210",
+    "M300 P350",
+    "G92 E0",
+    "M117 Impression",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M106 S0"
+   ],
+   "end": [
+    "M107",
+    "M104 S0",
+    "M140 S0",
+    "G0 X1 Y199 F5000",
+    "M84",
+    "M300",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "dff28f5a36eb9fd9b39724d5eaa4852bc0334ab7fe01fc311ef9bfac35e43d15",
+    "end": "7997ce6ea786cdd8e71ef69ee23a0fd4b35c338753da1600befa3f86e4eb4b5b"
+   }
+  },
+  "vendors/Orca_Volumic/models/VS30SC2_Performance.json#0.4": {
+   "printer": "VS30SC2 Performance (0.4 nozzle)",
+   "vendor": "Orca_Volumic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "Normal performance VS30 - 0.20mm",
+    "filament": [
+     "Volumic UNIVERSAL Ultra"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT BED=50 EXTRUDER=210",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M106 S0"
+   ],
+   "end": [
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "620e09c0023f9811a3396f227ac86e6ef62968d12f3caf343a34d6ce646ac25e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Volumic/models/VS30SC2_Stage_2.json#0.4": {
+   "printer": "VS30SC2 Stage 2 (0.4 nozzle)",
+   "vendor": "Orca_Volumic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "Normal speed (Stage 2) - 0.20mm",
+    "filament": [
+     "Volumic UNIVERSAL Ultra"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT BED=50 EXTRUDER=210",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M106 S0"
+   ],
+   "end": [
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "620e09c0023f9811a3396f227ac86e6ef62968d12f3caf343a34d6ce646ac25e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Volumic/models/VS30ULTRA.json#0.4": {
+   "printer": "VS30ULTRA (0.4 nozzle)",
+   "vendor": "Orca_Volumic",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "Normal speed - 0.15mm",
+    "filament": [
+     "Volumic UNIVERSAL Ultra"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M117 Demarrage",
+    "M106 S0",
+    "M140 S50",
+    "M104 T0 S210",
+    "G28",
+    "G90",
+    "M82",
+    "G92 E0",
+    "G1 Z5 F600",
+    "G1 X1 Y199 F6000",
+    "M109 T0 S210",
+    "M300 P350",
+    "G92 E0",
+    "M117 Impression",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "M106 S0"
+   ],
+   "end": [
+    "M107",
+    "M104 S0",
+    "M140 S0",
+    "G0 X1 Y199 F5000",
+    "M84",
+    "M300",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "dff28f5a36eb9fd9b39724d5eaa4852bc0334ab7fe01fc311ef9bfac35e43d15",
+    "end": "7997ce6ea786cdd8e71ef69ee23a0fd4b35c338753da1600befa3f86e4eb4b5b"
+   }
+  }
+ }
+}

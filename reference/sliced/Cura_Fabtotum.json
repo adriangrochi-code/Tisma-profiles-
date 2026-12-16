@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Fabtotum/models/Fabtotum_Personal_Fabricator.json#0.4": {
+   "printer": "Fabtotum Personal Fabricator 0.4 nozzle",
+   "vendor": "Cura_Fabtotum",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

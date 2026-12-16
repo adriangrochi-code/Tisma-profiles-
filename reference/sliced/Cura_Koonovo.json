@@ -1,0 +1,15 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Koonovo/models/Koonovo_Elf.json#0.4": {
+   "printer": "Koonovo Elf 0.4 nozzle",
+   "vendor": "Cura_Koonovo",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Koonovo/models/Koonovo_Pyramid.json#0.4": {
+   "printer": "Koonovo Pyramid 0.4 nozzle",
+   "vendor": "Cura_Koonovo",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

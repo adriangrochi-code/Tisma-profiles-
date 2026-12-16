@@ -1,0 +1,50 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Hellbot/models/Hellbot_Adonis.json#0.4": {
+   "printer": "Hellbot Adonis 0.4 nozzle",
+   "vendor": "Cura_Hellbot",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Hellbot/models/Hellbot_Magna_1.json#0.4": {
+   "printer": "Hellbot Magna 1 0.4 nozzle",
+   "vendor": "Cura_Hellbot",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Hellbot/models/Hellbot_Magna_2_230.json#0.4": {
+   "printer": "Hellbot Magna 2 230 0.4 nozzle",
+   "vendor": "Cura_Hellbot",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Hellbot/models/Hellbot_Magna_2_300.json#0.4": {
+   "printer": "Hellbot Magna 2 300 0.4 nozzle",
+   "vendor": "Cura_Hellbot",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Hellbot/models/Hellbot_Magna_2_400.json#0.4": {
+   "printer": "Hellbot Magna 2 400 0.4 nozzle",
+   "vendor": "Cura_Hellbot",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Hellbot/models/Hellbot_Magna_2_500.json#0.4": {
+   "printer": "Hellbot Magna 2 500 0.4 nozzle",
+   "vendor": "Cura_Hellbot",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Hellbot/models/Hellbot_Magna_SE.json#0.4": {
+   "printer": "Hellbot Magna SE 0.4 nozzle",
+   "vendor": "Cura_Hellbot",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Hellbot/models/Hellbot_Magna_SE_300.json#0.4": {
+   "printer": "Hellbot Magna SE 300 0.4 nozzle",
+   "vendor": "Cura_Hellbot",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Hellbot/models/Hellbot_Magna_SE_Pro.json#0.4": {
+   "printer": "Hellbot Magna SE Pro 0.4 nozzle",
+   "vendor": "Cura_Hellbot",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

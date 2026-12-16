@@ -1,0 +1,15 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_HCTECH/models/HCTECH_HC300-M1_M1H.json#0.4": {
+   "printer": "HCTECH_HC300-M1&M1H 0.4 nozzle",
+   "vendor": "Cura_HCTECH",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_HCTECH/models/HCTECH_HC300-M3.json#0.4": {
+   "printer": "HCTECH_HC300-M3 0.4 nozzle",
+   "vendor": "Cura_HCTECH",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

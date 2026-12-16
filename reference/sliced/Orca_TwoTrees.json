@@ -1,0 +1,117 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_TwoTrees/models/TwoTrees_SK1.json#0.4": {
+   "printer": "TwoTrees SK1 0.4 nozzle",
+   "vendor": "Orca_TwoTrees",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @SK1",
+    "filament": [
+     "Generic PLA @System"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M107 ; Turn off the fan",
+    "G21  ; set units to millimeters",
+    "G90  ; use absolute coordinates",
+    "M83  ; use relative distances for extrusion",
+    "",
+    "M104 S220     ; set extruder temp",
+    "M140 S60  ; set bed temp",
+    "M109 S220      ; wait for extruder temp",
+    "M190 S60  ; wait for bed temp",
+    "G1 E-1.5 F2100 ; retract",
+    "",
+    ";G32  ;Load bed mesh",
+    "G28   ;home",
+    "G29   ;bed leveling",
+    "",
+    "M104 S220      ; set extruder temp",
+    "M140 S35  ; set bed temp",
+    "M109 S220      ; wait for extruder temp",
+    "M190 S35  ; wait for bed temp",
+    "",
+    "G0 Z2.0 F600;",
+    "G0 X50 Y10 F12000;",
+    "M73 P34 R8",
+    "",
+    "G92 E0.0 ; reset extruder distance position",
+    "G0 Z0.4 F600;",
+    "G1 X100.0 E10 F3000.0 ; intro line",
+    "G92 E0.0 ; reset extruder distance position",
+    "G1 X200.0 E15 F3000.0 ; intro line",
+    "G92 E0.0 ; reset extruder distance position",
+    "G0 Z0.8 F600;",
+    "G1 X100.0 E15 F3000.0 ; intro line",
+    "",
+    "G1 Z0.4 F600     ;Wipe",
+    "G0 Y12 F6000    ;Wipe",
+    "G1 X100 F6000    ;Wipe",
+    "G0 Y8 F12000   ;Wipe",
+    "G1 X200 F6000    ;Wipe",
+    "G1 X190 Y12 F6000 ;Wipe",
+    "M73 P35 R8",
+    "G1 X180 Y8 F6000 ;Wipe",
+    "G1 X170 Y12 F6000 ;Wipe",
+    "G1 X160 Y8 F6000 ;Wipe",
+    "G1 X150 Y12 F6000 ;Wipe",
+    "",
+    "",
+    ";G0 Z2.0 F600;",
+    "G92 E0.0 ; reset extruder distance position",
+    "",
+    "SET_VELOCITY_LIMIT ACCEL_TO_DECEL=10000",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "",
+    "G92 E0.0     ; reset extruder distance position",
+    "G1 E-1 F2100 ; retract",
+    "",
+    "G0 X50 Y250 F12000;",
+    "M84    ; disable motors",
+    "",
+    "M107   ; turn off fan",
+    "",
+    "SET_VELOCITY_LIMIT ACCEL_TO_DECEL=4000",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "054c9f52ca10bce3b94a01d82cd23e1b37a3c50a1ac76949c6236bb42af256af",
+    "end": "f2f442b4a2f29b33ccd97833d5761a7c35dfedea983be8211ff7e830fb57037b"
+   }
+  },
+  "vendors/Orca_TwoTrees/models/TwoTrees_SP-5_Klipper.json#0.4": {
+   "printer": "TwoTrees SP-5 Klipper 0.4 nozzle",
+   "vendor": "Orca_TwoTrees",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.16mm Optimal @Bambu Lab X1 Carbon 0.4 nozzle / Generic PLA @System: not in the index of TwoTrees",
+    "0.28mm Extra Draft @TwoTrees / Generic PLA @Orca @Template: not in the index of TwoTrees",
+    "0.28mm Extra Draft @TwoTrees / Generic PLA @Orca: not in the index of TwoTrees"
+   ],
+   "status": "not sliced"
+  }
+ }
+}

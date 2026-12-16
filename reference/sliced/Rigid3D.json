@@ -1,0 +1,291 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Rigid3D/models/Rigid3D_Mucit.json#0.4": {
+   "printer": "Rigid3D Mucit",
+   "vendor": "Rigid3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm - Standard @Rigid3D",
+    "filament": [
+     "Rigid3D PLA @Rigid3D"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "G21",
+    "G92 E0",
+    "M140 S60",
+    "M104 S210",
+    "G28",
+    "M420 S1",
+    "M107",
+    "G90",
+    "M190 S60",
+    "M109 S210",
+    "G1 X10.0 Y0.1 Z0.3 F3000.0",
+    "G1 X140.0 Y0.1 Z0.3 F1500.0 E10",
+    "G1 X140 Y0.4 Z0.3 F3000.0",
+    "G1 X10.0 Y0.4 Z0.3 F1500.0 E20",
+    "G1 Z2.0 F1500.0",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 X0 Y140",
+    "M107",
+    "G91",
+    "G0 Z20",
+    "T0",
+    "G1 E-2",
+    "M104 T0 S0",
+    "G90",
+    "G92 E0",
+    "M140 S0",
+    "M84",
+    "M300 S2093 P150",
+    "M300 S2637 P150",
+    "M300 S3135 P150",
+    "M300 S4186 P150",
+    "M300 S3135 P150",
+    "M300 S2637 P150",
+    "M300 S2793 P150",
+    "M300 S2349 P150",
+    "M300 S1975 P150",
+    "M300 S2093 P450"
+   ],
+   "pack_templates_sha256": {
+    "start": "80314ab54969d70886dffa3de8f5cbec91d0a7ee5b5285001081512a67ffcc9d",
+    "end": "70545bdddff8dc219591402d81e4aee0a2a1cfe71b32fa639eb1f16dd0880249"
+   }
+  },
+  "vendors/Rigid3D/models/Rigid3D_Mucit2.json#0.4": {
+   "printer": "Rigid3D Mucit2",
+   "vendor": "Rigid3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm - Standard @Rigid3D",
+    "filament": [
+     "Rigid3D PLA @Rigid3D"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "G21",
+    "G92 E0",
+    "M140 S60",
+    "M104 S210",
+    "G28",
+    "M420 S1",
+    "M107",
+    "G90",
+    "M190 S60",
+    "M109 S210",
+    "G1 X10.0 Y0.1 Z0.3 F3000.0",
+    "G1 X140.0 Y0.1 Z0.3 F1500.0 E10",
+    "G1 X140 Y0.4 Z0.3 F3000.0",
+    "G1 X10.0 Y0.4 Z0.3 F1500.0 E20",
+    "G1 Z2.0 F1500.0",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G92 E0",
+    "T0",
+    "G1 F1800 E-2",
+    "G27 P2",
+    "M107",
+    "M104 T0 S0",
+    "M140 S0",
+    "G90",
+    "G92 E0",
+    "M18"
+   ],
+   "pack_templates_sha256": {
+    "start": "80314ab54969d70886dffa3de8f5cbec91d0a7ee5b5285001081512a67ffcc9d",
+    "end": "bb955bdb376f41f28bd7cf5eb1703b44c39298b262d9a19469d34673463a59b6"
+   }
+  },
+  "vendors/Rigid3D/models/Rigid3D_Zero2.json#0.4": {
+   "printer": "Rigid3D Zero2",
+   "vendor": "Rigid3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm - Standard @Rigid3D",
+    "filament": [
+     "Rigid3D PLA @Rigid3D"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "G21",
+    "G92 E0",
+    "M140 S60",
+    "M104 S210",
+    "G28",
+    "M420 S1",
+    "M107",
+    "G90",
+    "M190 S60",
+    "M109 S210",
+    "G1 X10.0 Y0.1 Z0.3 F3000.0",
+    "G1 X190.0 Y0.1 Z0.3 F1500.0 E15",
+    "G1 X190 Y0.4 Z0.3 F3000.0",
+    "G1 X10.0 Y0.4 Z0.3 F1500.0 E30",
+    "G1 Z2.0 F1500.0",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 X0 Y180",
+    "M107",
+    "G91",
+    "G0 Z20",
+    "T0",
+    "G1 E-1",
+    "M104 T0 S0",
+    "G90",
+    "G92 E0",
+    "M140 S0",
+    "M84",
+    "M300 S2093 P150",
+    "M300 S2637 P150",
+    "M300 S3135 P150",
+    "M300 S4186 P150",
+    "M300 S3135 P150",
+    "M300 S2637 P150",
+    "M300 S2793 P150",
+    "M300 S2349 P150",
+    "M300 S1975 P150",
+    "M300 S2093 P450"
+   ],
+   "pack_templates_sha256": {
+    "start": "6344bd782433fed5096da875971ab2955ab329b0c27db5e0288f79c6625bc693",
+    "end": "014330b8bf009a2e30ee6fd1ca217248b3db4a50412c33cd85484fc860053d22"
+   }
+  },
+  "vendors/Rigid3D/models/Rigid3D_Zero3.json#0.4": {
+   "printer": "Rigid3D Zero3",
+   "vendor": "Rigid3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm - Standard @Rigid3D",
+    "filament": [
+     "Rigid3D PLA @Rigid3D"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "G21",
+    "G92 E0",
+    "M140 S60",
+    "M104 S210",
+    "G28",
+    "M420 S1",
+    "M107",
+    "G90",
+    "M190 S60",
+    "M109 S210",
+    "G1 X10.0 Y0.1 Z0.3 F3000.0",
+    "G1 X190.0 Y0.1 Z0.3 F1500.0 E15",
+    "G1 X190 Y0.4 Z0.3 F3000.0",
+    "G1 X10.0 Y0.4 Z0.3 F1500.0 E30",
+    "G1 Z2.0 F1500.0",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G92 E0",
+    "T0",
+    "G1 F1800 E-2",
+    "G27 P2",
+    "M107",
+    "M104 T0 S0",
+    "M140 S0",
+    "G90",
+    "G92 E0",
+    "M18"
+   ],
+   "pack_templates_sha256": {
+    "start": "6344bd782433fed5096da875971ab2955ab329b0c27db5e0288f79c6625bc693",
+    "end": "bb955bdb376f41f28bd7cf5eb1703b44c39298b262d9a19469d34673463a59b6"
+   }
+  }
+ }
+}

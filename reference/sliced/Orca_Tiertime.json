@@ -1,0 +1,365 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_Tiertime/models/Tiertime_UP300_HS.json#0.4": {
+   "printer": "Tiertime UP300 HS 0.4 nozzle",
+   "vendor": "Orca_Tiertime",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.12mm Fine @Tiertime UP300 HS",
+    "filament": [
+     "Generic ABS @Tiertime"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    ";M190 S0",
+    ";M109 S270",
+    "PRINT_START EXTRUDER=270 BED=0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    ";",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    ";M106 P3 S0",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fead22b9e07fd050e01d2d11b86a9ee3a67521d4c4867860b5c16fda126a4826",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  },
+  "vendors/Orca_Tiertime/models/Tiertime_UP310_Pro.json#0.4": {
+   "printer": "Tiertime UP310 Pro 0.4 nozzle",
+   "vendor": "Orca_Tiertime",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.12mm Fine @Tiertime UP310 Pro",
+    "filament": [
+     "Generic ABS @Tiertime"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    ";M190 S0",
+    ";M109 S270",
+    "PRINT_START EXTRUDER=270 BED=0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    ";",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    ";M106 P3 S0",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fead22b9e07fd050e01d2d11b86a9ee3a67521d4c4867860b5c16fda126a4826",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  },
+  "vendors/Orca_Tiertime/models/Tiertime_UP400_Pro.json#0.4": {
+   "printer": "Tiertime UP400 Pro 0.4 nozzle",
+   "vendor": "Orca_Tiertime",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Tiertime UP400 Pro",
+    "filament": [
+     "Generic ABS @Tiertime"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    ";M190 S0",
+    ";M109 S270",
+    "PRINT_START EXTRUDER=270 BED=0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    ";",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    ";M106 P3 S0",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fead22b9e07fd050e01d2d11b86a9ee3a67521d4c4867860b5c16fda126a4826",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  },
+  "vendors/Orca_Tiertime/models/Tiertime_UP400_Pro.json#0.6": {
+   "printer": "Tiertime UP400 Pro 0.6 nozzle",
+   "vendor": "Orca_Tiertime",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.18mm Fine @Tiertime UP400 Pro 0.6 nozzle",
+    "filament": [
+     "Generic ABS @Tiertime"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    ";M190 S0",
+    ";M109 S270",
+    "PRINT_START EXTRUDER=270 BED=0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    ";",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    ";M106 P3 S0",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fead22b9e07fd050e01d2d11b86a9ee3a67521d4c4867860b5c16fda126a4826",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  },
+  "vendors/Orca_Tiertime/models/Tiertime_UP400_Pro.json#0.8": {
+   "printer": "Tiertime UP400 Pro 0.8 nozzle",
+   "vendor": "Orca_Tiertime",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.24mm Fine @Tiertime UP400 Pro 0.8 nozzle",
+    "filament": [
+     "Generic ABS @Tiertime"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    ";M190 S0",
+    ";M109 S270",
+    "PRINT_START EXTRUDER=270 BED=0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    ";",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    ";M106 P3 S0",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fead22b9e07fd050e01d2d11b86a9ee3a67521d4c4867860b5c16fda126a4826",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  },
+  "vendors/Orca_Tiertime/models/Tiertime_UP600_HS.json#0.4": {
+   "printer": "Tiertime UP600 HS 0.4 nozzle",
+   "vendor": "Orca_Tiertime",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.12mm Fine @Tiertime UP600 HS",
+    "filament": [
+     "Generic ABS @Tiertime"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    ";M190 S0",
+    ";M109 S270",
+    "PRINT_START EXTRUDER=270 BED=0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    ";",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    ";M106 P3 S0",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fead22b9e07fd050e01d2d11b86a9ee3a67521d4c4867860b5c16fda126a4826",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  },
+  "vendors/Orca_Tiertime/models/Tiertime_UP600_HS.json#0.6": {
+   "printer": "Tiertime UP600 HS 0.6 nozzle",
+   "vendor": "Orca_Tiertime",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.18mm Fine @Tiertime UP600 HS 0.6 nozzle",
+    "filament": [
+     "Generic ABS @Tiertime"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    ";M190 S0",
+    ";M109 S270",
+    "PRINT_START EXTRUDER=270 BED=0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    ";",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    ";M106 P3 S0",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fead22b9e07fd050e01d2d11b86a9ee3a67521d4c4867860b5c16fda126a4826",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  },
+  "vendors/Orca_Tiertime/models/Tiertime_UP600_HS.json#0.8": {
+   "printer": "Tiertime UP600 HS 0.8 nozzle",
+   "vendor": "Orca_Tiertime",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.24mm Fine @Tiertime UP600 HS 0.8 nozzle",
+    "filament": [
+     "Generic ABS @Tiertime"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    ";M190 S0",
+    ";M109 S270",
+    "PRINT_START EXTRUDER=270 BED=0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    ";",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    ";M106 P3 S0",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fead22b9e07fd050e01d2d11b86a9ee3a67521d4c4867860b5c16fda126a4826",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  }
+ }
+}

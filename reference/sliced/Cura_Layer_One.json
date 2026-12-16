@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Layer_One/models/Atom_3.json#0.4": {
+   "printer": "Atom 3 0.4 nozzle",
+   "vendor": "Cura_Layer_One",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

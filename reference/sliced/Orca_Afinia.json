@@ -1,0 +1,95 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_Afinia/models/Afinia_H+1_HS.json#0.4": {
+   "printer": "Afinia H+1(HS) 0.4 nozzle",
+   "vendor": "Orca_Afinia",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Afinia H+1(HS)",
+    "filament": [
+     "Afinia ABS+@HS"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    ";M190 S0",
+    ";M109 S275",
+    "PRINT_START EXTRUDER=275 BED=0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    ";",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    ";M106 P3 S0",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fead22b9e07fd050e01d2d11b86a9ee3a67521d4c4867860b5c16fda126a4826",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  },
+  "vendors/Orca_Afinia/models/Afinia_H+1_HS.json#0.6": {
+   "printer": "Afinia H+1(HS) 0.6 nozzle",
+   "vendor": "Orca_Afinia",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Strength @Afinia H+1(HS) 0.6 nozzle",
+    "filament": [
+     "Afinia ABS+@HS"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    ";M190 S0",
+    ";M109 S275",
+    "PRINT_START EXTRUDER=275 BED=0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    ";",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    ";M106 P3 S0",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fead22b9e07fd050e01d2d11b86a9ee3a67521d4c4867860b5c16fda126a4826",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  }
+ }
+}

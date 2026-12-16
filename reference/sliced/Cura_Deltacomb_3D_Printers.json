@@ -1,0 +1,20 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Deltacomb_3D_Printers/models/Deltacomb_DC-20.json#0.4": {
+   "printer": "Deltacomb DC-20 0.4 nozzle",
+   "vendor": "Cura_Deltacomb_3D_Printers",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Deltacomb_3D_Printers/models/Deltacomb_DC-21.json#0.4": {
+   "printer": "Deltacomb DC-21 0.4 nozzle",
+   "vendor": "Cura_Deltacomb_3D_Printers",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Deltacomb_3D_Printers/models/Deltacomb_DC-30.json#0.4": {
+   "printer": "Deltacomb DC-30 0.4 nozzle",
+   "vendor": "Cura_Deltacomb_3D_Printers",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

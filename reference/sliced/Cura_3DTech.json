@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_3DTech/models/3DTech_Semi-Professional.json#0.4": {
+   "printer": "3DTech Semi-Professional 0.4 nozzle",
+   "vendor": "Cura_3DTech",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

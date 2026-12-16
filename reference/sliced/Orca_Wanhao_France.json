@@ -1,0 +1,1473 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_Wanhao_France/models/D12_230_PRO_M2_DIRECT.json#0.4": {
+   "printer": "D12 230 PRO M2 DIRECT 0.4 nozzle",
+   "vendor": "Orca_Wanhao_France",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Wanhao-D12-230",
+    "filament": [
+     "YUMI PLA Direct Drive"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G31",
+    "save_last_file",
+    "SAVE_VARIABLE VARIABLE=was_interrupted VALUE=True",
+    "G21                                ; set metrics values",
+    "M104 S210               ; set extruder temperature",
+    "M140 S60           ; set bed temperature",
+    "G91                                ; set relative positioning mode",
+    "G28                                ; home",
+    "G90                                ; set absolute positioning mode",
+    "G1 X0 Y0 F3000                      ; park head",
+    "M117                                ; Purge extrudeur",
+    "G92 E0                             ; Reset extrudeur",
+    "M109 S210                         ; set and wait extruder temperature",
+    "M190 S60            ; set and wait bed temperature",
+    "BED_MESH_CALIBRATE ADAPTIVE=1 ADAPTIVE_MARGIN=5 ; adaptive bed leveling",
+    "",
+    "G1 Z1.0 F3000                      ; Prépare la buse à une petite hauteur",
+    "M83                                ; Positionnement relatif pour l'extrudeur",
+    "",
+    "; Purge longue à l'avant du plateau (Y=0), centrée",
+    "G1 X95 Y0 Z0.3 F5000     ; Début ligne 1",
+    "G1 X135 Y0 Z0.3 F750 E24  ; Ligne 1 (2x plus longue)",
+    "G1 X95 Y1 Z0.3 F5000     ; Légère montée et retour",
+    "G1 X135 Y1 Z0.3 F750 E24  ; Ligne 2",
+    "M73 P0 R16",
+    "",
+    "G1 E-5 F1800                                     ; Rétraction",
+    "M82                                              ; Positionnement absolu pour l'extrudeur",
+    "G92 E0                                           ; Reset extrusion",
+    "G1 Z1.0 F3000                                    ; Légère montée",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M900 K0.02; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "; Wanhao D12-230 Default End Gcode",
+    "G91                     ; Mode déplacement relatif",
+    "G1 E-2 F300             ; Retrait léger du filament pour éviter le suintement",
+    "G1 Z10 F1200             ; Monte la tête de 10 mm",
+    "G90                     ; Retour en position absolue",
+    "G1 X0 Y200 F3000         ; Déplace la tête vers l'arrière pour dégager la pièce",
+    "M104 S0                  ; Éteint la chauffe de la buse",
+    "M140 S0                  ; Éteint la chauffe du plateau",
+    "M107                     ; Arrête tous les ventilateurs",
+    "M106 S0 P3               ; Arrête le ventilateur de la carte mère",
+    "M106 S0 P2               ; Arrête le ventilateur auxiliaire",
+    "M84 X Y E                ; Désactive les moteurs des axes X, Y et de l'extrudeur",
+    "SET_VELOCITY_LIMIT ACCEL=2000 ACCEL_TO_DECEL=1000",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "9682c3d134f1028d571618b974751ab9cb53a28eb336f2a01e13dbf7de6d20de",
+    "end": "7624cc34316ab93fcaa9775e72ab1849da8bc83c016df86669702465f0f72f70"
+   }
+  },
+  "vendors/Orca_Wanhao_France/models/D12_230_PRO_M2_MONO_DUAL.json#0.4": {
+   "printer": "D12 230 PRO M2 MONO DUAL 0.4 nozzle",
+   "vendor": "Orca_Wanhao_France",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Wanhao-D12-230",
+    "filament": [
+     "YUMI PLA Bowden"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G31",
+    "save_last_file",
+    "SAVE_VARIABLE VARIABLE=was_interrupted VALUE=True",
+    "G21                                ; set metrics values",
+    "M104 S210               ; set extruder temperature",
+    "M140 S60           ; set bed temperature",
+    "G91                                ; set relative positioning mode",
+    "G28                                ; home",
+    "G90                                ; set absolute positioning mode",
+    "G1 X0 Y0 F3000                      ; park head",
+    "M117                                ; Purge extrudeur",
+    "G92 E0                             ; Reset extrudeur",
+    "M109 S210                         ; set and wait extruder temperature",
+    "M190 S60            ; set and wait bed temperature",
+    "BED_MESH_CALIBRATE ADAPTIVE=1 ADAPTIVE_MARGIN=5 ; adaptive bed leveling",
+    "",
+    "G1 Z1.0 F3000                      ; Prépare la buse à une petite hauteur",
+    "M83                                ; Positionnement relatif pour l'extrudeur",
+    "",
+    "; Purge longue à l'avant du plateau (Y=0), centrée",
+    "G1 X95 Y0 Z0.3 F5000     ; Début ligne 1",
+    "G1 X135 Y0 Z0.3 F750 E24  ; Ligne 1 (2x plus longue)",
+    "G1 X95 Y1 Z0.3 F5000     ; Légère montée et retour",
+    "G1 X135 Y1 Z0.3 F750 E24  ; Ligne 2",
+    "",
+    "G1 E-5 F1800                                     ; Rétraction",
+    "M82                                              ; Positionnement absolu pour l'extrudeur",
+    "G92 E0                                           ; Reset extrusion",
+    "G1 Z1.0 F3000                                    ; Légère montée",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "; Wanhao D12-230 Default End Gcode",
+    "G91                     ; Mode déplacement relatif",
+    "G1 E-2 F300             ; Retrait léger du filament pour éviter le suintement",
+    "G1 Z10 F1200             ; Monte la tête de 10 mm",
+    "G90                     ; Retour en position absolue",
+    "G1 X0 Y200 F3000         ; Déplace la tête vers l'arrière pour dégager la pièce",
+    "M104 S0                  ; Éteint la chauffe de la buse",
+    "M140 S0                  ; Éteint la chauffe du plateau",
+    "M107                     ; Arrête tous les ventilateurs",
+    "M106 S0 P3               ; Arrête le ventilateur de la carte mère",
+    "M106 S0 P2               ; Arrête le ventilateur auxiliaire",
+    "M84 X Y E                ; Désactive les moteurs des axes X, Y et de l'extrudeur",
+    "SET_VELOCITY_LIMIT ACCEL=2000 ACCEL_TO_DECEL=1000",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "9682c3d134f1028d571618b974751ab9cb53a28eb336f2a01e13dbf7de6d20de",
+    "end": "7624cc34316ab93fcaa9775e72ab1849da8bc83c016df86669702465f0f72f70"
+   }
+  },
+  "vendors/Orca_Wanhao_France/models/D12_230_PRO_M2_MONO_DUAL_PoopTool.json#0.4": {
+   "printer": "D12 230 PRO M2 MONO DUAL 0.4 nozzle PoopTool",
+   "vendor": "Orca_Wanhao_France",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Wanhao-D12-230 PoopTool",
+    "filament": [
+     "YUMI PLA Bowden"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G31",
+    "save_last_file",
+    "SAVE_VARIABLE VARIABLE=was_interrupted VALUE=True",
+    "G21                                ; set metrics values",
+    "M104 S210               ; set extruder temperature",
+    "M140 S60           ; set bed temperature",
+    "G91                                ; set relative positioning mode",
+    "G28                                ; home",
+    "G90                                ; set absolute positioning mode",
+    "G1 X0 Y0 F3000                      ; park head",
+    "M117                                ; Purge extrudeur",
+    "G92 E0                             ; Reset extrudeur",
+    "M109 S210                         ; set and wait extruder temperature",
+    "M190 S60            ; set and wait bed temperature",
+    "BED_MESH_CALIBRATE ADAPTIVE=1 ADAPTIVE_MARGIN=5 ; adaptive bed leveling",
+    "",
+    "G1 Z1.0 F3000                      ; Prépare la buse à une petite hauteur",
+    "M83                                ; Positionnement relatif pour l'extrudeur",
+    "",
+    "; Purge longue à l'avant du plateau (Y=0), centrée",
+    "G1 X95 Y0 Z0.3 F5000     ; Début ligne 1",
+    "G1 X135 Y0 Z0.3 F750 E24  ; Ligne 1 (2x plus longue)",
+    "G1 X95 Y1 Z0.3 F5000     ; Légère montée et retour",
+    "G1 X135 Y1 Z0.3 F750 E24  ; Ligne 2",
+    "",
+    "G1 E-5 F1800                                     ; Rétraction",
+    "M82                                              ; Positionnement absolu pour l'extrudeur",
+    "G92 E0                                           ; Reset extrusion",
+    "G1 Z1.0 F3000                                    ; Légère montée",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "; Wanhao D12-230 Default End Gcode",
+    "G91                     ; Mode déplacement relatif",
+    "G1 E-2 F300             ; Retrait léger du filament pour éviter le suintement",
+    "G1 Z10 F1200             ; Monte la tête de 10 mm",
+    "G90                     ; Retour en position absolue",
+    "G1 X0 Y200 F3000         ; Déplace la tête vers l'arrière pour dégager la pièce",
+    "M104 S0                  ; Éteint la chauffe de la buse",
+    "M140 S0                  ; Éteint la chauffe du plateau",
+    "M107                     ; Arrête tous les ventilateurs",
+    "M106 S0 P3               ; Arrête le ventilateur de la carte mère",
+    "M106 S0 P2               ; Arrête le ventilateur auxiliaire",
+    "M84 X Y E                ; Désactive les moteurs des axes X, Y et de l'extrudeur",
+    "SET_VELOCITY_LIMIT ACCEL=2000 ACCEL_TO_DECEL=1000",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "9682c3d134f1028d571618b974751ab9cb53a28eb336f2a01e13dbf7de6d20de",
+    "end": "7624cc34316ab93fcaa9775e72ab1849da8bc83c016df86669702465f0f72f70"
+   }
+  },
+  "vendors/Orca_Wanhao_France/models/D12_230_PRO_SMARTPAD_DIRECT.json#0.4": {
+   "printer": "D12 230 PRO SMARTPAD DIRECT 0.4 nozzle",
+   "vendor": "Orca_Wanhao_France",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Wanhao-D12-230",
+    "filament": [
+     "YUMI PLA Direct Drive"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G31",
+    "save_last_file",
+    "SAVE_VARIABLE VARIABLE=was_interrupted VALUE=True",
+    "G21                                ; set metrics values",
+    "M104 S210               ; set extruder temperature",
+    "M140 S60           ; set bed temperature",
+    "G91                                ; set relative positioning mode",
+    "G28                                ; home",
+    "G90                                ; set absolute positioning mode",
+    "G1 X0 Y0 F3000                      ; park head",
+    "M117                                ; Purge extrudeur",
+    "G92 E0                             ; Reset extrudeur",
+    "M109 S210                         ; set and wait extruder temperature",
+    "M190 S60            ; set and wait bed temperature",
+    "BED_MESH_CALIBRATE ADAPTIVE=1 ADAPTIVE_MARGIN=5 ; adaptive bed leveling",
+    "",
+    "G1 Z1.0 F3000                      ; Prépare la buse à une petite hauteur",
+    "M83                                ; Positionnement relatif pour l'extrudeur",
+    "",
+    "; Purge longue à l'avant du plateau (Y=0), centrée",
+    "G1 X95 Y0 Z0.3 F5000     ; Début ligne 1",
+    "G1 X135 Y0 Z0.3 F750 E24  ; Ligne 1 (2x plus longue)",
+    "G1 X95 Y1 Z0.3 F5000     ; Légère montée et retour",
+    "G1 X135 Y1 Z0.3 F750 E24  ; Ligne 2",
+    "",
+    "G1 E-5 F1800                                     ; Rétraction",
+    "M82                                              ; Positionnement absolu pour l'extrudeur",
+    "G92 E0                                           ; Reset extrusion",
+    "G1 Z1.0 F3000                                    ; Légère montée",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.02; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "; Wanhao D12-230 Default End Gcode",
+    "G91                     ; Mode déplacement relatif",
+    "G1 E-2 F300             ; Retrait léger du filament pour éviter le suintement",
+    "G1 Z10 F1200             ; Monte la tête de 10 mm",
+    "G90                     ; Retour en position absolue",
+    "G1 X0 Y200 F3000         ; Déplace la tête vers l'arrière pour dégager la pièce",
+    "M104 S0                  ; Éteint la chauffe de la buse",
+    "M140 S0                  ; Éteint la chauffe du plateau",
+    "M107                     ; Arrête tous les ventilateurs",
+    "M106 S0 P3               ; Arrête le ventilateur de la carte mère",
+    "M106 S0 P2               ; Arrête le ventilateur auxiliaire",
+    "M84 X Y E                ; Désactive les moteurs des axes X, Y et de l'extrudeur",
+    "SET_VELOCITY_LIMIT ACCEL=2000 ACCEL_TO_DECEL=1000",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "9682c3d134f1028d571618b974751ab9cb53a28eb336f2a01e13dbf7de6d20de",
+    "end": "7624cc34316ab93fcaa9775e72ab1849da8bc83c016df86669702465f0f72f70"
+   }
+  },
+  "vendors/Orca_Wanhao_France/models/D12_230_PRO_SMARTPAD_MONO_DUAL.json#0.4": {
+   "printer": "D12 230 PRO SMARTPAD MONO DUAL 0.4 nozzle",
+   "vendor": "Orca_Wanhao_France",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Wanhao-D12-230",
+    "filament": [
+     "YUMI PLA Bowden"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G31",
+    "save_last_file",
+    "SAVE_VARIABLE VARIABLE=was_interrupted VALUE=True",
+    "G21                                ; set metrics values",
+    "M104 S210               ; set extruder temperature",
+    "M140 S60           ; set bed temperature",
+    "G91                                ; set relative positioning mode",
+    "G28                                ; home",
+    "G90                                ; set absolute positioning mode",
+    "G1 X0 Y0 F3000                      ; park head",
+    "M117                                ; Purge extrudeur",
+    "G92 E0                             ; Reset extrudeur",
+    "M109 S210                         ; set and wait extruder temperature",
+    "M190 S60            ; set and wait bed temperature",
+    "BED_MESH_CALIBRATE ADAPTIVE=1 ADAPTIVE_MARGIN=5 ; adaptive bed leveling",
+    "",
+    "G1 Z1.0 F3000                      ; Prépare la buse à une petite hauteur",
+    "M83                                ; Positionnement relatif pour l'extrudeur",
+    "",
+    "; Purge longue à l'avant du plateau (Y=0), centrée",
+    "G1 X95 Y0 Z0.3 F5000     ; Début ligne 1",
+    "G1 X135 Y0 Z0.3 F750 E24  ; Ligne 1 (2x plus longue)",
+    "G1 X95 Y1 Z0.3 F5000     ; Légère montée et retour",
+    "G1 X135 Y1 Z0.3 F750 E24  ; Ligne 2",
+    "",
+    "G1 E-5 F1800                                     ; Rétraction",
+    "M82                                              ; Positionnement absolu pour l'extrudeur",
+    "G92 E0                                           ; Reset extrusion",
+    "G1 Z1.0 F3000                                    ; Légère montée",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "; Wanhao D12-230 Default End Gcode",
+    "G91                     ; Mode déplacement relatif",
+    "G1 E-2 F300             ; Retrait léger du filament pour éviter le suintement",
+    "G1 Z10 F1200             ; Monte la tête de 10 mm",
+    "G90                     ; Retour en position absolue",
+    "G1 X0 Y200 F3000         ; Déplace la tête vers l'arrière pour dégager la pièce",
+    "M104 S0                  ; Éteint la chauffe de la buse",
+    "M140 S0                  ; Éteint la chauffe du plateau",
+    "M107                     ; Arrête tous les ventilateurs",
+    "M106 S0 P3               ; Arrête le ventilateur de la carte mère",
+    "M106 S0 P2               ; Arrête le ventilateur auxiliaire",
+    "M84 X Y E                ; Désactive les moteurs des axes X, Y et de l'extrudeur",
+    "SET_VELOCITY_LIMIT ACCEL=2000 ACCEL_TO_DECEL=1000",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "9682c3d134f1028d571618b974751ab9cb53a28eb336f2a01e13dbf7de6d20de",
+    "end": "7624cc34316ab93fcaa9775e72ab1849da8bc83c016df86669702465f0f72f70"
+   }
+  },
+  "vendors/Orca_Wanhao_France/models/D12_230_PRO_SMARTPAD_MONO_DUAL_PoopTool.json#0.4": {
+   "printer": "D12 230 PRO SMARTPAD MONO DUAL 0.4 nozzle PoopTool",
+   "vendor": "Orca_Wanhao_France",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Wanhao-D12-230 PoopTool",
+    "filament": [
+     "YUMI PLA Bowden"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G31",
+    "save_last_file",
+    "SAVE_VARIABLE VARIABLE=was_interrupted VALUE=True",
+    "G21                                ; set metrics values",
+    "M104 S210               ; set extruder temperature",
+    "M140 S60           ; set bed temperature",
+    "G91                                ; set relative positioning mode",
+    "G28                                ; home",
+    "G90                                ; set absolute positioning mode",
+    "G1 X0 Y0 F3000                      ; park head",
+    "M117                                ; Purge extrudeur",
+    "G92 E0                             ; Reset extrudeur",
+    "M109 S210                         ; set and wait extruder temperature",
+    "M190 S60            ; set and wait bed temperature",
+    "BED_MESH_CALIBRATE ADAPTIVE=1 ADAPTIVE_MARGIN=5 ; adaptive bed leveling",
+    "",
+    "G1 Z1.0 F3000                      ; Prépare la buse à une petite hauteur",
+    "M83                                ; Positionnement relatif pour l'extrudeur",
+    "",
+    "; Purge longue à l'avant du plateau (Y=0), centrée",
+    "G1 X95 Y0 Z0.3 F5000     ; Début ligne 1",
+    "G1 X135 Y0 Z0.3 F750 E24  ; Ligne 1 (2x plus longue)",
+    "G1 X95 Y1 Z0.3 F5000     ; Légère montée et retour",
+    "G1 X135 Y1 Z0.3 F750 E24  ; Ligne 2",
+    "",
+    "G1 E-5 F1800                                     ; Rétraction",
+    "M82                                              ; Positionnement absolu pour l'extrudeur",
+    "G92 E0                                           ; Reset extrusion",
+    "G1 Z1.0 F3000                                    ; Légère montée",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "; Wanhao D12-230 Default End Gcode",
+    "G91                     ; Mode déplacement relatif",
+    "G1 E-2 F300             ; Retrait léger du filament pour éviter le suintement",
+    "G1 Z10 F1200             ; Monte la tête de 10 mm",
+    "G90                     ; Retour en position absolue",
+    "G1 X0 Y200 F3000         ; Déplace la tête vers l'arrière pour dégager la pièce",
+    "M104 S0                  ; Éteint la chauffe de la buse",
+    "M140 S0                  ; Éteint la chauffe du plateau",
+    "M107                     ; Arrête tous les ventilateurs",
+    "M106 S0 P3               ; Arrête le ventilateur de la carte mère",
+    "M106 S0 P2               ; Arrête le ventilateur auxiliaire",
+    "M84 X Y E                ; Désactive les moteurs des axes X, Y et de l'extrudeur",
+    "SET_VELOCITY_LIMIT ACCEL=2000 ACCEL_TO_DECEL=1000",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "9682c3d134f1028d571618b974751ab9cb53a28eb336f2a01e13dbf7de6d20de",
+    "end": "7624cc34316ab93fcaa9775e72ab1849da8bc83c016df86669702465f0f72f70"
+   }
+  },
+  "vendors/Orca_Wanhao_France/models/D12_300_PRO_M2_DIRECT.json#0.4": {
+   "printer": "D12 300 PRO M2 DIRECT 0.4 nozzle",
+   "vendor": "Orca_Wanhao_France",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Wanhao-D12-300",
+    "filament": [
+     "YUMI PLA Direct Drive"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G31",
+    "save_last_file",
+    "SAVE_VARIABLE VARIABLE=was_interrupted VALUE=True",
+    "G21                                ; set metrics values",
+    "M104 S210               ; set extruder temperature",
+    "M140 S60           ; set bed temperature",
+    "G91                                ; set relative positioning mode",
+    "G28                                ; home",
+    "G90                                ; set absolute positioning mode",
+    "G1 X0 Y0 F3000                      ; park head",
+    "M117                                ; Purge extrudeur",
+    "G92 E0                             ; Reset extrudeur",
+    "M109 S210                         ; set and wait extruder temperature",
+    "M190 S60            ; set and wait bed temperature",
+    "BED_MESH_CALIBRATE ADAPTIVE=1 ADAPTIVE_MARGIN=5 ; adaptive bed leveling",
+    "",
+    "G1 Z1.0 F3000                      ; Prépare la buse à une petite hauteur",
+    "M83                                ; Positionnement relatif pour l'extrudeur",
+    "",
+    "; Purge longue à l'avant du plateau (Y=0), centrée",
+    "G1 X130 Y0 Z0.3 F5000     ; Début ligne 1",
+    "G1 X170 Y0 Z0.3 F750 E24  ; Ligne 1 (2x plus longue)",
+    "G1 X130 Y1 Z0.3 F5000     ; Légère montée et retour",
+    "G1 X170 Y1 Z0.3 F750 E24  ; Ligne 2",
+    "",
+    "G1 E-5 F1800                                     ; Rétraction",
+    "M73 P0 R16",
+    "M82                                              ; Positionnement absolu pour l'extrudeur",
+    "G92 E0                                           ; Reset extrusion",
+    "G1 Z1.0 F3000                                    ; Légère montée",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M900 K0.02; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "; Wanhao D12-230 Default End Gcode",
+    "G91                     ; Mode déplacement relatif",
+    "G1 E-2 F300             ; Retrait léger du filament pour éviter le suintement",
+    "G1 Z10 F1200             ; Monte la tête de 10 mm",
+    "G90                     ; Retour en position absolue",
+    "G1 X0 Y200 F3000         ; Déplace la tête vers l'arrière pour dégager la pièce",
+    "M104 S0                  ; Éteint la chauffe de la buse",
+    "M140 S0                  ; Éteint la chauffe du plateau",
+    "M107                     ; Arrête tous les ventilateurs",
+    "M106 S0 P3               ; Arrête le ventilateur de la carte mère",
+    "M106 S0 P2               ; Arrête le ventilateur auxiliaire",
+    "M84 X Y E                ; Désactive les moteurs des axes X, Y et de l'extrudeur",
+    "SET_VELOCITY_LIMIT ACCEL=2000 ACCEL_TO_DECEL=1000",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "9682c3d134f1028d571618b974751ab9cb53a28eb336f2a01e13dbf7de6d20de",
+    "end": "7624cc34316ab93fcaa9775e72ab1849da8bc83c016df86669702465f0f72f70"
+   }
+  },
+  "vendors/Orca_Wanhao_France/models/D12_300_PRO_M2_MONO_DUAL.json#0.4": {
+   "printer": "D12 300 PRO M2 MONO DUAL 0.4 nozzle",
+   "vendor": "Orca_Wanhao_France",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Wanhao-D12-300",
+    "filament": [
+     "YUMI PLA Bowden"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G31",
+    "save_last_file",
+    "SAVE_VARIABLE VARIABLE=was_interrupted VALUE=True",
+    "G21                                ; set metrics values",
+    "M104 S210               ; set extruder temperature",
+    "M140 S60           ; set bed temperature",
+    "G91                                ; set relative positioning mode",
+    "G28                                ; home",
+    "G90                                ; set absolute positioning mode",
+    "G1 X0 Y0 F3000                      ; park head",
+    "M117                                ; Purge extrudeur",
+    "G92 E0                             ; Reset extrudeur",
+    "M109 S210                         ; set and wait extruder temperature",
+    "M190 S60            ; set and wait bed temperature",
+    "BED_MESH_CALIBRATE ADAPTIVE=1 ADAPTIVE_MARGIN=5 ; adaptive bed leveling",
+    "",
+    "G1 Z1.0 F3000                      ; Prépare la buse à une petite hauteur",
+    "M83                                ; Positionnement relatif pour l'extrudeur",
+    "",
+    "; Purge longue à l'avant du plateau (Y=0), centrée",
+    "G1 X130 Y0 Z0.3 F5000     ; Début ligne 1",
+    "G1 X170 Y0 Z0.3 F750 E24  ; Ligne 1 (2x plus longue)",
+    "M73 P0 R16",
+    "G1 X130 Y1 Z0.3 F5000     ; Légère montée et retour",
+    "G1 X170 Y1 Z0.3 F750 E24  ; Ligne 2",
+    "",
+    "G1 E-5 F1800                                     ; Rétraction",
+    "M82                                              ; Positionnement absolu pour l'extrudeur",
+    "G92 E0                                           ; Reset extrusion",
+    "G1 Z1.0 F3000                                    ; Légère montée",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "; Wanhao D12-230 Default End Gcode",
+    "G91                     ; Mode déplacement relatif",
+    "G1 E-2 F300             ; Retrait léger du filament pour éviter le suintement",
+    "G1 Z10 F1200             ; Monte la tête de 10 mm",
+    "G90                     ; Retour en position absolue",
+    "G1 X0 Y200 F3000         ; Déplace la tête vers l'arrière pour dégager la pièce",
+    "M104 S0                  ; Éteint la chauffe de la buse",
+    "M140 S0                  ; Éteint la chauffe du plateau",
+    "M107                     ; Arrête tous les ventilateurs",
+    "M106 S0 P3               ; Arrête le ventilateur de la carte mère",
+    "M106 S0 P2               ; Arrête le ventilateur auxiliaire",
+    "M84 X Y E                ; Désactive les moteurs des axes X, Y et de l'extrudeur",
+    "SET_VELOCITY_LIMIT ACCEL=2000 ACCEL_TO_DECEL=1000",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "9682c3d134f1028d571618b974751ab9cb53a28eb336f2a01e13dbf7de6d20de",
+    "end": "7624cc34316ab93fcaa9775e72ab1849da8bc83c016df86669702465f0f72f70"
+   }
+  },
+  "vendors/Orca_Wanhao_France/models/D12_300_PRO_M2_MONO_DUAL_PoopTool.json#0.4": {
+   "printer": "D12 300 PRO M2 MONO DUAL PoopTool 0.4 nozzle",
+   "vendor": "Orca_Wanhao_France",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Wanhao-D12-300 PoopTool",
+    "filament": [
+     "YUMI PLA Bowden"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G31",
+    "save_last_file",
+    "SAVE_VARIABLE VARIABLE=was_interrupted VALUE=True",
+    "G21                                ; set metrics values",
+    "M104 S210               ; set extruder temperature",
+    "M140 S60           ; set bed temperature",
+    "G91                                ; set relative positioning mode",
+    "G28                                ; home",
+    "G90                                ; set absolute positioning mode",
+    "G1 X0 Y0 F3000                      ; park head",
+    "M117                                ; Purge extrudeur",
+    "G92 E0                             ; Reset extrudeur",
+    "M109 S210                         ; set and wait extruder temperature",
+    "M190 S60            ; set and wait bed temperature",
+    "BED_MESH_CALIBRATE ADAPTIVE=1 ADAPTIVE_MARGIN=5 ; adaptive bed leveling",
+    "",
+    "G1 Z1.0 F3000                      ; Prépare la buse à une petite hauteur",
+    "M83                                ; Positionnement relatif pour l'extrudeur",
+    "",
+    "; Purge longue à l'avant du plateau (Y=0), centrée",
+    "G1 X135 Y0 Z0.3 F5000     ; Début ligne 1",
+    "G1 X175 Y0 Z0.3 F750 E24  ; Ligne 1 (2x plus longue)",
+    "M73 P0 R16",
+    "G1 X135 Y1 Z0.3 F5000     ; Légère montée et retour",
+    "G1 X175 Y1 Z0.3 F750 E24  ; Ligne 2",
+    "",
+    "G1 E-5 F1800                                     ; Rétraction",
+    "M82                                              ; Positionnement absolu pour l'extrudeur",
+    "G92 E0                                           ; Reset extrusion",
+    "G1 Z1.0 F3000                                    ; Légère montée",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "; Wanhao D12-230 Default End Gcode",
+    "G91                     ; Mode déplacement relatif",
+    "G1 E-2 F300             ; Retrait léger du filament pour éviter le suintement",
+    "G1 Z10 F1200             ; Monte la tête de 10 mm",
+    "G90                     ; Retour en position absolue",
+    "G1 X0 Y200 F3000         ; Déplace la tête vers l'arrière pour dégager la pièce",
+    "M104 S0                  ; Éteint la chauffe de la buse",
+    "M140 S0                  ; Éteint la chauffe du plateau",
+    "M107                     ; Arrête tous les ventilateurs",
+    "M106 S0 P3               ; Arrête le ventilateur de la carte mère",
+    "M106 S0 P2               ; Arrête le ventilateur auxiliaire",
+    "M84 X Y E                ; Désactive les moteurs des axes X, Y et de l'extrudeur",
+    "SET_VELOCITY_LIMIT ACCEL=2000 ACCEL_TO_DECEL=1000",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "9682c3d134f1028d571618b974751ab9cb53a28eb336f2a01e13dbf7de6d20de",
+    "end": "7624cc34316ab93fcaa9775e72ab1849da8bc83c016df86669702465f0f72f70"
+   }
+  },
+  "vendors/Orca_Wanhao_France/models/D12_300_PRO_SMARTPAD_DIRECT.json#0.4": {
+   "printer": "D12 300 PRO SMARTPAD DIRECT 0.4 nozzle",
+   "vendor": "Orca_Wanhao_France",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Wanhao-D12-300",
+    "filament": [
+     "YUMI PLA Direct Drive"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G31",
+    "save_last_file",
+    "SAVE_VARIABLE VARIABLE=was_interrupted VALUE=True",
+    "G21                                ; set metrics values",
+    "M104 S210               ; set extruder temperature",
+    "M140 S60           ; set bed temperature",
+    "G91                                ; set relative positioning mode",
+    "G28                                ; home",
+    "G90                                ; set absolute positioning mode",
+    "G1 X0 Y0 F3000                      ; park head",
+    "M117                                ; Purge extrudeur",
+    "G92 E0                             ; Reset extrudeur",
+    "M109 S210                         ; set and wait extruder temperature",
+    "M190 S60            ; set and wait bed temperature",
+    "BED_MESH_CALIBRATE ADAPTIVE=1 ADAPTIVE_MARGIN=5 ; adaptive bed leveling",
+    "",
+    "G1 Z1.0 F3000                      ; Prépare la buse à une petite hauteur",
+    "M83                                ; Positionnement relatif pour l'extrudeur",
+    "",
+    "; Purge longue à l'avant du plateau (Y=0), centrée",
+    "G1 X130 Y0 Z0.3 F5000     ; Début ligne 1",
+    "G1 X170 Y0 Z0.3 F750 E24  ; Ligne 1 (2x plus longue)",
+    "G1 X130 Y1 Z0.3 F5000     ; Légère montée et retour",
+    "G1 X170 Y1 Z0.3 F750 E24  ; Ligne 2",
+    "",
+    "G1 E-5 F1800                                     ; Rétraction",
+    "M82                                              ; Positionnement absolu pour l'extrudeur",
+    "G92 E0                                           ; Reset extrusion",
+    "G1 Z1.0 F3000                                    ; Légère montée",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.02; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "; Wanhao D12-230 Default End Gcode",
+    "G91                     ; Mode déplacement relatif",
+    "G1 E-2 F300             ; Retrait léger du filament pour éviter le suintement",
+    "G1 Z10 F1200             ; Monte la tête de 10 mm",
+    "G90                     ; Retour en position absolue",
+    "G1 X0 Y200 F3000         ; Déplace la tête vers l'arrière pour dégager la pièce",
+    "M104 S0                  ; Éteint la chauffe de la buse",
+    "M140 S0                  ; Éteint la chauffe du plateau",
+    "M107                     ; Arrête tous les ventilateurs",
+    "M106 S0 P3               ; Arrête le ventilateur de la carte mère",
+    "M106 S0 P2               ; Arrête le ventilateur auxiliaire",
+    "M84 X Y E                ; Désactive les moteurs des axes X, Y et de l'extrudeur",
+    "SET_VELOCITY_LIMIT ACCEL=2000 ACCEL_TO_DECEL=1000",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "9682c3d134f1028d571618b974751ab9cb53a28eb336f2a01e13dbf7de6d20de",
+    "end": "7624cc34316ab93fcaa9775e72ab1849da8bc83c016df86669702465f0f72f70"
+   }
+  },
+  "vendors/Orca_Wanhao_France/models/D12_300_PRO_SMARTPAD_MONO_DUAL.json#0.4": {
+   "printer": "D12 300 PRO SMARTPAD MONO DUAL 0.4 nozzle",
+   "vendor": "Orca_Wanhao_France",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Wanhao-D12-300",
+    "filament": [
+     "YUMI PLA Bowden"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G31",
+    "save_last_file",
+    "SAVE_VARIABLE VARIABLE=was_interrupted VALUE=True",
+    "G21                                ; set metrics values",
+    "M104 S210               ; set extruder temperature",
+    "M140 S60           ; set bed temperature",
+    "G91                                ; set relative positioning mode",
+    "G28                                ; home",
+    "G90                                ; set absolute positioning mode",
+    "G1 X0 Y0 F3000                      ; park head",
+    "M117                                ; Purge extrudeur",
+    "G92 E0                             ; Reset extrudeur",
+    "M109 S210                         ; set and wait extruder temperature",
+    "M190 S60            ; set and wait bed temperature",
+    "BED_MESH_CALIBRATE ADAPTIVE=1 ADAPTIVE_MARGIN=5 ; adaptive bed leveling",
+    "",
+    "G1 Z1.0 F3000                      ; Prépare la buse à une petite hauteur",
+    "M83                                ; Positionnement relatif pour l'extrudeur",
+    "",
+    "; Purge longue à l'avant du plateau (Y=0), centrée",
+    "G1 X130 Y0 Z0.3 F5000     ; Début ligne 1",
+    "G1 X170 Y0 Z0.3 F750 E24  ; Ligne 1 (2x plus longue)",
+    "G1 X130 Y1 Z0.3 F5000     ; Légère montée et retour",
+    "G1 X170 Y1 Z0.3 F750 E24  ; Ligne 2",
+    "",
+    "G1 E-5 F1800                                     ; Rétraction",
+    "M82                                              ; Positionnement absolu pour l'extrudeur",
+    "G92 E0                                           ; Reset extrusion",
+    "G1 Z1.0 F3000                                    ; Légère montée",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "; Wanhao D12-230 Default End Gcode",
+    "G91                     ; Mode déplacement relatif",
+    "G1 E-2 F300             ; Retrait léger du filament pour éviter le suintement",
+    "G1 Z10 F1200             ; Monte la tête de 10 mm",
+    "G90                     ; Retour en position absolue",
+    "G1 X0 Y200 F3000         ; Déplace la tête vers l'arrière pour dégager la pièce",
+    "M104 S0                  ; Éteint la chauffe de la buse",
+    "M140 S0                  ; Éteint la chauffe du plateau",
+    "M107                     ; Arrête tous les ventilateurs",
+    "M106 S0 P3               ; Arrête le ventilateur de la carte mère",
+    "M106 S0 P2               ; Arrête le ventilateur auxiliaire",
+    "M84 X Y E                ; Désactive les moteurs des axes X, Y et de l'extrudeur",
+    "SET_VELOCITY_LIMIT ACCEL=2000 ACCEL_TO_DECEL=1000",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "9682c3d134f1028d571618b974751ab9cb53a28eb336f2a01e13dbf7de6d20de",
+    "end": "7624cc34316ab93fcaa9775e72ab1849da8bc83c016df86669702465f0f72f70"
+   }
+  },
+  "vendors/Orca_Wanhao_France/models/D12_300_PRO_SMARTPAD_MONO_DUAL_PoopTool.json#0.4": {
+   "printer": "D12 300 PRO SMARTPAD MONO DUAL PoopTool 0.4 nozzle",
+   "vendor": "Orca_Wanhao_France",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Wanhao-D12-300 PoopTool",
+    "filament": [
+     "YUMI PLA Bowden"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G31",
+    "save_last_file",
+    "SAVE_VARIABLE VARIABLE=was_interrupted VALUE=True",
+    "G21                                ; set metrics values",
+    "M104 S210               ; set extruder temperature",
+    "M140 S60           ; set bed temperature",
+    "G91                                ; set relative positioning mode",
+    "G28                                ; home",
+    "G90                                ; set absolute positioning mode",
+    "G1 X0 Y0 F3000                      ; park head",
+    "M117                                ; Purge extrudeur",
+    "G92 E0                             ; Reset extrudeur",
+    "M109 S210                         ; set and wait extruder temperature",
+    "M190 S60            ; set and wait bed temperature",
+    "BED_MESH_CALIBRATE ADAPTIVE=1 ADAPTIVE_MARGIN=5 ; adaptive bed leveling",
+    "",
+    "G1 Z1.0 F3000                      ; Prépare la buse à une petite hauteur",
+    "M83                                ; Positionnement relatif pour l'extrudeur",
+    "",
+    "; Purge longue à l'avant du plateau (Y=0), centrée",
+    "G1 X135 Y0 Z0.3 F5000     ; Début ligne 1",
+    "G1 X175 Y0 Z0.3 F750 E24  ; Ligne 1 (2x plus longue)",
+    "G1 X135 Y1 Z0.3 F5000     ; Légère montée et retour",
+    "G1 X175 Y1 Z0.3 F750 E24  ; Ligne 2",
+    "",
+    "G1 E-5 F1800                                     ; Rétraction",
+    "M82                                              ; Positionnement absolu pour l'extrudeur",
+    "G92 E0                                           ; Reset extrusion",
+    "G1 Z1.0 F3000                                    ; Légère montée",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "; Wanhao D12-230 Default End Gcode",
+    "G91                     ; Mode déplacement relatif",
+    "G1 E-2 F300             ; Retrait léger du filament pour éviter le suintement",
+    "G1 Z10 F1200             ; Monte la tête de 10 mm",
+    "G90                     ; Retour en position absolue",
+    "G1 X0 Y200 F3000         ; Déplace la tête vers l'arrière pour dégager la pièce",
+    "M104 S0                  ; Éteint la chauffe de la buse",
+    "M140 S0                  ; Éteint la chauffe du plateau",
+    "M107                     ; Arrête tous les ventilateurs",
+    "M106 S0 P3               ; Arrête le ventilateur de la carte mère",
+    "M106 S0 P2               ; Arrête le ventilateur auxiliaire",
+    "M84 X Y E                ; Désactive les moteurs des axes X, Y et de l'extrudeur",
+    "SET_VELOCITY_LIMIT ACCEL=2000 ACCEL_TO_DECEL=1000",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "9682c3d134f1028d571618b974751ab9cb53a28eb336f2a01e13dbf7de6d20de",
+    "end": "7624cc34316ab93fcaa9775e72ab1849da8bc83c016df86669702465f0f72f70"
+   }
+  },
+  "vendors/Orca_Wanhao_France/models/D12_500_PRO_M2_MONO_DUAL.json#0.4": {
+   "printer": "D12 500 PRO M2 MONO DUAL 0.4 nozzle",
+   "vendor": "Orca_Wanhao_France",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Wanhao-D12-500",
+    "filament": [
+     "YUMI PLA Bowden"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G31",
+    "save_last_file",
+    "SAVE_VARIABLE VARIABLE=was_interrupted VALUE=True",
+    "G21                                ; set metrics values",
+    "M104 S210               ; set extruder temperature",
+    "M140 S60           ; set bed temperature",
+    "G91                                ; set relative positioning mode",
+    "G28                                ; home",
+    "G90                                ; set absolute positioning mode",
+    "G1 X0 Y0 F3000                      ; park head",
+    "M117                                ; Purge extrudeur",
+    "G92 E0                             ; Reset extrudeur",
+    "M109 S210                         ; set and wait extruder temperature",
+    "M190 S60            ; set and wait bed temperature",
+    "BED_MESH_CALIBRATE ADAPTIVE=1 ADAPTIVE_MARGIN=5 ; adaptive bed leveling",
+    "",
+    "G1 Z1.0 F3000                      ; Prépare la buse à une petite hauteur",
+    "M83                                ; Positionnement relatif pour l'extrudeur",
+    "",
+    "; Purge longue à l'avant du plateau (Y=0), centrée",
+    "G1 X230 Y0 Z0.3 F5000     ; Début ligne 1",
+    "G1 X270 Y0 Z0.3 F750 E24  ; Ligne 1 (2x plus longue)",
+    "G1 X230 Y1 Z0.3 F5000     ; Légère montée et retour",
+    "G1 X270 Y1 Z0.3 F750 E24  ; Ligne 2",
+    "",
+    "G1 E-5 F1800                                     ; Rétraction",
+    "M82                                              ; Positionnement absolu pour l'extrudeur",
+    "G92 E0                                           ; Reset extrusion",
+    "G1 Z1.0 F3000                                    ; Légère montée",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "; Wanhao D12-230 Default End Gcode",
+    "G91                     ; Mode déplacement relatif",
+    "G1 E-2 F300             ; Retrait léger du filament pour éviter le suintement",
+    "G1 Z10 F1200             ; Monte la tête de 10 mm",
+    "G90                     ; Retour en position absolue",
+    "G1 X0 Y200 F3000         ; Déplace la tête vers l'arrière pour dégager la pièce",
+    "M104 S0                  ; Éteint la chauffe de la buse",
+    "M140 S0                  ; Éteint la chauffe du plateau",
+    "M107                     ; Arrête tous les ventilateurs",
+    "M106 S0 P3               ; Arrête le ventilateur de la carte mère",
+    "M106 S0 P2               ; Arrête le ventilateur auxiliaire",
+    "M84 X Y E                ; Désactive les moteurs des axes X, Y et de l'extrudeur",
+    "SET_VELOCITY_LIMIT ACCEL=2000 ACCEL_TO_DECEL=1000",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "9682c3d134f1028d571618b974751ab9cb53a28eb336f2a01e13dbf7de6d20de",
+    "end": "7624cc34316ab93fcaa9775e72ab1849da8bc83c016df86669702465f0f72f70"
+   }
+  },
+  "vendors/Orca_Wanhao_France/models/D12_500_PRO_M2_MONO_DUAL_PoopTool.json#0.4": {
+   "printer": "D12 500 PRO M2 MONO DUAL PoopTool 0.4 nozzle",
+   "vendor": "Orca_Wanhao_France",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Wanhao-D12-500 PoopTool",
+    "filament": [
+     "YUMI PLA Bowden"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G31",
+    "save_last_file",
+    "SAVE_VARIABLE VARIABLE=was_interrupted VALUE=True",
+    "G21                                ; set metrics values",
+    "M104 S210               ; set extruder temperature",
+    "M140 S60           ; set bed temperature",
+    "G91                                ; set relative positioning mode",
+    "G28                                ; home",
+    "G90                                ; set absolute positioning mode",
+    "G1 X0 Y0 F3000                      ; park head",
+    "M117                                ; Purge extrudeur",
+    "G92 E0                             ; Reset extrudeur",
+    "M109 S210                         ; set and wait extruder temperature",
+    "M190 S60            ; set and wait bed temperature",
+    "BED_MESH_CALIBRATE ADAPTIVE=1 ADAPTIVE_MARGIN=5 ; adaptive bed leveling",
+    "",
+    "G1 Z1.0 F3000                      ; Prépare la buse à une petite hauteur",
+    "M83                                ; Positionnement relatif pour l'extrudeur",
+    "",
+    "; Purge longue à l'avant du plateau (Y=0), centrée",
+    "G1 X235 Y0 Z0.3 F5000     ; Début ligne 1",
+    "G1 X275 Y0 Z0.3 F750 E24  ; Ligne 1 (2x plus longue)",
+    "G1 X235 Y1 Z0.3 F5000     ; Légère montée et retour",
+    "G1 X275 Y1 Z0.3 F750 E24  ; Ligne 2",
+    "",
+    "G1 E-5 F1800                                     ; Rétraction",
+    "M82                                              ; Positionnement absolu pour l'extrudeur",
+    "G92 E0                                           ; Reset extrusion",
+    "G1 Z1.0 F3000                                    ; Légère montée",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "; Wanhao D12-230 Default End Gcode",
+    "G91                     ; Mode déplacement relatif",
+    "G1 E-2 F300             ; Retrait léger du filament pour éviter le suintement",
+    "G1 Z10 F1200             ; Monte la tête de 10 mm",
+    "G90                     ; Retour en position absolue",
+    "G1 X0 Y200 F3000         ; Déplace la tête vers l'arrière pour dégager la pièce",
+    "M104 S0                  ; Éteint la chauffe de la buse",
+    "M140 S0                  ; Éteint la chauffe du plateau",
+    "M107                     ; Arrête tous les ventilateurs",
+    "M106 S0 P3               ; Arrête le ventilateur de la carte mère",
+    "M106 S0 P2               ; Arrête le ventilateur auxiliaire",
+    "M84 X Y E                ; Désactive les moteurs des axes X, Y et de l'extrudeur",
+    "SET_VELOCITY_LIMIT ACCEL=2000 ACCEL_TO_DECEL=1000",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "9682c3d134f1028d571618b974751ab9cb53a28eb336f2a01e13dbf7de6d20de",
+    "end": "7624cc34316ab93fcaa9775e72ab1849da8bc83c016df86669702465f0f72f70"
+   }
+  },
+  "vendors/Orca_Wanhao_France/models/D12_500_PRO_SMARTPAD_DIRECT.json#0.4": {
+   "printer": "D12 500 PRO M2 DIRECT 0.4 nozzle",
+   "vendor": "Orca_Wanhao_France",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Wanhao-D12-500",
+    "filament": [
+     "YUMI PLA Direct Drive"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G31",
+    "save_last_file",
+    "SAVE_VARIABLE VARIABLE=was_interrupted VALUE=True",
+    "G21                                ; set metrics values",
+    "M104 S210               ; set extruder temperature",
+    "M140 S60           ; set bed temperature",
+    "G91                                ; set relative positioning mode",
+    "G28                                ; home",
+    "G90                                ; set absolute positioning mode",
+    "G1 X0 Y0 F3000                      ; park head",
+    "M117                                ; Purge extrudeur",
+    "G92 E0                             ; Reset extrudeur",
+    "M109 S210                         ; set and wait extruder temperature",
+    "M190 S60            ; set and wait bed temperature",
+    "BED_MESH_CALIBRATE ADAPTIVE=1 ADAPTIVE_MARGIN=5 ; adaptive bed leveling",
+    "",
+    "G1 Z1.0 F3000                      ; Prépare la buse à une petite hauteur",
+    "M83                                ; Positionnement relatif pour l'extrudeur",
+    "",
+    "; Purge longue à l'avant du plateau (Y=0), centrée",
+    "G1 X230 Y0 Z0.3 F5000     ; Début ligne 1",
+    "G1 X270 Y0 Z0.3 F750 E24  ; Ligne 1 (2x plus longue)",
+    "G1 X230 Y1 Z0.3 F5000     ; Légère montée et retour",
+    "G1 X270 Y1 Z0.3 F750 E24  ; Ligne 2",
+    "",
+    "G1 E-5 F1800                                     ; Rétraction",
+    "M82                                              ; Positionnement absolu pour l'extrudeur",
+    "G92 E0                                           ; Reset extrusion",
+    "G1 Z1.0 F3000                                    ; Légère montée",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M900 K0.02; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "; Wanhao D12-230 Default End Gcode",
+    "G91                     ; Mode déplacement relatif",
+    "G1 E-2 F300             ; Retrait léger du filament pour éviter le suintement",
+    "G1 Z10 F1200             ; Monte la tête de 10 mm",
+    "G90                     ; Retour en position absolue",
+    "G1 X0 Y200 F3000         ; Déplace la tête vers l'arrière pour dégager la pièce",
+    "M104 S0                  ; Éteint la chauffe de la buse",
+    "M140 S0                  ; Éteint la chauffe du plateau",
+    "M107                     ; Arrête tous les ventilateurs",
+    "M106 S0 P3               ; Arrête le ventilateur de la carte mère",
+    "M106 S0 P2               ; Arrête le ventilateur auxiliaire",
+    "M84 X Y E                ; Désactive les moteurs des axes X, Y et de l'extrudeur",
+    "SET_VELOCITY_LIMIT ACCEL=2000 ACCEL_TO_DECEL=1000",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "9682c3d134f1028d571618b974751ab9cb53a28eb336f2a01e13dbf7de6d20de",
+    "end": "7624cc34316ab93fcaa9775e72ab1849da8bc83c016df86669702465f0f72f70"
+   }
+  },
+  "vendors/Orca_Wanhao_France/models/D12_500_PRO_SMARTPAD_DIRECT.json#D12 500 PRO SMARTPAD DIRECT 0.4 nozzle": {
+   "printer": "D12 500 PRO SMARTPAD DIRECT 0.4 nozzle",
+   "vendor": "Orca_Wanhao_France",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Wanhao-D12-500",
+    "filament": [
+     "YUMI PLA Direct Drive"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G31",
+    "save_last_file",
+    "SAVE_VARIABLE VARIABLE=was_interrupted VALUE=True",
+    "G21                                ; set metrics values",
+    "M104 S210               ; set extruder temperature",
+    "M140 S60           ; set bed temperature",
+    "G91                                ; set relative positioning mode",
+    "G28                                ; home",
+    "G90                                ; set absolute positioning mode",
+    "G1 X0 Y0 F3000                      ; park head",
+    "M117                                ; Purge extrudeur",
+    "G92 E0                             ; Reset extrudeur",
+    "M109 S210                         ; set and wait extruder temperature",
+    "M190 S60            ; set and wait bed temperature",
+    "BED_MESH_CALIBRATE ADAPTIVE=1 ADAPTIVE_MARGIN=5 ; adaptive bed leveling",
+    "",
+    "G1 Z1.0 F3000                      ; Prépare la buse à une petite hauteur",
+    "M83                                ; Positionnement relatif pour l'extrudeur",
+    "",
+    "; Purge longue à l'avant du plateau (Y=0), centrée",
+    "G1 X230 Y0 Z0.3 F5000     ; Début ligne 1",
+    "G1 X270 Y0 Z0.3 F750 E24  ; Ligne 1 (2x plus longue)",
+    "G1 X230 Y1 Z0.3 F5000     ; Légère montée et retour",
+    "G1 X270 Y1 Z0.3 F750 E24  ; Ligne 2",
+    "",
+    "G1 E-5 F1800                                     ; Rétraction",
+    "M82                                              ; Positionnement absolu pour l'extrudeur",
+    "G92 E0                                           ; Reset extrusion",
+    "G1 Z1.0 F3000                                    ; Légère montée",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.02; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "; Wanhao D12-230 Default End Gcode",
+    "G91                     ; Mode déplacement relatif",
+    "G1 E-2 F300             ; Retrait léger du filament pour éviter le suintement",
+    "G1 Z10 F1200             ; Monte la tête de 10 mm",
+    "G90                     ; Retour en position absolue",
+    "G1 X0 Y200 F3000         ; Déplace la tête vers l'arrière pour dégager la pièce",
+    "M104 S0                  ; Éteint la chauffe de la buse",
+    "M140 S0                  ; Éteint la chauffe du plateau",
+    "M107                     ; Arrête tous les ventilateurs",
+    "M106 S0 P3               ; Arrête le ventilateur de la carte mère",
+    "M106 S0 P2               ; Arrête le ventilateur auxiliaire",
+    "M84 X Y E                ; Désactive les moteurs des axes X, Y et de l'extrudeur",
+    "SET_VELOCITY_LIMIT ACCEL=2000 ACCEL_TO_DECEL=1000",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "9682c3d134f1028d571618b974751ab9cb53a28eb336f2a01e13dbf7de6d20de",
+    "end": "7624cc34316ab93fcaa9775e72ab1849da8bc83c016df86669702465f0f72f70"
+   }
+  },
+  "vendors/Orca_Wanhao_France/models/D12_500_PRO_SMARTPAD_MONO_DUAL.json#0.4": {
+   "printer": "D12 500 PRO SMARTPAD MONO DUAL 0.4 nozzle",
+   "vendor": "Orca_Wanhao_France",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Wanhao-D12-500",
+    "filament": [
+     "YUMI PLA Bowden"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G31",
+    "save_last_file",
+    "SAVE_VARIABLE VARIABLE=was_interrupted VALUE=True",
+    "G21                                ; set metrics values",
+    "M104 S210               ; set extruder temperature",
+    "M140 S60           ; set bed temperature",
+    "G91                                ; set relative positioning mode",
+    "G28                                ; home",
+    "G90                                ; set absolute positioning mode",
+    "G1 X0 Y0 F3000                      ; park head",
+    "M117                                ; Purge extrudeur",
+    "G92 E0                             ; Reset extrudeur",
+    "M109 S210                         ; set and wait extruder temperature",
+    "M190 S60            ; set and wait bed temperature",
+    "BED_MESH_CALIBRATE ADAPTIVE=1 ADAPTIVE_MARGIN=5 ; adaptive bed leveling",
+    "",
+    "G1 Z1.0 F3000                      ; Prépare la buse à une petite hauteur",
+    "M83                                ; Positionnement relatif pour l'extrudeur",
+    "",
+    "; Purge longue à l'avant du plateau (Y=0), centrée",
+    "G1 X230 Y0 Z0.3 F5000     ; Début ligne 1",
+    "G1 X270 Y0 Z0.3 F750 E24  ; Ligne 1 (2x plus longue)",
+    "G1 X230 Y1 Z0.3 F5000     ; Légère montée et retour",
+    "G1 X270 Y1 Z0.3 F750 E24  ; Ligne 2",
+    "",
+    "G1 E-5 F1800                                     ; Rétraction",
+    "M82                                              ; Positionnement absolu pour l'extrudeur",
+    "G92 E0                                           ; Reset extrusion",
+    "G1 Z1.0 F3000                                    ; Légère montée",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "; Wanhao D12-230 Default End Gcode",
+    "G91                     ; Mode déplacement relatif",
+    "G1 E-2 F300             ; Retrait léger du filament pour éviter le suintement",
+    "G1 Z10 F1200             ; Monte la tête de 10 mm",
+    "G90                     ; Retour en position absolue",
+    "G1 X0 Y200 F3000         ; Déplace la tête vers l'arrière pour dégager la pièce",
+    "M104 S0                  ; Éteint la chauffe de la buse",
+    "M140 S0                  ; Éteint la chauffe du plateau",
+    "M107                     ; Arrête tous les ventilateurs",
+    "M106 S0 P3               ; Arrête le ventilateur de la carte mère",
+    "M106 S0 P2               ; Arrête le ventilateur auxiliaire",
+    "M84 X Y E                ; Désactive les moteurs des axes X, Y et de l'extrudeur",
+    "SET_VELOCITY_LIMIT ACCEL=2000 ACCEL_TO_DECEL=1000",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "9682c3d134f1028d571618b974751ab9cb53a28eb336f2a01e13dbf7de6d20de",
+    "end": "7624cc34316ab93fcaa9775e72ab1849da8bc83c016df86669702465f0f72f70"
+   }
+  },
+  "vendors/Orca_Wanhao_France/models/D12_500_PRO_SMARTPAD_MONO_DUAL_PoopTool.json#0.4": {
+   "printer": "D12 500 PRO SMARTPAD MONO DUAL PoopTool 0.4 nozzle",
+   "vendor": "Orca_Wanhao_France",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Wanhao-D12-500 PoopTool",
+    "filament": [
+     "YUMI PLA Bowden"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G31",
+    "save_last_file",
+    "SAVE_VARIABLE VARIABLE=was_interrupted VALUE=True",
+    "G21                                ; set metrics values",
+    "M104 S210               ; set extruder temperature",
+    "M140 S60           ; set bed temperature",
+    "G91                                ; set relative positioning mode",
+    "G28                                ; home",
+    "G90                                ; set absolute positioning mode",
+    "G1 X0 Y0 F3000                      ; park head",
+    "M117                                ; Purge extrudeur",
+    "G92 E0                             ; Reset extrudeur",
+    "M109 S210                         ; set and wait extruder temperature",
+    "M190 S60            ; set and wait bed temperature",
+    "BED_MESH_CALIBRATE ADAPTIVE=1 ADAPTIVE_MARGIN=5 ; adaptive bed leveling",
+    "",
+    "G1 Z1.0 F3000                      ; Prépare la buse à une petite hauteur",
+    "M83                                ; Positionnement relatif pour l'extrudeur",
+    "",
+    "; Purge longue à l'avant du plateau (Y=0), centrée",
+    "G1 X235 Y0 Z0.3 F5000     ; Début ligne 1",
+    "G1 X275 Y0 Z0.3 F750 E24  ; Ligne 1 (2x plus longue)",
+    "G1 X235 Y1 Z0.3 F5000     ; Légère montée et retour",
+    "G1 X275 Y1 Z0.3 F750 E24  ; Ligne 2",
+    "",
+    "G1 E-5 F1800                                     ; Rétraction",
+    "M82                                              ; Positionnement absolu pour l'extrudeur",
+    "G92 E0                                           ; Reset extrusion",
+    "G1 Z1.0 F3000                                    ; Légère montée",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "; Wanhao D12-230 Default End Gcode",
+    "G91                     ; Mode déplacement relatif",
+    "G1 E-2 F300             ; Retrait léger du filament pour éviter le suintement",
+    "G1 Z10 F1200             ; Monte la tête de 10 mm",
+    "G90                     ; Retour en position absolue",
+    "G1 X0 Y200 F3000         ; Déplace la tête vers l'arrière pour dégager la pièce",
+    "M104 S0                  ; Éteint la chauffe de la buse",
+    "M140 S0                  ; Éteint la chauffe du plateau",
+    "M107                     ; Arrête tous les ventilateurs",
+    "M106 S0 P3               ; Arrête le ventilateur de la carte mère",
+    "M106 S0 P2               ; Arrête le ventilateur auxiliaire",
+    "M84 X Y E                ; Désactive les moteurs des axes X, Y et de l'extrudeur",
+    "SET_VELOCITY_LIMIT ACCEL=2000 ACCEL_TO_DECEL=1000",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "9682c3d134f1028d571618b974751ab9cb53a28eb336f2a01e13dbf7de6d20de",
+    "end": "7624cc34316ab93fcaa9775e72ab1849da8bc83c016df86669702465f0f72f70"
+   }
+  }
+ }
+}

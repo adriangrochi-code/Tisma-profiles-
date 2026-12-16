@@ -1,0 +1,20 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Cocoon_Create/models/Cocoon_Create.json#0.4": {
+   "printer": "Cocoon Create 0.4 nozzle",
+   "vendor": "Cura_Cocoon_Create",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Cocoon_Create/models/Cocoon_Create_ModelMaker.json#0.4": {
+   "printer": "Cocoon Create ModelMaker 0.4 nozzle",
+   "vendor": "Cura_Cocoon_Create",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Cocoon_Create/models/Cocoon_Create_Touch.json#0.4": {
+   "printer": "Cocoon Create Touch 0.4 nozzle",
+   "vendor": "Cura_Cocoon_Create",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

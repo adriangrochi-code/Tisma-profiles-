@@ -1,0 +1,15 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_ATMAT_sp_z_o_o/models/Signal_XXL.json#0.4": {
+   "printer": "Signal XXL 0.4 nozzle",
+   "vendor": "Cura_ATMAT_sp_z_o_o",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_ATMAT_sp_z_o_o/models/Signal_XXXL.json#0.4": {
+   "printer": "Signal XXXL 0.4 nozzle",
+   "vendor": "Cura_ATMAT_sp_z_o_o",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

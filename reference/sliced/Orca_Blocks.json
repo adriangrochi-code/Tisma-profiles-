@@ -1,0 +1,493 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_Blocks/models/BLOCKS_Pro_S100.json#0.4": {
+   "printer": "BLOCKS Pro S100 0.4 nozzle",
+   "vendor": "Orca_Blocks",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard 0.4 nozzle @Blocks_Pro_S100",
+    "filament": [
+     "Blocks PLA @Blocks_Pro_S100"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "PRINT_START EXTRUDER=210 BED=50",
+    "M106 P3 S255",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "M400",
+    "PRINT_END",
+    "M106 P3 S204",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "c7d28c8e2381a222754cb27e5c72fca2dfd9d9d9d0138a2315bf99d522345510",
+    "end": "dca27c896c59ac1b2ba7e2b8abca9a3b24c49ecfe31ce23aa2b6b1f32375959b"
+   }
+  },
+  "vendors/Orca_Blocks/models/BLOCKS_Pro_S100.json#0.6": {
+   "printer": "BLOCKS Pro S100 0.6 nozzle",
+   "vendor": "Orca_Blocks",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Standard 0.6 nozzle @Blocks_Pro_S100",
+    "filament": [
+     "Blocks PLA @Blocks_Pro_S100"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "PRINT_START EXTRUDER=210 BED=50",
+    "M106 P3 S255",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "M400",
+    "PRINT_END",
+    "M106 P3 S204",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "c7d28c8e2381a222754cb27e5c72fca2dfd9d9d9d0138a2315bf99d522345510",
+    "end": "dca27c896c59ac1b2ba7e2b8abca9a3b24c49ecfe31ce23aa2b6b1f32375959b"
+   }
+  },
+  "vendors/Orca_Blocks/models/BLOCKS_Pro_S100.json#0.8": {
+   "printer": "BLOCKS Pro S100 0.8 nozzle",
+   "vendor": "Orca_Blocks",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm Standard 0.8 nozzle @Blocks_Pro_S100",
+    "filament": [
+     "Blocks PLA @Blocks_Pro_S100"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "PRINT_START EXTRUDER=210 BED=50",
+    "M106 P3 S255",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "M400",
+    "PRINT_END",
+    "M106 P3 S204",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "c7d28c8e2381a222754cb27e5c72fca2dfd9d9d9d0138a2315bf99d522345510",
+    "end": "dca27c896c59ac1b2ba7e2b8abca9a3b24c49ecfe31ce23aa2b6b1f32375959b"
+   }
+  },
+  "vendors/Orca_Blocks/models/BLOCKS_Pro_S100.json#1.0": {
+   "printer": "BLOCKS Pro S100 1.0 nozzle",
+   "vendor": "Orca_Blocks",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.50mm Standard 1.0 nozzle @Blocks_Pro_S100",
+    "filament": [
+     "Blocks PLA @Blocks_Pro_S100"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "PRINT_START EXTRUDER=210 BED=50",
+    "M106 P3 S255",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "M400",
+    "PRINT_END",
+    "M106 P3 S204",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "c7d28c8e2381a222754cb27e5c72fca2dfd9d9d9d0138a2315bf99d522345510",
+    "end": "dca27c896c59ac1b2ba7e2b8abca9a3b24c49ecfe31ce23aa2b6b1f32375959b"
+   }
+  },
+  "vendors/Orca_Blocks/models/BLOCKS_Pro_S100.json#1.2": {
+   "printer": "BLOCKS Pro S100 1.2 nozzle",
+   "vendor": "Orca_Blocks",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.60mm Standard 1.2 nozzle @Blocks_Pro_S100",
+    "filament": [
+     "Blocks PLA @Blocks_Pro_S100"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "PRINT_START EXTRUDER=210 BED=50",
+    "M106 P3 S255",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "M400",
+    "PRINT_END",
+    "M106 P3 S204",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "c7d28c8e2381a222754cb27e5c72fca2dfd9d9d9d0138a2315bf99d522345510",
+    "end": "dca27c896c59ac1b2ba7e2b8abca9a3b24c49ecfe31ce23aa2b6b1f32375959b"
+   }
+  },
+  "vendors/Orca_Blocks/models/BLOCKS_RD50_V2.json#0.4": {
+   "printer": "BLOCKS RD50 V2 0.4 nozzle",
+   "vendor": "Orca_Blocks",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard 0.4 nozzle @Blocks_RD50_V2",
+    "filament": [
+     "Blocks PLA @Blocks_RD50_V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "PRINT_START EXTRUDER=210 BED=50",
+    "M106 P3 S255",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "M400",
+    "PRINT_END",
+    "M106 P3 S204",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "c7d28c8e2381a222754cb27e5c72fca2dfd9d9d9d0138a2315bf99d522345510",
+    "end": "dca27c896c59ac1b2ba7e2b8abca9a3b24c49ecfe31ce23aa2b6b1f32375959b"
+   }
+  },
+  "vendors/Orca_Blocks/models/BLOCKS_RD50_V2.json#0.6": {
+   "printer": "BLOCKS RD50 V2 0.6 nozzle",
+   "vendor": "Orca_Blocks",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.26mm Standard 0.6 nozzle @Blocks_RD50_V2",
+    "filament": [
+     "Blocks PLA @Blocks_RD50_V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "PRINT_START EXTRUDER=210 BED=50",
+    "M106 P3 S255",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "M400",
+    "PRINT_END",
+    "M106 P3 S204",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "c7d28c8e2381a222754cb27e5c72fca2dfd9d9d9d0138a2315bf99d522345510",
+    "end": "dca27c896c59ac1b2ba7e2b8abca9a3b24c49ecfe31ce23aa2b6b1f32375959b"
+   }
+  },
+  "vendors/Orca_Blocks/models/BLOCKS_RD50_V2.json#0.8": {
+   "printer": "BLOCKS RD50 V2 0.8 nozzle",
+   "vendor": "Orca_Blocks",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.38mm Standard 0.8 nozzle @Blocks_RD50_V2",
+    "filament": [
+     "Blocks PLA @Blocks_RD50_V2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "PRINT_START EXTRUDER=210 BED=50",
+    "M106 P3 S255",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "M400",
+    "PRINT_END",
+    "M106 P3 S204",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "c7d28c8e2381a222754cb27e5c72fca2dfd9d9d9d0138a2315bf99d522345510",
+    "end": "dca27c896c59ac1b2ba7e2b8abca9a3b24c49ecfe31ce23aa2b6b1f32375959b"
+   }
+  },
+  "vendors/Orca_Blocks/models/BLOCKS_RF50.json#0.4": {
+   "printer": "BLOCKS RF50 0.4 nozzle",
+   "vendor": "Orca_Blocks",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard 0.4 nozzle @Blocks_RF50",
+    "filament": [
+     "Blocks PLA @Blocks_RF50"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "PRINT_START EXTRUDER=210 BED=50",
+    "M106 P3 S255",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "M400",
+    "PRINT_END",
+    "M106 P3 S204",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "c7d28c8e2381a222754cb27e5c72fca2dfd9d9d9d0138a2315bf99d522345510",
+    "end": "dca27c896c59ac1b2ba7e2b8abca9a3b24c49ecfe31ce23aa2b6b1f32375959b"
+   }
+  },
+  "vendors/Orca_Blocks/models/BLOCKS_RF50.json#0.6": {
+   "printer": "BLOCKS RF50 0.6 nozzle",
+   "vendor": "Orca_Blocks",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.26mm Standard 0.6 nozzle @Blocks_RF50",
+    "filament": [
+     "Blocks PLA @Blocks_RF50"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "PRINT_START EXTRUDER=210 BED=50",
+    ",SET_PRESSURE_ADVANCE ADVANCE=0.046",
+    "M106 P3 S255",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "M400",
+    "PRINT_END",
+    "M106 P3 S204",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "67daa2fdac73e2f678a47da82545d8cdbff22df49133f97a22d69b1db97da5af",
+    "end": "dca27c896c59ac1b2ba7e2b8abca9a3b24c49ecfe31ce23aa2b6b1f32375959b"
+   }
+  },
+  "vendors/Orca_Blocks/models/BLOCKS_RF50.json#0.8": {
+   "printer": "BLOCKS RF50 0.8 nozzle",
+   "vendor": "Orca_Blocks",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.38mm Standard 0.8 nozzle @Blocks_RF50",
+    "filament": [
+     "Blocks PLA @Blocks_RF50"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "PRINT_START EXTRUDER=210 BED=50",
+    "M106 P3 S255",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "M400",
+    "PRINT_END",
+    "M106 P3 S204",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "c7d28c8e2381a222754cb27e5c72fca2dfd9d9d9d0138a2315bf99d522345510",
+    "end": "dca27c896c59ac1b2ba7e2b8abca9a3b24c49ecfe31ce23aa2b6b1f32375959b"
+   }
+  }
+ }
+}

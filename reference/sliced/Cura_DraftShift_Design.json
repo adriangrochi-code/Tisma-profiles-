@@ -1,0 +1,20 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_DraftShift_Design/models/Voron2_StealthChanger_250.json#0.4": {
+   "printer": "Voron2 StealthChanger 250 0.4 nozzle",
+   "vendor": "Cura_DraftShift_Design",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_DraftShift_Design/models/Voron2_StealthChanger_300.json#0.4": {
+   "printer": "Voron2 StealthChanger 300 0.4 nozzle",
+   "vendor": "Cura_DraftShift_Design",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_DraftShift_Design/models/Voron2_StealthChanger_350.json#0.4": {
+   "printer": "Voron2 StealthChanger 350 0.4 nozzle",
+   "vendor": "Cura_DraftShift_Design",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_XYZprinting/models/XYZprinting_da_Vinci_1.0_Pro.json#0.4": {
+   "printer": "XYZprinting da Vinci 1.0 Pro 0.4 nozzle",
+   "vendor": "Cura_XYZprinting",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_XYZprinting/models/XYZprinting_da_Vinci_Jr._1.0A_Pro.json#0.4": {
+   "printer": "XYZprinting da Vinci Jr. 1.0A Pro 0.4 nozzle",
+   "vendor": "Cura_XYZprinting",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_XYZprinting/models/XYZprinting_da_Vinci_Jr._Pro_X+.json#0.4": {
+   "printer": "XYZprinting da Vinci Jr. Pro X+ 0.4 nozzle",
+   "vendor": "Cura_XYZprinting",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_XYZprinting/models/XYZprinting_da_Vinci_Jr._Pro_Xe+.json#0.4": {
+   "printer": "XYZprinting da Vinci Jr. Pro Xe+ 0.4 nozzle",
+   "vendor": "Cura_XYZprinting",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_XYZprinting/models/XYZprinting_da_Vinci_Jr._WiFi_Pro.json#0.4": {
+   "printer": "XYZprinting da Vinci Jr. WiFi Pro 0.4 nozzle",
+   "vendor": "Cura_XYZprinting",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_XYZprinting/models/XYZprinting_da_Vinci_Pro_EVO.json#0.4": {
+   "printer": "XYZprinting da Vinci Pro EVO 0.4 nozzle",
+   "vendor": "Cura_XYZprinting",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_XYZprinting/models/XYZprinting_da_Vinci_Super.json#0.4": {
+   "printer": "XYZprinting da Vinci Super 0.4 nozzle",
+   "vendor": "Cura_XYZprinting",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

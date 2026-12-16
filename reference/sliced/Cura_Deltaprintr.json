@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Deltaprintr/models/Delta_Go.json#0.4": {
+   "printer": "Delta Go 0.4 nozzle",
+   "vendor": "Cura_Deltaprintr",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

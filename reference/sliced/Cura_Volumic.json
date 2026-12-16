@@ -1,0 +1,35 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Volumic/models/Volumic_Stream20Pro_MK2.json#0.4": {
+   "printer": "Volumic Stream20Pro MK2 0.4 nozzle",
+   "vendor": "Cura_Volumic",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Volumic/models/Volumic_Stream30Pro_MK2.json#0.4": {
+   "printer": "Volumic Stream30Pro MK2 0.4 nozzle",
+   "vendor": "Cura_Volumic",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Volumic/models/Volumic_Stream30Pro_MK3.json#0.4": {
+   "printer": "Volumic Stream30Pro MK3 0.4 nozzle",
+   "vendor": "Cura_Volumic",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Volumic/models/Volumic_Stream30Ultra.json#0.4": {
+   "printer": "Volumic Stream30Ultra 0.4 nozzle",
+   "vendor": "Cura_Volumic",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Volumic/models/Volumic_Stream30Ultra_SC.json#0.4": {
+   "printer": "Volumic Stream30Ultra SC 0.4 nozzle",
+   "vendor": "Cura_Volumic",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Volumic/models/Volumic_Stream30Ultra_SC2.json#0.4": {
+   "printer": "Volumic Stream30Ultra SC2 0.4 nozzle",
+   "vendor": "Cura_Volumic",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

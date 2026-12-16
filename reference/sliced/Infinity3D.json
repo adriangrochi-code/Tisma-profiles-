@@ -1,0 +1,135 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Infinity3D/models/Infinity3D_DEV-200.json#0.4": {
+   "printer": "Infinity3D DEV-200",
+   "vendor": "Infinity3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm GOOD @Infinity3D_DEV_200",
+    "filament": [
+     "Generic PLA @Infinity3D"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "Start GCode begin",
+    "M140 S60 ;Start Warming Bed",
+    "M104 S210 ;Preheat",
+    "G28 ;home",
+    "G29 ;Auto Bed-level",
+    "G90 ;absolute positioning",
+    "G1 X-10 Y-10 F3000 ;Move to corner",
+    "M190 S60 ;Wait For Bed Temperature",
+    "M109 S210 ;Wait for Hotend Temperature",
+    "G92 E0 ;Zero set extruder position",
+    "G1 E3 F200 ;Feed filament to clear nozzle",
+    "G92 E0 ;Zero set extruder position",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    ";End GCode begin",
+    "M140 S0 ;Heated bed heater off",
+    "M104 S0 ;Extruder heater off",
+    "G90 ;absolute positioning",
+    "G92 E0 ;Retract the filament",
+    "G1 E-1 F300 ;retract the filament a bit before lifting the nozzle, to release some of the pressure",
+    "G1 Z240 E-1 F3000 ;move Z up a bit and retract filament even more",
+    "G1 X0 F3000 ;move X to min endstops, so the head is out of the way",
+    "G1 Y200 F3000 ;so the head is out of the way and Plate is moved forward",
+    "M84 ;stepper off",
+    "M107 ; fan off",
+    "M82 ; absolute extrusion",
+    ";End GCode end"
+   ],
+   "pack_templates_sha256": {
+    "start": "d4b06445137c42ef155e99949cc24632e425869bd69902a490616fe86e90a60a",
+    "end": "5b78c7b345f314136d2ee9a937ab6fd9755c2e7eaaac0c3cd946d6ec8fb6b5e9"
+   }
+  },
+  "vendors/Infinity3D/models/Infinity3D_DEV-350.json#0.4": {
+   "printer": "Infinity3D DEV-350",
+   "vendor": "Infinity3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm GOOD @Infinity3D_DEV_350",
+    "filament": [
+     "Generic PLA @Infinity3D"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,220x124",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "Start GCode begin",
+    "M140 S60 ;Start Warming Bed",
+    "M104 S210 ;Preheat",
+    "G28 ;home",
+    "G29 ;Auto Bed-level",
+    "G90 ;absolute positioning",
+    "G1 X-10 Y-10 F3000 ;Move to corner",
+    "M190 S60 ;Wait For Bed Temperature",
+    "M109 S210 ;Wait for Hotend Temperature",
+    "G92 E0 ;Zero set extruder position",
+    "G1 E3 F200 ;Feed filament to clear nozzle",
+    "G92 E0 ;Zero set extruder position",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    ";End GCode begin",
+    "M140 S0 ;Heated bed heater off",
+    "M104 S0 ;Extruder heater off",
+    "G90 ;absolute positioning",
+    "G92 E0 ;Retract the filament",
+    "G1 E-1 F300 ;retract the filament a bit before lifting the nozzle, to release some of the pressure",
+    "G1 Z350 E-1 F3000 ;move Z up a bit and retract filament even more",
+    "G1 X0 F3000 ;move X to min endstops, so the head is out of the way",
+    "G1 Y350 F3000 ;so the head is out of the way and Plate is moved forward",
+    "M84 ;stepper off",
+    "M107 ; fan off",
+    "M82 ; absolute extrusion",
+    ";End GCode end"
+   ],
+   "pack_templates_sha256": {
+    "start": "d4b06445137c42ef155e99949cc24632e425869bd69902a490616fe86e90a60a",
+    "end": "321d16fa8dbf57133edf381ad6388833b0f9b58474c259e129aae716e45eceb5"
+   }
+  }
+ }
+}

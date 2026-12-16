@@ -1,0 +1,905 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/HartSmartProducts/models/HSP1-I.json#0.4": {
+   "printer": "HSP1-I - 2x0.4mm Takoto",
+   "vendor": "HartSmartProducts",
+   "program": "PrusaSlicer",
+   "messages": [
+    "200 Micron Standard @HSP1 / Layer Line Engineering PLA @HSP1: Error while loading config from profiles:  | Material profile 'Layer Line Engineering PLA @HSP1' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "200 Micron Standard @HSP1",
+    "filament": [
+     "Generic PLA @HSP1"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "256x256/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "; Run nozzle diameter and filament check",
+    "M98 P{directories.system^\"/System Macros/Config Checks/nozzle_check.g\"} L0.4 ",
+    "M98 P{directories.system^\"/System Macros/Config Checks/filament_check.g\"} L\"PLA\" ",
+    "",
+    "; set extruder temp",
+    "M568 P0 S195 R140 A1",
+    "",
+    "",
+    "; Set and wait for bed temp",
+    "M190 S60",
+    "",
+    "; Home all axes",
+    "G28",
+    "",
+    "; Enable mesh compensation",
+    "M98 P{directories.system^\"/System Macros/Config Checks/load_heightmap.g\"}",
+    "",
+    "; Move to starting position",
+    "G0 H2 X{move.axes[0].min} Y50 F6000",
+    "",
+    "; Select first tool",
+    "T0",
+    "",
+    "; Move near start",
+    "G1 X311.186 Y306.186 Z2.2 F12000",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "",
+    "",
+    "",
+    "M572 D0 S0",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Stop the print",
+    "M0",
+    "",
+    ";NUM_LAYERS:100",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "c81e37fc58cb4c804a0f151095213d3994c591576447a2e04da3aed07fa50ed9",
+    "end": "f1dc95d102acbdd3b6d6adcd0136cfd71ac9796f79b59270e1b2824951614e4a"
+   }
+  },
+  "vendors/HartSmartProducts/models/HSP1-I.json#0.6": {
+   "printer": "HSP1-I - 2x0.6mm Takoto",
+   "vendor": "HartSmartProducts",
+   "program": "PrusaSlicer",
+   "messages": [
+    "300 Micron Standard @HSP1 / Layer Line Engineering PLA @HSP1: Error while loading config from profiles:  | Material profile 'Layer Line Engineering PLA @HSP1' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "300 Micron Standard @HSP1",
+    "filament": [
+     "Generic PLA @HSP1"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "256x256/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "; Run nozzle diameter and filament check",
+    "M98 P{directories.system^\"/System Macros/Config Checks/nozzle_check.g\"} L0.6 ",
+    "M98 P{directories.system^\"/System Macros/Config Checks/filament_check.g\"} L\"PLA\" ",
+    "",
+    "; set extruder temp",
+    "M568 P0 S195 R140 A1",
+    "",
+    "",
+    "; Set and wait for bed temp",
+    "M190 S60",
+    "",
+    "; Home all axes",
+    "G28",
+    "",
+    "; Enable mesh compensation",
+    "M98 P{directories.system^\"/System Macros/Config Checks/load_heightmap.g\"}",
+    "",
+    "; Move to starting position",
+    "G0 H2 X{move.axes[0].min} Y50 F6000",
+    "",
+    "; Select first tool",
+    "T0",
+    "",
+    "; Move near start",
+    "G1 X310.829 Y305.829 Z2.3 F12000",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "",
+    "",
+    "",
+    "M572 D0 S0.026",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Stop the print",
+    "M0",
+    "",
+    ";NUM_LAYERS:67",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "c81e37fc58cb4c804a0f151095213d3994c591576447a2e04da3aed07fa50ed9",
+    "end": "f1dc95d102acbdd3b6d6adcd0136cfd71ac9796f79b59270e1b2824951614e4a"
+   }
+  },
+  "vendors/HartSmartProducts/models/HSP1-I.json#0.8": {
+   "printer": "HSP1-I - 2x0.8mm Takoto",
+   "vendor": "HartSmartProducts",
+   "program": "PrusaSlicer",
+   "messages": [
+    "400 Micron Standard @HSP1 / Layer Line Engineering PLA @HSP1: Error while loading config from profiles:  | Material profile 'Layer Line Engineering PLA @HSP1' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "400 Micron Standard @HSP1",
+    "filament": [
+     "Generic PLA @HSP1"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "256x256/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "; Run nozzle diameter and filament check",
+    "M98 P{directories.system^\"/System Macros/Config Checks/nozzle_check.g\"} L0.8 ",
+    "M98 P{directories.system^\"/System Macros/Config Checks/filament_check.g\"} L\"PLA\" ",
+    "",
+    "; set extruder temp",
+    "M568 P0 S195 R140 A1",
+    "",
+    "",
+    "; Set and wait for bed temp",
+    "M190 S60",
+    "",
+    "; Home all axes",
+    "G28",
+    "",
+    "; Enable mesh compensation",
+    "M98 P{directories.system^\"/System Macros/Config Checks/load_heightmap.g\"}",
+    "",
+    "; Move to starting position",
+    "G0 H2 X{move.axes[0].min} Y50 F6000",
+    "",
+    "; Select first tool",
+    "T0",
+    "",
+    "; Move near start",
+    "G1 X310.432 Y305.432 Z2.4 F12000",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "",
+    "",
+    "",
+    "M572 D0 S0",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Stop the print",
+    "M0",
+    "",
+    ";NUM_LAYERS:50",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "c81e37fc58cb4c804a0f151095213d3994c591576447a2e04da3aed07fa50ed9",
+    "end": "f1dc95d102acbdd3b6d6adcd0136cfd71ac9796f79b59270e1b2824951614e4a"
+   }
+  },
+  "vendors/HartSmartProducts/models/HSP1-I.json#1.0": {
+   "printer": "HSP1-I - 2x1.0mm Takoto",
+   "vendor": "HartSmartProducts",
+   "program": "PrusaSlicer",
+   "messages": [
+    "500 Micron Standard @HSP1 / Layer Line Engineering PLA @HSP1: Error while loading config from profiles:  | Material profile 'Layer Line Engineering PLA @HSP1' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "500 Micron Standard @HSP1",
+    "filament": [
+     "Generic PLA @HSP1"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "256x256/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "; Run nozzle diameter and filament check",
+    "M98 P{directories.system^\"/System Macros/Config Checks/nozzle_check.g\"} L1 ",
+    "M98 P{directories.system^\"/System Macros/Config Checks/filament_check.g\"} L\"PLA\" ",
+    "",
+    "; set extruder temp",
+    "M568 P0 S195 R140 A1",
+    "",
+    "",
+    "; Set and wait for bed temp",
+    "M190 S60",
+    "",
+    "; Home all axes",
+    "G28",
+    "",
+    "; Enable mesh compensation",
+    "M98 P{directories.system^\"/System Macros/Config Checks/load_heightmap.g\"}",
+    "",
+    "; Move to starting position",
+    "G0 H2 X{move.axes[0].min} Y50 F6000",
+    "",
+    "; Select first tool",
+    "T0",
+    "",
+    "; Move near start",
+    "G1 X310.035 Y305.035 Z2.5 F12000",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "",
+    "",
+    "",
+    "M572 D0 S0",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Stop the print",
+    "M0",
+    "",
+    ";NUM_LAYERS:40",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "c81e37fc58cb4c804a0f151095213d3994c591576447a2e04da3aed07fa50ed9",
+    "end": "f1dc95d102acbdd3b6d6adcd0136cfd71ac9796f79b59270e1b2824951614e4a"
+   }
+  },
+  "vendors/HartSmartProducts/models/HSP1-I_Duplicator_Mode.json#0.4": {
+   "printer": "HSP1-I - 0.4mm Takoto Duplicator",
+   "vendor": "HartSmartProducts",
+   "program": "PrusaSlicer",
+   "messages": [
+    "200 Micron Standard Duplicator @HSP1 / Layer Line Engineering PLA @HSP1: Error while loading config from profiles:  | Material profile 'Layer Line Engineering PLA @HSP1' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "200 Micron Standard Duplicator @HSP1",
+    "filament": [
+     "Generic PLA @HSP1"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "256x256/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "; Run nozzle diameter and filament check",
+    "M98 P{directories.system^\"/System Macros/Config Checks/nozzle_check.g\"} L0.4 S0.4",
+    "M98 P{directories.system^\"/System Macros/Config Checks/filament_check.g\"} L\"PLA\" S\"PLA\"",
+    "",
+    "; set extruder temp",
+    "M568 P2 S195 R140 A1",
+    "",
+    "; Set and wait for bed temp",
+    "M190 S60",
+    "",
+    "; Home all axes",
+    "G28",
+    "",
+    "; Enable mesh compensation",
+    "G29 S1",
+    "",
+    "; Move to starting position",
+    "G0 H2 X{move.axes[0].min} Y50 F6000",
+    "",
+    "; Select duplicator \"tool\"",
+    "T2",
+    "",
+    "; Move near start",
+    "G1 X146.186 Y306.186 Z2.2 F12000",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "",
+    "",
+    "",
+    "M572 D0:1 S0",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Stop the print",
+    "M0",
+    "",
+    ";NUM_LAYERS:100",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "6c6c3ef8479b03c98748e57436ed3f36341c189192f440eb5fe7da9eb8266dbf",
+    "end": "f1dc95d102acbdd3b6d6adcd0136cfd71ac9796f79b59270e1b2824951614e4a"
+   }
+  },
+  "vendors/HartSmartProducts/models/HSP1-I_Duplicator_Mode.json#0.6": {
+   "printer": "HSP1-I - 0.6mm Takoto Duplicator",
+   "vendor": "HartSmartProducts",
+   "program": "PrusaSlicer",
+   "messages": [
+    "300 Micron Standard Duplicator @HSP1 / Layer Line Engineering PLA @HSP1: Error while loading config from profiles:  | Material profile 'Layer Line Engineering PLA @HSP1' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "300 Micron Standard Duplicator @HSP1",
+    "filament": [
+     "Generic PLA @HSP1"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "256x256/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "; Run nozzle diameter and filament check",
+    "M98 P{directories.system^\"/System Macros/Config Checks/nozzle_check.g\"} L0.6 S0.6",
+    "M98 P{directories.system^\"/System Macros/Config Checks/filament_check.g\"} L\"PLA\" S\"PLA\"",
+    "",
+    "; set extruder temp",
+    "M568 P2 S195 R140 A1",
+    "",
+    "; Set and wait for bed temp",
+    "M190 S60",
+    "",
+    "; Home all axes",
+    "G28",
+    "",
+    "; Enable mesh compensation",
+    "G29 S1",
+    "",
+    "; Move to starting position",
+    "G0 H2 X{move.axes[0].min} Y50 F6000",
+    "",
+    "; Select duplicator \"tool\"",
+    "T2",
+    "",
+    "; Move near start",
+    "G1 X145.829 Y305.829 Z2.3 F12000",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "",
+    "",
+    "",
+    "M572 D0:1 S0.026",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Stop the print",
+    "M0",
+    "",
+    ";NUM_LAYERS:67",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "6c6c3ef8479b03c98748e57436ed3f36341c189192f440eb5fe7da9eb8266dbf",
+    "end": "f1dc95d102acbdd3b6d6adcd0136cfd71ac9796f79b59270e1b2824951614e4a"
+   }
+  },
+  "vendors/HartSmartProducts/models/HSP1-I_Duplicator_Mode.json#0.8": {
+   "printer": "HSP1-I - 0.8mm Takoto Duplicator",
+   "vendor": "HartSmartProducts",
+   "program": "PrusaSlicer",
+   "messages": [
+    "400 Micron Standard Duplicator @HSP1 / Layer Line Engineering PLA @HSP1: Error while loading config from profiles:  | Material profile 'Layer Line Engineering PLA @HSP1' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "400 Micron Standard Duplicator @HSP1",
+    "filament": [
+     "Generic PLA @HSP1"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "256x256/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "; Run nozzle diameter and filament check",
+    "M98 P{directories.system^\"/System Macros/Config Checks/nozzle_check.g\"} L0.8 S0.8",
+    "M98 P{directories.system^\"/System Macros/Config Checks/filament_check.g\"} L\"PLA\" S\"PLA\"",
+    "",
+    "; set extruder temp",
+    "M568 P2 S195 R140 A1",
+    "",
+    "; Set and wait for bed temp",
+    "M190 S60",
+    "",
+    "; Home all axes",
+    "G28",
+    "",
+    "; Enable mesh compensation",
+    "G29 S1",
+    "",
+    "; Move to starting position",
+    "G0 H2 X{move.axes[0].min} Y50 F6000",
+    "",
+    "; Select duplicator \"tool\"",
+    "T2",
+    "",
+    "; Move near start",
+    "G1 X145.432 Y305.432 Z2.4 F12000",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "",
+    "",
+    "",
+    "M572 D0:1 S0",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Stop the print",
+    "M0",
+    "",
+    ";NUM_LAYERS:50",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "6c6c3ef8479b03c98748e57436ed3f36341c189192f440eb5fe7da9eb8266dbf",
+    "end": "f1dc95d102acbdd3b6d6adcd0136cfd71ac9796f79b59270e1b2824951614e4a"
+   }
+  },
+  "vendors/HartSmartProducts/models/HSP1-I_Duplicator_Mode.json#1.0": {
+   "printer": "HSP1-I - 1.0mm Takoto Duplicator",
+   "vendor": "HartSmartProducts",
+   "program": "PrusaSlicer",
+   "messages": [
+    "500 Micron Standard Duplicator @HSP1 / Layer Line Engineering PLA @HSP1: Error while loading config from profiles:  | Material profile 'Layer Line Engineering PLA @HSP1' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "500 Micron Standard Duplicator @HSP1",
+    "filament": [
+     "Generic PLA @HSP1"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "256x256/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "; Run nozzle diameter and filament check",
+    "M98 P{directories.system^\"/System Macros/Config Checks/nozzle_check.g\"} L1 S1",
+    "M98 P{directories.system^\"/System Macros/Config Checks/filament_check.g\"} L\"PLA\" S\"PLA\"",
+    "",
+    "; set extruder temp",
+    "M568 P2 S195 R140 A1",
+    "",
+    "; Set and wait for bed temp",
+    "M190 S60",
+    "",
+    "; Home all axes",
+    "G28",
+    "",
+    "; Enable mesh compensation",
+    "G29 S1",
+    "",
+    "; Move to starting position",
+    "G0 H2 X{move.axes[0].min} Y50 F6000",
+    "",
+    "; Select duplicator \"tool\"",
+    "T2",
+    "",
+    "; Move near start",
+    "G1 X145.035 Y305.035 Z2.5 F12000",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "",
+    "",
+    "",
+    "M572 D0:1 S0",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Stop the print",
+    "M0",
+    "",
+    ";NUM_LAYERS:40",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "6c6c3ef8479b03c98748e57436ed3f36341c189192f440eb5fe7da9eb8266dbf",
+    "end": "f1dc95d102acbdd3b6d6adcd0136cfd71ac9796f79b59270e1b2824951614e4a"
+   }
+  },
+  "vendors/HartSmartProducts/models/HSP1-I_Duplicator_Mode.json#HSP1-I - 0.4mm Takoto Mirror": {
+   "printer": "HSP1-I - 0.4mm Takoto Mirror",
+   "vendor": "HartSmartProducts",
+   "program": "PrusaSlicer",
+   "messages": [
+    "200 Micron Standard Duplicator @HSP1 / Layer Line Engineering PLA @HSP1: Error while loading config from profiles:  | Material profile 'Layer Line Engineering PLA @HSP1' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "200 Micron Standard Duplicator @HSP1",
+    "filament": [
+     "Generic PLA @HSP1"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "256x256/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "; Run nozzle diameter and filament check",
+    "M98 P{directories.system^\"/System Macros/Config Checks/nozzle_check.g\"} L0.4 S0.4",
+    "M98 P{directories.system^\"/System Macros/Config Checks/filament_check.g\"} L\"PLA\" S\"PLA\"",
+    "",
+    "; set extruder temp",
+    "M568 P3 S195 R140 A1",
+    "",
+    "; Set and wait for bed temp",
+    "M190 S60",
+    "",
+    "; Home all axes",
+    "G28",
+    "",
+    "; Enable mesh compensation",
+    "G29 S1",
+    "",
+    "; Move to starting position",
+    "G0 H2 X{move.axes[0].min} Y50 F6000",
+    "",
+    "; Select mirror \"tool\"",
+    "T3",
+    "",
+    "; Move near start",
+    "G1 X136.186 Y306.186 Z2.2 F12000",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "",
+    "",
+    "",
+    "M572 D0:1 S0",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Stop the print",
+    "M0",
+    "",
+    ";NUM_LAYERS:100",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "2ad3190c27ecd77eee6089fcd8f0b10f9cf0bdd9dc1175715615c4ddade2fdae",
+    "end": "f1dc95d102acbdd3b6d6adcd0136cfd71ac9796f79b59270e1b2824951614e4a"
+   }
+  },
+  "vendors/HartSmartProducts/models/HSP1-I_Duplicator_Mode.json#HSP1-I - 0.6mm Takoto Mirror": {
+   "printer": "HSP1-I - 0.6mm Takoto Mirror",
+   "vendor": "HartSmartProducts",
+   "program": "PrusaSlicer",
+   "messages": [
+    "300 Micron Standard Duplicator @HSP1 / Layer Line Engineering PLA @HSP1: Error while loading config from profiles:  | Material profile 'Layer Line Engineering PLA @HSP1' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "300 Micron Standard Duplicator @HSP1",
+    "filament": [
+     "Generic PLA @HSP1"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "256x256/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "; Run nozzle diameter and filament check",
+    "M98 P{directories.system^\"/System Macros/Config Checks/nozzle_check.g\"} L0.6 S0.6",
+    "M98 P{directories.system^\"/System Macros/Config Checks/filament_check.g\"} L\"PLA\" S\"PLA\"",
+    "",
+    "; set extruder temp",
+    "M568 P3 S195 R140 A1",
+    "",
+    "; Set and wait for bed temp",
+    "M190 S60",
+    "",
+    "; Home all axes",
+    "G28",
+    "",
+    "; Enable mesh compensation",
+    "G29 S1",
+    "",
+    "; Move to starting position",
+    "G0 H2 X{move.axes[0].min} Y50 F6000",
+    "",
+    "; Select mirror \"tool\"",
+    "T3",
+    "",
+    "; Move near start",
+    "G1 X135.829 Y305.829 Z2.3 F12000",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "",
+    "",
+    "",
+    "M572 D0:1 S0.026",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Stop the print",
+    "M0",
+    "",
+    ";NUM_LAYERS:67",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "2ad3190c27ecd77eee6089fcd8f0b10f9cf0bdd9dc1175715615c4ddade2fdae",
+    "end": "f1dc95d102acbdd3b6d6adcd0136cfd71ac9796f79b59270e1b2824951614e4a"
+   }
+  },
+  "vendors/HartSmartProducts/models/HSP1-I_Duplicator_Mode.json#HSP1-I - 0.8mm Takoto Mirror": {
+   "printer": "HSP1-I - 0.8mm Takoto Mirror",
+   "vendor": "HartSmartProducts",
+   "program": "PrusaSlicer",
+   "messages": [
+    "400 Micron Standard Duplicator @HSP1 / Layer Line Engineering PLA @HSP1: Error while loading config from profiles:  | Material profile 'Layer Line Engineering PLA @HSP1' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "400 Micron Standard Duplicator @HSP1",
+    "filament": [
+     "Generic PLA @HSP1"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "256x256/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "; Run nozzle diameter and filament check",
+    "M98 P{directories.system^\"/System Macros/Config Checks/nozzle_check.g\"} L0.8 S0.8",
+    "M98 P{directories.system^\"/System Macros/Config Checks/filament_check.g\"} L\"PLA\" S\"PLA\"",
+    "",
+    "; set extruder temp",
+    "M568 P3 S195 R140 A1",
+    "",
+    "; Set and wait for bed temp",
+    "M190 S60",
+    "",
+    "; Home all axes",
+    "G28",
+    "",
+    "; Enable mesh compensation",
+    "G29 S1",
+    "",
+    "; Move to starting position",
+    "G0 H2 X{move.axes[0].min} Y50 F6000",
+    "",
+    "; Select mirror \"tool\"",
+    "T3",
+    "",
+    "; Move near start",
+    "G1 X135.432 Y305.432 Z2.4 F12000",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "",
+    "",
+    "",
+    "M572 D0:1 S0",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Stop the print",
+    "M0",
+    "",
+    ";NUM_LAYERS:50",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "2ad3190c27ecd77eee6089fcd8f0b10f9cf0bdd9dc1175715615c4ddade2fdae",
+    "end": "f1dc95d102acbdd3b6d6adcd0136cfd71ac9796f79b59270e1b2824951614e4a"
+   }
+  },
+  "vendors/HartSmartProducts/models/HSP1-I_Duplicator_Mode.json#HSP1-I - 1.0mm Takoto Mirror": {
+   "printer": "HSP1-I - 1.0mm Takoto Mirror",
+   "vendor": "HartSmartProducts",
+   "program": "PrusaSlicer",
+   "messages": [
+    "500 Micron Standard Duplicator @HSP1 / Layer Line Engineering PLA @HSP1: Error while loading config from profiles:  | Material profile 'Layer Line Engineering PLA @HSP1' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "500 Micron Standard Duplicator @HSP1",
+    "filament": [
+     "Generic PLA @HSP1"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "256x256/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "; Run nozzle diameter and filament check",
+    "M98 P{directories.system^\"/System Macros/Config Checks/nozzle_check.g\"} L1 S1",
+    "M98 P{directories.system^\"/System Macros/Config Checks/filament_check.g\"} L\"PLA\" S\"PLA\"",
+    "",
+    "; set extruder temp",
+    "M568 P3 S195 R140 A1",
+    "",
+    "; Set and wait for bed temp",
+    "M190 S60",
+    "",
+    "; Home all axes",
+    "G28",
+    "",
+    "; Enable mesh compensation",
+    "G29 S1",
+    "",
+    "; Move to starting position",
+    "G0 H2 X{move.axes[0].min} Y50 F6000",
+    "",
+    "; Select mirror \"tool\"",
+    "T3",
+    "",
+    "; Move near start",
+    "G1 X135.035 Y305.035 Z2.5 F12000",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "",
+    "",
+    "",
+    "M572 D0:1 S0",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Stop the print",
+    "M0",
+    "",
+    ";NUM_LAYERS:40",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "2ad3190c27ecd77eee6089fcd8f0b10f9cf0bdd9dc1175715615c4ddade2fdae",
+    "end": "f1dc95d102acbdd3b6d6adcd0136cfd71ac9796f79b59270e1b2824951614e4a"
+   }
+  }
+ }
+}

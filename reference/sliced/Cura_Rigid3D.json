@@ -1,0 +1,20 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Rigid3D/models/Rigid3D_2._Nesil.json#0.4": {
+   "printer": "Rigid3D 2. Nesil 0.4 nozzle",
+   "vendor": "Cura_Rigid3D",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Rigid3D/models/Rigid3D_3._Nesil.json#0.4": {
+   "printer": "Rigid3D 3. Nesil 0.4 nozzle",
+   "vendor": "Cura_Rigid3D",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Rigid3D/models/Rigid3D_Hobby.json#0.4": {
+   "printer": "Rigid3D Hobby 0.4 nozzle",
+   "vendor": "Cura_Rigid3D",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

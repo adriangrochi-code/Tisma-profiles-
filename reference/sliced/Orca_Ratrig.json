@@ -1,0 +1,1871 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_Ratrig/models/RatRig_V-Cast.json#0.4": {
+   "printer": "RatRig V-Cast 0.4 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @RatRig",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248 BED_TEMP=0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f9e5dfc91c10155cd2e7fa6aed2967af3e2cb251fe1c625057810b37995dac0e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Cast.json#0.6": {
+   "printer": "RatRig V-Cast 0.6 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @RatRig",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248 BED_TEMP=0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f9e5dfc91c10155cd2e7fa6aed2967af3e2cb251fe1c625057810b37995dac0e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_3_200.json#0.4": {
+   "printer": "RatRig V-Core 3 200 0.4 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @RatRig",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248 BED_TEMP=0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f9e5dfc91c10155cd2e7fa6aed2967af3e2cb251fe1c625057810b37995dac0e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_3_300.json#0.4": {
+   "printer": "RatRig V-Core 3 300 0.4 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @RatRig",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248 BED_TEMP=0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f9e5dfc91c10155cd2e7fa6aed2967af3e2cb251fe1c625057810b37995dac0e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_3_400.json#0.4": {
+   "printer": "RatRig V-Core 3 400 0.4 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @RatRig",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248 BED_TEMP=0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f9e5dfc91c10155cd2e7fa6aed2967af3e2cb251fe1c625057810b37995dac0e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_3_500.json#0.4": {
+   "printer": "RatRig V-Core 3 500 0.4 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @RatRig",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248 BED_TEMP=0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f9e5dfc91c10155cd2e7fa6aed2967af3e2cb251fe1c625057810b37995dac0e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_300.json#0.4": {
+   "printer": "RatRig V-Core 4 300 0.4 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Quality @RatRig V-Core 4 0.4",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248 BED_TEMP=0 TOTAL_LAYER_COUNT=100 X0=129.086 Y0=129.086 X1=170.914 Y1=170.914",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "7ba018483e7162416b6b2337f21c7a5def23e8605379dc6016255fd53df9195e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_300.json#0.5": {
+   "printer": "RatRig V-Core 4 300 0.5 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Quality @RatRig V-Core 4 0.5",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248 BED_TEMP=0 TOTAL_LAYER_COUNT=100 X0=128.686 Y0=128.686 X1=171.314 Y1=171.314",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "7ba018483e7162416b6b2337f21c7a5def23e8605379dc6016255fd53df9195e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_300.json#0.6": {
+   "printer": "RatRig V-Core 4 300 0.6 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.25mm Quality Speed @RatRig V-Core 4 0.6",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248 BED_TEMP=0 TOTAL_LAYER_COUNT=80 X0=128.406 Y0=128.406 X1=171.594 Y1=171.594",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "7ba018483e7162416b6b2337f21c7a5def23e8605379dc6016255fd53df9195e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_300.json#0.8": {
+   "printer": "RatRig V-Core 4 300 0.8 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Big @RatRig V-Core 4 0.8",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248 BED_TEMP=0 TOTAL_LAYER_COUNT=67 X0=127.886 Y0=127.886 X1=172.114 Y1=172.114",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "7ba018483e7162416b6b2337f21c7a5def23e8605379dc6016255fd53df9195e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_400.json#0.4": {
+   "printer": "RatRig V-Core 4 400 0.4 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Quality @RatRig V-Core 4 0.4",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248 BED_TEMP=0 TOTAL_LAYER_COUNT=100 X0=179.086 Y0=179.086 X1=220.914 Y1=220.914",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "7ba018483e7162416b6b2337f21c7a5def23e8605379dc6016255fd53df9195e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_400.json#0.5": {
+   "printer": "RatRig V-Core 4 400 0.5 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Quality @RatRig V-Core 4 0.5",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248 BED_TEMP=0 TOTAL_LAYER_COUNT=100 X0=178.686 Y0=178.686 X1=221.314 Y1=221.314",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "7ba018483e7162416b6b2337f21c7a5def23e8605379dc6016255fd53df9195e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_400.json#0.6": {
+   "printer": "RatRig V-Core 4 400 0.6 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.25mm Quality Speed @RatRig V-Core 4 0.6",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248 BED_TEMP=0 TOTAL_LAYER_COUNT=80 X0=178.406 Y0=178.406 X1=221.594 Y1=221.594",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "7ba018483e7162416b6b2337f21c7a5def23e8605379dc6016255fd53df9195e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_400.json#0.8": {
+   "printer": "RatRig V-Core 4 400 0.8 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Big @RatRig V-Core 4 0.8",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248 BED_TEMP=0 TOTAL_LAYER_COUNT=67 X0=177.886 Y0=177.886 X1=222.114 Y1=222.114",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "7ba018483e7162416b6b2337f21c7a5def23e8605379dc6016255fd53df9195e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_500.json#0.4": {
+   "printer": "RatRig V-Core 4 500 0.4 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Quality @RatRig V-Core 4 0.4",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248 BED_TEMP=0 TOTAL_LAYER_COUNT=100 X0=229.086 Y0=229.086 X1=270.914 Y1=270.914",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "7ba018483e7162416b6b2337f21c7a5def23e8605379dc6016255fd53df9195e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_500.json#0.5": {
+   "printer": "RatRig V-Core 4 500 0.5 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Quality @RatRig V-Core 4 0.5",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248 BED_TEMP=0 TOTAL_LAYER_COUNT=100 X0=228.686 Y0=228.686 X1=271.314 Y1=271.314",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "7ba018483e7162416b6b2337f21c7a5def23e8605379dc6016255fd53df9195e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_500.json#0.6": {
+   "printer": "RatRig V-Core 4 500 0.6 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.25mm Quality Speed @RatRig V-Core 4 0.6",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248 BED_TEMP=0 TOTAL_LAYER_COUNT=80 X0=228.406 Y0=228.406 X1=271.594 Y1=271.594",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "7ba018483e7162416b6b2337f21c7a5def23e8605379dc6016255fd53df9195e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_500.json#0.8": {
+   "printer": "RatRig V-Core 4 500 0.8 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Big @RatRig V-Core 4 0.8",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248 BED_TEMP=0 TOTAL_LAYER_COUNT=67 X0=227.886 Y0=227.886 X1=272.114 Y1=272.114",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "7ba018483e7162416b6b2337f21c7a5def23e8605379dc6016255fd53df9195e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_HYBRID_300.json#0.4": {
+   "printer": "RatRig V-Core 4 HYBRID 300 0.4 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Quality @RatRig V-Core 4 HYBRID 0.4",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 100x100/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248 BED_TEMP=0 TOTAL_LAYER_COUNT=100 X0=129.086 Y0=129.086 X1=170.914 Y1=170.914",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "7ba018483e7162416b6b2337f21c7a5def23e8605379dc6016255fd53df9195e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_HYBRID_300.json#0.5": {
+   "printer": "RatRig V-Core 4 HYBRID 300 0.5 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Quality @RatRig V-Core 4 HYBRID 0.5",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 100x100/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248 BED_TEMP=0 TOTAL_LAYER_COUNT=100 X0=128.686 Y0=128.686 X1=171.314 Y1=171.314",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "7ba018483e7162416b6b2337f21c7a5def23e8605379dc6016255fd53df9195e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_HYBRID_300.json#0.6": {
+   "printer": "RatRig V-Core 4 HYBRID 300 0.6 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Quality @RatRig V-Core 4 HYBRID 0.6",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 100x100/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248 BED_TEMP=0 TOTAL_LAYER_COUNT=100 X0=128.486 Y0=128.486 X1=171.514 Y1=171.514",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "7ba018483e7162416b6b2337f21c7a5def23e8605379dc6016255fd53df9195e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_HYBRID_300.json#0.8": {
+   "printer": "RatRig V-Core 4 HYBRID 300 0.8 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit...",
+    "0.25mm Speed @RatRig V-Core 4 HYBRID 0.8 / Bambu ABS @Orca: not in the index of Ratrig"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_HYBRID_400.json#0.4": {
+   "printer": "RatRig V-Core 4 HYBRID 400 0.4 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Quality @RatRig V-Core 4 HYBRID 0.4",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 100x100/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248 BED_TEMP=0 TOTAL_LAYER_COUNT=100 X0=179.086 Y0=179.086 X1=220.914 Y1=220.914",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "7ba018483e7162416b6b2337f21c7a5def23e8605379dc6016255fd53df9195e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_HYBRID_400.json#0.5": {
+   "printer": "RatRig V-Core 4 HYBRID 400 0.5 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Quality @RatRig V-Core 4 HYBRID 0.5",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 100x100/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248 BED_TEMP=0 TOTAL_LAYER_COUNT=100 X0=178.686 Y0=178.686 X1=221.314 Y1=221.314",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "7ba018483e7162416b6b2337f21c7a5def23e8605379dc6016255fd53df9195e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_HYBRID_400.json#0.6": {
+   "printer": "RatRig V-Core 4 HYBRID 400 0.6 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Quality @RatRig V-Core 4 HYBRID 0.6",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 100x100/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248 BED_TEMP=0 TOTAL_LAYER_COUNT=100 X0=178.486 Y0=178.486 X1=221.514 Y1=221.514",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "7ba018483e7162416b6b2337f21c7a5def23e8605379dc6016255fd53df9195e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_HYBRID_400.json#0.8": {
+   "printer": "RatRig V-Core 4 HYBRID 400 0.8 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit...",
+    "0.25mm Speed @RatRig V-Core 4 HYBRID 0.8 / Bambu ABS @Orca: not in the index of Ratrig"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_HYBRID_500.json#0.4": {
+   "printer": "RatRig V-Core 4 HYBRID 500 0.4 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Quality @RatRig V-Core 4 HYBRID 0.4",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 100x100/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248 BED_TEMP=0 TOTAL_LAYER_COUNT=100 X0=229.086 Y0=229.086 X1=270.914 Y1=270.914",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "7ba018483e7162416b6b2337f21c7a5def23e8605379dc6016255fd53df9195e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_HYBRID_500.json#0.5": {
+   "printer": "RatRig V-Core 4 HYBRID 500 0.5 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Quality @RatRig V-Core 4 HYBRID 0.5",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 100x100/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248 BED_TEMP=0 TOTAL_LAYER_COUNT=100 X0=228.686 Y0=228.686 X1=271.314 Y1=271.314",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "7ba018483e7162416b6b2337f21c7a5def23e8605379dc6016255fd53df9195e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_HYBRID_500.json#0.6": {
+   "printer": "RatRig V-Core 4 HYBRID 500 0.6 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Quality @RatRig V-Core 4 HYBRID 0.6",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 100x100/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248 BED_TEMP=0 TOTAL_LAYER_COUNT=100 X0=228.486 Y0=228.486 X1=271.514 Y1=271.514",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "7ba018483e7162416b6b2337f21c7a5def23e8605379dc6016255fd53df9195e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_HYBRID_500.json#0.8": {
+   "printer": "RatRig V-Core 4 HYBRID 500 0.8 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit...",
+    "0.25mm Speed @RatRig V-Core 4 HYBRID 0.8 / Bambu ABS @Orca: not in the index of Ratrig"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_300.json#0.4": {
+   "printer": "RatRig V-Core 4 IDEX 300 0.4 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Quality @RatRig V-Core 4 IDEX 0.4",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 100x100/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248,248 EXTRUDER_OTHER_LAYER_TEMP=243,243 BED_TEMP=0 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=129.129 Y0=129.129 X1=170.871 Y1=170.871",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "b5d6494a48aa21d4881dd0c735a6a2e24107204ec06f95356d7abaad18d184d0",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_300.json#0.5": {
+   "printer": "RatRig V-Core 4 IDEX 300 0.5 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Quality @RatRig V-Core 4 IDEX 0.5",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 100x100/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248,248 EXTRUDER_OTHER_LAYER_TEMP=243,243 BED_TEMP=0 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=128.686 Y0=128.686 X1=171.314 Y1=171.314",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "b5d6494a48aa21d4881dd0c735a6a2e24107204ec06f95356d7abaad18d184d0",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_300.json#0.6": {
+   "printer": "RatRig V-Core 4 IDEX 300 0.6 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Quality @RatRig V-Core 4 IDEX 0.6",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 100x100/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248,248 EXTRUDER_OTHER_LAYER_TEMP=243,243 BED_TEMP=0 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=128.486 Y0=128.486 X1=171.514 Y1=171.514",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "b5d6494a48aa21d4881dd0c735a6a2e24107204ec06f95356d7abaad18d184d0",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_300.json#0.8": {
+   "printer": "RatRig V-Core 4 IDEX 300 0.8 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit...",
+    "0.25mm Speed @RatRig V-Core 4 IDEX 0.8 / Bambu ABS @Orca: not in the index of Ratrig"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_300_COPY_MODE.json#0.4": {
+   "printer": "RatRig V-Core 4 IDEX 300 COPY MODE 0.4 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit...",
+    "0.20mm Quality @RatRig V-Core 4 IDEX 0.4 / Bambu ABS @Orca: not in the index of Ratrig"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_300_COPY_MODE.json#0.5": {
+   "printer": "RatRig V-Core 4 IDEX 300 COPY MODE 0.5 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit...",
+    "0.20mm Quality @RatRig V-Core 4 IDEX 0.5 / Bambu ABS @Orca: not in the index of Ratrig"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_300_COPY_MODE.json#0.6": {
+   "printer": "RatRig V-Core 4 IDEX 300 COPY MODE 0.6 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit...",
+    "0.20mm Quality @RatRig V-Core 4 IDEX 0.6 / Bambu ABS @Orca: not in the index of Ratrig"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_300_COPY_MODE.json#0.8": {
+   "printer": "RatRig V-Core 4 IDEX 300 COPY MODE 0.8 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit...",
+    "0.25mm Speed @RatRig V-Core 4 IDEX 0.8 / Bambu ABS @Orca: not in the index of Ratrig"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_300_MIRROR_MODE.json#0.4": {
+   "printer": "RatRig V-Core 4 IDEX 300 MIRROR MODE 0.4 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit...",
+    "0.20mm Quality @RatRig V-Core 4 IDEX 0.4 / Bambu ABS @Orca: not in the index of Ratrig"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_300_MIRROR_MODE.json#0.5": {
+   "printer": "RatRig V-Core 4 IDEX 300 MIRROR MODE 0.5 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit...",
+    "0.20mm Quality @RatRig V-Core 4 IDEX 0.5 / Bambu ABS @Orca: not in the index of Ratrig"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_300_MIRROR_MODE.json#0.6": {
+   "printer": "RatRig V-Core 4 IDEX 300 MIRROR MODE 0.6 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit...",
+    "0.20mm Quality @RatRig V-Core 4 IDEX 0.6 / Bambu ABS @Orca: not in the index of Ratrig"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_300_MIRROR_MODE.json#0.8": {
+   "printer": "RatRig V-Core 4 IDEX 300 MIRROR MODE 0.8 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit...",
+    "0.25mm Speed @RatRig V-Core 4 IDEX 0.8 / Bambu ABS @Orca: not in the index of Ratrig"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_400.json#0.4": {
+   "printer": "RatRig V-Core 4 IDEX 400 0.4 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Quality @RatRig V-Core 4 IDEX 0.4",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 100x100/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248,248 EXTRUDER_OTHER_LAYER_TEMP=243,243 BED_TEMP=0 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=179.129 Y0=179.129 X1=220.871 Y1=220.871",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "b5d6494a48aa21d4881dd0c735a6a2e24107204ec06f95356d7abaad18d184d0",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_400.json#0.5": {
+   "printer": "RatRig V-Core 4 IDEX 400 0.5 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Quality @RatRig V-Core 4 IDEX 0.5",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 100x100/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248,248 EXTRUDER_OTHER_LAYER_TEMP=243,243 BED_TEMP=0 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=178.686 Y0=178.686 X1=221.314 Y1=221.314",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "b5d6494a48aa21d4881dd0c735a6a2e24107204ec06f95356d7abaad18d184d0",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_400.json#0.6": {
+   "printer": "RatRig V-Core 4 IDEX 400 0.6 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Quality @RatRig V-Core 4 IDEX 0.6",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 100x100/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248,248 EXTRUDER_OTHER_LAYER_TEMP=243,243 BED_TEMP=0 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=178.486 Y0=178.486 X1=221.514 Y1=221.514",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "b5d6494a48aa21d4881dd0c735a6a2e24107204ec06f95356d7abaad18d184d0",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_400.json#0.8": {
+   "printer": "RatRig V-Core 4 IDEX 400 0.8 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit...",
+    "0.25mm Speed @RatRig V-Core 4 IDEX 0.8 / Bambu ABS @Orca: not in the index of Ratrig"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_400_COPY_MODE.json#0.4": {
+   "printer": "RatRig V-Core 4 IDEX 400 COPY MODE 0.4 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit...",
+    "0.20mm Quality @RatRig V-Core 4 IDEX 0.4 / Bambu ABS @Orca: not in the index of Ratrig"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_400_COPY_MODE.json#0.5": {
+   "printer": "RatRig V-Core 4 IDEX 400 COPY MODE 0.5 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit...",
+    "0.20mm Quality @RatRig V-Core 4 IDEX 0.5 / Bambu ABS @Orca: not in the index of Ratrig"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_400_COPY_MODE.json#0.6": {
+   "printer": "RatRig V-Core 4 IDEX 400 COPY MODE 0.6 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit...",
+    "0.20mm Quality @RatRig V-Core 4 IDEX 0.6 / Bambu ABS @Orca: not in the index of Ratrig"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_400_COPY_MODE.json#0.8": {
+   "printer": "RatRig V-Core 4 IDEX 400 COPY MODE 0.8 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit...",
+    "0.25mm Speed @RatRig V-Core 4 IDEX 0.8 / Bambu ABS @Orca: not in the index of Ratrig"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_400_MIRROR_MODE.json#0.4": {
+   "printer": "RatRig V-Core 4 IDEX 400 MIRROR MODE 0.4 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit...",
+    "0.20mm Quality @RatRig V-Core 4 IDEX 0.4 / Bambu ABS @Orca: not in the index of Ratrig"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_400_MIRROR_MODE.json#0.5": {
+   "printer": "RatRig V-Core 4 IDEX 400 MIRROR MODE 0.5 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit...",
+    "0.20mm Quality @RatRig V-Core 4 IDEX 0.5 / Bambu ABS @Orca: not in the index of Ratrig"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_400_MIRROR_MODE.json#0.6": {
+   "printer": "RatRig V-Core 4 IDEX 400 MIRROR MODE 0.6 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit...",
+    "0.20mm Quality @RatRig V-Core 4 IDEX 0.6 / Bambu ABS @Orca: not in the index of Ratrig"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_400_MIRROR_MODE.json#0.8": {
+   "printer": "RatRig V-Core 4 IDEX 400 MIRROR MODE 0.8 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit...",
+    "0.25mm Speed @RatRig V-Core 4 IDEX 0.8 / Bambu ABS @Orca: not in the index of Ratrig"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_500.json#0.4": {
+   "printer": "RatRig V-Core 4 IDEX 500 0.4 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Quality @RatRig V-Core 4 IDEX 0.4",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 100x100/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248,248 EXTRUDER_OTHER_LAYER_TEMP=243,243 BED_TEMP=0 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=229.129 Y0=229.129 X1=270.871 Y1=270.871",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "b5d6494a48aa21d4881dd0c735a6a2e24107204ec06f95356d7abaad18d184d0",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_500.json#0.5": {
+   "printer": "RatRig V-Core 4 IDEX 500 0.5 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Quality @RatRig V-Core 4 IDEX 0.5",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 100x100/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248,248 EXTRUDER_OTHER_LAYER_TEMP=243,243 BED_TEMP=0 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=228.686 Y0=228.686 X1=271.314 Y1=271.314",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "b5d6494a48aa21d4881dd0c735a6a2e24107204ec06f95356d7abaad18d184d0",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_500.json#0.6": {
+   "printer": "RatRig V-Core 4 IDEX 500 0.6 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Quality @RatRig V-Core 4 IDEX 0.6",
+    "filament": [
+     "Generic ABS @RatRig"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64/PNG, 100x100/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT EXTRUDER_TEMP=248,248 EXTRUDER_OTHER_LAYER_TEMP=243,243 BED_TEMP=0 INITIAL_TOOL=0 TOTAL_LAYER_COUNT=100 X0=228.486 Y0=228.486 X1=271.514 Y1=271.514",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "b5d6494a48aa21d4881dd0c735a6a2e24107204ec06f95356d7abaad18d184d0",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_500.json#0.8": {
+   "printer": "RatRig V-Core 4 IDEX 500 0.8 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit...",
+    "0.25mm Speed @RatRig V-Core 4 IDEX 0.8 / Bambu ABS @Orca: not in the index of Ratrig"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_500_COPY_MODE.json#0.4": {
+   "printer": "RatRig V-Core 4 IDEX 500 COPY MODE 0.4 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit...",
+    "0.20mm Quality @RatRig V-Core 4 IDEX 0.4 / Bambu ABS @Orca: not in the index of Ratrig"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_500_COPY_MODE.json#0.5": {
+   "printer": "RatRig V-Core 4 IDEX 500 COPY MODE 0.5 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit...",
+    "0.20mm Quality @RatRig V-Core 4 IDEX 0.5 / Bambu ABS @Orca: not in the index of Ratrig"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_500_COPY_MODE.json#0.6": {
+   "printer": "RatRig V-Core 4 IDEX 500 COPY MODE 0.6 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit...",
+    "0.20mm Quality @RatRig V-Core 4 IDEX 0.6 / Bambu ABS @Orca: not in the index of Ratrig"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_500_COPY_MODE.json#0.8": {
+   "printer": "RatRig V-Core 4 IDEX 500 COPY MODE 0.8 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit...",
+    "0.25mm Speed @RatRig V-Core 4 IDEX 0.8 / Bambu ABS @Orca: not in the index of Ratrig"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_500_MIRROR_MODE.json#0.4": {
+   "printer": "RatRig V-Core 4 IDEX 500 MIRROR MODE 0.4 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit...",
+    "0.20mm Quality @RatRig V-Core 4 IDEX 0.4 / Bambu ABS @Orca: not in the index of Ratrig"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_500_MIRROR_MODE.json#0.5": {
+   "printer": "RatRig V-Core 4 IDEX 500 MIRROR MODE 0.5 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit...",
+    "0.20mm Quality @RatRig V-Core 4 IDEX 0.5 / Bambu ABS @Orca: not in the index of Ratrig"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_500_MIRROR_MODE.json#0.6": {
+   "printer": "RatRig V-Core 4 IDEX 500 MIRROR MODE 0.6 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit...",
+    "0.20mm Quality @RatRig V-Core 4 IDEX 0.6 / Bambu ABS @Orca: not in the index of Ratrig"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Ratrig/models/RatRig_V-Core_4_IDEX_500_MIRROR_MODE.json#0.8": {
+   "printer": "RatRig V-Core 4 IDEX 500 MIRROR MODE 0.8 nozzle",
+   "vendor": "Orca_Ratrig",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @RatRig / Generic ABS @RatRig: run found error, return -17, exit...",
+    "0.25mm Speed @RatRig V-Core 4 IDEX 0.8 / Bambu ABS @Orca: not in the index of Ratrig"
+   ],
+   "status": "not sliced"
+  }
+ }
+}

@@ -45,6 +45,51 @@ changes.
   they need a new PR, only when the owner asks.
 - Commit 0892fa7 carries the spec session's id in its Claude-Session line by mistake (history not rewritten).
 
+## The originals as the only source, and slicing with them (owner, 2026-12-16: «Ignora los perfiles de tisma slicer y usa lo de los slicer originales», «Para cada modelo y marca», «También lo de bambulab», «hace falta laminar con prusa orca creality… así podés comparar el resultado del gcode de inicio y fin», «cómo pasar imágenes a impresoras como la prusa mini»)
+
+- **Input.** `tools/fetch_sources.py` now builds the converter's input (`<dir>/bundles`) from the originals only:
+  the 37 official PrusaSlicer bundles copied byte for byte from Prusa's four profile repositories, in the version
+  PrusaSlicer 2.9.8 installs (`sources.json`, `prusaslicer`); the OrcaSlicer, Creality Print, Elegoo Slicer, Cura
+  and belt families converted at build time with Tisma Slicer's tools; the manufacturers' slicers as before (Bambu
+  Lab from Bambu Studio 930fe93). Only `ElegooSLA` is still read from Tisma Slicer (it wrote it; no original has it).
+  Proof that this changes no converted profile: regenerated at the same commits, Tisma Slicer's 110 Cura and 3 belt
+  bundles come out byte-identical, the 66 OrcaSlicer-family ones differ only in `xy_hole_compensation` (the tool
+  learnt it later) and in asset lines. The native ones were already byte-identical copies of older official
+  versions (the 3 resin ones but for line ends and one `repo_id` line).
+- **Numbers** (pack from the originals, hash seeds 1 and 2 identical): 2427 FFF variants (2296), 13 924 filaments
+  (12 262), 245 vendors (+Caribou, +Positron3D). `check_pack` 0 problems; `check_gcode_sources` 0 differences, now
+  with PrusaSlicer 2.9.8's own `PrintConfig.cpp`; 77 tests. Among the printers in both packs, 111 start templates
+  changed, all Prusa Research (2.4.14 to 2.5.19). `validate.py` not run: `tisma_engine` still unreachable
+  (2026-12-16), so the new official G-code (INDX, CORE One L, XL+) has **never been through the engine**.
+- **Slicing with the originals** (`tools/slice_originals.py`, `docs/LAMINADO_DE_REFERENCIA.md`, reference in
+  `reference/sliced`): PrusaSlicer 2.9.8 and the OrcaSlicer 2.5.3 executable sliced a 20 mm cube for 1697 of the 2427
+  variants. Start template the program used = the pack's in 1697; end in 1691, the other 6 the gCreate decision.
+  **It found a converter bug the file comparison could not see:** 224 converted copies (Voron 188, Positron3D 10,
+  MakerGear 9, Caribou 4, Anycubic 13) had `[first_layer_temperature{initial_tool}]`; fixed (`NESTED_LEGACY` in
+  `convert.py`), now 793 start and 839 end converted copies match what the program prints, 0 differ. The CI checks
+  the converted copies against the stored reference (`--check-reference`); it cannot slice.
+- **Not sliced, 365** (reasons per printer in the reference): the OrcaSlicer executable does not load other
+  programs' vendor folders (Creality Print 69, **Bambu Studio 60**, QIDI Studio 20, Orca-Flashforge 11); defaults
+  not in the vendor index 80; SeeMeCNC `"from": "System"` 29; official `QIDITechnology.ini` 2.3.1 sets
+  `infill_extruder = 0` and PrusaSlicer refuses it, 20; out-of-range values 18; no compatible filament in the
+  bundle 17 (Geeetech 0.2 mm nozzle 13); other 38. Another 365 have no program here (Cura 325: its start G-code is
+  expanded by the graphical program; BlackBelt 40). Bambu Studio could not be installed in the cloud container (no
+  cached build; GitHub release downloads are blocked by the environment's network policy): to slice the Bambu Lab,
+  Creality Print and QIDI printers, run the tool where those programs are installed.
+- **Tools used for the slicing** (cloud container, from the Nix cache): `nix build nixpkgs#prusa-slicer` (2.9.8),
+  `nixpkgs#orca-slicer` (2.5.3), `nixpkgs#libbgcode`; the tool takes the executables as arguments. A full run takes
+  about 40 minutes on 4 cores (Prusa's own bundle needs 25 s per start).
+- **Left out, not an owner's decision yet:** Caribou IDEX Standard / Duplicate / Mirror 0.35 nozzle
+  (`LEFT_OUT_NO_PRINT`): `Caribou.ini` 0.7.0 has no print profile for them.
+- **Open for the owner:** (1) whether the printers the original program itself refuses stay as they are (QIDI in
+  PrusaSlicer's bundle, Geeetech 0.2 mm, SeeMeCNC); (2) the Geeetech 0.2 mm default filament is the first
+  compatible one of any bundle (`AliZ PLA @Orca`), since its own bundle has none; (3) Prusa's profile repositories
+  carry no licence file (the bundles are the ones PrusaSlicer, AGPL-3.0, installs; Tisma Slicer already shipped
+  byte-identical copies); (4) the two questions of the section below.
+- **For the engine** (behaviour notes only, in `docs/LAMINADO_DE_REFERENCIA.md`): thumbnails and print statistics
+  for the Prusa MINI as PrusaSlicer writes them (binary G-code blocks, `thumbnails` sizes, printer metadata, `M73`),
+  and `[name]` as well as `{name}` must be replaced (the tester's `M862.3 P "[printer_model]"`).
+
 ## Byte for byte (owner, 2026-12-16: «Asegúrate de que los g codes sean iguales bit por bit», «El gcode de inicio y final tiene que ser igual»)
 
 check_gcode_sources.py now compares UTF-8 bytes with no tolerance (the filament comparison had let comment-only

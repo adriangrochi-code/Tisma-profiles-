@@ -1,0 +1,4099 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Caribou/models/CaribouDuet_220.json#0.25": {
+   "printer": "CaribouDuet 220 0.25mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.10mm DETAIL 0.25mm nozzle @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.10mm DETAIL 0.25mm nozzle @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL 0.25mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x160/QOI, 450x450/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G29 ; mesh bed leveling using defined mesh grid",
+    "G0 X0 Y-3 Z0.6 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "M98 P\"0:/sys/primeLine.g\"; execute primeline macro",
+    "G92 E0.0M572 D0 S0.07 ; set pressure advance",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f8f5e69f8c0925a39a42e084c3edb8a1c8a7c0289ce4c5b3e7b375c0b54c5e9e",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/CaribouDuet_220.json#0.3": {
+   "printer": "CaribouDuet 220 0.3mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.15mm DETAIL 0.3mm nozzle @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.15mm DETAIL 0.3mm nozzle @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL 0.3mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x160/QOI, 450x450/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G29 ; mesh bed leveling using defined mesh grid",
+    "G0 X0 Y-3 Z0.6 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "M98 P\"0:/sys/primeLine.g\"; execute primeline macro",
+    "G92 E0.0M572 D0 S0.07 ; set pressure advance",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f8f5e69f8c0925a39a42e084c3edb8a1c8a7c0289ce4c5b3e7b375c0b54c5e9e",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/CaribouDuet_220.json#0.4": {
+   "printer": "CaribouDuet 220 0.4mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20mm QUALITY @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.20mm QUALITY @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x160/QOI, 450x450/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G29 ; mesh bed leveling using defined mesh grid",
+    "G0 X0 Y-3 Z0.6 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "M98 P\"0:/sys/primeLine.g\"; execute primeline macro",
+    "G92 E0.0M572 D0 S0.07 ; set pressure advance",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f8f5e69f8c0925a39a42e084c3edb8a1c8a7c0289ce4c5b3e7b375c0b54c5e9e",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/CaribouDuet_220.json#0.5": {
+   "printer": "CaribouDuet 220 0.5mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.25mm QUALITY 0.5mm nozzle @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.25mm QUALITY 0.5mm nozzle @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.15mm DETAIL 0.5mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x160/QOI, 450x450/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G29 ; mesh bed leveling using defined mesh grid",
+    "G0 X0 Y-3 Z0.6 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "M98 P\"0:/sys/primeLine.g\"; execute primeline macro",
+    "G92 E0.0M572 D0 S0.07 ; set pressure advance",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f8f5e69f8c0925a39a42e084c3edb8a1c8a7c0289ce4c5b3e7b375c0b54c5e9e",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/CaribouDuet_220.json#0.6": {
+   "printer": "CaribouDuet 220 0.6mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm QUALITY 0.6mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x160/QOI, 450x450/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G29 ; mesh bed leveling using defined mesh grid",
+    "G0 X0 Y-3 Z0.6 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "M98 P\"0:/sys/primeLine.g\"; execute primeline macro",
+    "G92 E0.0M572 D0 S0.07 ; set pressure advance",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f8f5e69f8c0925a39a42e084c3edb8a1c8a7c0289ce4c5b3e7b375c0b54c5e9e",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/CaribouDuet_220.json#0.8": {
+   "printer": "CaribouDuet 220 0.8mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.40mm QUALITY @0.8 nozzle Caribou / Caribou PLA @0.8 nozzle Caribou: Error while loading config from profiles:  | Print profile '0.40mm QUALITY @0.8 nozzle Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.35mm DRAFT 0.8nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @0.8 nozzle Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x160/QOI, 450x450/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G29 ; mesh bed leveling using defined mesh grid",
+    "G0 X0 Y-3 Z0.6 ; go outside print area",
+    "M104 S225 ; set extruder temp",
+    "M109 S225 ; wait for extruder temp",
+    "M98 P\"0:/sys/primeLine.g\"; execute primeline macro",
+    "G92 E0.0M572 D0 S0.07 ; set pressure advance",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z49.9 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f8f5e69f8c0925a39a42e084c3edb8a1c8a7c0289ce4c5b3e7b375c0b54c5e9e",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/CaribouDuet_320.json#0.25": {
+   "printer": "CaribouDuet 320 0.25mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.10mm DETAIL 0.25mm nozzle @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.10mm DETAIL 0.25mm nozzle @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL 0.25mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x160/QOI, 450x450/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G29 ; mesh bed leveling using defined mesh grid",
+    "G0 X0 Y-3 Z0.6 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "M98 P\"0:/sys/primeLine.g\"; execute primeline macro",
+    "G92 E0.0M572 D0 S0.07 ; set pressure advance",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f8f5e69f8c0925a39a42e084c3edb8a1c8a7c0289ce4c5b3e7b375c0b54c5e9e",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/CaribouDuet_320.json#0.3": {
+   "printer": "CaribouDuet 320 0.3mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.15mm DETAIL 0.3mm nozzle @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.15mm DETAIL 0.3mm nozzle @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL 0.3mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x160/QOI, 450x450/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G29 ; mesh bed leveling using defined mesh grid",
+    "G0 X0 Y-3 Z0.6 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "M98 P\"0:/sys/primeLine.g\"; execute primeline macro",
+    "G92 E0.0M572 D0 S0.07 ; set pressure advance",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f8f5e69f8c0925a39a42e084c3edb8a1c8a7c0289ce4c5b3e7b375c0b54c5e9e",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/CaribouDuet_320.json#0.4": {
+   "printer": "CaribouDuet 320 0.4mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20mm QUALITY @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.20mm QUALITY @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x160/QOI, 450x450/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G29 ; mesh bed leveling using defined mesh grid",
+    "G0 X0 Y-3 Z0.6 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "M98 P\"0:/sys/primeLine.g\"; execute primeline macro",
+    "G92 E0.0M572 D0 S0.07 ; set pressure advance",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f8f5e69f8c0925a39a42e084c3edb8a1c8a7c0289ce4c5b3e7b375c0b54c5e9e",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/CaribouDuet_320.json#0.5": {
+   "printer": "CaribouDuet 320 0.5mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.25mm QUALITY 0.5mm nozzle @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.25mm QUALITY 0.5mm nozzle @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.15mm DETAIL 0.5mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x160/QOI, 450x450/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G29 ; mesh bed leveling using defined mesh grid",
+    "G0 X0 Y-3 Z0.6 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "M98 P\"0:/sys/primeLine.g\"; execute primeline macro",
+    "G92 E0.0M572 D0 S0.07 ; set pressure advance",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f8f5e69f8c0925a39a42e084c3edb8a1c8a7c0289ce4c5b3e7b375c0b54c5e9e",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/CaribouDuet_320.json#0.6": {
+   "printer": "CaribouDuet 320 0.6mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm QUALITY 0.6mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x160/QOI, 450x450/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G29 ; mesh bed leveling using defined mesh grid",
+    "G0 X0 Y-3 Z0.6 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "M98 P\"0:/sys/primeLine.g\"; execute primeline macro",
+    "G92 E0.0M572 D0 S0.07 ; set pressure advance",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f8f5e69f8c0925a39a42e084c3edb8a1c8a7c0289ce4c5b3e7b375c0b54c5e9e",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/CaribouDuet_320.json#0.8": {
+   "printer": "CaribouDuet 320 0.8mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.40mm QUALITY @0.8 nozzle Caribou / Caribou PLA @0.8 nozzle Caribou: Error while loading config from profiles:  | Print profile '0.40mm QUALITY @0.8 nozzle Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.35mm DRAFT 0.8nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @0.8 nozzle Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x160/QOI, 450x450/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G29 ; mesh bed leveling using defined mesh grid",
+    "G0 X0 Y-3 Z0.6 ; go outside print area",
+    "M104 S225 ; set extruder temp",
+    "M109 S225 ; wait for extruder temp",
+    "M98 P\"0:/sys/primeLine.g\"; execute primeline macro",
+    "G92 E0.0M572 D0 S0.07 ; set pressure advance",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z49.9 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f8f5e69f8c0925a39a42e084c3edb8a1c8a7c0289ce4c5b3e7b375c0b54c5e9e",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/CaribouDuet_420.json#0.25": {
+   "printer": "CaribouDuet 420 0.25mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.10mm DETAIL 0.25mm nozzle @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.10mm DETAIL 0.25mm nozzle @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL 0.25mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x160/QOI, 450x450/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G29 ; mesh bed leveling using defined mesh grid",
+    "G0 X0 Y-3 Z0.6 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "M98 P\"0:/sys/primeLine.g\"; execute primeline macro",
+    "G92 E0.0M572 D0 S0.07 ; set pressure advance",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f8f5e69f8c0925a39a42e084c3edb8a1c8a7c0289ce4c5b3e7b375c0b54c5e9e",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/CaribouDuet_420.json#0.3": {
+   "printer": "CaribouDuet 420 0.3mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.15mm DETAIL 0.3mm nozzle @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.15mm DETAIL 0.3mm nozzle @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL 0.3mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x160/QOI, 450x450/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G29 ; mesh bed leveling using defined mesh grid",
+    "G0 X0 Y-3 Z0.6 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "M98 P\"0:/sys/primeLine.g\"; execute primeline macro",
+    "G92 E0.0M572 D0 S0.07 ; set pressure advance",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f8f5e69f8c0925a39a42e084c3edb8a1c8a7c0289ce4c5b3e7b375c0b54c5e9e",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/CaribouDuet_420.json#0.4": {
+   "printer": "CaribouDuet 420 0.4mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20mm QUALITY @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.20mm QUALITY @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x160/QOI, 450x450/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G29 ; mesh bed leveling using defined mesh grid",
+    "G0 X0 Y-3 Z0.6 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "M98 P\"0:/sys/primeLine.g\"; execute primeline macro",
+    "G92 E0.0M572 D0 S0.07 ; set pressure advance",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f8f5e69f8c0925a39a42e084c3edb8a1c8a7c0289ce4c5b3e7b375c0b54c5e9e",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/CaribouDuet_420.json#0.5": {
+   "printer": "CaribouDuet 420 0.5mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.25mm QUALITY 0.5mm nozzle @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.25mm QUALITY 0.5mm nozzle @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.15mm DETAIL 0.5mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x160/QOI, 450x450/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G29 ; mesh bed leveling using defined mesh grid",
+    "G0 X0 Y-3 Z0.6 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "M98 P\"0:/sys/primeLine.g\"; execute primeline macro",
+    "G92 E0.0M572 D0 S0.07 ; set pressure advance",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f8f5e69f8c0925a39a42e084c3edb8a1c8a7c0289ce4c5b3e7b375c0b54c5e9e",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/CaribouDuet_420.json#0.6": {
+   "printer": "CaribouDuet 420 0.6mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm QUALITY 0.6mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x160/QOI, 450x450/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G29 ; mesh bed leveling using defined mesh grid",
+    "G0 X0 Y-3 Z0.6 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "M98 P\"0:/sys/primeLine.g\"; execute primeline macro",
+    "G92 E0.0M572 D0 S0.07 ; set pressure advance",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f8f5e69f8c0925a39a42e084c3edb8a1c8a7c0289ce4c5b3e7b375c0b54c5e9e",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/CaribouDuet_420.json#0.8": {
+   "printer": "CaribouDuet 420 0.8mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.40mm QUALITY @0.8 nozzle Caribou / Caribou PLA @0.8 nozzle Caribou: Error while loading config from profiles:  | Print profile '0.40mm QUALITY @0.8 nozzle Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.35mm DRAFT 0.8nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @0.8 nozzle Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x160/QOI, 450x450/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G29 ; mesh bed leveling using defined mesh grid",
+    "G0 X0 Y-3 Z0.6 ; go outside print area",
+    "M104 S225 ; set extruder temp",
+    "M109 S225 ; wait for extruder temp",
+    "M98 P\"0:/sys/primeLine.g\"; execute primeline macro",
+    "G92 E0.0M572 D0 S0.07 ; set pressure advance",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z49.9 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f8f5e69f8c0925a39a42e084c3edb8a1c8a7c0289ce4c5b3e7b375c0b54c5e9e",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/CaribouIDEX_Duplicate.json#0.25": {
+   "printer": "Caribou IDEX Duplicate 0.25 nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.10mm QUALITY 0.25mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x160/QOI, 450x450/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "T-1 P0                                             ; deselect tools",
+    "G1 X60 Y-5 Z80                                     ; move extruder 0 above bed;",
+    ";",
+    "M568 P0 S215 R207.5 A1",
+    "M568 P1 S215 R210 A1",
+    ";",
+    "M140 S60                ; set bed temerature",
+    "M190 S60                ; wait for bed temperature",
+    ";",
+    "G29                                                ; mesh bed leveling using defined mesh grid",
+    "G90                                                ; absolute positioning",
+    ";",
+    "G1 X0 Y-5 Z0.6                                     ; move extruder near bed",
+    ";",
+    "M568 P0 S215 R210 A1",
+    ";",
+    "T0 P0                                              ; select tool 0",
+    "M116 P0                                            ; wait for tool 0 temperature",
+    "M98 P\"0:/sys/primeLine-X.g\"                        ; execute primeline macro for x",
+    "G1 X-125 Z5                                        ; move tool 0 to parking position",
+    ";",
+    "T1 P1                                              ; select tool 1",
+    "M116 P1                                            ; wait for tool 1 temperature",
+    "G1 X252 Y-5 Z0.6                                   ; move extruder near bed",
+    "M98 P\"0:/sys/primeLine-U.g\"                        ; execute primeline macro macro for u",
+    ";",
+    "   ",
+    "   G1 U365 Z5                                      ; move tool 1 to parking position",
+    "",
+    ";",
+    "T2",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "2c9159cdcac5afbbc78aa013365de775ca688dfe9b9a28e65f861def34b1ee2e",
+    "end": "13c7c6f7f85620d43b902765696d1b384626664aa0de14467152195d4ec6851a"
+   }
+  },
+  "vendors/Caribou/models/CaribouIDEX_Duplicate.json#0.4": {
+   "printer": "Caribou IDEX Duplicate 0.4 nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm QUALITY 0.4mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x160/QOI, 450x450/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "T-1 P0                                             ; deselect tools",
+    "G1 X60 Y-5 Z80                                     ; move extruder 0 above bed;",
+    ";",
+    "M568 P0 S215 R207.5 A1",
+    "M568 P1 S215 R210 A1",
+    ";",
+    "M140 S60                ; set bed temerature",
+    "M190 S60                ; wait for bed temperature",
+    ";",
+    "G29                                                ; mesh bed leveling using defined mesh grid",
+    "G90                                                ; absolute positioning",
+    ";",
+    "G1 X0 Y-5 Z0.6                                     ; move extruder near bed",
+    ";",
+    "M568 P0 S215 R210 A1",
+    ";",
+    "T0 P0                                              ; select tool 0",
+    "M116 P0                                            ; wait for tool 0 temperature",
+    "M98 P\"0:/sys/primeLine-X.g\"                        ; execute primeline macro for x",
+    "G1 X-125 Z5                                        ; move tool 0 to parking position",
+    ";",
+    "T1 P1                                              ; select tool 1",
+    "M116 P1                                            ; wait for tool 1 temperature",
+    "G1 X252 Y-5 Z0.6                                   ; move extruder near bed",
+    "M98 P\"0:/sys/primeLine-U.g\"                        ; execute primeline macro macro for u",
+    ";",
+    "   ",
+    "   G1 U365 Z5                                      ; move tool 1 to parking position",
+    "",
+    ";",
+    "T2",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "2c9159cdcac5afbbc78aa013365de775ca688dfe9b9a28e65f861def34b1ee2e",
+    "end": "13c7c6f7f85620d43b902765696d1b384626664aa0de14467152195d4ec6851a"
+   }
+  },
+  "vendors/Caribou/models/CaribouIDEX_Mirror.json#0.25": {
+   "printer": "Caribou IDEX Mirror 0.25 nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.10mm QUALITY 0.25mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x160/QOI, 450x450/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "T-1 P0                                             ; deselect tools",
+    "G1 X60 Y-5 Z80                                     ; move extruder 0 above bed;",
+    ";",
+    "M568 P0 S215 R207.5 A1",
+    "M568 P1 S215 R210 A1",
+    ";",
+    "M140 S60                ; set bed temerature",
+    "M190 S60                ; wait for bed temperature",
+    ";",
+    "G29                                                ; mesh bed leveling using defined mesh grid",
+    "G90                                                ; absolute positioning",
+    ";",
+    "G1 X0 Y-5 Z0.6                                     ; move extruder near bed",
+    ";",
+    "M568 P0 S215 R210 A1",
+    ";",
+    "T0 P0                                              ; select tool 0",
+    "M116 P0                                            ; wait for tool 0 temperature",
+    "M98 P\"0:/sys/primeLine-X.g\"                        ; execute primeline macro for x",
+    "G1 X-125 Z5                                        ; move tool 0 to parking position",
+    ";",
+    "T1 P1                                              ; select tool 1",
+    "M116 P1                                            ; wait for tool 1 temperature",
+    "G1 X252 Y-5 Z0.6                                   ; move extruder near bed",
+    "M98 P\"0:/sys/primeLine-U.g\"                        ; execute primeline macro macro for u",
+    ";",
+    "   ",
+    "   G1 U365 Z5                                      ; move tool 1 to parking position",
+    "",
+    ";",
+    "T3",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "a04efb5d86ba8a59ba281eaa9a28b6eb30a8432d19b1db02d5a848f261170845",
+    "end": "13c7c6f7f85620d43b902765696d1b384626664aa0de14467152195d4ec6851a"
+   }
+  },
+  "vendors/Caribou/models/CaribouIDEX_Mirror.json#0.4": {
+   "printer": "Caribou IDEX Mirror 0.4 nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm QUALITY 0.4mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x160/QOI, 450x450/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "T-1 P0                                             ; deselect tools",
+    "G1 X60 Y-5 Z80                                     ; move extruder 0 above bed;",
+    ";",
+    "M568 P0 S215 R207.5 A1",
+    "M568 P1 S215 R210 A1",
+    ";",
+    "M140 S60                ; set bed temerature",
+    "M190 S60                ; wait for bed temperature",
+    ";",
+    "G29                                                ; mesh bed leveling using defined mesh grid",
+    "G90                                                ; absolute positioning",
+    ";",
+    "G1 X0 Y-5 Z0.6                                     ; move extruder near bed",
+    ";",
+    "M568 P0 S215 R210 A1",
+    ";",
+    "T0 P0                                              ; select tool 0",
+    "M116 P0                                            ; wait for tool 0 temperature",
+    "M98 P\"0:/sys/primeLine-X.g\"                        ; execute primeline macro for x",
+    "G1 X-125 Z5                                        ; move tool 0 to parking position",
+    ";",
+    "T1 P1                                              ; select tool 1",
+    "M116 P1                                            ; wait for tool 1 temperature",
+    "G1 X252 Y-5 Z0.6                                   ; move extruder near bed",
+    "M98 P\"0:/sys/primeLine-U.g\"                        ; execute primeline macro macro for u",
+    ";",
+    "   ",
+    "   G1 U365 Z5                                      ; move tool 1 to parking position",
+    "",
+    ";",
+    "T3",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "a04efb5d86ba8a59ba281eaa9a28b6eb30a8432d19b1db02d5a848f261170845",
+    "end": "13c7c6f7f85620d43b902765696d1b384626664aa0de14467152195d4ec6851a"
+   }
+  },
+  "vendors/Caribou/models/CaribouIDEX_Standard.json#0.25": {
+   "printer": "Caribou IDEX Standard 0.25 nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.10mm QUALITY 0.25mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x160/QOI, 450x450/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "T-1 P0                          ; deselect tools",
+    "G0 X60 Y-5 Z80                  ; move extruder 0 above bed",
+    ";",
+    "M568 P0 S215 R160 A1",
+    ";",
+    "",
+    "   M568 P1 S0 R0 A0            ; if extruder 1 is not used we can turn heating off",
+    "",
+    ";",
+    "M140 S60 ; set bed temerature",
+    "M190 S60 ; wait for bed temperature",
+    "M116 P0                             ; wait for tool 0 temperature",
+    ";",
+    "G29                            ; mesh bed leveling using defined mesh grid",
+    "G90                            ; absolute positioning",
+    ";",
+    "",
+    "   G0 X0 Y-5 Z0.6              ; move extruder near bed",
+    "",
+    ";",
+    "",
+    "   M568 P0 S215 R210 A2",
+    "   M116 P0                     ; wait for tool 0 temperature",
+    "   T0 P0                       ; select tool 0",
+    "   M116 P0                     ; wait for temperature of extruder 0",
+    "   M98 P\"0:/sys/primeLine-X.g\" ; execute primeline macro for x",
+    "   ",
+    "",
+    ";",
+    "",
+    ";",
+    "T0",
+    "",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "5fbaac634b569167dcc89910a591c676a7fb79e6a2632dfd7fd00dadf3734f52",
+    "end": "13c7c6f7f85620d43b902765696d1b384626664aa0de14467152195d4ec6851a"
+   }
+  },
+  "vendors/Caribou/models/CaribouIDEX_Standard.json#0.4": {
+   "printer": "Caribou IDEX Standard 0.4 nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm QUALITY 0.4mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x160/QOI, 450x450/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "T-1 P0                          ; deselect tools",
+    "G0 X60 Y-5 Z80                  ; move extruder 0 above bed",
+    ";",
+    "M568 P0 S215 R160 A1",
+    ";",
+    "",
+    "   M568 P1 S0 R0 A0            ; if extruder 1 is not used we can turn heating off",
+    "",
+    ";",
+    "M140 S60 ; set bed temerature",
+    "M190 S60 ; wait for bed temperature",
+    "M116 P0                             ; wait for tool 0 temperature",
+    ";",
+    "G29                            ; mesh bed leveling using defined mesh grid",
+    "G90                            ; absolute positioning",
+    ";",
+    "",
+    "   G0 X0 Y-5 Z0.6              ; move extruder near bed",
+    "",
+    ";",
+    "",
+    "   M568 P0 S215 R210 A2",
+    "   M116 P0                     ; wait for tool 0 temperature",
+    "   T0 P0                       ; select tool 0",
+    "   M116 P0                     ; wait for temperature of extruder 0",
+    "   M98 P\"0:/sys/primeLine-X.g\" ; execute primeline macro for x",
+    "   ",
+    "",
+    ";",
+    "",
+    ";",
+    "T0",
+    "",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "5fbaac634b569167dcc89910a591c676a7fb79e6a2632dfd7fd00dadf3734f52",
+    "end": "13c7c6f7f85620d43b902765696d1b384626664aa0de14467152195d4ec6851a"
+   }
+  },
+  "vendors/Caribou/models/CaribouIDEX_Standard.json#0.6": {
+   "printer": "Caribou IDEX Standard 0.6 nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20mm QUALITY 0.6mm nozzle @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.20mm QUALITY 0.6mm nozzle @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.15mm DETAIL 0.6mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "160x160/QOI, 450x450/QOI",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "T-1 P0                          ; deselect tools",
+    "G0 X60 Y-5 Z80                  ; move extruder 0 above bed",
+    ";",
+    "M568 P0 S215 R160 A1",
+    ";",
+    "",
+    "   M568 P1 S0 R0 A0            ; if extruder 1 is not used we can turn heating off",
+    "",
+    ";",
+    "M140 S60 ; set bed temerature",
+    "M190 S60 ; wait for bed temperature",
+    "M116 P0                             ; wait for tool 0 temperature",
+    ";",
+    "G29                            ; mesh bed leveling using defined mesh grid",
+    "G90                            ; absolute positioning",
+    ";",
+    "",
+    "   G0 X0 Y-5 Z0.6              ; move extruder near bed",
+    "",
+    ";",
+    "",
+    "   M568 P0 S215 R210 A2",
+    "   M116 P0                     ; wait for tool 0 temperature",
+    "   T0 P0                       ; select tool 0",
+    "   M116 P0                     ; wait for temperature of extruder 0",
+    "   M98 P\"0:/sys/primeLine-X.g\" ; execute primeline macro for x",
+    "   ",
+    "",
+    ";",
+    "",
+    ";",
+    "T0",
+    "",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "5fbaac634b569167dcc89910a591c676a7fb79e6a2632dfd7fd00dadf3734f52",
+    "end": "13c7c6f7f85620d43b902765696d1b384626664aa0de14467152195d4ec6851a"
+   }
+  },
+  "vendors/Caribou/models/CaribouM.json#0.25": {
+   "printer": "CaribouM 0.25 nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.10mm M QUALITY 0.25mm nozzle @Caribou / Prusament PLA: Error while loading config from profiles:  | Material profile 'Prusament PLA' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.10mm M QUALITY 0.25mm nozzle @Caribou",
+    "filament": [
+     "ColorFabb PLA-PHA @Caribou"
+    ]
+   },
+   "container": "binary G-code (.bgcode)",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64,400x300",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "print_start EXTRUDER=215 BED=60",
+    "M109 S215",
+    "G21",
+    "G90",
+    "M83",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "print_end",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "51dd745bf97fade7ec137b105484363932c9044a6c4f30e4d62f5f517eefe0ce",
+    "end": "c91a796acf18f7f4a0ab5a5bcf79d096575e5cc458da94a53436676cd3197c04"
+   }
+  },
+  "vendors/Caribou/models/CaribouM.json#0.3": {
+   "printer": "CaribouM 0.3 nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.10mm M QUALITY 0.3mm nozzle @Caribou / Prusament PLA: Error while loading config from profiles:  | Material profile 'Prusament PLA' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.10mm M QUALITY 0.3mm nozzle @Caribou",
+    "filament": [
+     "ColorFabb PLA-PHA @Caribou"
+    ]
+   },
+   "container": "binary G-code (.bgcode)",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64,400x300",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "print_start EXTRUDER=215 BED=60",
+    "M109 S215",
+    "G21",
+    "G90",
+    "M83",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "print_end",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "51dd745bf97fade7ec137b105484363932c9044a6c4f30e4d62f5f517eefe0ce",
+    "end": "c91a796acf18f7f4a0ab5a5bcf79d096575e5cc458da94a53436676cd3197c04"
+   }
+  },
+  "vendors/Caribou/models/CaribouM.json#0.4": {
+   "printer": "CaribouM 0.4 nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20mm M QUALITY 0.4mm nozzle @Caribou / Prusament PLA: Error while loading config from profiles:  | Material profile 'Prusament PLA' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm M QUALITY 0.4mm nozzle @Caribou",
+    "filament": [
+     "ColorFabb bronzeFill @Caribou"
+    ]
+   },
+   "container": "binary G-code (.bgcode)",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64,400x300",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "print_start EXTRUDER=215 BED=60",
+    "M109 S215",
+    "G21",
+    "G90",
+    "M83",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "print_end",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "51dd745bf97fade7ec137b105484363932c9044a6c4f30e4d62f5f517eefe0ce",
+    "end": "c91a796acf18f7f4a0ab5a5bcf79d096575e5cc458da94a53436676cd3197c04"
+   }
+  },
+  "vendors/Caribou/models/CaribouM.json#0.6": {
+   "printer": "CaribouM 0.6 nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.30mm M QUALITY 0.6mm nozzle @Caribou / Prusament PLA: Error while loading config from profiles:  | Material profile 'Prusament PLA' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm M QUALITY 0.6mm nozzle @Caribou",
+    "filament": [
+     "ColorFabb bronzeFill @Caribou"
+    ]
+   },
+   "container": "binary G-code (.bgcode)",
+   "thumbnails": [],
+   "thumbnails_setting": "64x64,400x300",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "print_start EXTRUDER=215 BED=60",
+    "M109 S215",
+    "G21",
+    "G90",
+    "M83",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "print_end",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "51dd745bf97fade7ec137b105484363932c9044a6c4f30e4d62f5f517eefe0ce",
+    "end": "c91a796acf18f7f4a0ab5a5bcf79d096575e5cc458da94a53436676cd3197c04"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_220.json#0.25": {
+   "printer": "Caribou 220 MK3S+ 0.25mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.10mm DETAIL 0.25mm nozzle @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.10mm DETAIL 0.25mm nozzle @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL 0.25mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,220x124",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M862.1 P0.25 ; nozzle diameter check",
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G28 W ; home all without mesh bed level",
+    "G80 N7 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "M73 P0 R137",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M900 K0.05 ; Filament gcode LA 1.5",
+    "M900 K30 ; Filament gcode LA 1.0",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M900 K0 ; reset LA",
+    "M84 ; disable motors",
+    "M73 P100 R0",
+    "M73 Q100 S0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fd9c9cf6492d31c3293e3b637141c12c4489b982c6a7f506f34641f175ade298",
+    "end": "83c3a5b9278e49f98907c51be71a9934c34b4ae3ed86deb83530e391d5795cb5"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_220.json#0.3": {
+   "printer": "Caribou 220 MK3S+ 0.3mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.15mm DETAIL 0.3mm nozzle @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.15mm DETAIL 0.3mm nozzle @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL 0.3mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,220x124",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M862.1 P0.3 ; nozzle diameter check",
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G28 W ; home all without mesh bed level",
+    "G80 N7 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M900 K0.05 ; Filament gcode LA 1.5",
+    "M900 K30 ; Filament gcode LA 1.0",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M900 K0 ; reset LA",
+    "M84 ; disable motors",
+    "M73 P100 R0",
+    "M73 Q100 S0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fd9c9cf6492d31c3293e3b637141c12c4489b982c6a7f506f34641f175ade298",
+    "end": "83c3a5b9278e49f98907c51be71a9934c34b4ae3ed86deb83530e391d5795cb5"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_220.json#0.4": {
+   "printer": "Caribou 220 MK3S+ 0.4mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20mm QUALITY @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.20mm QUALITY @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,220x124",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M862.1 P0.4 ; nozzle diameter check",
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G28 W ; home all without mesh bed level",
+    "G80 N7 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "M73 Q0 S118",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M900 K0.05 ; Filament gcode LA 1.5",
+    "M900 K30 ; Filament gcode LA 1.0",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M900 K0 ; reset LA",
+    "M84 ; disable motors",
+    "M73 P100 R0",
+    "M73 Q100 S0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fd9c9cf6492d31c3293e3b637141c12c4489b982c6a7f506f34641f175ade298",
+    "end": "83c3a5b9278e49f98907c51be71a9934c34b4ae3ed86deb83530e391d5795cb5"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_220.json#0.5": {
+   "printer": "Caribou 220 MK3S+ 0.5mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.25mm QUALITY 0.5mm nozzle @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.25mm QUALITY 0.5mm nozzle @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.15mm DETAIL 0.5mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,220x124",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M862.1 P0.5 ; nozzle diameter check",
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G28 W ; home all without mesh bed level",
+    "G80 N7 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M900 K0.05 ; Filament gcode LA 1.5",
+    "M900 K30 ; Filament gcode LA 1.0",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M900 K0 ; reset LA",
+    "M84 ; disable motors",
+    "M73 P100 R0",
+    "M73 Q100 S0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fd9c9cf6492d31c3293e3b637141c12c4489b982c6a7f506f34641f175ade298",
+    "end": "83c3a5b9278e49f98907c51be71a9934c34b4ae3ed86deb83530e391d5795cb5"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_220.json#0.6": {
+   "printer": "Caribou 220 MK3S+ 0.6mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm QUALITY 0.6mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,220x124",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M862.1 P0.6 ; nozzle diameter check",
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G28 W ; home all without mesh bed level",
+    "G80 N7 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M900 K0.04 ; Filament gcode LA 1.5",
+    "M900 K18 ; Filament gcode LA 1.0",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M900 K0 ; reset LA",
+    "M84 ; disable motors",
+    "M73 P100 R0",
+    "M73 Q100 S0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fd9c9cf6492d31c3293e3b637141c12c4489b982c6a7f506f34641f175ade298",
+    "end": "83c3a5b9278e49f98907c51be71a9934c34b4ae3ed86deb83530e391d5795cb5"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_220.json#0.8": {
+   "printer": "Caribou 220 MK3S+ 0.8mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.40mm QUALITY @0.8 nozzle Caribou / Caribou PLA @0.8 nozzle Caribou: Error while loading config from profiles:  | Print profile '0.40mm QUALITY @0.8 nozzle Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.35mm DRAFT 0.8nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @0.8 nozzle Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,220x124",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M862.1 P0.8 ; nozzle diameter check",
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G28 W ; home all without mesh bed level",
+    "G80 N7 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S225 ; set extruder temp",
+    "M109 S225 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M900 K0.01 ; Filament gcode LA 1.5",
+    "; ; Filament gcode LA 1.0",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z49.9 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M900 K0 ; reset LA",
+    "M84 ; disable motors",
+    "M73 P100 R0",
+    "M73 Q100 S0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fd9c9cf6492d31c3293e3b637141c12c4489b982c6a7f506f34641f175ade298",
+    "end": "83c3a5b9278e49f98907c51be71a9934c34b4ae3ed86deb83530e391d5795cb5"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_220_Klipper.json#0.25": {
+   "printer": "Caribou 220 MK3S+ Klipper 0.25mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.10mm DETAIL 0.25mm nozzle @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.10mm DETAIL 0.25mm nozzle @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL 0.25mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G80 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f2125c660276ef176f5c01efa268045528f891fc26acb43fc9c98c70344f426f",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_220_Klipper.json#0.3": {
+   "printer": "Caribou 220 MK3S+ Klipper 0.3mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.15mm DETAIL 0.3mm nozzle @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.15mm DETAIL 0.3mm nozzle @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL 0.3mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G80 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f2125c660276ef176f5c01efa268045528f891fc26acb43fc9c98c70344f426f",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_220_Klipper.json#0.4": {
+   "printer": "Caribou 220 MK3S+ Klipper 0.4mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20mm QUALITY @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.20mm QUALITY @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G80 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f2125c660276ef176f5c01efa268045528f891fc26acb43fc9c98c70344f426f",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_220_Klipper.json#0.5": {
+   "printer": "Caribou 220 MK3S+ Klipper 0.5mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.25mm QUALITY 0.5mm nozzle @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.25mm QUALITY 0.5mm nozzle @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.15mm DETAIL 0.5mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G80 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f2125c660276ef176f5c01efa268045528f891fc26acb43fc9c98c70344f426f",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_220_Klipper.json#0.6": {
+   "printer": "Caribou 220 MK3S+ Klipper 0.6mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm QUALITY 0.6mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G80 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f2125c660276ef176f5c01efa268045528f891fc26acb43fc9c98c70344f426f",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_220_Klipper.json#0.8": {
+   "printer": "Caribou 220 MK3S+ Klipper 0.8mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.40mm QUALITY @0.8 nozzle Caribou / Caribou PLA @0.8 nozzle Caribou: Error while loading config from profiles:  | Print profile '0.40mm QUALITY @0.8 nozzle Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.35mm DRAFT 0.8nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @0.8 nozzle Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G80 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S225 ; set extruder temp",
+    "M109 S225 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z49.9 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f2125c660276ef176f5c01efa268045528f891fc26acb43fc9c98c70344f426f",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_320.json#0.25": {
+   "printer": "Caribou 320 MK3S+ 0.25mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.10mm DETAIL 0.25mm nozzle @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.10mm DETAIL 0.25mm nozzle @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL 0.25mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,220x124",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M862.1 P0.25 ; nozzle diameter check",
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G28 W ; home all without mesh bed level",
+    "G80 N7 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "M73 P0 R137",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M900 K0.05 ; Filament gcode LA 1.5",
+    "M900 K30 ; Filament gcode LA 1.0",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M900 K0 ; reset LA",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fd9c9cf6492d31c3293e3b637141c12c4489b982c6a7f506f34641f175ade298",
+    "end": "83c3a5b9278e49f98907c51be71a9934c34b4ae3ed86deb83530e391d5795cb5"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_320.json#0.3": {
+   "printer": "Caribou 320 MK3S+ 0.3mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.15mm DETAIL 0.3mm nozzle @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.15mm DETAIL 0.3mm nozzle @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL 0.3mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,220x124",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M862.1 P0.3 ; nozzle diameter check",
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G28 W ; home all without mesh bed level",
+    "G80 N7 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M900 K0.05 ; Filament gcode LA 1.5",
+    "M900 K30 ; Filament gcode LA 1.0",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M900 K0 ; reset LA",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fd9c9cf6492d31c3293e3b637141c12c4489b982c6a7f506f34641f175ade298",
+    "end": "83c3a5b9278e49f98907c51be71a9934c34b4ae3ed86deb83530e391d5795cb5"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_320.json#0.4": {
+   "printer": "Caribou 320 MK3S+ 0.4mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20mm QUALITY @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.20mm QUALITY @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,220x124",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M862.1 P0.4 ; nozzle diameter check",
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G28 W ; home all without mesh bed level",
+    "G80 N7 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M900 K0.05 ; Filament gcode LA 1.5",
+    "M900 K30 ; Filament gcode LA 1.0",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M900 K0 ; reset LA",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fd9c9cf6492d31c3293e3b637141c12c4489b982c6a7f506f34641f175ade298",
+    "end": "83c3a5b9278e49f98907c51be71a9934c34b4ae3ed86deb83530e391d5795cb5"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_320.json#0.5": {
+   "printer": "Caribou 320 MK3S+ 0.5mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.25mm QUALITY 0.5mm nozzle @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.25mm QUALITY 0.5mm nozzle @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.15mm DETAIL 0.5mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,220x124",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M862.1 P0.5 ; nozzle diameter check",
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G28 W ; home all without mesh bed level",
+    "G80 N7 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M900 K0.05 ; Filament gcode LA 1.5",
+    "M900 K30 ; Filament gcode LA 1.0",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M900 K0 ; reset LA",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fd9c9cf6492d31c3293e3b637141c12c4489b982c6a7f506f34641f175ade298",
+    "end": "83c3a5b9278e49f98907c51be71a9934c34b4ae3ed86deb83530e391d5795cb5"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_320.json#0.6": {
+   "printer": "Caribou 320 MK3S+ 0.6mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm QUALITY 0.6mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,220x124",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M862.1 P0.6 ; nozzle diameter check",
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G28 W ; home all without mesh bed level",
+    "G80 N7 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M900 K0.04 ; Filament gcode LA 1.5",
+    "M900 K18 ; Filament gcode LA 1.0",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M900 K0 ; reset LA",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fd9c9cf6492d31c3293e3b637141c12c4489b982c6a7f506f34641f175ade298",
+    "end": "83c3a5b9278e49f98907c51be71a9934c34b4ae3ed86deb83530e391d5795cb5"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_320.json#0.8": {
+   "printer": "Caribou 320 MK3S+ 0.8mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.40mm QUALITY @0.8 nozzle Carbon / Caribou PLA @0.8 nozzle Caribou: Error while loading config from profiles:  | Print profile '0.40mm QUALITY @0.8 nozzle Carbon' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.35mm DRAFT 0.8nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @0.8 nozzle Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,220x124",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M862.1 P0.8 ; nozzle diameter check",
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G28 W ; home all without mesh bed level",
+    "G80 N7 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S225 ; set extruder temp",
+    "M109 S225 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M900 K0.01 ; Filament gcode LA 1.5",
+    "; ; Filament gcode LA 1.0",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z49.9 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M900 K0 ; reset LA",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fd9c9cf6492d31c3293e3b637141c12c4489b982c6a7f506f34641f175ade298",
+    "end": "83c3a5b9278e49f98907c51be71a9934c34b4ae3ed86deb83530e391d5795cb5"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_320_Klipper.json#0.25": {
+   "printer": "Caribou 320 MK3S+ Klipper 0.25mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.10mm DETAIL 0.25mm nozzle @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.10mm DETAIL 0.25mm nozzle @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL 0.25mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G80 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f2125c660276ef176f5c01efa268045528f891fc26acb43fc9c98c70344f426f",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_320_Klipper.json#0.3": {
+   "printer": "Caribou 320 MK3S+ Klipper 0.3mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.15mm DETAIL 0.3mm nozzle @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.15mm DETAIL 0.3mm nozzle @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL 0.3mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G80 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f2125c660276ef176f5c01efa268045528f891fc26acb43fc9c98c70344f426f",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_320_Klipper.json#0.4": {
+   "printer": "Caribou 320 MK3S+ Klipper 0.4mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20mm QUALITY @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.20mm QUALITY @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G80 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f2125c660276ef176f5c01efa268045528f891fc26acb43fc9c98c70344f426f",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_320_Klipper.json#0.5": {
+   "printer": "Caribou 320 MK3S+ Klipper 0.5mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.25mm QUALITY 0.5mm nozzle @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.25mm QUALITY 0.5mm nozzle @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.15mm DETAIL 0.5mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G80 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f2125c660276ef176f5c01efa268045528f891fc26acb43fc9c98c70344f426f",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_320_Klipper.json#0.6": {
+   "printer": "Caribou 320 MK3S+ Klipper 0.6mmnozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm QUALITY 0.6mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G80 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f2125c660276ef176f5c01efa268045528f891fc26acb43fc9c98c70344f426f",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_320_Klipper.json#0.8": {
+   "printer": "Caribou 320 MK3S+  Klipper 0.8mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.40mm QUALITY @0.8 nozzle Caribou / Caribou PLA @0.8 nozzle Caribou: Error while loading config from profiles:  | Print profile '0.40mm QUALITY @0.8 nozzle Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.35mm DRAFT 0.8nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @0.8 nozzle Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G80 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S225 ; set extruder temp",
+    "M109 S225 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z49.9 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f2125c660276ef176f5c01efa268045528f891fc26acb43fc9c98c70344f426f",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_420.json#0.25": {
+   "printer": "Caribou 420 MK3S+ 0.25mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.10mm DETAIL 0.25mm nozzle @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.10mm DETAIL 0.25mm nozzle @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL 0.25mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,220x124",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M862.1 P0.25 ; nozzle diameter check",
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G28 W ; home all without mesh bed level",
+    "G80 N7 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M900 K0.05 ; Filament gcode LA 1.5",
+    "M900 K30 ; Filament gcode LA 1.0",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M900 K0 ; reset LA",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fd9c9cf6492d31c3293e3b637141c12c4489b982c6a7f506f34641f175ade298",
+    "end": "83c3a5b9278e49f98907c51be71a9934c34b4ae3ed86deb83530e391d5795cb5"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_420.json#0.3": {
+   "printer": "Caribou 420 MK3S+ 0.3mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.15mm DETAIL 0.3mm nozzle @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.15mm DETAIL 0.3mm nozzle @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL 0.3mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,220x124",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M862.1 P0.3 ; nozzle diameter check",
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G28 W ; home all without mesh bed level",
+    "G80 N7 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M900 K0.05 ; Filament gcode LA 1.5",
+    "M900 K30 ; Filament gcode LA 1.0",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M900 K0 ; reset LA",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fd9c9cf6492d31c3293e3b637141c12c4489b982c6a7f506f34641f175ade298",
+    "end": "83c3a5b9278e49f98907c51be71a9934c34b4ae3ed86deb83530e391d5795cb5"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_420.json#0.4": {
+   "printer": "Caribou 420 MK3S+ 0.4mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20mm QUALITY @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.20mm QUALITY @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,220x124",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M862.1 P0.4 ; nozzle diameter check",
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G28 W ; home all without mesh bed level",
+    "G80 N7 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M900 K0.05 ; Filament gcode LA 1.5",
+    "M900 K30 ; Filament gcode LA 1.0",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M900 K0 ; reset LA",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fd9c9cf6492d31c3293e3b637141c12c4489b982c6a7f506f34641f175ade298",
+    "end": "83c3a5b9278e49f98907c51be71a9934c34b4ae3ed86deb83530e391d5795cb5"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_420.json#0.5": {
+   "printer": "Caribou 420 MK3S+ 0.5mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.25mm QUALITY 0.5mm nozzle @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.25mm QUALITY 0.5mm nozzle @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.15mm DETAIL 0.5mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,220x124",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M862.1 P0.5 ; nozzle diameter check",
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G28 W ; home all without mesh bed level",
+    "G80 N7 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M900 K0.05 ; Filament gcode LA 1.5",
+    "M900 K30 ; Filament gcode LA 1.0",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M900 K0 ; reset LA",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fd9c9cf6492d31c3293e3b637141c12c4489b982c6a7f506f34641f175ade298",
+    "end": "83c3a5b9278e49f98907c51be71a9934c34b4ae3ed86deb83530e391d5795cb5"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_420.json#0.6": {
+   "printer": "Caribou 420 MK3S+ 0.6mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm QUALITY 0.6mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,220x124",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M862.1 P0.6 ; nozzle diameter check",
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G28 W ; home all without mesh bed level",
+    "G80 N7 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M900 K0.04 ; Filament gcode LA 1.5",
+    "M900 K18 ; Filament gcode LA 1.0",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M900 K0 ; reset LA",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fd9c9cf6492d31c3293e3b637141c12c4489b982c6a7f506f34641f175ade298",
+    "end": "83c3a5b9278e49f98907c51be71a9934c34b4ae3ed86deb83530e391d5795cb5"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_420.json#0.8": {
+   "printer": "Caribou 420 MK3S+ 0.8mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.40mm QUALITY @0.8 nozzle Caribou / Caribou PLA @0.8 nozzle Caribou: Error while loading config from profiles:  | Print profile '0.40mm QUALITY @0.8 nozzle Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.35mm DRAFT 0.8nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @0.8 nozzle Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,220x124",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M862.1 P0.8 ; nozzle diameter check",
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G28 W ; home all without mesh bed level",
+    "G80 N7 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S225 ; set extruder temp",
+    "M109 S225 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M900 K0.01 ; Filament gcode LA 1.5",
+    "; ; Filament gcode LA 1.0",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z49.9 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M900 K0 ; reset LA",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fd9c9cf6492d31c3293e3b637141c12c4489b982c6a7f506f34641f175ade298",
+    "end": "83c3a5b9278e49f98907c51be71a9934c34b4ae3ed86deb83530e391d5795cb5"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_420_Klipper.json#0.25": {
+   "printer": "Caribou 420 MK3S+ Klipper 0.25mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.10mm DETAIL 0.25mm nozzle @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.10mm DETAIL 0.25mm nozzle @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL 0.25mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G80 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f2125c660276ef176f5c01efa268045528f891fc26acb43fc9c98c70344f426f",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_420_Klipper.json#0.3": {
+   "printer": "Caribou 420 MK3S+ Klipper 0.3mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.15mm DETAIL 0.3mm nozzle @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.15mm DETAIL 0.3mm nozzle @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL 0.3mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G80 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f2125c660276ef176f5c01efa268045528f891fc26acb43fc9c98c70344f426f",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_420_Klipper.json#0.4": {
+   "printer": "Caribou 420 MK3S+ Klipper 0.4mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20mm QUALITY @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.20mm QUALITY @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.05mm ULTRADETAIL @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G80 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f2125c660276ef176f5c01efa268045528f891fc26acb43fc9c98c70344f426f",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_420_Klipper.json#0.5": {
+   "printer": "Caribou 420 MK3S+ Klipper 0.5mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.25mm QUALITY 0.5mm nozzle @Caribou / Caribou PLA @Caribou: Error while loading config from profiles:  | Print profile '0.25mm QUALITY 0.5mm nozzle @Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.15mm DETAIL 0.5mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G80 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f2125c660276ef176f5c01efa268045528f891fc26acb43fc9c98c70344f426f",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_420_Klipper.json#0.6": {
+   "printer": "Caribou 420 MK3S+ Klipper 0.6mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm QUALITY 0.6mm nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G80 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S215 ; set extruder temp",
+    "M109 S215 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z50 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f2125c660276ef176f5c01efa268045528f891fc26acb43fc9c98c70344f426f",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  },
+  "vendors/Caribou/models/Caribou_MK3S+_420_Klipper.json#0.8": {
+   "printer": "Caribou 420 MK3S+ Klipper 0.8mm nozzle",
+   "vendor": "Caribou",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.40mm QUALITY @0.8 nozzle Caribou / Caribou PLA @0.8 nozzle Caribou: Error while loading config from profiles:  | Print profile '0.40mm QUALITY @0.8 nozzle Caribou' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.35mm DRAFT 0.8nozzle @Caribou",
+    "filament": [
+     "Caribou PLA @0.8 nozzle Caribou"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G28 W ; home all without mesh bed level",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "G0 X60 Y-3 Z80 ; move extruder above bed, keep extruder in front for cleaning and checking",
+    "M104 S160 T0; pre-heat extruder to 160C",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "G80 ; mesh bed leveling",
+    "G1 Y-3.0 F1000.0 ; go outside print area",
+    "M104 S225 ; set extruder temp",
+    "M109 S225 ; wait for extruder temp",
+    "G92 E0.0",
+    "G1 X60.0 E9.0  F1000.0 ; intro line",
+    "G1 X100.0 E12.5 F1000.0 ; intro line",
+    "G92 E0.0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "G4 ; wait",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "G1 Z49.9 ; Move print head up",
+    "G1 X0 Y200 F3000 ; home X axis",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "f2125c660276ef176f5c01efa268045528f891fc26acb43fc9c98c70344f426f",
+    "end": "414dfbce36d4e1940ecf9fc32afa0e14b9ec19d495537962f943062041e8c571"
+   }
+  }
+ }
+}

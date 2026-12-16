@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Felix/models/Felix_Tec_4_Dual.json#0.35": {
+   "printer": "Felix Tec 4 Dual 0.35 nozzle",
+   "vendor": "Cura_Felix",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

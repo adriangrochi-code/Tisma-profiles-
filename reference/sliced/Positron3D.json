@@ -1,0 +1,425 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Positron3D/models/Prusawire.json#0.25": {
+   "printer": "Prusawire - 0.25mm Nozzle",
+   "vendor": "Positron3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.12mm Strength @PRUSAWIRE - 0.25mm",
+    "filament": [
+     "Generic ABS @Prusawire 0.25"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "32x32/PNG, 300x300/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "; @see https://github.com/jontek2/A-better-print_start-macro for the macro",
+    "PRINT_START EXTRUDER=265 BED=110 CHAMBER=55 CHAMBER_MINIMAL=40",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament-specific start gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "b50f079f2fdcecb1fc1287ce5e6b7ad04ba1c83357d7d444a40c3c1ca7938bdb",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  },
+  "vendors/Positron3D/models/Prusawire.json#0.3": {
+   "printer": "Prusawire - 0.3mm Nozzle",
+   "vendor": "Positron3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.16mm Strength @PRUSAWIRE - 0.3mm",
+    "filament": [
+     "Generic ABS @Prusawire 0.3"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "32x32/PNG, 300x300/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "; @see https://github.com/jontek2/A-better-print_start-macro for the macro",
+    "PRINT_START EXTRUDER=265 BED=110 CHAMBER=55 CHAMBER_MINIMAL=40",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament-specific start gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "b50f079f2fdcecb1fc1287ce5e6b7ad04ba1c83357d7d444a40c3c1ca7938bdb",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  },
+  "vendors/Positron3D/models/Prusawire.json#0.4": {
+   "printer": "Prusawire - 0.4mm Nozzle",
+   "vendor": "Positron3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @PRUSAWIRE - 0.4mm",
+    "filament": [
+     "Generic ABS @Prusawire 0.4"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "32x32/PNG, 300x300/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "; @see https://github.com/jontek2/A-better-print_start-macro for the macro",
+    "PRINT_START EXTRUDER=265 BED=110 CHAMBER=55 CHAMBER_MINIMAL=40",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament-specific start gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "b50f079f2fdcecb1fc1287ce5e6b7ad04ba1c83357d7d444a40c3c1ca7938bdb",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  },
+  "vendors/Positron3D/models/Prusawire.json#0.5": {
+   "printer": "Prusawire - 0.5mm Nozzle",
+   "vendor": "Positron3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @PRUSAWIRE - 0.5mm",
+    "filament": [
+     "Generic ABS @Prusawire 0.5"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "32x32/PNG, 300x300/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "; @see https://github.com/jontek2/A-better-print_start-macro for the macro",
+    "PRINT_START EXTRUDER=265 BED=110 CHAMBER=55 CHAMBER_MINIMAL=40",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament-specific start gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "b50f079f2fdcecb1fc1287ce5e6b7ad04ba1c83357d7d444a40c3c1ca7938bdb",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  },
+  "vendors/Positron3D/models/Prusawire.json#0.6": {
+   "printer": "Prusawire - 0.6mm Nozzle",
+   "vendor": "Positron3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.25mm Standard @PRUSAWIRE - 0.6mm",
+    "filament": [
+     "Generic ABS @Prusawire 0.6"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "32x32/PNG, 300x300/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "; @see https://github.com/jontek2/A-better-print_start-macro for the macro",
+    "PRINT_START EXTRUDER=265 BED=110 CHAMBER=55 CHAMBER_MINIMAL=40",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament-specific start gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "b50f079f2fdcecb1fc1287ce5e6b7ad04ba1c83357d7d444a40c3c1ca7938bdb",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  },
+  "vendors/Positron3D/models/Prusawire.json#0.8": {
+   "printer": "Prusawire - 0.8mm Nozzle",
+   "vendor": "Positron3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm Standard @PRUSAWIRE - 0.8mm",
+    "filament": [
+     "Generic ABS @Prusawire 0.8"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "32x32/PNG, 300x300/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "; @see https://github.com/jontek2/A-better-print_start-macro for the macro",
+    "PRINT_START EXTRUDER=265 BED=110 CHAMBER=55 CHAMBER_MINIMAL=40",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament-specific start gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "b50f079f2fdcecb1fc1287ce5e6b7ad04ba1c83357d7d444a40c3c1ca7938bdb",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  },
+  "vendors/Positron3D/models/Prusawire.json#HF0.4": {
+   "printer": "Prusawire - 0.4mm Nozzle (High Flow)",
+   "vendor": "Positron3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @PRUSAWIRE - HF0.4mm",
+    "filament": [
+     "Generic ABS @Prusawire HF0.4"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "32x32/PNG, 300x300/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "; @see https://github.com/jontek2/A-better-print_start-macro for the macro",
+    "PRINT_START EXTRUDER=265 BED=110 CHAMBER=55 CHAMBER_MINIMAL=40",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament-specific start gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "b50f079f2fdcecb1fc1287ce5e6b7ad04ba1c83357d7d444a40c3c1ca7938bdb",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  },
+  "vendors/Positron3D/models/Prusawire.json#HF0.5": {
+   "printer": "Prusawire - 0.5mm Nozzle (High Flow)",
+   "vendor": "Positron3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @PRUSAWIRE - HF0.5mm",
+    "filament": [
+     "Generic ABS @Prusawire HF0.5"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "32x32/PNG, 300x300/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "; @see https://github.com/jontek2/A-better-print_start-macro for the macro",
+    "PRINT_START EXTRUDER=265 BED=110 CHAMBER=55 CHAMBER_MINIMAL=40",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament-specific start gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "b50f079f2fdcecb1fc1287ce5e6b7ad04ba1c83357d7d444a40c3c1ca7938bdb",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  },
+  "vendors/Positron3D/models/Prusawire.json#HF0.6": {
+   "printer": "Prusawire - 0.6mm Nozzle (High Flow)",
+   "vendor": "Positron3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.32mm Standard @PRUSAWIRE - HF0.6mm",
+    "filament": [
+     "Generic ABS @Prusawire HF0.6"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "32x32/PNG, 300x300/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "; @see https://github.com/jontek2/A-better-print_start-macro for the macro",
+    "PRINT_START EXTRUDER=265 BED=110 CHAMBER=55 CHAMBER_MINIMAL=40",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament-specific start gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "b50f079f2fdcecb1fc1287ce5e6b7ad04ba1c83357d7d444a40c3c1ca7938bdb",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  },
+  "vendors/Positron3D/models/Prusawire.json#HF0.8": {
+   "printer": "Prusawire - 0.8mm Nozzle (High Flow)",
+   "vendor": "Positron3D",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm Strength @PRUSAWIRE - HF0.8mm",
+    "filament": [
+     "Generic ABS @Prusawire HF0.8"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "32x32/PNG, 300x300/PNG, 400x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "; @see https://github.com/jontek2/A-better-print_start-macro for the macro",
+    "PRINT_START EXTRUDER=265 BED=110 CHAMBER=55 CHAMBER_MINIMAL=40",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament-specific start gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "b50f079f2fdcecb1fc1287ce5e6b7ad04ba1c83357d7d444a40c3c1ca7938bdb",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  }
+ }
+}

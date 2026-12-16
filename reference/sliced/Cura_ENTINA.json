@@ -1,0 +1,15 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_ENTINA/models/ENTINA_TINA2.json#0.4": {
+   "printer": "ENTINA TINA2 0.4 nozzle",
+   "vendor": "Cura_ENTINA",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_ENTINA/models/ENTINA_TINA2S.json#0.4": {
+   "printer": "ENTINA TINA2S 0.4 nozzle",
+   "vendor": "Cura_ENTINA",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

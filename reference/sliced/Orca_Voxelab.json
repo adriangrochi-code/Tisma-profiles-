@@ -1,0 +1,73 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_Voxelab/models/Voxelab_Aquila_X2.json#0.4": {
+   "printer": "Voxelab Aquila X2 0.4 nozzle",
+   "vendor": "Orca_Voxelab",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Voxelab AquilaX2",
+    "filament": [
+     "Generic PLA @System"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M140 S35 ; set final bed temp",
+    "M104 S150 ; set temporary nozzle temp to prevent oozing during homing",
+    "G4 S10 ; allow partial nozzle warmup",
+    "G28 ; home all axis",
+    "G1 Z50 F240",
+    "G1 X2 Y10 F3000",
+    "M73 P1 R22",
+    "M104 S220 ; set final nozzle temp",
+    "M190 S35 ; wait for bed temp to stabilize",
+    "M109 S220 ; wait for nozzle temp to stabilize",
+    "G1 Z0.28 F240",
+    "G92 E0",
+    "G1 Y140 E10 F1500 ; prime the nozzle",
+    "M73 P2 R22",
+    "G1 X2.3 F5000",
+    "G92 E0",
+    "G1 Y10 E10 F1200 ; prime the nozzle",
+    "G92 E0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G1 Z22 F600 ; Move print head up",
+    "G1 X5 Y176 F9000 ; present print",
+    "G1 Z90 F600 ; Move print head further up",
+    "M73 P99 R0",
+    "G1 Z150 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "24c25a8c378b89941d1fdbeb144e4b7af47b6377fbe586132c862ff3769b7122",
+    "end": "e04bf5a21ac3fcd1ce7b02aa8b59ff92c309aa72df8754cb8eb397f3d817c4fb"
+   }
+  }
+ }
+}

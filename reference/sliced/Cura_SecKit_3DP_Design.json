@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_SecKit_3DP_Design/models/SecKit_SK-Go.json#0.4": {
+   "printer": "SecKit SK-Go 0.4 nozzle",
+   "vendor": "Cura_SecKit_3DP_Design",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Geeetech/models/Geeetech_A10.json#0.4": {
+   "printer": "Geeetech A10 0.4 nozzle",
+   "vendor": "Cura_Geeetech",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Geeetech/models/Geeetech_A30.json#0.4": {
+   "printer": "Geeetech A30 0.4 nozzle",
+   "vendor": "Cura_Geeetech",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Geeetech/models/Geeetech_M1S.json#0.4": {
+   "printer": "Geeetech M1S 0.4 nozzle",
+   "vendor": "Cura_Geeetech",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Geeetech/models/Geeetech_Mizar_S_legacy.json#0.4": {
+   "printer": "Geeetech Mizar_S (legacy) 0.4 nozzle",
+   "vendor": "Cura_Geeetech",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

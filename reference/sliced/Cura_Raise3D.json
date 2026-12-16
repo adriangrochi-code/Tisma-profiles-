@@ -1,0 +1,15 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Raise3D/models/Raise3D_N2_Plus_Single.json#0.4": {
+   "printer": "Raise3D N2 Plus Single 0.4 nozzle",
+   "vendor": "Cura_Raise3D",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Raise3D/models/Raise3D_N2_Single.json#0.4": {
+   "printer": "Raise3D N2 Single 0.4 nozzle",
+   "vendor": "Cura_Raise3D",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

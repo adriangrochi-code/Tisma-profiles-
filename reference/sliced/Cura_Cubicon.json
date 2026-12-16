@@ -1,0 +1,35 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Cubicon/models/Cubicon_Single.json#0.4": {
+   "printer": "Cubicon Single 0.4 nozzle",
+   "vendor": "Cura_Cubicon",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Cubicon/models/Cubicon_Single_Plus.json#0.4": {
+   "printer": "Cubicon Single Plus 0.4 nozzle",
+   "vendor": "Cura_Cubicon",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Cubicon/models/Cubicon_Style.json#0.4": {
+   "printer": "Cubicon Style 0.4 nozzle",
+   "vendor": "Cura_Cubicon",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Cubicon/models/Cubicon_Style_Neo-A22.json#0.4": {
+   "printer": "Cubicon Style Neo-A22 0.4 nozzle",
+   "vendor": "Cura_Cubicon",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Cubicon/models/Cubicon_Style_Neo-A31.json#0.4": {
+   "printer": "Cubicon Style Neo-A31 0.4 nozzle",
+   "vendor": "Cura_Cubicon",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Cubicon/models/Cubicon_Style_Plus-A15.json#0.4": {
+   "printer": "Cubicon Style Plus-A15 0.4 nozzle",
+   "vendor": "Cura_Cubicon",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

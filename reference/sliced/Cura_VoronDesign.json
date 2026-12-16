@@ -1,0 +1,25 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_VoronDesign/models/Voron2_300.json#0.4": {
+   "printer": "Voron2 300 0.4 nozzle",
+   "vendor": "Cura_VoronDesign",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_VoronDesign/models/Voron2_350.json#0.4": {
+   "printer": "Voron2 350 0.4 nozzle",
+   "vendor": "Cura_VoronDesign",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_VoronDesign/models/Voron2_Custom.json#0.4": {
+   "printer": "Voron2 Custom 0.4 nozzle",
+   "vendor": "Cura_VoronDesign",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_VoronDesign/models/Voron_0.json#0.4": {
+   "printer": "Voron 0 0.4 nozzle",
+   "vendor": "Cura_VoronDesign",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

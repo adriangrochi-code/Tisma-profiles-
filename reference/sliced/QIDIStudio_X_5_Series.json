@@ -1,0 +1,80 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/QIDIStudio_X_5_Series/models/X-Plus_5.json#0.2": {
+   "printer": "X-Plus 5 0.2 nozzle",
+   "vendor": "QIDIStudio_X_5_Series",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/QIDITech/QIDIStudio",
+   "messages": [
+    "0.10mm Standard @X-Plus 5 0.2 nozzle / QIDI PLA Rapido @Qidi X-Plus 5 0.2 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/official_sources/QIDIStudio/resources/profiles/X 5 Series/machine/Qidi X-Plus 5 0.2 nozzle.json: Vendor bundle contains invalid presets"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/QIDIStudio_X_5_Series/models/X-Plus_5.json#0.4": {
+   "printer": "X-Plus 5 0.4 nozzle",
+   "vendor": "QIDIStudio_X_5_Series",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/QIDITech/QIDIStudio",
+   "messages": [
+    "0.20mm Standard @X-Plus 5 / QIDI PLA Rapido @Qidi X-Plus 5 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/official_sources/QIDIStudio/resources/profiles/X 5 Series/machine/Qidi X-Plus 5 0.4 nozzle.json: Vendor bundle contains invalid presets"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/QIDIStudio_X_5_Series/models/X-Plus_5.json#0.6": {
+   "printer": "X-Plus 5 0.6 nozzle",
+   "vendor": "QIDIStudio_X_5_Series",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/QIDITech/QIDIStudio",
+   "messages": [
+    "0.30mm Standard @X-Plus 5 0.6 nozzle / QIDI PLA Rapido @Qidi X-Plus 5 0.6 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/official_sources/QIDIStudio/resources/profiles/X 5 Series/machine/Qidi X-Plus 5 0.6 nozzle.json: Vendor bundle contains invalid presets",
+    "0.30mm Standard @X-Plus 5 0.6 nozzle / QIDI PLA Rapido @Qidi X-Plus 5 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/official_sources/QIDIStudio/resources/profiles/X 5 Series/machine/Qidi X-Plus 5 0.6 nozzle.json: Vendor bundle contains invalid presets"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/QIDIStudio_X_5_Series/models/X-Plus_5.json#0.8": {
+   "printer": "X-Plus 5 0.8 nozzle",
+   "vendor": "QIDIStudio_X_5_Series",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/QIDITech/QIDIStudio",
+   "messages": [
+    "0.40mm Standard @X-Plus 5 0.8 nozzle / QIDI PLA Rapido @Qidi X-Plus 5 0.8 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/official_sources/QIDIStudio/resources/profiles/X 5 Series/machine/Qidi X-Plus 5 0.8 nozzle.json: Vendor bundle contains invalid presets",
+    "0.40mm Standard @X-Plus 5 0.8 nozzle / QIDI PLA Rapido @Qidi X-Plus 5 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/official_sources/QIDIStudio/resources/profiles/X 5 Series/machine/Qidi X-Plus 5 0.8 nozzle.json: Vendor bundle contains invalid presets"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/QIDIStudio_X_5_Series/models/X-Smart_5.json#0.2": {
+   "printer": "X-Smart 5 0.2 nozzle",
+   "vendor": "QIDIStudio_X_5_Series",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/QIDITech/QIDIStudio",
+   "messages": [
+    "0.10mm Standard @X-Smart 5 0.2 nozzle / QIDI PLA Rapido @Qidi X-Smart 5 0.2 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/official_sources/QIDIStudio/resources/profiles/X 5 Series/machine/Qidi X-Smart 5 0.2 nozzle.json: Vendor bundle contains invalid presets"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/QIDIStudio_X_5_Series/models/X-Smart_5.json#0.4": {
+   "printer": "X-Smart 5 0.4 nozzle",
+   "vendor": "QIDIStudio_X_5_Series",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/QIDITech/QIDIStudio",
+   "messages": [
+    "0.20mm Standard @X-Smart 5 / QIDI PLA Rapido @Qidi X-Smart 5 0.4 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/official_sources/QIDIStudio/resources/profiles/X 5 Series/machine/Qidi X-Smart 5 0.4 nozzle.json: Vendor bundle contains invalid presets"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/QIDIStudio_X_5_Series/models/X-Smart_5.json#0.6": {
+   "printer": "X-Smart 5 0.6 nozzle",
+   "vendor": "QIDIStudio_X_5_Series",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/QIDITech/QIDIStudio",
+   "messages": [
+    "0.30mm Standard @X-Smart 5 0.6 nozzle / QIDI PLA Rapido @Qidi X-Smart 5 0.6 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/official_sources/QIDIStudio/resources/profiles/X 5 Series/machine/Qidi X-Smart 5 0.6 nozzle.json: Vendor bundle contains invalid presets"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/QIDIStudio_X_5_Series/models/X-Smart_5.json#0.8": {
+   "printer": "X-Smart 5 0.8 nozzle",
+   "vendor": "QIDIStudio_X_5_Series",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/QIDITech/QIDIStudio",
+   "messages": [
+    "0.40mm Standard @X-Smart 5 0.8 nozzle / QIDI PLA Rapido @Qidi X-Smart 5 0.8 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/official_sources/QIDIStudio/resources/profiles/X 5 Series/machine/Qidi X-Smart 5 0.8 nozzle.json: Vendor bundle contains invalid presets",
+    "0.40mm Standard @X-Smart 5 0.8 nozzle / QIDI PLA Rapido @Qidi X-Smart 5 0.6 nozzle: run found error, return -5, exit... | operator(): can not resolve preset /tmp/claude-0/s/856106688304/scratchpad/upstream/official_sources/QIDIStudio/resources/profiles/X 5 Series/machine/Qidi X-Smart 5 0.8 nozzle.json: Vendor bundle contains invalid presets"
+   ],
+   "status": "not sliced"
+  }
+ }
+}

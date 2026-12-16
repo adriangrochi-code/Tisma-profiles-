@@ -1,0 +1,15 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_HardPrint/models/HardPrint_Hozo_Hozo.json#0.4": {
+   "printer": "HardPrint Hozo, Hozo 0.4 nozzle",
+   "vendor": "Cura_HardPrint",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_HardPrint/models/HardPrint_Hozo_iX.json#0.4": {
+   "printer": "HardPrint Hozo iX 0.4 nozzle",
+   "vendor": "Cura_HardPrint",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

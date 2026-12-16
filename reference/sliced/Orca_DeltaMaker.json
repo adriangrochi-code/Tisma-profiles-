@@ -1,0 +1,161 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_DeltaMaker/models/DeltaMaker_2.json#0.35": {
+   "printer": "DeltaMaker 2 0.35 nozzle",
+   "vendor": "Orca_DeltaMaker",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.18mm Standard @DeltaMaker",
+    "filament": [
+     "DeltaMaker Brand PLA",
+     "Generic PLA @DeltaMaker"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S235 ; set temp",
+    "G28",
+    "M109 S235 ; wait for temp",
+    "G28",
+    "G91 ; relative positioning",
+    "G1 Z-40 F4000",
+    "G90 ; absolute positioning",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "T0",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "; filament end gcode ",
+    "G28",
+    "M104 S0",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "b36e6241f2d537a689487854b23cf7831c937d0b69813923383dfe5715ca8d59",
+    "end": "7f220e40f81147100772774ff68c1c9a5fa6d187cdeb12129d280bd59acfc1f5"
+   }
+  },
+  "vendors/Orca_DeltaMaker/models/DeltaMaker_2T.json#0.5": {
+   "printer": "DeltaMaker 2T 0.5 nozzle",
+   "vendor": "Orca_DeltaMaker",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.18mm Standard @DeltaMaker",
+    "filament": [
+     "DeltaMaker Brand PLA",
+     "Generic PLA @DeltaMaker"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S235 ; set temp",
+    "G28",
+    "M109 S235 ; wait for temp",
+    "G28",
+    "G91 ; relative positioning",
+    "G1 Z-40 F4000",
+    "G90 ; absolute positioning",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "T0",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "; filament end gcode ",
+    "G28",
+    "M104 S0",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "b36e6241f2d537a689487854b23cf7831c937d0b69813923383dfe5715ca8d59",
+    "end": "7f220e40f81147100772774ff68c1c9a5fa6d187cdeb12129d280bd59acfc1f5"
+   }
+  },
+  "vendors/Orca_DeltaMaker/models/DeltaMaker_2XT.json#0.5": {
+   "printer": "DeltaMaker 2XT 0.5 nozzle",
+   "vendor": "Orca_DeltaMaker",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.25mm Draft @DeltaMaker",
+    "filament": [
+     "DeltaMaker Brand PLA",
+     "Generic PLA @DeltaMaker"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S235 ; set temp",
+    "G28",
+    "M109 S235 ; wait for temp",
+    "G28",
+    "G91 ; relative positioning",
+    "G1 Z-40 F4000",
+    "G90 ; absolute positioning",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "T0",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "; filament end gcode ",
+    "G28",
+    "M104 S0",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "b36e6241f2d537a689487854b23cf7831c937d0b69813923383dfe5715ca8d59",
+    "end": "7f220e40f81147100772774ff68c1c9a5fa6d187cdeb12129d280bd59acfc1f5"
+   }
+  }
+ }
+}

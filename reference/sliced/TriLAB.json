@@ -1,0 +1,1378 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/TriLAB/models/AzteQ_Dynamic.json#0.4": {
+   "printer": "AzteQ Dynamic",
+   "vendor": "TriLAB",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20mm Normal @AQ / Prusament ASA @AQI: Error while loading config from profiles:  | Material profile 'Prusament ASA @AQI' is not compatible with printer profile AzteQ Dynamic."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Normal @AQ",
+    "filament": [
+     "Prusament ASA @AQD"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "; START_GCODE",
+    "T0",
+    "M220 S100 ; Set feedmultiply back to 100 percent",
+    "",
+    "G90 ; Absolute positioning for motion",
+    "M83 ; Relative extruder",
+    "M107 ; Layer fan off",
+    "",
+    "G28 ; Home all axes",
+    "",
+    "M140 S100 ; Set bed temperature",
+    "M104 S150 ; Set hotend material specific probing temperature",
+    "; FILAMENT_START_GCODE",
+    "M191 S50 ; Wait for chamber temperature",
+    "M190 ; Wait for bed temperature",
+    "M109 ; Wait for hotend probing temperature",
+    "",
+    "G32 ; Probe Z and calculate Z plane",
+    "G29 ; Mesh bed probe",
+    "",
+    "M104 S250 ; Set hotend printing temperature",
+    "",
+    "G1009 ; Purge hotend",
+    "G92 E0 ; Zero extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; FILAMENT_START_GCODE",
+    "M191 S50 ; Wait for chamber temperature",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; END_GCODE",
+    "",
+    "M140 S0 ; Turn off bed heater",
+    "M141 S0 ; Turn off chamber heater",
+    "M104 S0 ; Turn off hotend heater",
+    "",
+    "G28 ; Home all axes",
+    "",
+    "M107 ; Turn off layer fan",
+    "",
+    "G90 ; Absolute positioning for motion",
+    "M220 S100 ; Feedmultiply back to 100percent",
+    "",
+    "M84 S5 ; Disable motor hold"
+   ],
+   "pack_templates_sha256": {
+    "start": "0c8f28e95125fc9da45eccae41c0d64a473eedcbab2193d9a17522ee0f337850",
+    "end": "22c0be09da6c481db6e6e5375e643a01894b26be2520869fb477434585d797e1"
+   }
+  },
+  "vendors/TriLAB/models/AzteQ_Industrial.json#0.4": {
+   "printer": "AzteQ Industrial",
+   "vendor": "TriLAB",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Normal @AQ",
+    "filament": [
+     "Prusament ASA @AQI"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "; START_GCODE",
+    "T0",
+    "M220 S100 ; Set feedmultiply back to 100 percent",
+    "",
+    "G90 ; Absolute positioning for motion",
+    "M83 ; Relative extruder",
+    "M107 ; Layer fan off",
+    "",
+    "G28 ; Home all axes",
+    "",
+    "M140 S100 ; Set bed temperature",
+    "M104 S150 ; Set hotend material specific probing temperature",
+    "; FILAMENT_START_GCODE",
+    "M191 S50 ; Wait for chamber temperature",
+    "M190 ; Wait for bed temperature",
+    "M109 ; Wait for hotend probing temperature",
+    "",
+    "G32 ; Probe Z and calculate Z plane",
+    "G29 ; Mesh bed probe",
+    "",
+    "M104 S260 ; Set hotend printing temperature",
+    "",
+    "G1009 ; Purge hotend",
+    "G92 E0 ; Zero extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; FILAMENT_START_GCODE",
+    "M191 S50 ; Wait for chamber temperature",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; END_GCODE",
+    "",
+    "M140 S0 ; Turn off bed heater",
+    "M141 S0 ; Turn off chamber heater",
+    "M104 S0 ; Turn off hotend heater",
+    "",
+    "G28 ; Home all axes",
+    "",
+    "M107 ; Turn off layer fan",
+    "",
+    "G90 ; Absolute positioning for motion",
+    "M220 S100 ; Feedmultiply back to 100percent",
+    "",
+    "M84 S5 ; Disable motor hold"
+   ],
+   "pack_templates_sha256": {
+    "start": "0c8f28e95125fc9da45eccae41c0d64a473eedcbab2193d9a17522ee0f337850",
+    "end": "22c0be09da6c481db6e6e5375e643a01894b26be2520869fb477434585d797e1"
+   }
+  },
+  "vendors/TriLAB/models/AzteQ_Industrial.json#0.6": {
+   "printer": "AzteQ Industrial - 0.6 nozzle",
+   "vendor": "TriLAB",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Normal @AQ 0.6 nozzle",
+    "filament": [
+     "Prusament ASA @AQI 0.6 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "; START_GCODE",
+    "T0",
+    "M220 S100 ; Set feedmultiply back to 100 percent",
+    "",
+    "G90 ; Absolute positioning for motion",
+    "M83 ; Relative extruder",
+    "M107 ; Layer fan off",
+    "",
+    "G28 ; Home all axes",
+    "",
+    "M140 S100 ; Set bed temperature",
+    "M104 S150 ; Set hotend material specific probing temperature",
+    "; FILAMENT_START_GCODE",
+    "M191 S50 ; Wait for chamber temperature",
+    "M190 ; Wait for bed temperature",
+    "M109 ; Wait for hotend probing temperature",
+    "",
+    "G32 ; Probe Z and calculate Z plane",
+    "G29 ; Mesh bed probe",
+    "",
+    "M104 S260 ; Set hotend printing temperature",
+    "",
+    "G1009 ; Purge hotend",
+    "G92 E0 ; Zero extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; FILAMENT_START_GCODE",
+    "M191 S50 ; Wait for chamber temperature",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; END_GCODE",
+    "",
+    "M140 S0 ; Turn off bed heater",
+    "M141 S0 ; Turn off chamber heater",
+    "M104 S0 ; Turn off hotend heater",
+    "",
+    "G28 ; Home all axes",
+    "",
+    "M107 ; Turn off layer fan",
+    "",
+    "G90 ; Absolute positioning for motion",
+    "M220 S100 ; Feedmultiply back to 100percent",
+    "",
+    "M84 S5 ; Disable motor hold"
+   ],
+   "pack_templates_sha256": {
+    "start": "0c8f28e95125fc9da45eccae41c0d64a473eedcbab2193d9a17522ee0f337850",
+    "end": "22c0be09da6c481db6e6e5375e643a01894b26be2520869fb477434585d797e1"
+   }
+  },
+  "vendors/TriLAB/models/AzteQ_Industrial.json#0.8": {
+   "printer": "AzteQ Industrial - 0.8 nozzle",
+   "vendor": "TriLAB",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm Normal @AQ 0.8 nozzle",
+    "filament": [
+     "Prusament ASA @AQI 0.8 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "; START_GCODE",
+    "T0",
+    "M220 S100 ; Set feedmultiply back to 100 percent",
+    "",
+    "G90 ; Absolute positioning for motion",
+    "M83 ; Relative extruder",
+    "M107 ; Layer fan off",
+    "",
+    "G28 ; Home all axes",
+    "",
+    "M140 S100 ; Set bed temperature",
+    "M104 S150 ; Set hotend material specific probing temperature",
+    "; FILAMENT_START_GCODE",
+    "M191 S75 ; Wait for chamber temperature",
+    "M190 ; Wait for bed temperature",
+    "M109 ; Wait for hotend probing temperature",
+    "",
+    "G32 ; Probe Z and calculate Z plane",
+    "G29 ; Mesh bed probe",
+    "",
+    "M104 S250 ; Set hotend printing temperature",
+    "",
+    "G1009 ; Purge hotend",
+    "G92 E0 ; Zero extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; FILAMENT_START_GCODE",
+    "M191 S75 ; Wait for chamber temperature",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; END_GCODE",
+    "",
+    "M140 S0 ; Turn off bed heater",
+    "M141 S0 ; Turn off chamber heater",
+    "M104 S0 ; Turn off hotend heater",
+    "",
+    "G28 ; Home all axes",
+    "",
+    "M107 ; Turn off layer fan",
+    "",
+    "G90 ; Absolute positioning for motion",
+    "M220 S100 ; Feedmultiply back to 100percent",
+    "",
+    "M84 S5 ; Disable motor hold"
+   ],
+   "pack_templates_sha256": {
+    "start": "0c8f28e95125fc9da45eccae41c0d64a473eedcbab2193d9a17522ee0f337850",
+    "end": "22c0be09da6c481db6e6e5375e643a01894b26be2520869fb477434585d797e1"
+   }
+  },
+  "vendors/TriLAB/models/DeltiQ_2.json#0.25": {
+   "printer": "DeltiQ 2 - 0.25 nozzle",
+   "vendor": "TriLAB",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.07mm Quality @DQ2 0.25 nozzle",
+    "filament": [
+     "Fillamentum PLA @DQ2 0.25 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "; START_GCODE",
+    "",
+    "T0 ; Select Titan extruder",
+    "M220 S100 ; Set feedmultiply back to 100percent",
+    "",
+    "G90 ; Absolute positioning",
+    "M83; Relative Extruder",
+    "",
+    "G28 ; Home all axes",
+    "",
+    "M190 S55 ; Set and wait - bed temperature",
+    "M104 S220",
+    "",
+    "G32 ; Probe Z and calculate Z plane",
+    "G29 ; Mesh bed probe",
+    "",
+    "G1009 ; Go ARC to purge end",
+    "",
+    "G92 E0 ; Zero extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; END_GCODE",
+    "",
+    "M140 S0 ; Turn off bed",
+    "",
+    "G28 ; Home",
+    "",
+    "M104 S0 ; Turn off extruder",
+    "M107 ; Turn off fan",
+    "",
+    "G90 ; Absolute positioning",
+    "M220 S100  ; Feedmultiply back to 100percent",
+    "",
+    "M84 S5; Disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "9769a4e698c1d33c3bb35dd19a4b85def1b8bb099158fbeab1567c6a950535b7",
+    "end": "04cbf55fd352ff894ea0eba08c34f7c9a0893f04f8783c2101895f24a7b9fe22"
+   }
+  },
+  "vendors/TriLAB/models/DeltiQ_2.json#0.4": {
+   "printer": "DeltiQ 2",
+   "vendor": "TriLAB",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20mm Normal @DQ2 / Prusament PLA @DQ2: Error while loading config from profiles:  | Print profile '0.20mm Normal @DQ2' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Normal @DQ",
+    "filament": [
+     "Prusament PLA @DQ2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "; START_GCODE",
+    "",
+    "T0 ; Select Titan extruder",
+    "M220 S100 ; Set feedmultiply back to 100percent",
+    "",
+    "G90 ; Absolute positioning",
+    "M83; Relative Extruder",
+    "",
+    "G28 ; Home all axes",
+    "",
+    "M190 S50 ; Set and wait - bed temperature",
+    "M104 S220",
+    "",
+    "G32 ; Probe Z and calculate Z plane",
+    "G29 ; Mesh bed probe",
+    "",
+    "G1009 ; Go ARC to purge end",
+    "",
+    "G92 E0 ; Zero extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; END_GCODE",
+    "",
+    "M140 S0 ; Turn off bed",
+    "",
+    "G28 ; Home",
+    "",
+    "M104 S0 ; Turn off extruder",
+    "M107 ; Turn off fan",
+    "",
+    "G90 ; Absolute positioning",
+    "M220 S100  ; Feedmultiply back to 100percent",
+    "",
+    "M84 S5; Disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "9769a4e698c1d33c3bb35dd19a4b85def1b8bb099158fbeab1567c6a950535b7",
+    "end": "04cbf55fd352ff894ea0eba08c34f7c9a0893f04f8783c2101895f24a7b9fe22"
+   }
+  },
+  "vendors/TriLAB/models/DeltiQ_2.json#0.6": {
+   "printer": "DeltiQ 2 - 0.6 nozzle",
+   "vendor": "TriLAB",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Normal @DQ2 0.6 nozzle",
+    "filament": [
+     "Prusament PLA @DQ2 0.6 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "; START_GCODE",
+    "",
+    "T0 ; Select Titan extruder",
+    "M220 S100 ; Set feedmultiply back to 100percent",
+    "",
+    "G90 ; Absolute positioning",
+    "M83; Relative Extruder",
+    "",
+    "G28 ; Home all axes",
+    "",
+    "M190 S50 ; Set and wait - bed temperature",
+    "M104 S230",
+    "",
+    "G32 ; Probe Z and calculate Z plane",
+    "G29 ; Mesh bed probe",
+    "",
+    "G1009 ; Go ARC to purge end",
+    "",
+    "G92 E0 ; Zero extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; END_GCODE",
+    "",
+    "M140 S0 ; Turn off bed",
+    "",
+    "G28 ; Home",
+    "",
+    "M104 S0 ; Turn off extruder",
+    "M107 ; Turn off fan",
+    "",
+    "G90 ; Absolute positioning",
+    "M220 S100  ; Feedmultiply back to 100percent",
+    "",
+    "M84 S5; Disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "9769a4e698c1d33c3bb35dd19a4b85def1b8bb099158fbeab1567c6a950535b7",
+    "end": "04cbf55fd352ff894ea0eba08c34f7c9a0893f04f8783c2101895f24a7b9fe22"
+   }
+  },
+  "vendors/TriLAB/models/DeltiQ_2.json#0.8": {
+   "printer": "DeltiQ 2 - 0.8 nozzle",
+   "vendor": "TriLAB",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm Normal @DQ2 0.8 nozzle",
+    "filament": [
+     "Prusament PLA @DQ2 0.8 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "; START_GCODE",
+    "",
+    "T0 ; Select Titan extruder",
+    "M220 S100 ; Set feedmultiply back to 100percent",
+    "",
+    "G90 ; Absolute positioning",
+    "M83; Relative Extruder",
+    "",
+    "G28 ; Home all axes",
+    "",
+    "M190 S50 ; Set and wait - bed temperature",
+    "M104 S230",
+    "",
+    "G32 ; Probe Z and calculate Z plane",
+    "G29 ; Mesh bed probe",
+    "",
+    "G1009 ; Go ARC to purge end",
+    "",
+    "G92 E0 ; Zero extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; END_GCODE",
+    "",
+    "M140 S0 ; Turn off bed",
+    "",
+    "G28 ; Home",
+    "",
+    "M104 S0 ; Turn off extruder",
+    "M107 ; Turn off fan",
+    "",
+    "G90 ; Absolute positioning",
+    "M220 S100  ; Feedmultiply back to 100percent",
+    "",
+    "M84 S5; Disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "9769a4e698c1d33c3bb35dd19a4b85def1b8bb099158fbeab1567c6a950535b7",
+    "end": "04cbf55fd352ff894ea0eba08c34f7c9a0893f04f8783c2101895f24a7b9fe22"
+   }
+  },
+  "vendors/TriLAB/models/DeltiQ_2_+_FlexPrint.json#0.4": {
+   "printer": "DeltiQ 2 + FlexPrint",
+   "vendor": "TriLAB",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20mm FLEX @DQ2FP / Generic FLEX @DQ2FP: Error while loading config from profiles:  | Print profile '0.20mm FLEX @DQ2FP' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Normal @DQ",
+    "filament": [
+     "Generic PLA @DQ2FP"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "; START_GCODE",
+    "",
+    "M220 S100 ; Set feedmultiply back to 100percent",
+    "",
+    "T1 ; Select FlexPrint extruder",
+    "",
+    "G90 ; Absolute positioning",
+    "M83; Relative Extruder",
+    "",
+    "G28 ; Home all axes",
+    "",
+    "M190 S55 ; Set and wait - bed temperature",
+    "M104 S220",
+    "",
+    "G28 ; Home all axes",
+    "G32 ; Probe Z and calculate Z plane",
+    "",
+    "G29 ; Mesh bed probe",
+    "",
+    "G1009 ; Go ARC to purge end",
+    "",
+    "G92 E0 ; Zero extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; END_GCODE",
+    "",
+    "M140 S0 ; Turn off bed",
+    "",
+    "G28 ; Home",
+    "",
+    "M104 S0 ; Turn off extruder",
+    "M107 ; Turn off fan",
+    "",
+    "G90 ; Absolute positioning",
+    "M220 S100  ; Feedmultiply back to 100percent",
+    "",
+    "M84 S5; Disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "4be095be5d6458772987cf80ed97e9793f79e87c87e1ff55f0a071ea0198c0db",
+    "end": "04cbf55fd352ff894ea0eba08c34f7c9a0893f04f8783c2101895f24a7b9fe22"
+   }
+  },
+  "vendors/TriLAB/models/DeltiQ_2_+_FlexPrint_2.json#0.4": {
+   "printer": "DeltiQ 2 + FlexPrint 2",
+   "vendor": "TriLAB",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20mm FLEX @DQ2FP / Generic FLEX @DQ2FP2: Error while loading config from profiles:  | Print profile '0.20mm FLEX @DQ2FP' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Normal @DQ",
+    "filament": [
+     "Generic FLEX @DQ2FP2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "; START_GCODE",
+    "",
+    "M220 S100 ; Set feedmultiply back to 100percent",
+    "",
+    "T1 ; Select FlexPrint extruder",
+    "",
+    "G90 ; Absolute positioning",
+    "M83; Relative Extruder",
+    "",
+    "G28 ; Home all axes",
+    "",
+    "M190 S50 ; Set and wait - bed temperature",
+    "M104 S225",
+    "",
+    "G28 ; Home all axes",
+    "G32 ; Probe Z and calculate Z plane",
+    "",
+    "G29 ; Mesh bed probe",
+    "",
+    "G1009 ; Go ARC to purge end",
+    "",
+    "G92 E0 ; Zero extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; END_GCODE",
+    "",
+    "M140 S0 ; Turn off bed",
+    "",
+    "G28 ; Home",
+    "",
+    "M104 S0 ; Turn off extruder",
+    "M107 ; Turn off fan",
+    "",
+    "G90 ; Absolute positioning",
+    "M220 S100  ; Feedmultiply back to 100percent",
+    "",
+    "M84 S5; Disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "4be095be5d6458772987cf80ed97e9793f79e87c87e1ff55f0a071ea0198c0db",
+    "end": "04cbf55fd352ff894ea0eba08c34f7c9a0893f04f8783c2101895f24a7b9fe22"
+   }
+  },
+  "vendors/TriLAB/models/DeltiQ_2_Plus.json#0.25": {
+   "printer": "DeltiQ 2 Plus - 0.25 nozzle",
+   "vendor": "TriLAB",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.07mm Quality @DQ2 0.25 nozzle",
+    "filament": [
+     "Fillamentum PLA @DQ2 0.25 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "; START_GCODE",
+    "",
+    "T0 ; Select Titan extruder",
+    "M220 S100 ; Set feedmultiply back to 100percent",
+    "",
+    "G90 ; Absolute positioning",
+    "M83; Relative Extruder",
+    "",
+    "G28 ; Home all axes",
+    "",
+    "M190 S55 ; Set and wait - bed temperature",
+    "M104 S220",
+    "",
+    "G32 ; Probe Z and calculate Z plane",
+    "G29 ; Mesh bed probe",
+    "",
+    "G1009 ; Go ARC to purge end",
+    "",
+    "G92 E0 ; Zero extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; END_GCODE",
+    "",
+    "M140 S0 ; Turn off bed",
+    "",
+    "G28 ; Home",
+    "",
+    "M104 S0 ; Turn off extruder",
+    "M107 ; Turn off fan",
+    "",
+    "G90 ; Absolute positioning",
+    "M220 S100  ; Feedmultiply back to 100percent",
+    "",
+    "M84 S5; Disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "9769a4e698c1d33c3bb35dd19a4b85def1b8bb099158fbeab1567c6a950535b7",
+    "end": "04cbf55fd352ff894ea0eba08c34f7c9a0893f04f8783c2101895f24a7b9fe22"
+   }
+  },
+  "vendors/TriLAB/models/DeltiQ_2_Plus.json#0.4": {
+   "printer": "DeltiQ 2 Plus",
+   "vendor": "TriLAB",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20mm Normal @DQ2 / Prusament PLA @DQ2: Error while loading config from profiles:  | Print profile '0.20mm Normal @DQ2' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Normal @DQ",
+    "filament": [
+     "Prusament PLA @DQ2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "; START_GCODE",
+    "",
+    "T0 ; Select Titan extruder",
+    "M220 S100 ; Set feedmultiply back to 100percent",
+    "",
+    "G90 ; Absolute positioning",
+    "M83; Relative Extruder",
+    "",
+    "G28 ; Home all axes",
+    "",
+    "M190 S50 ; Set and wait - bed temperature",
+    "M104 S220",
+    "",
+    "G32 ; Probe Z and calculate Z plane",
+    "G29 ; Mesh bed probe",
+    "",
+    "G1009 ; Go ARC to purge end",
+    "",
+    "G92 E0 ; Zero extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; END_GCODE",
+    "",
+    "M140 S0 ; Turn off bed",
+    "",
+    "G28 ; Home",
+    "",
+    "M104 S0 ; Turn off extruder",
+    "M107 ; Turn off fan",
+    "",
+    "G90 ; Absolute positioning",
+    "M220 S100  ; Feedmultiply back to 100percent",
+    "",
+    "M84 S5; Disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "9769a4e698c1d33c3bb35dd19a4b85def1b8bb099158fbeab1567c6a950535b7",
+    "end": "04cbf55fd352ff894ea0eba08c34f7c9a0893f04f8783c2101895f24a7b9fe22"
+   }
+  },
+  "vendors/TriLAB/models/DeltiQ_2_Plus.json#0.6": {
+   "printer": "DeltiQ 2 Plus - 0.6 nozzle",
+   "vendor": "TriLAB",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Normal @DQ2 0.6 nozzle",
+    "filament": [
+     "Prusament PLA @DQ2 0.6 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "; START_GCODE",
+    "",
+    "T0 ; Select Titan extruder",
+    "M220 S100 ; Set feedmultiply back to 100percent",
+    "",
+    "G90 ; Absolute positioning",
+    "M83; Relative Extruder",
+    "",
+    "G28 ; Home all axes",
+    "",
+    "M190 S50 ; Set and wait - bed temperature",
+    "M104 S230",
+    "",
+    "G32 ; Probe Z and calculate Z plane",
+    "G29 ; Mesh bed probe",
+    "",
+    "G1009 ; Go ARC to purge end",
+    "",
+    "G92 E0 ; Zero extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; END_GCODE",
+    "",
+    "M140 S0 ; Turn off bed",
+    "",
+    "G28 ; Home",
+    "",
+    "M104 S0 ; Turn off extruder",
+    "M107 ; Turn off fan",
+    "",
+    "G90 ; Absolute positioning",
+    "M220 S100  ; Feedmultiply back to 100percent",
+    "",
+    "M84 S5; Disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "9769a4e698c1d33c3bb35dd19a4b85def1b8bb099158fbeab1567c6a950535b7",
+    "end": "04cbf55fd352ff894ea0eba08c34f7c9a0893f04f8783c2101895f24a7b9fe22"
+   }
+  },
+  "vendors/TriLAB/models/DeltiQ_2_Plus.json#0.8": {
+   "printer": "DeltiQ 2 Plus - 0.8 nozzle",
+   "vendor": "TriLAB",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm Normal @DQ2 0.8 nozzle",
+    "filament": [
+     "Prusament PLA @DQ2 0.8 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "; START_GCODE",
+    "",
+    "T0 ; Select Titan extruder",
+    "M220 S100 ; Set feedmultiply back to 100percent",
+    "",
+    "G90 ; Absolute positioning",
+    "M83; Relative Extruder",
+    "",
+    "G28 ; Home all axes",
+    "",
+    "M190 S50 ; Set and wait - bed temperature",
+    "M104 S230",
+    "",
+    "G32 ; Probe Z and calculate Z plane",
+    "G29 ; Mesh bed probe",
+    "",
+    "G1009 ; Go ARC to purge end",
+    "",
+    "G92 E0 ; Zero extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; END_GCODE",
+    "",
+    "M140 S0 ; Turn off bed",
+    "",
+    "G28 ; Home",
+    "",
+    "M104 S0 ; Turn off extruder",
+    "M107 ; Turn off fan",
+    "",
+    "G90 ; Absolute positioning",
+    "M220 S100  ; Feedmultiply back to 100percent",
+    "",
+    "M84 S5; Disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "9769a4e698c1d33c3bb35dd19a4b85def1b8bb099158fbeab1567c6a950535b7",
+    "end": "04cbf55fd352ff894ea0eba08c34f7c9a0893f04f8783c2101895f24a7b9fe22"
+   }
+  },
+  "vendors/TriLAB/models/DeltiQ_2_Plus_+_FlexPrint.json#0.4": {
+   "printer": "DeltiQ 2 Plus + FlexPrint",
+   "vendor": "TriLAB",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20mm FLEX @DQ2FP / Generic FLEX @DQ2FP: Error while loading config from profiles:  | Print profile '0.20mm FLEX @DQ2FP' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Normal @DQ",
+    "filament": [
+     "Generic PLA @DQ2FP"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "; START_GCODE",
+    "",
+    "M220 S100 ; Set feedmultiply back to 100percent",
+    "",
+    "T1 ; Select FlexPrint extruder",
+    "",
+    "G90 ; Absolute positioning",
+    "M83; Relative Extruder",
+    "",
+    "G28 ; Home all axes",
+    "",
+    "M190 S55 ; Set and wait - bed temperature",
+    "M104 S220",
+    "",
+    "G28 ; Home all axes",
+    "G32 ; Probe Z and calculate Z plane",
+    "",
+    "G29 ; Mesh bed probe",
+    "",
+    "G1009 ; Go ARC to purge end",
+    "",
+    "G92 E0 ; Zero extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; END_GCODE",
+    "",
+    "M140 S0 ; Turn off bed",
+    "",
+    "G28 ; Home",
+    "",
+    "M104 S0 ; Turn off extruder",
+    "M107 ; Turn off fan",
+    "",
+    "G90 ; Absolute positioning",
+    "M220 S100  ; Feedmultiply back to 100percent",
+    "",
+    "M84 S5; Disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "4be095be5d6458772987cf80ed97e9793f79e87c87e1ff55f0a071ea0198c0db",
+    "end": "04cbf55fd352ff894ea0eba08c34f7c9a0893f04f8783c2101895f24a7b9fe22"
+   }
+  },
+  "vendors/TriLAB/models/DeltiQ_2_Plus_+_FlexPrint_2.json#0.4": {
+   "printer": "DeltiQ 2 Plus + FlexPrint 2",
+   "vendor": "TriLAB",
+   "program": "PrusaSlicer",
+   "messages": [
+    "0.20mm FLEX @DQ2FP / Generic FLEX @DQ2FP2: Error while loading config from profiles:  | Print profile '0.20mm FLEX @DQ2FP' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Normal @DQ",
+    "filament": [
+     "Generic FLEX @DQ2FP2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "; START_GCODE",
+    "",
+    "M220 S100 ; Set feedmultiply back to 100percent",
+    "",
+    "T1 ; Select FlexPrint extruder",
+    "",
+    "G90 ; Absolute positioning",
+    "M83; Relative Extruder",
+    "",
+    "G28 ; Home all axes",
+    "",
+    "M190 S50 ; Set and wait - bed temperature",
+    "M104 S225",
+    "",
+    "G28 ; Home all axes",
+    "G32 ; Probe Z and calculate Z plane",
+    "",
+    "G29 ; Mesh bed probe",
+    "",
+    "G1009 ; Go ARC to purge end",
+    "",
+    "G92 E0 ; Zero extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; END_GCODE",
+    "",
+    "M140 S0 ; Turn off bed",
+    "",
+    "G28 ; Home",
+    "",
+    "M104 S0 ; Turn off extruder",
+    "M107 ; Turn off fan",
+    "",
+    "G90 ; Absolute positioning",
+    "M220 S100  ; Feedmultiply back to 100percent",
+    "",
+    "M84 S5; Disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "4be095be5d6458772987cf80ed97e9793f79e87c87e1ff55f0a071ea0198c0db",
+    "end": "04cbf55fd352ff894ea0eba08c34f7c9a0893f04f8783c2101895f24a7b9fe22"
+   }
+  },
+  "vendors/TriLAB/models/DeltiQ_L.json#0.4": {
+   "printer": "DeltiQ L",
+   "vendor": "TriLAB",
+   "program": "PrusaSlicer",
+   "messages": [
+    "DeltiQ 0.20mm Normal / DeltiQ PLA: Error while loading config from profiles:  | Print profile 'DeltiQ 0.20mm Normal' wasn't found. | Material profile 'DeltiQ PLA' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Normal @DQ",
+    "filament": [
+     "Generic PLA @DQ2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    ";START",
+    "M220 S100 ; Set feedmultiply back to 100percent",
+    "G90 ; Absolute positioning",
+    "M83 ; Relative extruder",
+    "M107 ; Layer fan OFF",
+    "M190 S55 ; Set bed temperature and wait",
+    "M104 S220 ; Set extruder temperature",
+    "G28 ; Home all axes",
+    "G33 ; auto leveling rutine",
+    "G1 X-62 Y-108 Z0.3 F6000 ; Go to purge position start",
+    "G92 E0 ; Zero extruder",
+    "M109 S220 ; Set and wait - hotend temperature",
+    "G3 X62 Y-108 I62 J108 E10 F200 ; Go ARC to purge end",
+    "G92 E0 ; Zero extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    ";END",
+    "M104 S0 ; Turn extruder heater off",
+    "M140 S0 ; Turn bed heater off",
+    "G28 ; Home all axes",
+    "M84 S5 ; Stop all axes and hold inidle for 5 seconds",
+    "G90 ; Absolute positioning"
+   ],
+   "pack_templates_sha256": {
+    "start": "632b1d9e2b643a9f5317fdb0fdf28a09d37d05cf5ebea838cd0adcd006a8f2cc",
+    "end": "684198b329ce7a77c2996d5430f5e7d2b320083cce97d3b6c11ac4f8bd8f3ec8"
+   }
+  },
+  "vendors/TriLAB/models/DeltiQ_M.json#0.4": {
+   "printer": "DeltiQ M",
+   "vendor": "TriLAB",
+   "program": "PrusaSlicer",
+   "messages": [
+    "DeltiQ 0.20mm Normal / DeltiQ PLA: Error while loading config from profiles:  | Print profile 'DeltiQ 0.20mm Normal' wasn't found. | Material profile 'DeltiQ PLA' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Normal @DQ",
+    "filament": [
+     "Generic PLA @DQ2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    ";START",
+    "M220 S100 ; Set feedmultiply back to 100percent",
+    "G90 ; Absolute positioning",
+    "M83 ; Relative extruder",
+    "M107 ; Layer fan OFF",
+    "M190 S55 ; Set bed temperature and wait",
+    "M104 S220 ; Set extruder temperature",
+    "G28 ; Home all axes",
+    "G33 ; auto leveling rutine",
+    "G1 X-45 Y-77 Z0.3 F6000 ; Go to purge position start",
+    "G92 E0 ; Zero extruder",
+    "M109 S220 ; Set Extruder Temperature and Wait",
+    "G3 X45 Y-77 I45 J77 E10 F200 ; Go ARC to purge end",
+    "G92 E0 ; Zero extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    ";END",
+    "M104 S0 ; Turn extruder heater off",
+    "M140 S0 ; Turn bed heater off",
+    "G28 ; Home all axes",
+    "M84 S5 ; Stop all axes and hold inidle for 5 seconds",
+    "G90 ; Absolute positioning"
+   ],
+   "pack_templates_sha256": {
+    "start": "1af355c7c1d3410765d2065135b19661c1575170a0c66e057517e1d9da6a4906",
+    "end": "684198b329ce7a77c2996d5430f5e7d2b320083cce97d3b6c11ac4f8bd8f3ec8"
+   }
+  },
+  "vendors/TriLAB/models/DeltiQ_XL.json#0.4": {
+   "printer": "DeltiQ XL",
+   "vendor": "TriLAB",
+   "program": "PrusaSlicer",
+   "messages": [
+    "DeltiQ 0.20mm Normal / DeltiQ PLA: Error while loading config from profiles:  | Print profile 'DeltiQ 0.20mm Normal' wasn't found. | Material profile 'DeltiQ PLA' wasn't found."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Normal @DQ",
+    "filament": [
+     "Generic PLA @DQ2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    ";START",
+    "M220 S100 ; Set feedmultiply back to 100percent",
+    "G90 ; Absolute positioning",
+    "M83 ; Relative extruder",
+    "M107 ; Layer fan OFF",
+    "M190 S55 ; Set bed temperature and wait",
+    "M104 S220 ; Set extruder temperature",
+    "G28 ; Home all axes",
+    "G33 ; auto leveling rutine",
+    "G1 X-62 Y-108 Z0.3 F6000 ; Go to purge position start",
+    "G92 E0 ; Zero extruder",
+    "M109 S220 ; Set and wait - hotend temperature",
+    "G3 X62 Y-108 I62 J108 E10 F200 ; Go ARC to purge end",
+    "G92 E0 ; Zero extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    ";END",
+    "M104 S0 ; Turn extruder heater off",
+    "M140 S0 ; Turn bed heater off",
+    "G28 ; Home all axes",
+    "M84 S5 ; Stop all axes and hold inidle for 5 seconds",
+    "G90 ; Absolute positioning"
+   ],
+   "pack_templates_sha256": {
+    "start": "632b1d9e2b643a9f5317fdb0fdf28a09d37d05cf5ebea838cd0adcd006a8f2cc",
+    "end": "684198b329ce7a77c2996d5430f5e7d2b320083cce97d3b6c11ac4f8bd8f3ec8"
+   }
+  }
+ }
+}

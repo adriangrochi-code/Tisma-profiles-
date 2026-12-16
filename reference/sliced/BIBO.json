@@ -1,0 +1,816 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/BIBO/models/BIBO2_Touch.json#0.4": {
+   "printer": "BIBO2 Touch Dual extrusion",
+   "vendor": "BIBO",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm NORMAL @BIBO2",
+    "filament": [
+     "Generic PLA @BIBO2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    ";Start code PrusaSlicer BIBO 2 printers",
+    "G21  ; set units to metric",
+    "G90  ; absolute positioning",
+    "M107 ; start with the fan off",
+    "M190 S55 ; wait for bed temp",
+    "M140 S60  ; continue bed heating to full temp while other things are happening",
+    "M104 S215 T0; set 1st nozzle heater to first layer temperature",
+    "M104 S215 T1; set 2nd nozzle heater to first layer temperature",
+    "M109 S215 T0; wait for 1st nozzle heat to first layer temperature",
+    "M109 S215 T1; wait for 2nd nozzle heat to first layer temperature",
+    "T0   ; Start at T0 to avoid extruder nozzle offset issues",
+    "G28 X0 Y0      ; move X/Y to min endstops",
+    "G28 Z0         ; move Z to min endstops",
+    "G1 Z2.0 F400   ; move the platform down 2mm",
+    "G92 E0.0       ; reset extruder",
+    "G1 Y0 F1200 E0 ; move Y to min endstop and extrude 0 filament",
+    "T0; switch to initial tool position",
+    "G92 E0.0       ; reset extruder and zero the current extruder coordinate before printing",
+    "M117 BIBO now Printing... ; Put now printing message on screen",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    ";BIBO End GCode",
+    "M107 ; turn fans off",
+    "G91 ; Relative positioning",
+    "G1 Z1 F100",
+    "M140 S0    ; Disable heated bed",
+    "M104 T0 S0 ; extruder T0 heater off",
+    "M104 T1 S0 ; extruder T1 heater off",
+    "G1 Z+0.5 X-20 Y-20 F300 ; move Z down then move print head a bit out of the way",
+    "G28 X0 Y0 ; move X/Y to min endstops, so the head is out of the way",
+    "G90    ; Absolute positioning",
+    "G92 E0.0 ; Reset extruder position",
+    "M84    ; Turn steppers off",
+    "M117 BIBO Print complete ; Put print complete message on screen"
+   ],
+   "pack_templates_sha256": {
+    "start": "941ccfc7f46f780ec12e154b31565e2ab18168bc94f90f26e2fe9405660b4cdb",
+    "end": "5e73e9235c91799ba9e28340246a66e262d25d15e66c228357711f334ace664a"
+   }
+  },
+  "vendors/BIBO/models/BIBO2_Touch.json#BIBO M2 BLTouch Dual extrusion": {
+   "printer": "BIBO M2 BLTouch Dual extrusion",
+   "vendor": "BIBO",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm NORMAL @BIBO2",
+    "filament": [
+     "Generic PLA @BIBO2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    ";Start code PrusaSlicer BIBO 2 printers With Marlin 2 and BLTouch",
+    "G21  ; set units to metric",
+    "G90  ; absolute positioning",
+    "M107 ; start with the fan off",
+    "M190 S55 ; wait for bed temp",
+    "M140 S60  ; continue bed heating to full temp while other things are happening",
+    "M104 S215 T0; set 1st nozzle heater to first layer temperature",
+    "M104 S215 T1; set 2nd nozzle heater to first layer temperature",
+    "M109 S215 T0; wait for 1st nozzle heat to first layer temperature",
+    "M109 S215 T1; wait for 2nd nozzle heat to first layer temperature",
+    "T0   ; Start at T0 to avoid extruder nozzle offset issues",
+    "G28 X0 Y0      ; move X/Y to min endstops",
+    "G28 Z0         ; move Z to min endstops",
+    "G29              ; Auto bed-level (BL-Touch) with just the bed heated",
+    "G1 Z2.0 F400   ; move the platform down 2mm",
+    "G92 E0.0       ; reset extruder",
+    "G1 Y0 F1200 E0 ; move Y to min endstop and extrude 0 filament",
+    "T0; switch to initial tool position",
+    "G92 E0.0       ; reset extruder and zero the current extruder coordinate before printing",
+    "M117 BIBO now Printing... ; Put now printing message on screen",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    ";BIBO End GCode",
+    "M107 ; turn fans off",
+    "G91 ; Relative positioning",
+    "G1 Z1 F100",
+    "M140 S0    ; Disable heated bed",
+    "M104 T0 S0 ; extruder T0 heater off",
+    "M104 T1 S0 ; extruder T1 heater off",
+    "G1 Z+0.5 X-20 Y-20 F300 ; move Z down then move print head a bit out of the way",
+    "G28 X0 Y0 ; move X/Y to min endstops, so the head is out of the way",
+    "G90    ; Absolute positioning",
+    "G92 E0.0 ; Reset extruder position",
+    "M84    ; Turn steppers off",
+    "M117 BIBO Print complete ; Put print complete message on screen"
+   ],
+   "pack_templates_sha256": {
+    "start": "d9eef5c53b80de8fa2420979db761325ea7db224debfad235d1ea84cee5f9d31",
+    "end": "5e73e9235c91799ba9e28340246a66e262d25d15e66c228357711f334ace664a"
+   }
+  },
+  "vendors/BIBO/models/BIBO2_Touch.json#BIBO M2 BLTouch E1 right only extrusion": {
+   "printer": "BIBO M2 BLTouch E1 right only extrusion",
+   "vendor": "BIBO",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm NORMAL @BIBO2",
+    "filament": [
+     "Generic PLA @BIBO2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    ";Start code PrusaSlicer BIBO 2 printers E1 only (i.e. T0) With Marlin 2 and BLTouch",
+    "G21            ; set units to metric",
+    "G90            ; absolute positioning",
+    "M107           ; start with the fan off",
+    "M190 S55 ; wait for bed temp",
+    "M140 S60  ; continue bed heating to full temp while other things are happening",
+    "M104 S215 T0 ; set 1st nozzle heater to first layer temperature",
+    "M104 S170.065 T1 ; set 2nd nozzle heater to 79.1 percent standby temp",
+    "M109 S215 T0 ; wait for 1st nozzle heat to first layer temperature",
+    "M109 S170.065 T1 ; wait for 2nd nozzle heat to 79.1 percent standby temp",
+    "T0   ; Start at T0 to avoid extruder nozzle offset issues",
+    "G28 X0 Y0        ; move X/Y to min endstops",
+    "G28 Z0           ; move Z to min endstops",
+    "G29              ; Auto bed-level (BL-Touch) with just the bed heated",
+    "G1 Y0 F1200 E0   ; move Y to min endstop and extrude 0 filament",
+    "T0  ; switch to initial tool position",
+    "G92 E0.0         ; reset extruder",
+    "G1 Y0 F1200 E0 ; move Y to min endstop and reset extruder",
+    "G92 E0.0 ; zero the current extruder coordinate",
+    "M117 Cleaning... ; Put Cleaning message on screen, Attempt Nozzle Wipe (for ooze free startup)",
+    "G1 X-15.0 Y-92.9 Z0.3 F2400.0     ; move to start-line position",
+    "G1 X15.0 Y-92.9 Z0.3 F1000.0 E2   ; draw 1st line",
+    "G1 X15.0 Y-92.6 Z0.3 F3000.0      ; move to side a little",
+    "G1 X-15.0 Y-92.6 Z0.3 F1000.0 E4  ; draw 2nd line",
+    "G1 X-15.0 Y-92.3 Z0.3 F3000.0     ; move to side a little",
+    "G1 X15.0 Y-92.3 Z0.3 F1000.0 E6   ; draw 3rd line",
+    "G1 X15.0 Y-92 Z0.3 F3000.0        ; move to side a little",
+    "G1 X-15.0 Y-92 Z0.3 F1000.0 E8    ; draw 4th line",
+    "G92 E0.0 ; reset extruder and zero the current extruder coordinate before printing",
+    "M117 BIBO E1 now Printing... ; Put now printing message on screen",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    ";BIBO End GCode",
+    "M107 ; turn fans off",
+    "G91 ; Relative positioning",
+    "G1 Z1 F100",
+    "M140 S0    ; Disable heated bed",
+    "M104 T0 S0 ; extruder T0 heater off",
+    "M104 T1 S0 ; extruder T1 heater off",
+    "G1 Z+0.5 X-20 Y-20 F300 ; move Z down then move print head a bit out of the way",
+    "G28 X0 Y0 ; move X/Y to min endstops, so the head is out of the way",
+    "G90    ; Absolute positioning",
+    "G92 E0.0 ; Reset extruder position",
+    "M84    ; Turn steppers off",
+    "M117 BIBO Print complete ; Put print complete message on screen"
+   ],
+   "pack_templates_sha256": {
+    "start": "537ea65d0250793a3b6618a56809a12bb017f6744733df5af25be0b4671f6faf",
+    "end": "5e73e9235c91799ba9e28340246a66e262d25d15e66c228357711f334ace664a"
+   }
+  },
+  "vendors/BIBO/models/BIBO2_Touch.json#BIBO M2 BLTouch E2 left only extrusion": {
+   "printer": "BIBO M2 BLTouch E2 left only extrusion",
+   "vendor": "BIBO",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm NORMAL @BIBO2",
+    "filament": [
+     "Generic PLA @BIBO2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    ";Start code PrusaSlicer BIBO 2 printers E2 only (i.e. T1) With Marlin 2 and BLTouch",
+    "G21  ; set units to metric",
+    "G90  ; absolute positioning",
+    "M107 ; start with the fan off",
+    "M140 S55 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M104 S170.065 T0 ; set 1st nozzle heater to 79.1 percent standby temp",
+    "M104 S215 T1 ; set 2nd nozzle heater to first layer temperature",
+    "M109 S170.065 T0 ; set 1st nozzle heater to 79.1 percent standby temp",
+    "M109 S215 T1 ; Wait for 2nd nozzle heater to first layer temperature",
+    "T0 ; switch to tool position T0",
+    "G28 X0 Y0  ; move X/Y to min endstops",
+    "G28 Z0     ; move Z to min endstops",
+    "G29              ; Auto bed-level (BL-Touch) with just the bed heated",
+    "G1 Z2 F400 ; move the print bed down 2mm",
+    "G92 E0.0 ; zero the current extruder coordinate",
+    "G1 Y0 F1200 E0 ; move Y to min endstop and reset extruder",
+    "G92 E0.0 ; zero the current extruder coordinate",
+    "T1 ; switch to tool position T1",
+    "G92 E0.0 ; zero the current extruder coordinate",
+    "M117 E2 nozzle wipe... ; Put Nozzle wipe message on screen, Attempt Nozzle Wipe (for ooze free startup)",
+    "G1 X-15.0 Y-92.9 Z0.3 F2400.0       ; move to start-line position",
+    "G1 X15.0 Y-92.9 Z0.3 F1000.0 E2     ; draw 1st line",
+    "G1 X15.0 Y-92.6 Z0.3 F3000.0        ; move to side a little",
+    "G1 X-15.0 Y-92.6 Z0.3 F1000.0 E4    ; draw 2nd line",
+    "G1 X-15.0 Y-92.3 Z0.3 F3000.0       ; move to side a little",
+    "G1 X15.0 Y-92.3 Z0.3 F1000.0 E6     ; draw 3rd line",
+    "G1 X15.0 Y-92 Z0.3 F3000.0          ; move to side a little",
+    "G1 X-15.0 Y-92 Z0.3 F1000.0 E8      ; draw 4th line",
+    "G92 E0.0 ; reset extruder coordinate to zero before printing",
+    "M117 BIBO Now Printing from E2... ; Put now printing message on screen",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    ";BIBO End GCode",
+    "M107 ; turn fans off",
+    "G91 ; Relative positioning",
+    "G1 Z1 F100",
+    "M140 S0    ; Disable heated bed",
+    "M104 T0 S0 ; extruder T0 heater off",
+    "M104 T1 S0 ; extruder T1 heater off",
+    "G1 Z+0.5 X-20 Y-20 F300 ; move Z down then move print head a bit out of the way",
+    "G28 X0 Y0 ; move X/Y to min endstops, so the head is out of the way",
+    "G90    ; Absolute positioning",
+    "G92 E0.0 ; Reset extruder position",
+    "M84    ; Turn steppers off",
+    "M117 BIBO Print complete ; Put print complete message on screen"
+   ],
+   "pack_templates_sha256": {
+    "start": "03e0c72cda3df6dc3f2ad77be2c1bd9e8c5cf1c4f5a6e1a9fa6dec97c938fcf9",
+    "end": "5e73e9235c91799ba9e28340246a66e262d25d15e66c228357711f334ace664a"
+   }
+  },
+  "vendors/BIBO/models/BIBO2_Touch.json#BIBO M2 E1 right E2 Ditto BLTouch": {
+   "printer": "BIBO M2 E1 right E2 Ditto BLTouch",
+   "vendor": "BIBO",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm NORMAL @BIBO2",
+    "filament": [
+     "Generic PLA @BIBO2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    ";Start code PrusaSlicer BIBO 2 printers E1 right (i.e. T0) E2 Ditto With Marlin 2 and BLTouch",
+    "M605 S2 E1 ; Turn on Ditto Printing",
+    "G21            ; set units to metric",
+    "G90            ; absolute positioning",
+    "M107           ; start with the fan off",
+    "M190 S55 ; wait for bed temp",
+    "M140 S60  ; continue bed heating to full temp while other things are happening",
+    "M104 S215 T0 ; set 1st nozzle heater to first layer temperature",
+    "M104 S215 T1 ; set 2nd nozzle heater to same first layer temperature",
+    "M109 S215 T0 ; wait for 1st nozzle heat to first layer temperature",
+    "M109 S215 T1 ; wait for 2nd nozzle heat to same first layer temperature",
+    "T0   ; Start at T0 to avoid extruder nozzle offset issues",
+    "G28 X0 Y0        ; move X/Y to min endstops",
+    "G28 Z0           ; move Z to min endstops",
+    "G29              ; Auto bed-level (BL-Touch) with just the bed heated",
+    "G1 Y0 F1200 E0   ; move Y to min endstop and extrude 0 filament",
+    "T0  ; switch to initial tool position",
+    "G92 E0.0         ; reset extruder",
+    "G1 Y0 F1200 E0 ; move Y to min endstop and reset extruder",
+    "G92 E0.0 ; zero the current extruder coordinate",
+    "M117 Cleaning... ; Put Cleaning message on screen, Attempt Nozzle Wipe (for ooze free startup)",
+    "G1 X-15.0 Y-92.9 Z0.3 F2400.0     ; move to start-line position",
+    "G1 X15.0 Y-92.9 Z0.3 F1000.0 E2   ; draw 1st line",
+    "G1 X15.0 Y-92.6 Z0.3 F3000.0      ; move to side a little",
+    "G1 X-15.0 Y-92.6 Z0.3 F1000.0 E4  ; draw 2nd line",
+    "G1 X-15.0 Y-92.3 Z0.3 F3000.0     ; move to side a little",
+    "G1 X15.0 Y-92.3 Z0.3 F1000.0 E6   ; draw 3rd line",
+    "G1 X15.0 Y-92 Z0.3 F3000.0        ; move to side a little",
+    "G1 X-15.0 Y-92 Z0.3 F1000.0 E8    ; draw 4th line",
+    "G92 E0.0 ; reset extruder and zero the current extruder coordinate before printing",
+    "M117 BIBO E1 now Printing... ; Put now printing message on screen",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    ";BIBO End GCode",
+    "M107 ; turn fans off",
+    "G91 ; Relative positioning",
+    "G1 Z1 F100",
+    "M140 S0    ; Disable heated bed",
+    "M104 T0 S0 ; extruder T0 heater off",
+    "M104 T1 S0 ; extruder T1 heater off",
+    "G1 Z+0.5 X-20 Y-20 F300 ; move Z down then move print head a bit out of the way",
+    "G28 X0 Y0 ; move X/Y to min endstops, so the head is out of the way",
+    "G90    ; Absolute positioning",
+    "G92 E0.0 ; Reset extruder position",
+    "M84    ; Turn steppers off",
+    "M605 S2 E0 ; Turn off Ditto Printing function",
+    "M117 BIBO Print complete ; Put print complete message on screen"
+   ],
+   "pack_templates_sha256": {
+    "start": "e2b3673ad4c3dac352f6c369c3abb5d265226a805fa8744e291edd3252cea825",
+    "end": "34eb01659c49badd646286320d524c1d7a2c60eaf4de688c7cf24f5ab035a132"
+   }
+  },
+  "vendors/BIBO/models/BIBO2_Touch.json#BIBO M2 E2 left E1 Ditto BLTouch": {
+   "printer": "BIBO M2 E2 left E1 Ditto BLTouch",
+   "vendor": "BIBO",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm NORMAL @BIBO2",
+    "filament": [
+     "Generic PLA @BIBO2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    ";Start code PrusaSlicer BIBO 2 printers E2 left (i.e. T1) E1 Ditto With Marlin 2 and BLTouch",
+    "M605 S2 E1 ; Turn on Ditto Printing",
+    "G21  ; set units to metric",
+    "G90  ; absolute positioning",
+    "M107 ; start with the fan off",
+    "M140 S55 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M104 S215 T0 ; set 1st nozzle heater to ditto print temperature",
+    "M104 S215 T1 ; set 2nd nozzle heater to first layer temperature",
+    "M109 S215 T0 ; set 1st nozzle heater to ditto printing temperature",
+    "M109 S215 T1 ; Wait for 2nd nozzle heater to first layer temperature",
+    "T0   ; Start at T0 to avoid extruder nozzle offset issues",
+    "G28 X0 Y0  ; move X/Y to min endstops",
+    "G28 Z0     ; move Z to min endstops",
+    "G29              ; Auto bed-level (BL-Touch) with just the bed heated",
+    "G1 Z2 F400 ; move the print bed down 2mm",
+    "G92 E0.0 ; zero the current extruder coordinate",
+    "G1 Y0 F1200 E0 ; move Y to min endstop and reset extruder",
+    "G92 E0.0 ; zero the current extruder coordinate",
+    "T1 ; switch to tool position T1",
+    "G92 E0.0 ; zero the current extruder coordinate",
+    "M117 E2 nozzle wipe... ; Put Nozzle wipe message on screen, Attempt Nozzle Wipe (for ooze free startup)",
+    "G1 X-15.0 Y-92.9 Z0.3 F2400.0       ; move to start-line position",
+    "G1 X15.0 Y-92.9 Z0.3 F1000.0 E2     ; draw 1st line",
+    "G1 X15.0 Y-92.6 Z0.3 F3000.0        ; move to side a little",
+    "G1 X-15.0 Y-92.6 Z0.3 F1000.0 E4    ; draw 2nd line",
+    "G1 X-15.0 Y-92.3 Z0.3 F3000.0       ; move to side a little",
+    "G1 X15.0 Y-92.3 Z0.3 F1000.0 E6     ; draw 3rd line",
+    "G1 X15.0 Y-92 Z0.3 F3000.0          ; move to side a little",
+    "G1 X-15.0 Y-92 Z0.3 F1000.0 E8      ; draw 4th line",
+    "G92 E0.0 ; reset extruder coordinate to zero before printing",
+    "M117 BIBO Now Printing from E2... ; Put now printing message on screen",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    ";BIBO End GCode",
+    "M107 ; turn fans off",
+    "G91 ; Relative positioning",
+    "G1 Z1 F100",
+    "M140 S0    ; Disable heated bed",
+    "M104 T0 S0 ; extruder T0 heater off",
+    "M104 T1 S0 ; extruder T1 heater off",
+    "G1 Z+0.5 X-20 Y-20 F300 ; move Z down then move print head a bit out of the way",
+    "G28 X0 Y0 ; move X/Y to min endstops, so the head is out of the way",
+    "G90    ; Absolute positioning",
+    "G92 E0.0 ; Reset extruder position",
+    "M84    ; Turn steppers off",
+    "M605 S2 E0 ; Turn off Ditto Printing function",
+    "M117 BIBO Print complete ; Put print complete message on screen"
+   ],
+   "pack_templates_sha256": {
+    "start": "406a39d8a4ae1a1a8020920ee59764830aa7332211aa5ab6d03cefa5d26d5775",
+    "end": "34eb01659c49badd646286320d524c1d7a2c60eaf4de688c7cf24f5ab035a132"
+   }
+  },
+  "vendors/BIBO/models/BIBO2_Touch.json#BIBO2 E1 right E2 Ditto": {
+   "printer": "BIBO2 E1 right E2 Ditto",
+   "vendor": "BIBO",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm NORMAL @BIBO2",
+    "filament": [
+     "Generic PLA @BIBO2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    ";Start code PrusaSlicer BIBO 2 printers E1 only (i.e. T0)",
+    "M420 S1 ; Turn on Ditto Printing",
+    "G21            ; set units to metric",
+    "G90            ; absolute positioning",
+    "M107           ; start with the fan off",
+    "M190 S55 ; wait for bed temp",
+    "M140 S60  ; continue bed heating to full temp while other things are happening",
+    "M104 S215 T0 ; set 1st nozzle heater to first layer temperature",
+    "M104 S215 T1 ; set 2nd nozzle heater to same first layer temperature",
+    "M109 S215 T0 ; wait for 1st nozzle heat to first layer temperature",
+    "M109 S215 T1 ; wait for 2nd nozzle heat to same first layer temperature",
+    "T0   ; Start at T0 to avoid extruder nozzle offset issues",
+    "G28 X0 Y0        ; move X/Y to min endstops",
+    "G28 Z0           ; move Z to min endstops",
+    "G1 Y0 F1200 E0   ; move Y to min endstop and extrude 0 filament",
+    "T0  ; switch to initial tool position",
+    "G92 E0.0         ; reset extruder",
+    "G1 Y0 F1200 E0 ; move Y to min endstop and reset extruder",
+    "G92 E0.0 ; zero the current extruder coordinate",
+    "M117 Cleaning... ; Put Cleaning message on screen, Attempt Nozzle Wipe (for ooze free startup)",
+    "G1 X-15.0 Y-92.9 Z0.3 F2400.0     ; move to start-line position",
+    "G1 X15.0 Y-92.9 Z0.3 F1000.0 E2   ; draw 1st line",
+    "G1 X15.0 Y-92.6 Z0.3 F3000.0      ; move to side a little",
+    "G1 X-15.0 Y-92.6 Z0.3 F1000.0 E4  ; draw 2nd line",
+    "G1 X-15.0 Y-92.3 Z0.3 F3000.0     ; move to side a little",
+    "G1 X15.0 Y-92.3 Z0.3 F1000.0 E6   ; draw 3rd line",
+    "G1 X15.0 Y-92 Z0.3 F3000.0        ; move to side a little",
+    "G1 X-15.0 Y-92 Z0.3 F1000.0 E8    ; draw 4th line",
+    "G92 E0.0 ; reset extruder and zero the current extruder coordinate before printing",
+    "M117 BIBO E1 now Printing... ; Put now printing message on screen",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    ";BIBO End GCode",
+    "M107 ; turn fans off",
+    "G91 ; Relative positioning",
+    "G1 Z1 F100",
+    "M140 S0    ; Disable heated bed",
+    "M104 T0 S0 ; extruder T0 heater off",
+    "M104 T1 S0 ; extruder T1 heater off",
+    "G1 Z+0.5 X-20 Y-20 F300 ; move Z down then move print head a bit out of the way",
+    "G28 X0 Y0 ; move X/Y to min endstops, so the head is out of the way",
+    "G90    ; Absolute positioning",
+    "G92 E0.0 ; Reset extruder position",
+    "M84    ; Turn steppers off",
+    "M420 S0 ; Turn off Ditto Printing function",
+    "M117 BIBO Print complete ; Put print complete message on screen"
+   ],
+   "pack_templates_sha256": {
+    "start": "4f2c487fae848ec43448dd3091da18f648a75c6d764522e0a153c326330bc20e",
+    "end": "769434151bbda0c3a35c566535ed3b2454a8406b75b565c701358e3c0a7fa7fc"
+   }
+  },
+  "vendors/BIBO/models/BIBO2_Touch.json#BIBO2 E2 left E1 Ditto": {
+   "printer": "BIBO2 E2 left E1 Ditto",
+   "vendor": "BIBO",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm NORMAL @BIBO2",
+    "filament": [
+     "Generic PLA @BIBO2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    ";Start code PrusaSlicer BIBO 2 printers E2 only (i.e. T1)",
+    "M420 S1 ; Turn on Ditto Printing",
+    "G21  ; set units to metric",
+    "G90  ; absolute positioning",
+    "M107 ; start with the fan off",
+    "M140 S55 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M104 S215 T0 ; set 1st nozzle heater to ditto print temperature",
+    "M104 S215 T1 ; set 2nd nozzle heater to first layer temperature",
+    "M109 S215 T0 ; set 1st nozzle heater to ditto printing temperature",
+    "M109 S215 T1 ; Wait for 2nd nozzle heater to first layer temperature",
+    "T0   ; Start at T0 to avoid extruder nozzle offset issues",
+    "G28 X0 Y0  ; move X/Y to min endstops",
+    "G28 Z0     ; move Z to min endstops",
+    "G1 Z2 F400 ; move the print bed down 2mm",
+    "G92 E0.0 ; zero the current extruder coordinate",
+    "G1 Y0 F1200 E0 ; move Y to min endstop and reset extruder",
+    "G92 E0.0 ; zero the current extruder coordinate",
+    "T1 ; switch to tool position T1",
+    "G92 E0.0 ; zero the current extruder coordinate",
+    "M117 E2 nozzle wipe... ; Put Nozzle wipe message on screen, Attempt Nozzle Wipe (for ooze free startup)",
+    "G1 X-15.0 Y-92.9 Z0.3 F2400.0       ; move to start-line position",
+    "G1 X15.0 Y-92.9 Z0.3 F1000.0 E2     ; draw 1st line",
+    "G1 X15.0 Y-92.6 Z0.3 F3000.0        ; move to side a little",
+    "G1 X-15.0 Y-92.6 Z0.3 F1000.0 E4    ; draw 2nd line",
+    "G1 X-15.0 Y-92.3 Z0.3 F3000.0       ; move to side a little",
+    "G1 X15.0 Y-92.3 Z0.3 F1000.0 E6     ; draw 3rd line",
+    "G1 X15.0 Y-92 Z0.3 F3000.0          ; move to side a little",
+    "G1 X-15.0 Y-92 Z0.3 F1000.0 E8      ; draw 4th line",
+    "G92 E0.0 ; reset extruder coordinate to zero before printing",
+    "M117 BIBO Now Printing from E2... ; Put now printing message on screen",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    ";BIBO End GCode",
+    "M107 ; turn fans off",
+    "G91 ; Relative positioning",
+    "G1 Z1 F100",
+    "M140 S0    ; Disable heated bed",
+    "M104 T0 S0 ; extruder T0 heater off",
+    "M104 T1 S0 ; extruder T1 heater off",
+    "G1 Z+0.5 X-20 Y-20 F300 ; move Z down then move print head a bit out of the way",
+    "G28 X0 Y0 ; move X/Y to min endstops, so the head is out of the way",
+    "G90    ; Absolute positioning",
+    "G92 E0.0 ; Reset extruder position",
+    "M84    ; Turn steppers off",
+    "M420 S0 ; Turn off Ditto Printing function",
+    "M117 BIBO Print complete ; Put print complete message on screen"
+   ],
+   "pack_templates_sha256": {
+    "start": "d7d2efdeab4f9d7328114f1ef00aae1a22d3f75679a7132fdf1a8d9f64dde08d",
+    "end": "769434151bbda0c3a35c566535ed3b2454a8406b75b565c701358e3c0a7fa7fc"
+   }
+  },
+  "vendors/BIBO/models/BIBO2_Touch.json#BIBO2 Touch E1 right only extrusion": {
+   "printer": "BIBO2 Touch E1 right only extrusion",
+   "vendor": "BIBO",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm NORMAL @BIBO2",
+    "filament": [
+     "Generic PLA @BIBO2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    ";Start code PrusaSlicer BIBO 2 printers E1 only (i.e. T0)",
+    "G21            ; set units to metric",
+    "G90            ; absolute positioning",
+    "M107           ; start with the fan off",
+    "M190 S55 ; wait for bed temp",
+    "M140 S60  ; continue bed heating to full temp while other things are happening",
+    "M104 S215 T0 ; set 1st nozzle heater to first layer temperature",
+    "M104 S170.065 T1 ; set 2nd nozzle heater to 79.1 percent standby temp",
+    "M109 S215 T0 ; wait for 1st nozzle heat to first layer temperature",
+    "M109 S170.065 T1 ; wait for 2nd nozzle heat to 79.1 percent standby temp",
+    "T0   ; Start at T0 to avoid extruder nozzle offset issues",
+    "G28 X0 Y0        ; move X/Y to min endstops",
+    "G28 Z0           ; move Z to min endstops",
+    "G1 Y0 F1200 E0   ; move Y to min endstop and extrude 0 filament",
+    "T0  ; switch to initial tool position",
+    "G92 E0.0         ; reset extruder",
+    "G1 Y0 F1200 E0 ; move Y to min endstop and reset extruder",
+    "G92 E0.0 ; zero the current extruder coordinate",
+    "M117 Cleaning... ; Put Cleaning message on screen, Attempt Nozzle Wipe (for ooze free startup)",
+    "G1 X-15.0 Y-92.9 Z0.3 F2400.0     ; move to start-line position",
+    "G1 X15.0 Y-92.9 Z0.3 F1000.0 E2   ; draw 1st line",
+    "G1 X15.0 Y-92.6 Z0.3 F3000.0      ; move to side a little",
+    "G1 X-15.0 Y-92.6 Z0.3 F1000.0 E4  ; draw 2nd line",
+    "G1 X-15.0 Y-92.3 Z0.3 F3000.0     ; move to side a little",
+    "G1 X15.0 Y-92.3 Z0.3 F1000.0 E6   ; draw 3rd line",
+    "G1 X15.0 Y-92 Z0.3 F3000.0        ; move to side a little",
+    "G1 X-15.0 Y-92 Z0.3 F1000.0 E8    ; draw 4th line",
+    "G92 E0.0 ; reset extruder and zero the current extruder coordinate before printing",
+    "M117 BIBO E1 now Printing... ; Put now printing message on screen",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    ";BIBO End GCode",
+    "M107 ; turn fans off",
+    "G91 ; Relative positioning",
+    "G1 Z1 F100",
+    "M140 S0    ; Disable heated bed",
+    "M104 T0 S0 ; extruder T0 heater off",
+    "M104 T1 S0 ; extruder T1 heater off",
+    "G1 Z+0.5 X-20 Y-20 F300 ; move Z down then move print head a bit out of the way",
+    "G28 X0 Y0 ; move X/Y to min endstops, so the head is out of the way",
+    "G90    ; Absolute positioning",
+    "G92 E0.0 ; Reset extruder position",
+    "M84    ; Turn steppers off",
+    "M117 BIBO Print complete ; Put print complete message on screen"
+   ],
+   "pack_templates_sha256": {
+    "start": "3ae6df92f58ed85ef7d115293e9fab49a624974cb22a1a208c61be80a7f7677d",
+    "end": "5e73e9235c91799ba9e28340246a66e262d25d15e66c228357711f334ace664a"
+   }
+  },
+  "vendors/BIBO/models/BIBO2_Touch.json#BIBO2 Touch E2 left only extrusion": {
+   "printer": "BIBO2 Touch E2 left only extrusion",
+   "vendor": "BIBO",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm NORMAL @BIBO2",
+    "filament": [
+     "Generic PLA @BIBO2"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    ";Start code PrusaSlicer BIBO 2 printers E2 only (i.e. T1)",
+    "G21  ; set units to metric",
+    "G90  ; absolute positioning",
+    "M107 ; start with the fan off",
+    "M140 S55 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M104 S170.065 T0 ; set 1st nozzle heater to 79.1 percent standby temp",
+    "M104 S215 T1 ; set 2nd nozzle heater to first layer temperature",
+    "M109 S170.065 T0 ; set 1st nozzle heater to 79.1 percent standby temp",
+    "M109 S215 T1 ; Wait for 2nd nozzle heater to first layer temperature",
+    "T0 ; switch to tool position T0",
+    "G28 X0 Y0  ; move X/Y to min endstops",
+    "G28 Z0     ; move Z to min endstops",
+    "G1 Z2 F400 ; move the print bed down 2mm",
+    "G92 E0.0 ; zero the current extruder coordinate",
+    "G1 Y0 F1200 E0 ; move Y to min endstop and reset extruder",
+    "G92 E0.0 ; zero the current extruder coordinate",
+    "T1 ; switch to tool position T1",
+    "G92 E0.0 ; zero the current extruder coordinate",
+    "M117 E2 nozzle wipe... ; Put Nozzle wipe message on screen, Attempt Nozzle Wipe (for ooze free startup)",
+    "G1 X-15.0 Y-92.9 Z0.3 F2400.0       ; move to start-line position",
+    "G1 X15.0 Y-92.9 Z0.3 F1000.0 E2     ; draw 1st line",
+    "G1 X15.0 Y-92.6 Z0.3 F3000.0        ; move to side a little",
+    "G1 X-15.0 Y-92.6 Z0.3 F1000.0 E4    ; draw 2nd line",
+    "G1 X-15.0 Y-92.3 Z0.3 F3000.0       ; move to side a little",
+    "G1 X15.0 Y-92.3 Z0.3 F1000.0 E6     ; draw 3rd line",
+    "G1 X15.0 Y-92 Z0.3 F3000.0          ; move to side a little",
+    "G1 X-15.0 Y-92 Z0.3 F1000.0 E8      ; draw 4th line",
+    "G92 E0.0 ; reset extruder coordinate to zero before printing",
+    "M117 BIBO Now Printing from E2... ; Put now printing message on screen",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    ";BIBO End GCode",
+    "M107 ; turn fans off",
+    "G91 ; Relative positioning",
+    "G1 Z1 F100",
+    "M140 S0    ; Disable heated bed",
+    "M104 T0 S0 ; extruder T0 heater off",
+    "M104 T1 S0 ; extruder T1 heater off",
+    "G1 Z+0.5 X-20 Y-20 F300 ; move Z down then move print head a bit out of the way",
+    "G28 X0 Y0 ; move X/Y to min endstops, so the head is out of the way",
+    "G90    ; Absolute positioning",
+    "G92 E0.0 ; Reset extruder position",
+    "M84    ; Turn steppers off",
+    "M117 BIBO Print complete ; Put print complete message on screen"
+   ],
+   "pack_templates_sha256": {
+    "start": "f28af763d7ee22cd8084763661a1b9e42e1747a10397b607e58aa17158458d6b",
+    "end": "5e73e9235c91799ba9e28340246a66e262d25d15e66c228357711f334ace664a"
+   }
+  }
+ }
+}

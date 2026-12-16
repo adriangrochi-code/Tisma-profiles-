@@ -1,0 +1,1462 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_Flashforge/models/Flashforge_Adventurer_4_Series.json#0.3": {
+   "printer": "Flashforge Adventurer 4 Series 0.3 Nozzle",
+   "vendor": "Orca_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.13mm Standard @Flashforge AD4 0.3 Nozzle / Generic PLA @Flashforge: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/Flashforge/process/0.13mm Standard @Flashforge AD4 0.3 Nozzle.json's from System unsupported",
+    "0.13mm Standard @Flashforge AD4 0.3 Nozzle / Generic PLA @Flashforge AD4: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/Flashforge/process/0.13mm Standard @Flashforge AD4 0.3 Nozzle.json's from System unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Flashforge/models/Flashforge_Adventurer_4_Series.json#0.4": {
+   "printer": "Flashforge Adventurer 4 Series 0.4 Nozzle",
+   "vendor": "Orca_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Flashforge AD4 0.4 Nozzle",
+    "filament": [
+     "Generic PLA @Flashforge"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "80x60/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M140 S55 T0",
+    "M104 S220 T0",
+    "M107",
+    "G90",
+    "G28",
+    "M132 X Y Z A B",
+    "G1 Z50.000 F420",
+    "G161 X Y F3300",
+    "M7 T0",
+    "M6 T0",
+    "M651 S255",
+    "G90",
+    "G21",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; filament start gcode",
+    ";right_extruder_material: PLA",
+    "M900 K0.025; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G1 E-3 F3600",
+    "G0 X50 Y50 F9000",
+    "M104 S0 T0",
+    "M140 S0 T0",
+    "G162 Z F1800",
+    "G28 X Y",
+    "M132 X Y A B",
+    "M652",
+    "G91",
+    "M18",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fda1d37ffda0ebb69fc786fbf1a50bc6b056835d5fb6aeb27cc5a6d8fdc308aa",
+    "end": "61defc848c7001c29d949d5231c04d5f76366fd9de502c6405fcb2f7f4f25a3a"
+   }
+  },
+  "vendors/Orca_Flashforge/models/Flashforge_Adventurer_4_Series.json#0.4HS": {
+   "printer": "Flashforge Adventurer 4 Series HS Nozzle",
+   "vendor": "Orca_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm High-Speed @Flashforge AD4 HS Nozzle",
+    "filament": [
+     "Generic PLA @Flashforge"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "80x60/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M140 S55 T0",
+    "M104 S220 T0",
+    "M107",
+    "G90",
+    "G28",
+    "M132 X Y Z A B",
+    "G1 Z50.000 F420",
+    "G161 X Y F3300",
+    "M7 T0",
+    "M6 T0",
+    "M651 S255",
+    "G90",
+    "G21",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; filament start gcode",
+    ";right_extruder_material: PLA",
+    "M900 K0.025; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G1 E-3 F3600",
+    "G0 X50 Y50 F9000",
+    "M104 S0 T0",
+    "M140 S0 T0",
+    "G162 Z F1800",
+    "G28 X Y",
+    "M132 X Y A B",
+    "M652",
+    "G91",
+    "M18",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fda1d37ffda0ebb69fc786fbf1a50bc6b056835d5fb6aeb27cc5a6d8fdc308aa",
+    "end": "61defc848c7001c29d949d5231c04d5f76366fd9de502c6405fcb2f7f4f25a3a"
+   }
+  },
+  "vendors/Orca_Flashforge/models/Flashforge_Adventurer_4_Series.json#0.6": {
+   "printer": "Flashforge Adventurer 4 Series 0.6 Nozzle",
+   "vendor": "Orca_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Standard @Flashforge AD4 0.6 Nozzle",
+    "filament": [
+     "Generic PLA @Flashforge"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "80x60/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M140 S55 T0",
+    "M104 S220 T0",
+    "M107",
+    "G90",
+    "G28",
+    "M132 X Y Z A B",
+    "G1 Z50.000 F420",
+    "G161 X Y F3300",
+    "M7 T0",
+    "M6 T0",
+    "M651 S255",
+    "G90",
+    "G21",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; filament start gcode",
+    ";right_extruder_material: PLA",
+    "M900 K0.025; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G1 E-3 F3600",
+    "G0 X50 Y50 F9000",
+    "M104 S0 T0",
+    "M140 S0 T0",
+    "G162 Z F1800",
+    "G28 X Y",
+    "M132 X Y A B",
+    "M652",
+    "G91",
+    "M18",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "fda1d37ffda0ebb69fc786fbf1a50bc6b056835d5fb6aeb27cc5a6d8fdc308aa",
+    "end": "61defc848c7001c29d949d5231c04d5f76366fd9de502c6405fcb2f7f4f25a3a"
+   }
+  },
+  "vendors/Orca_Flashforge/models/Flashforge_Artemis.json#0.4": {
+   "printer": "Flashforge Artemis 0.4 Nozzle",
+   "vendor": "Orca_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Flashforge Artemis 0.4 Nozzle",
+    "filament": [
+     "Flashforge PLA"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "80x60/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M118 X80.23 Y59.04 Z6.10 TO",
+    "M140 S55 T0",
+    "M104 S210 T0",
+    "M107",
+    "G90",
+    "G28",
+    "M132 X Y Z A B",
+    "G1 Z50.000 F420",
+    "G161 X Y F3300",
+    "M7 T0",
+    "M6 T0",
+    "M651 S255",
+    "G90",
+    "G21",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; filament start gcode",
+    ";right_extruder_material: PLA",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G1 E-3 F3600",
+    "G0 X50 Y50 F9000",
+    "M104 S0 T0",
+    "M140 S0 T0",
+    "G162 Z F1800",
+    "G28 X Y",
+    "M132 X Y A B",
+    "M652",
+    "G91",
+    "M18",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "a787b2898feaefd97d6bf2e9b7e24d1981c31c14c6ab7e426fff56397a983373",
+    "end": "61defc848c7001c29d949d5231c04d5f76366fd9de502c6405fcb2f7f4f25a3a"
+   }
+  },
+  "vendors/Orca_Flashforge/models/Flashforge_Creator_5.json#0.25": {
+   "printer": "Flashforge Creator 5 0.25 nozzle",
+   "vendor": "Orca_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.12mm Standard @FF C5 0.25 nozzle",
+    "filament": [
+     "Generic PLA @Flashforge"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "140x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    ";start_gcode",
+    "M140 S55",
+    "M106 P101 S0 ; L+R_PLA_Turbo_Fan_0-255",
+    "M106 P2 S0 ; Center_Fresch_Air_Input_Fan_for_PLA30%_(80_0-255) ",
+    "M191 S0 ; Chamber temp. max65C",
+    "M106 S0 ; Model_Fan_(Heat_Break_Cooler_80-255)100%=255",
+    "M106 P3 S0 ; Filter_Unit_Fan_0-255(ABS=255)",
+    "M104 S220",
+    "G90",
+    "M83",
+    "G1 Z5 F2400",
+    "T0",
+    "M109 S220 T0",
+    "G1 X256 Y0 Z0.2 F6000",
+    "G1 E5 F623.623",
+    "G1 X216 E10 F623.623",
+    ";start_gcode end",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    ";right_extruder_material: PLA",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.025; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    ";end_gcode",
+    "G1 X150 Y150 E-1.2 F12000"
+   ],
+   "pack_templates_sha256": {
+    "start": "c0a1f1c2b6c8046bf6a91336596c1657e71e3a58d8d3c283858bf707dacb3d7d",
+    "end": "409e0a175c4bf1db58b3574ed78b568b963af54cec8df835345f0071753a1cde"
+   }
+  },
+  "vendors/Orca_Flashforge/models/Flashforge_Creator_5.json#0.4": {
+   "printer": "Flashforge Creator 5 0.4 nozzle",
+   "vendor": "Orca_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Flashforge AD5M Pro 0.4 Nozzle / Generic PLA @Flashforge: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.12mm Standard @FF C5",
+    "filament": [
+     "Flashforge HS PLA @FF C5"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "140x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    ";start_gcode",
+    "M140 S40",
+    "M106 P101 S0 ; L+R_PLA_Turbo_Fan_0-255",
+    "M106 P2 S0 ; Center_Fresch_Air_Input_Fan_for_PLA30%_(80_0-255) ",
+    "M191 S0 ; Chamber temp. max65C",
+    "M106 S0 ; Model_Fan_(Heat_Break_Cooler_80-255)100%=255",
+    "M106 P3 S0 ; Filter_Unit_Fan_0-255(ABS=255)",
+    "M104 S220",
+    "G90",
+    "M83",
+    "G1 Z5 F2400",
+    "T0",
+    "M109 S220 T0",
+    "G1 X256 Y0 Z0.2 F6000",
+    "G1 E5 F523.843",
+    "G1 X216 E10 F523.843",
+    ";start_gcode end",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.025; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    ";end_gcode",
+    "G1 X150 Y150 E-1.2 F12000"
+   ],
+   "pack_templates_sha256": {
+    "start": "c0a1f1c2b6c8046bf6a91336596c1657e71e3a58d8d3c283858bf707dacb3d7d",
+    "end": "409e0a175c4bf1db58b3574ed78b568b963af54cec8df835345f0071753a1cde"
+   }
+  },
+  "vendors/Orca_Flashforge/models/Flashforge_Creator_5.json#0.6": {
+   "printer": "Flashforge Creator 5 0.6 nozzle",
+   "vendor": "Orca_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Flashforge AD5M Pro 0.4 Nozzle / Generic PLA @Flashforge: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.18mm Standard @FF C5 0.6 nozzle",
+    "filament": [
+     "Flashforge HS PLA @FF C5"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "140x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    ";start_gcode",
+    "M140 S40",
+    "M106 P101 S0 ; L+R_PLA_Turbo_Fan_0-255",
+    "M106 P2 S0 ; Center_Fresch_Air_Input_Fan_for_PLA30%_(80_0-255) ",
+    "M191 S0 ; Chamber temp. max65C",
+    "M106 S0 ; Model_Fan_(Heat_Break_Cooler_80-255)100%=255",
+    "M106 P3 S0 ; Filter_Unit_Fan_0-255(ABS=255)",
+    "M104 S220",
+    "G90",
+    "M83",
+    "G1 Z5 F2400",
+    "T0",
+    "M109 S220 T0",
+    "G1 X256 Y0 Z0.2 F6000",
+    "G1 E5 F523.843",
+    "G1 X216 E10 F523.843",
+    ";start_gcode end",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.025; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    ";end_gcode",
+    "G1 X150 Y150 E-1.2 F12000"
+   ],
+   "pack_templates_sha256": {
+    "start": "c0a1f1c2b6c8046bf6a91336596c1657e71e3a58d8d3c283858bf707dacb3d7d",
+    "end": "409e0a175c4bf1db58b3574ed78b568b963af54cec8df835345f0071753a1cde"
+   }
+  },
+  "vendors/Orca_Flashforge/models/Flashforge_Creator_5.json#0.8": {
+   "printer": "Flashforge Creator 5 0.8 nozzle",
+   "vendor": "Orca_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Flashforge AD5M Pro 0.4 Nozzle / Generic PLA @Flashforge: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.48mm Standard @FF C5 0.8 nozzle",
+    "filament": [
+     "Flashforge HS PLA @FF C5"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "140x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    ";start_gcode",
+    "M140 S40",
+    "M106 P101 S0 ; L+R_PLA_Turbo_Fan_0-255",
+    "M106 P2 S0 ; Center_Fresch_Air_Input_Fan_for_PLA30%_(80_0-255) ",
+    "M191 S0 ; Chamber temp. max65C",
+    "M106 S0 ; Model_Fan_(Heat_Break_Cooler_80-255)100%=255",
+    "M106 P3 S0 ; Filter_Unit_Fan_0-255(ABS=255)",
+    "M104 S220",
+    "G90",
+    "M83",
+    "G1 Z5 F2400",
+    "T0",
+    "M109 S220 T0",
+    "G1 X256 Y0 Z0.2 F6000",
+    "G1 E5 F523.843",
+    "G1 X216 E10 F523.843",
+    ";start_gcode end",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.025; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    ";end_gcode",
+    "G1 X150 Y150 E-1.2 F12000"
+   ],
+   "pack_templates_sha256": {
+    "start": "c0a1f1c2b6c8046bf6a91336596c1657e71e3a58d8d3c283858bf707dacb3d7d",
+    "end": "409e0a175c4bf1db58b3574ed78b568b963af54cec8df835345f0071753a1cde"
+   }
+  },
+  "vendors/Orca_Flashforge/models/Flashforge_Creator_5_Pro.json#0.25": {
+   "printer": "Flashforge Creator 5 Pro 0.25 nozzle",
+   "vendor": "Orca_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.12mm Standard @FF C5 0.25 nozzle",
+    "filament": [
+     "Generic PLA @Flashforge"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "140x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    ";start_gcode",
+    "M140 S55",
+    "M106 P101 S0 ; L+R_PLA_Turbo_Fan_0-255",
+    "M106 P2 S0 ; Center_Fresch_Air_Input_Fan_for_PLA30%_(80_0-255) ",
+    "M191 S0 ; Chamber temp. max65C",
+    "M106 S0 ; Model_Fan_(Heat_Break_Cooler_80-255)100%=255",
+    "M106 P3 S0 ; Filter_Unit_Fan_0-255(ABS=255)",
+    "M104 S220",
+    "G90",
+    "M83",
+    "G1 Z5 F2400",
+    "T0",
+    "M109 S220 T0",
+    "G1 X256 Y0 Z0.2 F6000",
+    "G1 E5 F623.623",
+    "G1 X216 E10 F623.623",
+    ";start_gcode end",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    ";right_extruder_material: PLA",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.025; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    ";end_gcode",
+    "G1 X150 Y150 E-1.2 F12000"
+   ],
+   "pack_templates_sha256": {
+    "start": "c0a1f1c2b6c8046bf6a91336596c1657e71e3a58d8d3c283858bf707dacb3d7d",
+    "end": "409e0a175c4bf1db58b3574ed78b568b963af54cec8df835345f0071753a1cde"
+   }
+  },
+  "vendors/Orca_Flashforge/models/Flashforge_Creator_5_Pro.json#0.4": {
+   "printer": "Flashforge Creator 5 Pro 0.4 nozzle",
+   "vendor": "Orca_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Flashforge AD5M Pro 0.4 Nozzle / Generic PLA @Flashforge: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.12mm Standard @FF C5",
+    "filament": [
+     "Flashforge HS PLA @FF C5P"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "140x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    ";start_gcode",
+    "M140 S40",
+    "M106 P101 S0 ; L+R_PLA_Turbo_Fan_0-255",
+    "M106 P2 S0 ; Center_Fresch_Air_Input_Fan_for_PLA30%_(80_0-255) ",
+    "M191 S0 ; Chamber temp. max65C",
+    "M106 S0 ; Model_Fan_(Heat_Break_Cooler_80-255)100%=255",
+    "M106 P3 S0 ; Filter_Unit_Fan_0-255(ABS=255)",
+    "M104 S220",
+    "G90",
+    "M83",
+    "G1 Z5 F2400",
+    "T0",
+    "M109 S220 T0",
+    "G1 X256 Y0 Z0.2 F6000",
+    "G1 E5 F523.843",
+    "G1 X216 E10 F523.843",
+    ";start_gcode end",
+    "M106 P3 S102",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.025; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    ";end_gcode",
+    "G1 X150 Y150 E-1.2 F12000",
+    "M106 P3 S102"
+   ],
+   "pack_templates_sha256": {
+    "start": "c0a1f1c2b6c8046bf6a91336596c1657e71e3a58d8d3c283858bf707dacb3d7d",
+    "end": "409e0a175c4bf1db58b3574ed78b568b963af54cec8df835345f0071753a1cde"
+   }
+  },
+  "vendors/Orca_Flashforge/models/Flashforge_Creator_5_Pro.json#0.6": {
+   "printer": "Flashforge Creator 5 Pro 0.6 nozzle",
+   "vendor": "Orca_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Flashforge AD5M Pro 0.4 Nozzle / Generic PLA @Flashforge: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.18mm Standard @FF C5 0.6 nozzle",
+    "filament": [
+     "Flashforge HS PLA @FF C5P"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "140x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    ";start_gcode",
+    "M140 S40",
+    "M106 P101 S0 ; L+R_PLA_Turbo_Fan_0-255",
+    "M106 P2 S0 ; Center_Fresch_Air_Input_Fan_for_PLA30%_(80_0-255) ",
+    "M191 S0 ; Chamber temp. max65C",
+    "M106 S0 ; Model_Fan_(Heat_Break_Cooler_80-255)100%=255",
+    "M106 P3 S0 ; Filter_Unit_Fan_0-255(ABS=255)",
+    "M104 S220",
+    "G90",
+    "M83",
+    "G1 Z5 F2400",
+    "T0",
+    "M109 S220 T0",
+    "G1 X256 Y0 Z0.2 F6000",
+    "G1 E5 F523.843",
+    "G1 X216 E10 F523.843",
+    ";start_gcode end",
+    "M106 P3 S102",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.025; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    ";end_gcode",
+    "G1 X150 Y150 E-1.2 F12000",
+    "M106 P3 S102"
+   ],
+   "pack_templates_sha256": {
+    "start": "c0a1f1c2b6c8046bf6a91336596c1657e71e3a58d8d3c283858bf707dacb3d7d",
+    "end": "409e0a175c4bf1db58b3574ed78b568b963af54cec8df835345f0071753a1cde"
+   }
+  },
+  "vendors/Orca_Flashforge/models/Flashforge_Creator_5_Pro.json#0.8": {
+   "printer": "Flashforge Creator 5 Pro 0.8 nozzle",
+   "vendor": "Orca_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Flashforge AD5M Pro 0.4 Nozzle / Generic PLA @Flashforge: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.48mm Standard @FF C5 0.8 nozzle",
+    "filament": [
+     "Flashforge HS PLA @FF C5P"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "140x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    ";start_gcode",
+    "M140 S40",
+    "M106 P101 S0 ; L+R_PLA_Turbo_Fan_0-255",
+    "M106 P2 S0 ; Center_Fresch_Air_Input_Fan_for_PLA30%_(80_0-255) ",
+    "M191 S0 ; Chamber temp. max65C",
+    "M106 S0 ; Model_Fan_(Heat_Break_Cooler_80-255)100%=255",
+    "M106 P3 S0 ; Filter_Unit_Fan_0-255(ABS=255)",
+    "M104 S220",
+    "G90",
+    "M83",
+    "G1 Z5 F2400",
+    "T0",
+    "M109 S220 T0",
+    "G1 X256 Y0 Z0.2 F6000",
+    "G1 E5 F523.843",
+    "G1 X216 E10 F523.843",
+    ";start_gcode end",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.025; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    ";end_gcode",
+    "G1 X150 Y150 E-1.2 F12000"
+   ],
+   "pack_templates_sha256": {
+    "start": "c0a1f1c2b6c8046bf6a91336596c1657e71e3a58d8d3c283858bf707dacb3d7d",
+    "end": "409e0a175c4bf1db58b3574ed78b568b963af54cec8df835345f0071753a1cde"
+   }
+  },
+  "vendors/Orca_Flashforge/models/Flashforge_Guider4.json#0.25": {
+   "printer": "Flashforge Guider4 0.25 nozzle",
+   "vendor": "Orca_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.12mm Standard @Flashforge AD5M Pro 0.25 Nozzle / Flashforge PLA Basic @FF G4 0.25 nozzle: run found error, return -17, exit...",
+    "0.12mm Standard @Flashforge AD5M 0.25 Nozzle / Flashforge PLA Basic @FF G4 0.25 nozzle: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.10mm Standard @FF G4 0.25 nozzle",
+    "filament": [
+     "Flashforge PLA Basic @FF G4 0.25 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "140x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_GCODE",
+    "M190 S55",
+    "M109 S210",
+    "G90",
+    "M83",
+    "G1 Z2 F6000",
+    "G1 X2 Y150 F1800",
+    "G1 Z0.3 F6000",
+    "M73 P0 R30",
+    "G1 Y2 E30 F1800",
+    "M106 P3 S102",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    ";right_extruder_material: PLA",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.035; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G1 E-3 F3600",
+    "G0 X50 Y50 F30000",
+    "M104 S0 ; turn off temperature",
+    "M106 P3 S102",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "734d0723c62dbb6eed87fd9637389151408ee433e06271613637c10038643819",
+    "end": "5168be4e7fa96779791bec7106c6df46640e18f7c0d0633af1e4547d2d1e61e5"
+   }
+  },
+  "vendors/Orca_Flashforge/models/Flashforge_Guider4.json#0.4": {
+   "printer": "Flashforge Guider4 0.4 nozzle",
+   "vendor": "Orca_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Flashforge AD5M Pro 0.4 Nozzle / Flashforge PLA Basic @FF G4: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.16mm Standard @FF G4",
+    "filament": [
+     "Flashforge PLA Basic @FF G4"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "140x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_GCODE",
+    "M190 S40",
+    "M109 S210",
+    "G90",
+    "M83",
+    "G1 Z2 F6000",
+    "G1 X2 Y150 F1800",
+    "G1 Z0.3 F6000",
+    "G1 Y2 E30 F1800",
+    "T0",
+    "M106 P3 S102",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    ";right_extruder_material:PLA",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.035; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G1 E-3 F3600",
+    "G0 X50 Y50 F30000",
+    "M104 S0 ; turn off temperature",
+    "M106 P3 S102",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "6ca181e2f4d61778d5b920900fcf660d3f2ecbe1d42da3f2b4e8249a7a1949ae",
+    "end": "5168be4e7fa96779791bec7106c6df46640e18f7c0d0633af1e4547d2d1e61e5"
+   }
+  },
+  "vendors/Orca_Flashforge/models/Flashforge_Guider4.json#0.4HF": {
+   "printer": "Flashforge Guider4 0.4 HF nozzle",
+   "vendor": "Orca_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Flashforge G3U 0.4 Nozzle / Flashforge PLA Basic @FF G4 HF: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.16mm Standard @FF G4 HF",
+    "filament": [
+     "Flashforge PLA Basic @FF G4 HF"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "140x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_GCODE",
+    "M190 S80",
+    "M109 S210",
+    "G90",
+    "M83",
+    "G1 Z2 F6000",
+    "G1 X2 Y150 F1800",
+    "G1 Z0.3 F6000",
+    "G1 Y2 E30 F1800",
+    "M106 P3 S102",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    ";right_extruder_material: PLA",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.032; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G1 E-3 F3600",
+    "G0 X50 Y50 F30000",
+    "M104 S0 ; turn off temperature",
+    "M106 P3 S102",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "734d0723c62dbb6eed87fd9637389151408ee433e06271613637c10038643819",
+    "end": "5168be4e7fa96779791bec7106c6df46640e18f7c0d0633af1e4547d2d1e61e5"
+   }
+  },
+  "vendors/Orca_Flashforge/models/Flashforge_Guider4.json#0.6": {
+   "printer": "Flashforge Guider4 0.6 nozzle",
+   "vendor": "Orca_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.30mm Standard @Flashforge G3U 0.6 Nozzle / Flashforge PLA Basic @FF G4 0.6 nozzle: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.25mm Standard @FF G4 0.6 nozzle",
+    "filament": [
+     "Flashforge PLA Basic @FF G4 0.6 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "140x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_GCODE",
+    "M190 S45",
+    "M109 S220",
+    "G90",
+    "M83",
+    "G1 Z2 F6000",
+    "G1 X2 Y150 F1800",
+    "G1 Z0.3 F6000",
+    "G1 Y2 E30 F1800",
+    "T0",
+    "M106 P3 S102",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    ";right_extruder_material:PLA",
+    "",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.025; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "M104 S0",
+    "M140 S0",
+    "G1 E-2 F3600",
+    "G0 X50 Y50 F30000",
+    "M106 P101 S0",
+    "M106 S0",
+    "M106 P3 S102",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "6ca181e2f4d61778d5b920900fcf660d3f2ecbe1d42da3f2b4e8249a7a1949ae",
+    "end": "ba9e3a993f23ea35bd221e5d1adf8d1fbb105a1af4994d042d818ed5f1a9b7dc"
+   }
+  },
+  "vendors/Orca_Flashforge/models/Flashforge_Guider4.json#0.6HF": {
+   "printer": "Flashforge Guider4 0.6 HF nozzle",
+   "vendor": "Orca_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.30mm Standard @Flashforge G3U 0.6 Nozzle / Flashforge PLA Basic @FF G4 0.6 HF nozzle: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.25mm Standard @FF G4 0.6 HF nozzle",
+    "filament": [
+     "Flashforge PLA Basic @FF G4 0.6 HF nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "140x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_GCODE",
+    "M190 S40",
+    "M109 S215",
+    "G90",
+    "M83",
+    "G1 Z2 F6000",
+    "G1 X2 Y150 F1800",
+    "G1 Z0.3 F6000",
+    "G1 Y2 E30 F1800",
+    "T0",
+    "M106 P3 S102",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "; right_extruder_material:PLA",
+    "",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.025; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "M104 S0",
+    "M140 S0",
+    "G1 E-2 F3600",
+    "G0 X50 Y50 F30000",
+    "M106 P101 S0",
+    "M106 S0",
+    "M106 P3 S102",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "6ca181e2f4d61778d5b920900fcf660d3f2ecbe1d42da3f2b4e8249a7a1949ae",
+    "end": "ba9e3a993f23ea35bd221e5d1adf8d1fbb105a1af4994d042d818ed5f1a9b7dc"
+   }
+  },
+  "vendors/Orca_Flashforge/models/Flashforge_Guider4.json#0.8HF": {
+   "printer": "Flashforge Guider4 0.8 HF nozzle",
+   "vendor": "Orca_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.30mm Standard @Flashforge G3U 0.6 Nozzle / Flashforge PLA Basic @FF G4 0.8 HF nozzle: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.32mm Standard @FF G4 0.8 HF nozzle",
+    "filament": [
+     "Flashforge PLA Basic @FF G4 0.8 HF nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "140x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_GCODE",
+    "M190 S40",
+    "M109 S220",
+    "G90",
+    "M83",
+    "G1 Z2 F6000",
+    "G1 X2 Y150 F1800",
+    "G1 Z0.3 F6000",
+    "G1 Y2 E30 F1800",
+    "T0",
+    "M106 P3 S102",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    ";right_extruder_material:PLA",
+    "",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.025; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "M104 S0",
+    "M140 S0",
+    "G1 E-2 F3600",
+    "G0 X50 Y50 F30000",
+    "M106 P101 S0",
+    "M106 S0",
+    "M106 P3 S102",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "6ca181e2f4d61778d5b920900fcf660d3f2ecbe1d42da3f2b4e8249a7a1949ae",
+    "end": "ba9e3a993f23ea35bd221e5d1adf8d1fbb105a1af4994d042d818ed5f1a9b7dc"
+   }
+  },
+  "vendors/Orca_Flashforge/models/Flashforge_Guider4_Pro.json#0.25": {
+   "printer": "Flashforge Guider4 Pro 0.25 nozzle",
+   "vendor": "Orca_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.12mm Standard @Flashforge AD5M Pro 0.25 Nozzle / Flashforge PLA Basic @FF G4P 0.25 nozzle: run found error, return -17, exit...",
+    "0.12mm Standard @Flashforge AD5M 0.25 Nozzle / Flashforge PLA Basic @FF G4P 0.25 nozzle: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.10mm Standard @FF G4P 0.25 nozzle",
+    "filament": [
+     "Flashforge PLA Basic @FF G4P 0.25 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "140x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_GCODE",
+    "M190 S55",
+    "M109 S210",
+    "G90",
+    "M83",
+    "G1 Z2 F6000",
+    "G1 X2 Y150 F1800",
+    "G1 Z0.3 F6000",
+    "G1 Y2 E30 F1800",
+    "T0",
+    "M106 P3 S102",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    ";right_extruder_material: PLA",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.035; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G1 E-3 F3600",
+    "G0 X50 Y50 F30000",
+    "M104 S0 ; turn off temperature",
+    "M106 P3 S102",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "6ca181e2f4d61778d5b920900fcf660d3f2ecbe1d42da3f2b4e8249a7a1949ae",
+    "end": "5168be4e7fa96779791bec7106c6df46640e18f7c0d0633af1e4547d2d1e61e5"
+   }
+  },
+  "vendors/Orca_Flashforge/models/Flashforge_Guider4_Pro.json#0.4": {
+   "printer": "Flashforge Guider4 Pro 0.4 nozzle",
+   "vendor": "Orca_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Flashforge AD5M Pro 0.4 Nozzle / Flashforge PLA Basic @FF G4P: run found error, return -17, exit...",
+    "0.20mm Standard @Flashforge AD5M Pro 0.4 Nozzle / Flashforge PLA Basic @FF G4: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.16mm Standard @FF G4P",
+    "filament": [
+     "Flashforge PLA Basic @FF G4"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "140x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_GCODE",
+    "M190 S40",
+    "M109 S210",
+    "G90",
+    "M83",
+    "G1 Z2 F6000",
+    "G1 X2 Y150 F1800",
+    "G1 Z0.3 F6000",
+    "G1 Y2 E30 F1800",
+    "T0",
+    "M106 P3 S102",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    ";right_extruder_material:PLA",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.035; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G1 E-3 F3600",
+    "G0 X50 Y50 F30000",
+    "M104 S0 ; turn off temperature",
+    "M106 P3 S102",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "6ca181e2f4d61778d5b920900fcf660d3f2ecbe1d42da3f2b4e8249a7a1949ae",
+    "end": "5168be4e7fa96779791bec7106c6df46640e18f7c0d0633af1e4547d2d1e61e5"
+   }
+  },
+  "vendors/Orca_Flashforge/models/Flashforge_Guider4_Pro.json#0.4HF": {
+   "printer": "Flashforge Guider4 Pro 0.4 HF nozzle",
+   "vendor": "Orca_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Flashforge G3U 0.4 Nozzle / Flashforge PLA Basic @FF G4P HF: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.16mm Standard @FF G4P HF",
+    "filament": [
+     "Flashforge PLA Basic @FF G4P HF"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "140x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_GCODE",
+    "M190 S40",
+    "M109 S210",
+    "G90",
+    "M83",
+    "G1 Z2 F6000",
+    "G1 X2 Y150 F1800",
+    "G1 Z0.3 F6000",
+    "G1 Y2 E30 F1800",
+    "T0",
+    "M106 P3 S102",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    ";right_extruder_material: PLA",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.032; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G1 E-3 F3600",
+    "G0 X50 Y50 F30000",
+    "M104 S0 ; turn off temperature",
+    "M106 P3 S102",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "6ca181e2f4d61778d5b920900fcf660d3f2ecbe1d42da3f2b4e8249a7a1949ae",
+    "end": "5168be4e7fa96779791bec7106c6df46640e18f7c0d0633af1e4547d2d1e61e5"
+   }
+  },
+  "vendors/Orca_Flashforge/models/Flashforge_Guider4_Pro.json#0.6": {
+   "printer": "Flashforge Guider4 Pro 0.6 nozzle",
+   "vendor": "Orca_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.30mm Standard @Flashforge G3U 0.6 Nozzle / Flashforge PLA Basic @FF G4P 0.6 nozzle: run found error, return -17, exit...",
+    "0.30mm Standard @Flashforge G3U 0.6 Nozzle / Flashforge PLA Basic @FF G4 0.6 nozzle: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.25mm Standard @FF G4P 0.6 nozzle",
+    "filament": [
+     "Flashforge PLA Basic @FF G4 0.6 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "140x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_GCODE",
+    "M190 S45",
+    "M109 S220",
+    "G90",
+    "M83",
+    "G1 Z2 F6000",
+    "G1 X2 Y150 F1800",
+    "G1 Z0.3 F6000",
+    "G1 Y2 E30 F1800",
+    "T0",
+    "M106 P3 S102",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    ";right_extruder_material:PLA",
+    "",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.025; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "M104 S0",
+    "M140 S0",
+    "G1 E-2 F3600",
+    "G0 X50 Y50 F30000",
+    "M106 P101 S0",
+    "M106 S0",
+    "M106 P3 S102",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "6ca181e2f4d61778d5b920900fcf660d3f2ecbe1d42da3f2b4e8249a7a1949ae",
+    "end": "ba9e3a993f23ea35bd221e5d1adf8d1fbb105a1af4994d042d818ed5f1a9b7dc"
+   }
+  },
+  "vendors/Orca_Flashforge/models/Flashforge_Guider4_Pro.json#0.6HF": {
+   "printer": "Flashforge Guider4 Pro 0.6 HF nozzle",
+   "vendor": "Orca_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.30mm Standard @Flashforge G3U 0.6 Nozzle / Flashforge PLA Basic @FF G4P 0.6 HF nozzle: run found error, return -17, exit...",
+    "0.30mm Standard @Flashforge G3U 0.6 Nozzle / Flashforge PLA Basic @FF G4 0.6 HF nozzle: run found error, return -17, exit...",
+    "0.25mm Standard @FF G4 0.6 HF nozzle / Flashforge PLA Basic @FF G4 0.6 HF nozzle: run found error, return -17, exit..."
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Flashforge/models/Flashforge_Guider4_Pro.json#0.8HF": {
+   "printer": "Flashforge Guider4 Pro 0.8 HF nozzle",
+   "vendor": "Orca_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.30mm Standard @Flashforge G3U 0.6 Nozzle / Flashforge PLA Basic @FF G4P 0.8 HF nozzle: run found error, return -17, exit...",
+    "0.30mm Standard @Flashforge G3U 0.6 Nozzle / Flashforge PLA Basic @FF G4 0.8 HF nozzle: run found error, return -17, exit...",
+    "0.32mm Standard @FF G4 0.8 HF nozzle / Flashforge PLA Basic @FF G4 0.8 HF nozzle: run found error, return -17, exit..."
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_Flashforge/models/Flashforge_Guider_2s.json#0.4": {
+   "printer": "Flashforge Guider 2s 0.4 nozzle",
+   "vendor": "Orca_Flashforge",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Flashforge Guider 2s 0.4 nozzle",
+    "filament": [
+     "Generic PLA @Flashforge"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M118 X10 Y10 Z10",
+    "M140 S55; set initial bed temp",
+    "M104 S220 T0; set initial extruder temp",
+    "M107; disable cooling fan",
+    "G90; set to absolute positioning",
+    "G28; home axes",
+    "M132 X Y A B; recall home offsets from EPROM",
+    "G1 Z50.0 F420; adjust Z",
+    "G161 X Y F3300",
+    "M7; wait for bed to stabilize",
+    "M6 T0; wait for extruder to stabilize",
+    "M651 S255; start case fan",
+    "G1 Z0.3 F3600; move down to purge",
+    "G92 E0; zero extruders",
+    "G1 X120 Y-125 E20 F2000; extrude a line of filament across the front edge of the bed",
+    "G1 X130 Y-125 F180; wait for ooze",
+    "M73 P1 R22",
+    "G1 X140 Y-125 F5000; fast wipe",
+    "G1 Z1 F100; lift",
+    "G92 E0; zero extruders again",
+    "G1 E-1.0000 F1800",
+    "G90",
+    "G21",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; filament start gcode",
+    ";right_extruder_material: PLA",
+    "M900 K0.025; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "M104 S0 T0; cool down extruder",
+    "M140 S0 T0; cool down bed",
+    "G162 Z F1800",
+    "G28 X Y; home axes",
+    "M132 X Y A B; recall home offsets from EPROM",
+    "M652; turn off rear fan",
+    "G91; set to relative positioning",
+    "M18; disable stepper motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "7c9aa474758057a4997d03da4572c27fad55f8f27e65e5ff78832ef4987ebfe7",
+    "end": "fa94fbc9a4623354fd320487d4d88f74bcc759024ea4261c85146463a6e23769"
+   }
+  }
+ }
+}

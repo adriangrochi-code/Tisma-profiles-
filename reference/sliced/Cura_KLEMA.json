@@ -1,0 +1,25 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_KLEMA/models/KLEMA_180.json#0.4": {
+   "printer": "KLEMA 180 0.4 nozzle",
+   "vendor": "Cura_KLEMA",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_KLEMA/models/KLEMA_250.json#0.4": {
+   "printer": "KLEMA 250 0.4 nozzle",
+   "vendor": "Cura_KLEMA",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_KLEMA/models/KLEMA_250_Pro.json#0.4": {
+   "printer": "KLEMA 250 Pro 0.4 nozzle",
+   "vendor": "Cura_KLEMA",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_KLEMA/models/KLEMA_500.json#0.4": {
+   "printer": "KLEMA 500 0.4 nozzle",
+   "vendor": "Cura_KLEMA",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

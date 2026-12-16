@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Nophead/models/Mendel90.json#0.4": {
+   "printer": "Mendel90 0.4 nozzle",
+   "vendor": "Cura_Nophead",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

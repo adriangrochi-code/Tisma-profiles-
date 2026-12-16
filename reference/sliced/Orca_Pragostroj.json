@@ -1,0 +1,858 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_Pragostroj/models/KINARB_1HB.json#0.4": {
+   "printer": "KINARB 1HB 0.4 nozzle",
+   "vendor": "Orca_Pragostroj",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2mm Draft @Pragostroj 0.4",
+    "filament": [
+     "Fillamentum PLA Concret Grey @Pragostroj 330 AWD 0.4 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M109 S220",
+    "G1 Z10 F6000 ;Move the platform down 10mm",
+    "G1 X60 Y10 F10000",
+    "G1 Z0.25 F6000 ;Move the platform down 0,25mm",
+    "G92 E0",
+    "G1 X200 E20 F1000",
+    "G1 X450 E40 F1000",
+    "M73 P1 R15",
+    "G92 E0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G1 Z21 F720 ; Move print head up",
+    "G1 X0 Y200 F3600 ; park",
+    "G1 Z69 F720 ; Move print head further up",
+    "M221 S100 ; reset flow",
+    "M900 K0 ; reset LA",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "be8ce5cfc829e57bc56516073eefe2f40923cc6fb70958a41f6dc43069de5101",
+    "end": "2aeed8a5edd3ab757835c0f101ddc43d50338a5298e486266988b36b254975c0"
+   }
+  },
+  "vendors/Orca_Pragostroj/models/KINARB_1HB.json#0.5": {
+   "printer": "KINARB 1HB 0.5 nozzle",
+   "vendor": "Orca_Pragostroj",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.25mm Draft @Pragostroj 0.5",
+    "filament": [
+     "Fillamentum PLA Concret Grey @Pragostroj 330 AWD 0.4 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M109 S220",
+    "G1 Z10 F6000 ;Move the platform down 10mm",
+    "G1 X60 Y10 F10000",
+    "G1 Z0.25 F6000 ;Move the platform down 0,25mm",
+    "G92 E0",
+    "G1 X200 E20 F1000",
+    "G1 X450 E40 F1000",
+    "M73 P1 R12",
+    "G92 E0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G1 Z21 F720 ; Move print head up",
+    "G1 X0 Y200 F3600 ; park",
+    "G1 Z69 F720 ; Move print head further up",
+    "M73 P99 R0",
+    "M221 S100 ; reset flow",
+    "M900 K0 ; reset LA",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "be8ce5cfc829e57bc56516073eefe2f40923cc6fb70958a41f6dc43069de5101",
+    "end": "2aeed8a5edd3ab757835c0f101ddc43d50338a5298e486266988b36b254975c0"
+   }
+  },
+  "vendors/Orca_Pragostroj/models/KINARB_1HB.json#0.6": {
+   "printer": "KINARB 1HB 0.6 nozzle",
+   "vendor": "Orca_Pragostroj",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.3mm Draft @Pragostroj 0.6",
+    "filament": [
+     "Fillamentum PLA Concret Grey @Pragostroj 330 AWD 0.4 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M109 S220",
+    "G1 Z10 F6000 ;Move the platform down 10mm",
+    "G1 X60 Y10 F10000",
+    "G1 Z0.25 F6000 ;Move the platform down 0,25mm",
+    "G92 E0",
+    "G1 X200 E20 F1000",
+    "G1 X450 E40 F1000",
+    "M73 P1 R10",
+    "G92 E0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G1 Z21.1 F720 ; Move print head up",
+    "G1 X0 Y200 F3600 ; park",
+    "G1 Z69.1 F720 ; Move print head further up",
+    "M73 P99 R0",
+    "M221 S100 ; reset flow",
+    "M900 K0 ; reset LA",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "be8ce5cfc829e57bc56516073eefe2f40923cc6fb70958a41f6dc43069de5101",
+    "end": "2aeed8a5edd3ab757835c0f101ddc43d50338a5298e486266988b36b254975c0"
+   }
+  },
+  "vendors/Orca_Pragostroj/models/KINARB_1HB.json#0.8": {
+   "printer": "KINARB 1HB 0.8 nozzle",
+   "vendor": "Orca_Pragostroj",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.4mm Draft @Pragostroj 0.8",
+    "filament": [
+     "Fillamentum PLA Concret Grey @Pragostroj 330 AWD 0.4 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M109 S220",
+    "G1 Z10 F6000 ;Move the platform down 10mm",
+    "G1 X60 Y10 F10000",
+    "G1 Z0.25 F6000 ;Move the platform down 0,25mm",
+    "G92 E0",
+    "G1 X200 E20 F1000",
+    "G1 X450 E40 F1000",
+    "M73 P2 R7",
+    "G92 E0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G1 Z21 F720 ; Move print head up",
+    "G1 X0 Y200 F3600 ; park",
+    "G1 Z69 F720 ; Move print head further up",
+    "M73 P99 R0",
+    "M221 S100 ; reset flow",
+    "M900 K0 ; reset LA",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "be8ce5cfc829e57bc56516073eefe2f40923cc6fb70958a41f6dc43069de5101",
+    "end": "2aeed8a5edd3ab757835c0f101ddc43d50338a5298e486266988b36b254975c0"
+   }
+  },
+  "vendors/Orca_Pragostroj/models/KINARB_1HB.json#1.0": {
+   "printer": "KINARB 1HB 1.0 nozzle",
+   "vendor": "Orca_Pragostroj",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.5mm Draft @Pragostroj 1.0",
+    "filament": [
+     "Fillamentum PLA Concret Grey @Pragostroj 330 AWD 0.4 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M109 S220",
+    "G1 Z10 F6000 ;Move the platform down 10mm",
+    "G1 X60 Y10 F10000",
+    "G1 Z0.25 F6000 ;Move the platform down 0,25mm",
+    "G92 E0",
+    "G1 X200 E20 F1000",
+    "G1 X450 E40 F1000",
+    "M73 P2 R6",
+    "G92 E0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G1 Z21 F720 ; Move print head up",
+    "G1 X0 Y200 F3600 ; park",
+    "G1 Z69 F720 ; Move print head further up",
+    "M73 P98 R0",
+    "M221 S100 ; reset flow",
+    "M900 K0 ; reset LA",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "be8ce5cfc829e57bc56516073eefe2f40923cc6fb70958a41f6dc43069de5101",
+    "end": "2aeed8a5edd3ab757835c0f101ddc43d50338a5298e486266988b36b254975c0"
+   }
+  },
+  "vendors/Orca_Pragostroj/models/KINARB_1HB.json#1.2": {
+   "printer": "KINARB 1HB 1.2 nozzle",
+   "vendor": "Orca_Pragostroj",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.6mm Draft @Pragostroj 1.2",
+    "filament": [
+     "Fillamentum PLA Concret Grey @Pragostroj 330 AWD 0.4 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M109 S220",
+    "G1 Z10 F6000 ;Move the platform down 10mm",
+    "G1 X60 Y10 F10000",
+    "G1 Z0.25 F6000 ;Move the platform down 0,25mm",
+    "G92 E0",
+    "G1 X200 E20 F1000",
+    "G1 X450 E40 F1000",
+    "M73 P3 R5",
+    "G92 E0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G1 Z20.8 F720 ; Move print head up",
+    "G1 X0 Y200 F3600 ; park",
+    "G1 Z68.8 F720 ; Move print head further up",
+    "M73 P98 R0",
+    "M221 S100 ; reset flow",
+    "M900 K0 ; reset LA",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "be8ce5cfc829e57bc56516073eefe2f40923cc6fb70958a41f6dc43069de5101",
+    "end": "2aeed8a5edd3ab757835c0f101ddc43d50338a5298e486266988b36b254975c0"
+   }
+  },
+  "vendors/Orca_Pragostroj/models/KINARB_1HB.json#1.6": {
+   "printer": "KINARB 1HB 1.6 nozzle",
+   "vendor": "Orca_Pragostroj",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.8mm Draft @Pragostroj 1.6",
+    "filament": [
+     "Fillamentum PLA Concret Grey @Pragostroj 330 AWD 0.4 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M109 S220",
+    "G1 Z10 F6000 ;Move the platform down 10mm",
+    "G1 X60 Y10 F10000",
+    "G1 Z0.25 F6000 ;Move the platform down 0,25mm",
+    "G92 E0",
+    "G1 X200 E20 F1000",
+    "G1 X450 E40 F1000",
+    "M73 P4 R4",
+    "G92 E0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G1 Z21 F720 ; Move print head up",
+    "G1 X0 Y200 F3600 ; park",
+    "G1 Z69 F720 ; Move print head further up",
+    "M73 P98 R0",
+    "M221 S100 ; reset flow",
+    "M900 K0 ; reset LA",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "be8ce5cfc829e57bc56516073eefe2f40923cc6fb70958a41f6dc43069de5101",
+    "end": "2aeed8a5edd3ab757835c0f101ddc43d50338a5298e486266988b36b254975c0"
+   }
+  },
+  "vendors/Orca_Pragostroj/models/KINARB_2HB.json#0.4": {
+   "printer": "KINARB 2HB 0.4 nozzle",
+   "vendor": "Orca_Pragostroj",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2mm Draft @Pragostroj 0.4",
+    "filament": [
+     "Fillamentum PLA Concret Grey @Pragostroj 330 AWD 0.4 nozzle",
+     "Pragostroj hips @Pragostroj"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "; --- DUAL-HEAD START G-CODE (placeholder, please verify with your RRF config) ---",
+    "M104 S220 T0 ; preheat T0 (no tool select)",
+    "M104 S245 T1 ; preheat T1 (no tool select)",
+    "M116 ; wait for all temps",
+    "G1 Z10 F6000 ;Move the platform down 10mm",
+    "G1 X60 Y10 F10000",
+    "G1 Z0.25 F6000 ;Move the platform down 0,25mm",
+    "G92 E0",
+    "G1 X200 E20 F1000",
+    "M73 P0 R15",
+    "G1 X450 E40 F1000",
+    "M73 P1 R15",
+    "G92 E0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "T0",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "; filament end gcode ",
+    "G1 Z21 F720 ; Move print head up",
+    "G1 X0 Y200 F3600 ; park",
+    "G1 Z69 F720 ; Move print head further up",
+    "M221 S100 ; reset flow",
+    "M900 K0 ; reset LA",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "d53a4b3676e2b5950458d6dd068cda2fbf0833626d8fa3a936f4ff1745180746",
+    "end": "2aeed8a5edd3ab757835c0f101ddc43d50338a5298e486266988b36b254975c0"
+   }
+  },
+  "vendors/Orca_Pragostroj/models/KINARB_2HB.json#0.5": {
+   "printer": "KINARB 2HB 0.5 nozzle",
+   "vendor": "Orca_Pragostroj",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.25mm Draft @Pragostroj 0.5",
+    "filament": [
+     "Fillamentum PLA Concret Grey @Pragostroj 330 AWD 0.4 nozzle",
+     "Pragostroj hips @Pragostroj"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "; --- DUAL-HEAD START G-CODE (placeholder, please verify with your RRF config) ---",
+    "M104 S220 T0 ; preheat T0 (no tool select)",
+    "M104 S245 T1 ; preheat T1 (no tool select)",
+    "M116 ; wait for all temps",
+    "G1 Z10 F6000 ;Move the platform down 10mm",
+    "G1 X60 Y10 F10000",
+    "G1 Z0.25 F6000 ;Move the platform down 0,25mm",
+    "G92 E0",
+    "G1 X200 E20 F1000",
+    "G1 X450 E40 F1000",
+    "M73 P1 R12",
+    "G92 E0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "T0",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "; filament end gcode ",
+    "G1 Z21 F720 ; Move print head up",
+    "G1 X0 Y200 F3600 ; park",
+    "G1 Z69 F720 ; Move print head further up",
+    "M73 P99 R0",
+    "M221 S100 ; reset flow",
+    "M900 K0 ; reset LA",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "d53a4b3676e2b5950458d6dd068cda2fbf0833626d8fa3a936f4ff1745180746",
+    "end": "2aeed8a5edd3ab757835c0f101ddc43d50338a5298e486266988b36b254975c0"
+   }
+  },
+  "vendors/Orca_Pragostroj/models/KINARB_2HB.json#0.6": {
+   "printer": "KINARB 2HB 0.6 nozzle",
+   "vendor": "Orca_Pragostroj",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.3mm Draft @Pragostroj 0.6",
+    "filament": [
+     "Fillamentum PLA Concret Grey @Pragostroj 330 AWD 0.4 nozzle",
+     "Pragostroj hips @Pragostroj"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "; --- DUAL-HEAD START G-CODE (placeholder, please verify with your RRF config) ---",
+    "M104 S220 T0 ; preheat T0 (no tool select)",
+    "M104 S245 T1 ; preheat T1 (no tool select)",
+    "M116 ; wait for all temps",
+    "G1 Z10 F6000 ;Move the platform down 10mm",
+    "G1 X60 Y10 F10000",
+    "G1 Z0.25 F6000 ;Move the platform down 0,25mm",
+    "G92 E0",
+    "G1 X200 E20 F1000",
+    "G1 X450 E40 F1000",
+    "M73 P1 R10",
+    "G92 E0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "T0",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "; filament end gcode ",
+    "G1 Z21.1 F720 ; Move print head up",
+    "G1 X0 Y200 F3600 ; park",
+    "G1 Z69.1 F720 ; Move print head further up",
+    "M73 P99 R0",
+    "M221 S100 ; reset flow",
+    "M900 K0 ; reset LA",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "d53a4b3676e2b5950458d6dd068cda2fbf0833626d8fa3a936f4ff1745180746",
+    "end": "2aeed8a5edd3ab757835c0f101ddc43d50338a5298e486266988b36b254975c0"
+   }
+  },
+  "vendors/Orca_Pragostroj/models/KINARB_2HB.json#0.8": {
+   "printer": "KINARB 2HB 0.8 nozzle",
+   "vendor": "Orca_Pragostroj",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.4mm Draft @Pragostroj 0.8",
+    "filament": [
+     "Fillamentum PLA Concret Grey @Pragostroj 330 AWD 0.4 nozzle",
+     "Pragostroj hips @Pragostroj"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "; --- DUAL-HEAD START G-CODE (placeholder, please verify with your RRF config) ---",
+    "M104 S220 T0 ; preheat T0 (no tool select)",
+    "M104 S245 T1 ; preheat T1 (no tool select)",
+    "M116 ; wait for all temps",
+    "G1 Z10 F6000 ;Move the platform down 10mm",
+    "G1 X60 Y10 F10000",
+    "G1 Z0.25 F6000 ;Move the platform down 0,25mm",
+    "G92 E0",
+    "G1 X200 E20 F1000",
+    "G1 X450 E40 F1000",
+    "M73 P2 R7",
+    "G92 E0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "T0",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "; filament end gcode ",
+    "G1 Z21 F720 ; Move print head up",
+    "G1 X0 Y200 F3600 ; park",
+    "G1 Z69 F720 ; Move print head further up",
+    "M73 P99 R0",
+    "M221 S100 ; reset flow",
+    "M900 K0 ; reset LA",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "d53a4b3676e2b5950458d6dd068cda2fbf0833626d8fa3a936f4ff1745180746",
+    "end": "2aeed8a5edd3ab757835c0f101ddc43d50338a5298e486266988b36b254975c0"
+   }
+  },
+  "vendors/Orca_Pragostroj/models/KINARB_2HB.json#1.0": {
+   "printer": "KINARB 2HB 1.0 nozzle",
+   "vendor": "Orca_Pragostroj",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.5mm Draft @Pragostroj 1.0",
+    "filament": [
+     "Fillamentum PLA Concret Grey @Pragostroj 330 AWD 0.4 nozzle",
+     "Pragostroj hips @Pragostroj"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "; --- DUAL-HEAD START G-CODE (placeholder, please verify with your RRF config) ---",
+    "M104 S220 T0 ; preheat T0 (no tool select)",
+    "M104 S245 T1 ; preheat T1 (no tool select)",
+    "M116 ; wait for all temps",
+    "G1 Z10 F6000 ;Move the platform down 10mm",
+    "G1 X60 Y10 F10000",
+    "G1 Z0.25 F6000 ;Move the platform down 0,25mm",
+    "G92 E0",
+    "G1 X200 E20 F1000",
+    "G1 X450 E40 F1000",
+    "M73 P2 R6",
+    "G92 E0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "T0",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "; filament end gcode ",
+    "G1 Z21 F720 ; Move print head up",
+    "G1 X0 Y200 F3600 ; park",
+    "G1 Z69 F720 ; Move print head further up",
+    "M73 P98 R0",
+    "M221 S100 ; reset flow",
+    "M900 K0 ; reset LA",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "d53a4b3676e2b5950458d6dd068cda2fbf0833626d8fa3a936f4ff1745180746",
+    "end": "2aeed8a5edd3ab757835c0f101ddc43d50338a5298e486266988b36b254975c0"
+   }
+  },
+  "vendors/Orca_Pragostroj/models/KINARB_2HB.json#1.2": {
+   "printer": "KINARB 2HB 1.2 nozzle",
+   "vendor": "Orca_Pragostroj",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.6mm Draft @Pragostroj 1.2",
+    "filament": [
+     "Fillamentum PLA Concret Grey @Pragostroj 330 AWD 0.4 nozzle",
+     "Pragostroj hips @Pragostroj"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "; --- DUAL-HEAD START G-CODE (placeholder, please verify with your RRF config) ---",
+    "M104 S220 T0 ; preheat T0 (no tool select)",
+    "M104 S245 T1 ; preheat T1 (no tool select)",
+    "M116 ; wait for all temps",
+    "G1 Z10 F6000 ;Move the platform down 10mm",
+    "G1 X60 Y10 F10000",
+    "G1 Z0.25 F6000 ;Move the platform down 0,25mm",
+    "G92 E0",
+    "G1 X200 E20 F1000",
+    "G1 X450 E40 F1000",
+    "M73 P3 R5",
+    "G92 E0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "T0",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "; filament end gcode ",
+    "G1 Z20.8 F720 ; Move print head up",
+    "G1 X0 Y200 F3600 ; park",
+    "G1 Z68.8 F720 ; Move print head further up",
+    "M73 P98 R0",
+    "M221 S100 ; reset flow",
+    "M900 K0 ; reset LA",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "d53a4b3676e2b5950458d6dd068cda2fbf0833626d8fa3a936f4ff1745180746",
+    "end": "2aeed8a5edd3ab757835c0f101ddc43d50338a5298e486266988b36b254975c0"
+   }
+  },
+  "vendors/Orca_Pragostroj/models/KINARB_2HB.json#1.6": {
+   "printer": "KINARB 2HB 1.6 nozzle",
+   "vendor": "Orca_Pragostroj",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.8mm Draft @Pragostroj 1.6",
+    "filament": [
+     "Fillamentum PLA Concret Grey @Pragostroj 330 AWD 0.4 nozzle",
+     "Pragostroj hips @Pragostroj"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG, 300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    "; --- DUAL-HEAD START G-CODE (placeholder, please verify with your RRF config) ---",
+    "M104 S220 T0 ; preheat T0 (no tool select)",
+    "M104 S245 T1 ; preheat T1 (no tool select)",
+    "M116 ; wait for all temps",
+    "G1 Z10 F6000 ;Move the platform down 10mm",
+    "G1 X60 Y10 F10000",
+    "G1 Z0.25 F6000 ;Move the platform down 0,25mm",
+    "G92 E0",
+    "G1 X200 E20 F1000",
+    "G1 X450 E40 F1000",
+    "M73 P4 R3",
+    "G92 E0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "T0",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "; filament end gcode ",
+    "G1 Z21 F720 ; Move print head up",
+    "G1 X0 Y200 F3600 ; park",
+    "G1 Z69 F720 ; Move print head further up",
+    "M73 P98 R0",
+    "M221 S100 ; reset flow",
+    "M900 K0 ; reset LA",
+    "M104 S0 ; turn off temperature",
+    "M140 S0 ; turn off heatbed",
+    "M107 ; turn off fan",
+    "M84 ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "d53a4b3676e2b5950458d6dd068cda2fbf0833626d8fa3a936f4ff1745180746",
+    "end": "2aeed8a5edd3ab757835c0f101ddc43d50338a5298e486266988b36b254975c0"
+   }
+  }
+ }
+}

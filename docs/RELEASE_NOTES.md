@@ -1,11 +1,37 @@
 # Notas del paquete de perfiles
 
-Convertido desde Tisma Slicer a6b4f62 y UVtools de8580d. El G-code, las listas de impresoras y los valores por defecto
-de los programas salen de OrcaSlicer 1d577ea, Creality Print 59ae8cb, Elegoo Slicer 2d507e3, Cura 5bea2f8 y
-VertexSlice 1d6ad28; las Bambu Lab, de Bambu Studio 930fe93, y varias QIDI, Anycubic y Flashforge, de QIDI Studio
-21d4745, Anycubic Slicer Next 6103ed8 y Orca-Flashforge c45cc82. AGPL-3.0-or-later.
+Hecho con los perfiles de los slicers originales: los paquetes oficiales de PrusaSlicer (los repositorios de perfiles
+de Prusa, en la versión que instala PrusaSlicer 2.9.8: Prusa Research 2.5.19), OrcaSlicer 1d577ea, Creality Print
+59ae8cb, Elegoo Slicer 2d507e3, Cura 5bea2f8, VertexSlice 1d6ad28 y BlackBelt Cura 4e18b19; las Bambu Lab, de Bambu
+Studio 930fe93, y varias QIDI, Anycubic, Flashforge y Snapmaker, de QIDI Studio 21d4745, Anycubic Slicer Next 6103ed8,
+Orca-Flashforge c45cc82 y Snapmaker Orca 9921461; resina, de UVtools de8580d. De Tisma Slicer a6b4f62 solo se usan
+sus herramientas de conversión de formato y su paquete `ElegooSLA`. AGPL-3.0-or-later.
 
 ## Qué cambia desde pack-2026.11.10-dcb4250
+
+- **Los perfiles salen de los slicers originales, no de las copias de Tisma Slicer** (pedido del dueño, 2026-12-16).
+  Los 37 paquetes de PrusaSlicer se copian byte por byte de los repositorios de Prusa, en su versión actual: Prusa
+  Research pasa de 2.4.14 a 2.5.19 (111 inicios actualizados: líneas de purga de las MK4 y CORE, avisos de firmware;
+  34 impresoras más, entre ellas las CORE One L INDX y la XL+), RatRig a 2.2.0, CocoaPress a 3.0.0, y entran Caribou y
+  Positron3D. Los de OrcaSlicer, Creality Print, Elegoo Slicer, Cura, las de cinta y los slicers de los fabricantes
+  (Bambu Studio para las Bambu Lab) se convierten en cada construcción desde el original. Son 2427 variantes FDM
+  (antes 2296) y 13 924 filamentos (antes 12 262).
+- **Cada impresora, laminada con su programa original.** PrusaSlicer 2.9.8 y OrcaSlicer 2.5.3 laminaron un cubo con
+  1697 impresoras: la plantilla de inicio que usa el programa es la del paquete en las 1697, y la de fin en 1691 (las
+  otras 6 son las gCreate, con el fin de la gMax 2 por decisión del dueño). El inicio y el fin que imprime el
+  programa quedan guardados como referencia (`reference/sliced`, `docs/LAMINADO_DE_REFERENCIA.md`): es lo que tiene
+  que dar el motor.
+- **Corregido el inicio convertido de 224 impresoras** (188 Voron, 10 Positron3D, 9 MakerGear, 4 Caribou y 13
+  Anycubic): `PRINT_START EXTRUDER=[first_layer_temperature[initial_extruder]]` quedaba en la copia con variables
+  simples como `EXTRUDER=[first_layer_temperature{initial_tool}]`, que la impresora no entiende; el programa original
+  imprime `EXTRUDER=265`. Ahora es `EXTRUDER={first_layer_temperature}`. Lo encontró el laminado con el original, y
+  la CI lo vuelve a comparar en cada cambio.
+- **Filamento por defecto que sirve para la impresión por defecto** (las Prusa CORE One con hotend de alta
+  temperatura nombraban uno que no es para sus impresiones). Las tres Caribou IDEX de 0,35 mm no entran: su paquete
+  oficial no tiene ningún perfil de impresión para ellas.
+- **Imágenes y datos de impresión de la Prusa MINI:** documentado, a partir del archivo que escribe PrusaSlicer, qué
+  imágenes pide la impresora, cómo van en el archivo binario y en el de texto, y qué datos y líneas `M73` necesita la
+  pantalla (`docs/LAMINADO_DE_REFERENCIA.md`). El paquete ya lleva esos ajustes; escribirlos es trabajo del motor.
 
 - **Valores corregidos en 80 filamentos** (Flashforge Creator 5 «@FF C5» y «@FF C5P», FLSun S1 y T1, un Prusa CORE
   One INDX): heredaban de un perfil base equivocado y tenían, por ejemplo, la primera capa a 205 °C en vez de 220, la

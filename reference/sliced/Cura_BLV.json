@@ -1,0 +1,15 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_BLV/models/BLV_MGN_Cube_300.json#0.4": {
+   "printer": "BLV MGN Cube 300 0.4 nozzle",
+   "vendor": "Cura_BLV",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_BLV/models/BLV_MGN_Cube_350.json#0.4": {
+   "printer": "BLV MGN Cube 350 0.4 nozzle",
+   "vendor": "Cura_BLV",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

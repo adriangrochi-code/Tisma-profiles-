@@ -1,0 +1,668 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Zonestar/models/Zonestar_Z5.json#0.4": {
+   "printer": "Zonestar Z5+M2 HOTEND",
+   "vendor": "Zonestar",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm @Zonestar MULTI",
+    "filament": [
+     "Generic PLA @Zonestar"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S200 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S200 ; wait for extruder temp",
+    "G28 ; home all axes",
+    "G1 Z5 F3000 ; lift nozzle",
+    "G1 X5 Y10 F1500 ; move to prime",
+    "G1 Z0.2 F3000 ; get ready to prime",
+    "T0",
+    "G92 E0 ; reset extrusion distance",
+    "G1 Y200 E15 F600 ; prime nozzle",
+    "G1 Y100 F5000 ; quick wipe",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G28 X",
+    "M106 S0 ; turn off FAN",
+    "M104 S0 ; turn off extruder",
+    "M140 S0 ; turn off bed",
+    "M84 ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "7cbd805a92283ac9567ca3c5818bdb2055b0e647d90a22bca3f1dc658b388020",
+    "end": "0b284f8c9b0419ab83399861e1c4ba7be3f10d41f5d86801dc85c6700fe0102c"
+   }
+  },
+  "vendors/Zonestar/models/Zonestar_Z5X.json#0.4": {
+   "printer": "Zonestar Z5X",
+   "vendor": "Zonestar",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm @Zonestar SINGLE",
+    "filament": [
+     "Generic PLA @Zonestar"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S200 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S200 ; wait for extruder temp",
+    "G28 ; home all axes",
+    "G1 Z5 F3000; lift nozzle",
+    "G1 X5 Y5 F1500 ; move to prime",
+    "G1 Z0.2 F3000 ; get ready to prime",
+    "G92 E0 ; reset extrusion distance",
+    "G1 Y200 E15 F600 ; prime nozzle",
+    "G1 Y50 F5000 ; quick wipe",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G28 X",
+    "M106 S0 ; turn off FAN",
+    "M104 S0 ; turn off extruder",
+    "M140 S0 ; turn off bed",
+    "M84 ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "2fcf360a180eddc4fd4f87964ed6be72c6aa110177a113216a91be5ec800e30f",
+    "end": "0b284f8c9b0419ab83399861e1c4ba7be3f10d41f5d86801dc85c6700fe0102c"
+   }
+  },
+  "vendors/Zonestar/models/Zonestar_Z6.json#0.4": {
+   "printer": "Zonestar Z6",
+   "vendor": "Zonestar",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm @Zonestar SINGLE",
+    "filament": [
+     "Generic PLA @Zonestar"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S200 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S200 ; wait for extruder temp",
+    "G28 ; home all axes",
+    "G1 Z5 F3000; lift nozzle",
+    "G1 X5 Y5 F1500 ; move to prime",
+    "G1 Z0.2 F3000 ; get ready to prime",
+    "G92 E0 ; reset extrusion distance",
+    "G1 Y100 E8 F600 ; prime nozzle",
+    "G1 Y50 F5000 ; quick wipe",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G28 X",
+    "M106 S0 ; turn off FAN",
+    "M104 S0 ; turn off extruder",
+    "M140 S0 ; turn off bed",
+    "M84 ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "eae5b6d543a8c920224511548cde9e41f6441e67fbca586bce894d7d9741ca33",
+    "end": "0b284f8c9b0419ab83399861e1c4ba7be3f10d41f5d86801dc85c6700fe0102c"
+   }
+  },
+  "vendors/Zonestar/models/Zonestar_Z8.json#0.4": {
+   "printer": "Zonestar Z8+M3 HOTEND",
+   "vendor": "Zonestar",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm @Zonestar MULTI",
+    "filament": [
+     "Generic PLA @Zonestar"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S200 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S200 ; wait for extruder temp",
+    "G28 ; home all axes",
+    "G1 Z5 F3000 ; lift nozzle",
+    "G1 X5 Y10 F1500 ; move to prime",
+    "G1 Z0.2 F3000 ; get ready to prime",
+    "T0",
+    "G92 E0 ; reset extrusion distance",
+    "G1 Y200 E15 F600 ; prime nozzle",
+    "G1 Y100 F5000 ; quick wipe",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G28 X",
+    "M106 S0 ; turn off FAN",
+    "M104 S0 ; turn off extruder",
+    "M140 S0 ; turn off bed",
+    "M84 ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "7cbd805a92283ac9567ca3c5818bdb2055b0e647d90a22bca3f1dc658b388020",
+    "end": "0b284f8c9b0419ab83399861e1c4ba7be3f10d41f5d86801dc85c6700fe0102c"
+   }
+  },
+  "vendors/Zonestar/models/Zonestar_Z8.json#Zonestar Z8+DDE": {
+   "printer": "Zonestar Z8+DDE",
+   "vendor": "Zonestar",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm @Zonestar SINGLE",
+    "filament": [
+     "Generic TPU @Zonestar"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S225 ; set extruder temp",
+    "M140 S50 ; set bed temp",
+    "M190 S50 ; wait for bed temp",
+    "M109 S225 ; wait for extruder temp",
+    "G28 ; home all axes",
+    "G1 Z5 F3000 ; lift nozzle",
+    "G1 X5 Y10 F1500 ; move to prime",
+    "G1 Z0.2 F3000 ; get ready to prime",
+    "G92 E0 ; reset extrusion distance",
+    "G1 Y200 E15 F600 ; prime nozzle",
+    "G1 Y100 F5000 ; quick wipe",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G28 X",
+    "M106 S0 ; turn off FAN",
+    "M104 S0 ; turn off extruder",
+    "M140 S0 ; turn off bed",
+    "M84 ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "3729f6b07049b4a756c8b0a1c9c43bd169ebef2bf98ef43c4312d67e1af706e7",
+    "end": "0b284f8c9b0419ab83399861e1c4ba7be3f10d41f5d86801dc85c6700fe0102c"
+   }
+  },
+  "vendors/Zonestar/models/Zonestar_Z8.json#Zonestar Z8+E4 HOTEND": {
+   "printer": "Zonestar Z8+E4 HOTEND",
+   "vendor": "Zonestar",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm @Zonestar MULTI",
+    "filament": [
+     "Generic PLA @Zonestar"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S200 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S200 ; wait for extruder temp",
+    "G28 ; home all axes",
+    "G1 Z5 F3000 ; lift nozzle",
+    "G1 X5 Y10 F1500 ; move to prime",
+    "G1 Z0.2 F3000 ; get ready to prime",
+    "T0",
+    "G92 E0 ; reset extrusion distance",
+    "G1 Y200 E15 F600 ; prime nozzle",
+    "G1 Y100 F5000 ; quick wipe",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 E-30 F2100 ;pull out filament",
+    "G28 X",
+    "M106 S0 ; turn off FAN",
+    "M104 S0 ; turn off extruder",
+    "M140 S0 ; turn off bed",
+    "M84 ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "7cbd805a92283ac9567ca3c5818bdb2055b0e647d90a22bca3f1dc658b388020",
+    "end": "bb246c9076ab5304f684923e2f5aafe184ca662626a00b79009cbe4b45c71d04"
+   }
+  },
+  "vendors/Zonestar/models/Zonestar_Z8.json#Zonestar Z8+M4 HOTEND": {
+   "printer": "Zonestar Z8+M4 HOTEND",
+   "vendor": "Zonestar",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm @Zonestar MULTI",
+    "filament": [
+     "Generic PLA @Zonestar"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S200 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S200 ; wait for extruder temp",
+    "G28 ; home all axes",
+    "G1 Z5 F3000 ; lift nozzle",
+    "G1 X5 Y10 F1500 ; move to prime",
+    "G1 Z0.2 F3000 ; get ready to prime",
+    "T0",
+    "G92 E0 ; reset extrusion distance",
+    "G1 Y200 E15 F600 ; prime nozzle",
+    "G1 Y100 F5000 ; quick wipe",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G28 X",
+    "M106 S0 ; turn off FAN",
+    "M104 S0 ; turn off extruder",
+    "M140 S0 ; turn off bed",
+    "M84 ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "7cbd805a92283ac9567ca3c5818bdb2055b0e647d90a22bca3f1dc658b388020",
+    "end": "0b284f8c9b0419ab83399861e1c4ba7be3f10d41f5d86801dc85c6700fe0102c"
+   }
+  },
+  "vendors/Zonestar/models/Zonestar_Z9.json#0.4": {
+   "printer": "Zonestar Z9+M3 HOTEND",
+   "vendor": "Zonestar",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm @Zonestar MULTI",
+    "filament": [
+     "Generic PLA @Zonestar"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S200 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S200 ; wait for extruder temp",
+    "G28 ; home all axes",
+    "G1 Z5 F3000 ; lift nozzle",
+    "G1 X5 Y10 F1500 ; move to prime",
+    "G1 Z0.2 F3000 ; get ready to prime",
+    "T0",
+    "G92 E0 ; reset extrusion distance",
+    "G1 Y200 E15 F600 ; prime nozzle",
+    "G1 Y100 F5000 ; quick wipe",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G28 XY",
+    "M106 S0 ; turn off FAN",
+    "M104 S0 ; turn off extruder",
+    "M140 S0 ; turn off bed",
+    "M84 ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "7cbd805a92283ac9567ca3c5818bdb2055b0e647d90a22bca3f1dc658b388020",
+    "end": "5a4ae3e5c1d112194d529faaa0234362f83f362b16e42904d68fd27e4103d698"
+   }
+  },
+  "vendors/Zonestar/models/Zonestar_Z9.json#Zonestar Z9+DDE": {
+   "printer": "Zonestar Z9+DDE",
+   "vendor": "Zonestar",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm @Zonestar SINGLE",
+    "filament": [
+     "Generic TPU @Zonestar"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S225 ; set extruder temp",
+    "M140 S50 ; set bed temp",
+    "M190 S50 ; wait for bed temp",
+    "M109 S225 ; wait for extruder temp",
+    "G28 ; home all axes",
+    "G1 Z5 F3000 ; lift nozzle",
+    "G1 X5 Y10 F1500 ; move to prime",
+    "G1 Z0.2 F3000 ; get ready to prime",
+    "G92 E0 ; reset extrusion distance",
+    "G1 Y200 E15 F600 ; prime nozzle",
+    "G1 Y100 F5000 ; quick wipe",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G28 XY",
+    "M106 S0 ; turn off FAN",
+    "M104 S0 ; turn off extruder",
+    "M140 S0 ; turn off bed",
+    "M84 ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "3729f6b07049b4a756c8b0a1c9c43bd169ebef2bf98ef43c4312d67e1af706e7",
+    "end": "5a4ae3e5c1d112194d529faaa0234362f83f362b16e42904d68fd27e4103d698"
+   }
+  },
+  "vendors/Zonestar/models/Zonestar_Z9.json#Zonestar Z9+E4 HOTEND": {
+   "printer": "Zonestar Z9+E4 HOTEND",
+   "vendor": "Zonestar",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm @Zonestar MULTI",
+    "filament": [
+     "Generic PLA @Zonestar"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S200 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S200 ; wait for extruder temp",
+    "G28 ; home all axes",
+    "G1 Z5 F3000 ; lift nozzle",
+    "G1 X5 Y10 F1500 ; move to prime",
+    "G1 Z0.2 F3000 ; get ready to prime",
+    "T0",
+    "G92 E0 ; reset extrusion distance",
+    "G1 Y200 E15 F600 ; prime nozzle",
+    "G1 Y100 F5000 ; quick wipe",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 E-30 F2100 ;pull out filament",
+    "G28 XY",
+    "M106 S0 ; turn off FAN",
+    "M104 S0 ; turn off extruder",
+    "M140 S0 ; turn off bed",
+    "M84 ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "7cbd805a92283ac9567ca3c5818bdb2055b0e647d90a22bca3f1dc658b388020",
+    "end": "c5fda412f04713be441868a9162ef250cdb96e50f1e903c9f34112d3fe2b8f99"
+   }
+  },
+  "vendors/Zonestar/models/Zonestar_Z9.json#Zonestar Z9+M4 HOTEND": {
+   "printer": "Zonestar Z9+M4 HOTEND",
+   "vendor": "Zonestar",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm @Zonestar MULTI",
+    "filament": [
+     "Generic PLA @Zonestar"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M104 S200 ; set extruder temp",
+    "M140 S60 ; set bed temp",
+    "M190 S60 ; wait for bed temp",
+    "M109 S200 ; wait for extruder temp",
+    "G28 ; home all axes",
+    "G1 Z5 F3000 ; lift nozzle",
+    "G1 X5 Y10 F1500 ; move to prime",
+    "G1 Z0.2 F3000 ; get ready to prime",
+    "T0",
+    "G92 E0 ; reset extrusion distance",
+    "G1 Y200 E15 F600 ; prime nozzle",
+    "G1 Y100 F5000 ; quick wipe",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G28 XY",
+    "M106 S0 ; turn off FAN",
+    "M104 S0 ; turn off extruder",
+    "M140 S0 ; turn off bed",
+    "M84 ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "7cbd805a92283ac9567ca3c5818bdb2055b0e647d90a22bca3f1dc658b388020",
+    "end": "5a4ae3e5c1d112194d529faaa0234362f83f362b16e42904d68fd27e4103d698"
+   }
+  }
+ }
+}

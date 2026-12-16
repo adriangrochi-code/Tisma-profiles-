@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_MakerGear/models/MakerGear_M2.json#0.4": {
+   "printer": "MakerGear M2 0.4 nozzle",
+   "vendor": "Cura_MakerGear",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

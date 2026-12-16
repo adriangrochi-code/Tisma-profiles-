@@ -1,0 +1,464 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_Vzbot/models/Vzbot_235_AWD.json#0.4": {
+   "printer": "Vzbot 235 AWD 0.4 nozzle",
+   "vendor": "Orca_Vzbot",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Vzbot",
+    "filament": [
+     "Generic ABS @Vzbot"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "BED_MESH_PROFILE LOAD=default ",
+    "M190 S105 ;set bed temp ",
+    "G28; ",
+    "G1 X2 Y2 Z0 F9000  ; move to corner ",
+    "M109 S250 ; set nozzle temp ",
+    "G1 Z0.2 F300 ; raise nozzle to 0.2",
+    "G92 E0.0 ; reset extruder distance position",
+    "G1 X60.0 E9.0 F1000.0 ; intro line",
+    "G1 X100.0 E21.5 F1000.0 ; intro line",
+    "G0 Z2",
+    "",
+    "G92 E0.0 ; reset extruder distance position",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G91; //rel pos",
+    "G1 E-5 f2000",
+    "G1 Z10 F600 ; lift nozzle 10mm/s",
+    "G1 E-29 f600",
+    "M104 S0",
+    "M140 S0 ; turn off bed",
+    "",
+    "M107",
+    "G90",
+    "G0 X117 Y200  F6000; move to back",
+    "M84     ; disable motors",
+    "DSLR_SNAPSHOT",
+    "RSCS_off",
+    "",
+    "exhaustfan_on",
+    "TIMELAPSE_RENDER",
+    "",
+    "G4 P60000 ; //Dwell for 1min",
+    "M107 ",
+    "exhaustfan_off",
+    "",
+    "G4 P120000",
+    "",
+    "power_off ; //this is with moonraker",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "ec035d836dd91d5e9e487aeb716c4339b82998bb66b26f31e770a4cabb8c50d8",
+    "end": "f35ec06d75df713161608216ef3dadcb405744e43b661ac1436147808acdc1a5"
+   }
+  },
+  "vendors/Orca_Vzbot/models/Vzbot_235_AWD.json#0.5": {
+   "printer": "Vzbot 235 AWD 0.5 nozzle",
+   "vendor": "Orca_Vzbot",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Vzbot / Generic ABS @Vzbot: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.08mm Extra Fine @Vzbot 0.5nozzle",
+    "filament": [
+     "Generic ABS @Vzbot"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "BED_MESH_PROFILE LOAD=default ",
+    "M190 S105 ;set bed temp ",
+    "G28; ",
+    "G1 X2 Y2 Z0 F9000  ; move to corner ",
+    "M109 S250 ; set nozzle temp ",
+    "G1 Z0.2 F300 ; raise nozzle to 0.2",
+    "G92 E0.0 ; reset extruder distance position",
+    "G1 X60.0 E9.0 F1000.0 ; intro line",
+    "G1 X100.0 E21.5 F1000.0 ; intro line",
+    "G0 Z2",
+    "",
+    "G92 E0.0 ; reset extruder distance position",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G91; //rel pos",
+    "G1 E-5 f2000",
+    "G1 Z10 F600 ; lift nozzle 10mm/s",
+    "G1 E-29 f600",
+    "M73 P84 R3",
+    "M104 S0",
+    "M140 S0 ; turn off bed",
+    "",
+    "M107",
+    "G90",
+    "G0 X117 Y200  F6000; move to back",
+    "M84     ; disable motors",
+    "DSLR_SNAPSHOT",
+    "RSCS_off",
+    "",
+    "exhaustfan_on",
+    "TIMELAPSE_RENDER",
+    "",
+    "G4 P60000 ; //Dwell for 1min",
+    "M107 ",
+    "exhaustfan_off",
+    "",
+    "G4 P120000",
+    "",
+    "power_off ; //this is with moonraker",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "ec035d836dd91d5e9e487aeb716c4339b82998bb66b26f31e770a4cabb8c50d8",
+    "end": "f35ec06d75df713161608216ef3dadcb405744e43b661ac1436147808acdc1a5"
+   }
+  },
+  "vendors/Orca_Vzbot/models/Vzbot_235_AWD.json#0.6": {
+   "printer": "Vzbot 235 AWD 0.6 nozzle",
+   "vendor": "Orca_Vzbot",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Vzbot / Generic ABS @Vzbot: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.08mm Extra Fine @Vzbot 0.6nozzle",
+    "filament": [
+     "Generic ABS @Vzbot"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "BED_MESH_PROFILE LOAD=default ",
+    "M190 S105 ;set bed temp ",
+    "G28; ",
+    "G1 X2 Y2 Z0 F9000  ; move to corner ",
+    "M109 S250 ; set nozzle temp ",
+    "G1 Z0.2 F300 ; raise nozzle to 0.2",
+    "G92 E0.0 ; reset extruder distance position",
+    "G1 X60.0 E9.0 F1000.0 ; intro line",
+    "G1 X100.0 E21.5 F1000.0 ; intro line",
+    "G0 Z2",
+    "",
+    "G92 E0.0 ; reset extruder distance position",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G91; //rel pos",
+    "G1 E-5 f2000",
+    "G1 Z10 F600 ; lift nozzle 10mm/s",
+    "G1 E-29 f600",
+    "M104 S0",
+    "M140 S0 ; turn off bed",
+    "",
+    "M107",
+    "G90",
+    "G0 X117 Y200  F6000; move to back",
+    "M84     ; disable motors",
+    "DSLR_SNAPSHOT",
+    "RSCS_off",
+    "",
+    "exhaustfan_on",
+    "TIMELAPSE_RENDER",
+    "",
+    "G4 P60000 ; //Dwell for 1min",
+    "M107 ",
+    "exhaustfan_off",
+    "",
+    "G4 P120000",
+    "",
+    "power_off ; //this is with moonraker",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "ec035d836dd91d5e9e487aeb716c4339b82998bb66b26f31e770a4cabb8c50d8",
+    "end": "f35ec06d75df713161608216ef3dadcb405744e43b661ac1436147808acdc1a5"
+   }
+  },
+  "vendors/Orca_Vzbot/models/Vzbot_330_AWD.json#0.4": {
+   "printer": "Vzbot 330 AWD 0.4 nozzle",
+   "vendor": "Orca_Vzbot",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Vzbot",
+    "filament": [
+     "Generic ABS @Vzbot"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "BED_MESH_PROFILE LOAD=default ",
+    "M190 S105 ;set bed temp ",
+    "G28; ",
+    "G1 X2 Y2 Z0 F9000  ; move to corner ",
+    "M109 S250 ; set nozzle temp ",
+    "G1 Z0.2 F300 ; raise nozzle to 0.2",
+    "G92 E0.0 ; reset extruder distance position",
+    "G1 X60.0 E9.0 F1000.0 ; intro line",
+    "G1 X100.0 E21.5 F1000.0 ; intro line",
+    "G0 Z2",
+    "",
+    "G92 E0.0 ; reset extruder distance position",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G91; //rel pos",
+    "G1 E-5 f2000",
+    "G1 Z10 F600 ; lift nozzle 10mm/s",
+    "G1 E-29 f600",
+    "M104 S0",
+    "M140 S0 ; turn off bed",
+    "",
+    "M107",
+    "G90",
+    "G0 X117 Y200  F6000; move to back",
+    "M84     ; disable motors",
+    "DSLR_SNAPSHOT",
+    "RSCS_off",
+    "",
+    "exhaustfan_on",
+    "TIMELAPSE_RENDER",
+    "",
+    "G4 P60000 ; //Dwell for 1min",
+    "M107 ",
+    "exhaustfan_off",
+    "",
+    "G4 P120000",
+    "",
+    "power_off ; //this is with moonraker",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "ec035d836dd91d5e9e487aeb716c4339b82998bb66b26f31e770a4cabb8c50d8",
+    "end": "f35ec06d75df713161608216ef3dadcb405744e43b661ac1436147808acdc1a5"
+   }
+  },
+  "vendors/Orca_Vzbot/models/Vzbot_330_AWD.json#0.5": {
+   "printer": "Vzbot 330 AWD 0.5 nozzle",
+   "vendor": "Orca_Vzbot",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Vzbot / Generic ABS @Vzbot: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.08mm Extra Fine @Vzbot 0.5nozzle",
+    "filament": [
+     "Generic ABS @Vzbot"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "BED_MESH_PROFILE LOAD=default ",
+    "M190 S105 ;set bed temp ",
+    "G28; ",
+    "G1 X2 Y2 Z0 F9000  ; move to corner ",
+    "M109 S250 ; set nozzle temp ",
+    "G1 Z0.2 F300 ; raise nozzle to 0.2",
+    "G92 E0.0 ; reset extruder distance position",
+    "G1 X60.0 E9.0 F1000.0 ; intro line",
+    "G1 X100.0 E21.5 F1000.0 ; intro line",
+    "G0 Z2",
+    "",
+    "G92 E0.0 ; reset extruder distance position",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G91; //rel pos",
+    "G1 E-5 f2000",
+    "G1 Z10 F600 ; lift nozzle 10mm/s",
+    "G1 E-29 f600",
+    "M104 S0",
+    "M140 S0 ; turn off bed",
+    "",
+    "M107",
+    "G90",
+    "G0 X117 Y200  F6000; move to back",
+    "M84     ; disable motors",
+    "DSLR_SNAPSHOT",
+    "RSCS_off",
+    "",
+    "exhaustfan_on",
+    "TIMELAPSE_RENDER",
+    "",
+    "G4 P60000 ; //Dwell for 1min",
+    "M107 ",
+    "exhaustfan_off",
+    "",
+    "G4 P120000",
+    "",
+    "power_off ; //this is with moonraker",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "ec035d836dd91d5e9e487aeb716c4339b82998bb66b26f31e770a4cabb8c50d8",
+    "end": "f35ec06d75df713161608216ef3dadcb405744e43b661ac1436147808acdc1a5"
+   }
+  },
+  "vendors/Orca_Vzbot/models/Vzbot_330_AWD.json#0.6": {
+   "printer": "Vzbot 330 AWD 0.6 nozzle",
+   "vendor": "Orca_Vzbot",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Vzbot / Generic ABS @Vzbot: run found error, return -17, exit..."
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.08mm Extra Fine @Vzbot 0.6nozzle",
+    "filament": [
+     "Generic ABS @Vzbot"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "BED_MESH_PROFILE LOAD=default ",
+    "M190 S105 ;set bed temp ",
+    "G28; ",
+    "G1 X2 Y2 Z0 F9000  ; move to corner ",
+    "M109 S250 ; set nozzle temp ",
+    "G1 Z0.2 F300 ; raise nozzle to 0.2",
+    "G92 E0.0 ; reset extruder distance position",
+    "G1 X60.0 E9.0 F1000.0 ; intro line",
+    "G1 X100.0 E21.5 F1000.0 ; intro line",
+    "G0 Z2",
+    "",
+    "G92 E0.0 ; reset extruder distance position",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G91; //rel pos",
+    "G1 E-5 f2000",
+    "G1 Z10 F600 ; lift nozzle 10mm/s",
+    "G1 E-29 f600",
+    "M104 S0",
+    "M140 S0 ; turn off bed",
+    "",
+    "M107",
+    "G90",
+    "G0 X117 Y200  F6000; move to back",
+    "M84     ; disable motors",
+    "DSLR_SNAPSHOT",
+    "RSCS_off",
+    "",
+    "exhaustfan_on",
+    "TIMELAPSE_RENDER",
+    "",
+    "G4 P60000 ; //Dwell for 1min",
+    "M107 ",
+    "exhaustfan_off",
+    "",
+    "G4 P120000",
+    "",
+    "power_off ; //this is with moonraker",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "ec035d836dd91d5e9e487aeb716c4339b82998bb66b26f31e770a4cabb8c50d8",
+    "end": "f35ec06d75df713161608216ef3dadcb405744e43b661ac1436147808acdc1a5"
+   }
+  }
+ }
+}

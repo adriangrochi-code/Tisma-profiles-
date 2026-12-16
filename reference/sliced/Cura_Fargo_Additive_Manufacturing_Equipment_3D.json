@@ -1,0 +1,15 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Fargo_Additive_Manufacturing_Equipment_3D/models/Lulzbot_Mini_2_SE_0.5_mm.json#0.5": {
+   "printer": "Lulzbot Mini 2 | SE | 0.5 mm 0.5 nozzle",
+   "vendor": "Cura_Fargo_Additive_Manufacturing_Equipment_3D",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Fargo_Additive_Manufacturing_Equipment_3D/models/Lulzbot_Mini_2_SL_0.25_mm_Micro.json#0.25": {
+   "printer": "Lulzbot Mini 2 | SL | 0.25 mm (Micro) 0.25 nozzle",
+   "vendor": "Cura_Fargo_Additive_Manufacturing_Equipment_3D",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

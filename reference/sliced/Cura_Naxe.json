@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Naxe/models/nps.json#0.4": {
+   "printer": "nps 0.4 nozzle",
+   "vendor": "Cura_Naxe",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

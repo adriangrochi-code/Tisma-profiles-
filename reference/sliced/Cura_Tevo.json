@@ -1,0 +1,25 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Tevo/models/Tevo_Black_Widow.json#0.4": {
+   "printer": "Tevo Black Widow 0.4 nozzle",
+   "vendor": "Cura_Tevo",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Tevo/models/Tevo_Tarantula.json#0.4": {
+   "printer": "Tevo Tarantula 0.4 nozzle",
+   "vendor": "Cura_Tevo",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Tevo/models/Tevo_Tarantula_Pro.json#0.4": {
+   "printer": "Tevo Tarantula Pro 0.4 nozzle",
+   "vendor": "Cura_Tevo",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Tevo/models/Tevo_Tornado.json#0.4": {
+   "printer": "Tevo Tornado 0.4 nozzle",
+   "vendor": "Cura_Tevo",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_WEMAKE3D/models/WEMAKE3D_PhoenixProV1.json#0.2": {
+   "printer": "WEMAKE3D PhoenixProV1 0.2mm nozzle",
+   "vendor": "Orca_WEMAKE3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.16mm Draft @WEMAKE3D PhoenixProV1 0.2mm nozzle / AliZ PA-CF @Orca: not in the index of WEMAKE3D"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_WEMAKE3D/models/WEMAKE3D_PhoenixProV1.json#0.3": {
+   "printer": "WEMAKE3D PhoenixProV1 0.3mm nozzle",
+   "vendor": "Orca_WEMAKE3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.24mm Draft @WEMAKE3D PhoenixProV1 0.3mm nozzle / AliZ PA-CF @Orca: not in the index of WEMAKE3D"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_WEMAKE3D/models/WEMAKE3D_PhoenixProV1.json#0.4": {
+   "printer": "WEMAKE3D PhoenixProV1 0.4mm nozzle",
+   "vendor": "Orca_WEMAKE3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.32mm Draft @WEMAKE3D PhoenixProV1 0.4mm nozzle / AliZ PA-CF @Orca: not in the index of WEMAKE3D"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_WEMAKE3D/models/WEMAKE3D_PhoenixProV1.json#0.6": {
+   "printer": "WEMAKE3D PhoenixProV1 0.6mm nozzle",
+   "vendor": "Orca_WEMAKE3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.48mm Extra Draft @WEMAKE3D PhoenixProV1 0.6mm nozzle / AliZ PA-CF @Orca: not in the index of WEMAKE3D"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_WEMAKE3D/models/WEMAKE3D_TinyBotV1.json#0.2": {
+   "printer": "WEMAKE3D TinyBotV1 0.2mm nozzle",
+   "vendor": "Orca_WEMAKE3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.16mm Draft @WEMAKE3D TinyBotV1 0.2mm nozzle / AliZ PA-CF @Orca: not in the index of WEMAKE3D"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_WEMAKE3D/models/WEMAKE3D_TinyBotV1.json#0.3": {
+   "printer": "WEMAKE3D TinyBotV1 0.3mm nozzle",
+   "vendor": "Orca_WEMAKE3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.24mm Draft @WEMAKE3D TinyBotV1 0.3mm nozzle / AliZ PA-CF @Orca: not in the index of WEMAKE3D"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_WEMAKE3D/models/WEMAKE3D_TinyBotV1.json#0.4": {
+   "printer": "WEMAKE3D TinyBotV1 0.4mm nozzle",
+   "vendor": "Orca_WEMAKE3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.32mm Draft @WEMAKE3D TinyBotV1 0.4mm nozzle / AliZ PA-CF @Orca: not in the index of WEMAKE3D"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_WEMAKE3D/models/WEMAKE3D_TinyBotV1.json#0.6": {
+   "printer": "WEMAKE3D TinyBotV1 0.6mm nozzle",
+   "vendor": "Orca_WEMAKE3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.48mm Extra Draft @WEMAKE3D TinyBotV1 0.6mm nozzle / AliZ PA-CF @Orca: not in the index of WEMAKE3D"
+   ],
+   "status": "not sliced"
+  }
+ }
+}

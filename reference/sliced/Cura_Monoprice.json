@@ -1,0 +1,20 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Monoprice/models/Monoprice_Select_Mini_V1.json#0.4": {
+   "printer": "Monoprice Select Mini V1 0.4 nozzle",
+   "vendor": "Cura_Monoprice",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Monoprice/models/Monoprice_Select_Mini_V2_E3D.json#0.4": {
+   "printer": "Monoprice Select Mini V2 (E3D) 0.4 nozzle",
+   "vendor": "Cura_Monoprice",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Monoprice/models/Monoprice_Ultimate.json#0.4": {
+   "printer": "Monoprice Ultimate 0.4 nozzle",
+   "vendor": "Cura_Monoprice",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

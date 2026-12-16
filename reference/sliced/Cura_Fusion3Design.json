@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Fusion3Design/models/Fusion3_F410.json#0.4": {
+   "printer": "Fusion3 F410 0.4 nozzle",
+   "vendor": "Cura_Fusion3Design",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_RatRig/models/RatRig_V-Core_3_200mm.json#0.4": {
+   "printer": "RatRig V-Core 3 200mm 0.4 nozzle",
+   "vendor": "Cura_RatRig",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_RatRig/models/RatRig_V-Core_3_300mm.json#0.4": {
+   "printer": "RatRig V-Core 3 300mm 0.4 nozzle",
+   "vendor": "Cura_RatRig",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_RatRig/models/RatRig_V-Core_3_400mm.json#0.4": {
+   "printer": "RatRig V-Core 3 400mm 0.4 nozzle",
+   "vendor": "Cura_RatRig",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_RatRig/models/RatRig_V-Core_3_500mm.json#0.4": {
+   "printer": "RatRig V-Core 3 500mm 0.4 nozzle",
+   "vendor": "Cura_RatRig",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

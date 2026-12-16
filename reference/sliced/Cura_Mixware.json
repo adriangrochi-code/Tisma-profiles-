@@ -1,0 +1,20 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Mixware/models/Hyper_K.json#0.4": {
+   "printer": "Hyper K 0.4 nozzle",
+   "vendor": "Cura_Mixware",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Mixware/models/Vulcan.json#0.4": {
+   "printer": "Vulcan 0.4 nozzle",
+   "vendor": "Cura_Mixware",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Mixware/models/Wand.json#0.4": {
+   "printer": "Wand 0.4 nozzle",
+   "vendor": "Cura_Mixware",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

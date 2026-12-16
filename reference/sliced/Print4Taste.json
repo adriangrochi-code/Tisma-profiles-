@@ -1,0 +1,50 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Print4Taste/models/mycusini_2.0.json#1.0": {
+   "printer": "mycusini 2.0",
+   "vendor": "Print4Taste",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.50mm SOLID @MC2.0",
+    "filament": [
+     "mycusini 3D Choco @MC2.0"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "G1 F2400 E-0.3 ;Retract",
+    "G0 F2400 X100 Y55 Z20.7 ;Full coordinates to prevent ramming down",
+    "G0 F2400 X100 Y40 Z0.5 ;Start purge line",
+    "G0 F570 X100 Y10 Z0.5 E0.025 ;Purge slightly more, should make a line only a few mm long",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "M107"
+   ],
+   "end": [
+    "M83 ;Relative mode to retract",
+    "G1 F2400 E-0.1 ;Retract",
+    "M84 ;Back to absolute mode after retract",
+    "G0 F2400 X90 Y55 Z45 ;Park"
+   ],
+   "pack_templates_sha256": {
+    "start": "27e384e8f3b3afd3923716b9693af3d6c696177939161d1d41c938c57a8a70b4",
+    "end": "1bd9e438d1938dfcf78d23c8553cf24a878e75d4de62987f14bab542ba03fdb0"
+   }
+  }
+ }
+}

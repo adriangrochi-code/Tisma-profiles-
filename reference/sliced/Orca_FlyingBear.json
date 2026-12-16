@@ -1,0 +1,311 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_FlyingBear/models/FlyingBear_Ghost7.json#0.4": {
+   "printer": "FlyingBear Ghost7 0.4 nozzle",
+   "vendor": "Orca_FlyingBear",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @FlyingBear Ghost7",
+    "filament": [
+     "FlyingBear PLA Basic @Ghost7"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "430x344/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    ";v1.0.1-20250822;",
+    ";*****************************",
+    "BED_MESH_CLEAR",
+    "M140 S60",
+    "PRINT_START",
+    ";*************PRINT START*************",
+    "G1 X111.5 Y193 F6000 ;move head to drawing line position",
+    "G1 Z0 F100",
+    "M109 S210 ;heat nozzle temp set by user and wait ",
+    "M190 S60;heat bed temp set by user and wait ",
+    "M106 S0 ;close head_nozzle fan",
+    ";BED_MESH_CLEAR                                  ",
+    ";BED_MESH_PROFILE LOAD=default   # bedmesh load",
+    "G1 Z2.0 F200 ;Move Z Axis up",
+    " ; ; ; ; ; ; ; ; ; draw line along model",
+    ";G92 E0 ;reset extruder",
+    "G1 E8 F300 ;extrude filament",
+    "G90",
+    "G1 X111.5 Y193 F6000 ",
+    "G1 Z0.22 F600",
+    "G1 X111.5 Y111.5  F1500 E15",
+    "G1 Z0.22 F600",
+    "G1 X173 F1200 E18",
+    " ; ; ; ; ; ; ; ; ;draw line along model end ",
+    "G4 P200",
+    "G1 Z2",
+    "M73 P1 R14",
+    "G92 E0 ;Reset Extruder",
+    "CLEAR_PAUSE",
+    "",
+    "SET_PRINT_STATS_INFO TOTAL_LAYER=100 ; display layers begin",
+    ";***********model start************",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.034; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "725e8ae0ad6977d48a08edc9deddd94644e2eb1d12bf22b4e32d09411b38bfd8",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  },
+  "vendors/Orca_FlyingBear/models/FlyingBear_Ghost_6.json#0.4": {
+   "printer": "FlyingBear Ghost 6 0.4 nozzle",
+   "vendor": "Orca_FlyingBear",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @FlyingBear Ghost 6 / Generic PLA @FlyingBear: not in the index of FlyingBear"
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.24mm Draft @FlyingBear Ghost 6 0.4 nozzle",
+    "filament": [
+     "Generic PLA @FlyingBear"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "100x100/PNG, 320x320/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M220 S100 ;reset feedrate",
+    "M221 S100 ;reset flowrate",
+    "G21 ;set units to millimeters",
+    "G90 ;use absolute coordinates",
+    "M82 ;absolute extrusion mode",
+    "M107 ;turn off colling fan",
+    "",
+    "M140 S60 ;set bed temperature continue without waiting",
+    "M104 S220 ;set hotend temperature continue without waiting",
+    "",
+    "G28 ;home",
+    "G1 Z2 F1500 ;raise z",
+    "G92 E0 ;reset extruder",
+    "",
+    "M190 S60 ;wait for bed temperature",
+    "M109 S220 ;wait for hotend temperature",
+    "",
+    "G1 X20 Y20 F5000 ;start position ",
+    "G1 Z0.28 F1500 ;lower z",
+    "G1 E4 F500 ;prime the filament",
+    "",
+    "G1 X20 Y20.0 Z0.28 F3000.0  ;start position ",
+    "G1 X20 Y170.0 Z0.28 F1500.0 E12 ;1st line",
+    "G1 X20.3 F1500",
+    "G1 X20.3 Y20.0 Z0.28 F1500.0 E18 ;2nd line",
+    "",
+    "G92 E0 ;reset extruder",
+    "G1 Z2 F1500 ;raise z",
+    "M73 P1 R15",
+    "G92 E0 ;reset extruder",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G91 ;use relative coordinates",
+    "G1 E-4 F1500 ;retract the filament",
+    "G1 X5 Y5 Z0.2 F5000 ;wipe",
+    "G1 Z5 F1500 ;raise z",
+    "G90 ;use absolute coordinates",
+    "G1 X10 Y210 F5000 ;park print head",
+    "",
+    "M107 ;turn off fan",
+    "M104 S0 ;turn off hotend",
+    "M140 S0 ;turn off heatbed",
+    "M84 ;disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "c61571798c2261718d1db45288bf9bbbcdbf803b0fa7d181a0beffc45388e44a",
+    "end": "2bf00a96a13709435f2e8a87964c5f77b688f5fbb20448bd4ec42a83b770bad9"
+   }
+  },
+  "vendors/Orca_FlyingBear/models/FlyingBear_Reborn3.json#0.4": {
+   "printer": "FlyingBear Reborn3 0.4 nozzle",
+   "vendor": "Orca_FlyingBear",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @FlyingBear Reborn3",
+    "filament": [
+     "Generic PLA @FlyingBear"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    ";R3_V1.1.0-20241115",
+    "",
+    "M140 S60 ",
+    "M104 S135",
+    "G28",
+    "G4 P200",
+    "M190 S60 ",
+    "Z_TILT_ADJUST",
+    "G90",
+    "G1 X150 Y150 F3000",
+    "G28 Z",
+    "G1 X50 Y-4 F2500",
+    "M109 S220",
+    "M190 S60 ",
+    "PRINT_START",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "ce6f4a19046ef83ec051f51aca6eff2d9c63a4966f25328a3466e4d060e4bc33",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  },
+  "vendors/Orca_FlyingBear/models/FlyingBear_S1.json#0.4": {
+   "printer": "FlyingBear S1 0.4 nozzle",
+   "vendor": "Orca_FlyingBear",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @FlyingBear S1",
+    "filament": [
+     "FlyingBear PLA @S1"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    ";v2.9.3-20250610;",
+    ";wiping nozzle start",
+    "M106 P3 S0",
+    "M140 S60",
+    "clean_nozzle_position",
+    ";wiping nozzle end",
+    ";*************preheat nozzle and hotbed for Z_TILT_ADJUST*************",
+    "M140 S60",
+    "M104 S130",
+    "G1 X110 Y110 F10000 ",
+    "G4 P200",
+    "probe",
+    "SET_KINEMATIC_POSITION Z=0 ;Z homing",
+    "G1 Z5",
+    "M190 S60",
+    "Z_TILT_ADJUST ",
+    ";*************Z_TILT_ADJUST end*************",
+    "M140 S60 ;heat hotbed temp set by user",
+    "G1 X5 Y5 F8000 ",
+    "G28 ",
+    "G1 X96.5 Y198 F6000 ",
+    "G1 Z0 F400",
+    "M104 S220 ;heat nozzle temp set by user",
+    "M106 S100 ;close head_nozzle fan",
+    "G4 P3000",
+    "M106 S255 ;close head_nozzle fan",
+    "G4 P3000",
+    "M106 S100 ;close head_nozzle fan",
+    ";*************PRINT START*************",
+    "M104 S220 ;heat nozzle temp ",
+    "M190 S60;heat bed temp set by user and wait ",
+    "M109 S220 ;heat nozzle temp set by user and wait ",
+    "M106 S0 ;close head_nozzle fan",
+    "BED_MESH_CLEAR                                  ",
+    "BED_MESH_PROFILE LOAD=default   # bedmesh load",
+    "G92 E0 ;Reset Extruder",
+    ";G1 Z4.0 F200 ;Move Z Axis up",
+    "G90 ;absolute position",
+    " ; ; ; ; ; ; ; ; ; draw line along model",
+    ";G92 E0 ;reset extruder",
+    "G1 E3 F300 ;extrude filament",
+    "G1 X96.5 Y198 F6000 ",
+    "G1 Z0.22 F600",
+    "G1 X96.5 Y96.5  F2000 E10",
+    "M73 P1 R14",
+    "G1 Z0.22 F600",
+    "G1 X158 F1200 E12",
+    " ; ; ; ; ; ; ; ; ;draw line along model end ",
+    "G4 P200",
+    "G1 Z2",
+    "G92 E0 ;Reset Extruder",
+    "CLEAR_PAUSE",
+    ";***********model start************",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "PRINT_END",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "5feb14da737511b339d02a85fd5a9f0d58be6475678acf3e85c5f76358a1d229",
+    "end": "5cd1f1f6a8a027bdab61bdbfdfa9cb8121c6504436af4758c4c9a6d80c393a02"
+   }
+  }
+ }
+}

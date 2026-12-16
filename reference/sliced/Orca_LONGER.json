@@ -1,0 +1,309 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_LONGER/models/LONGER_LK10.json#0.2": {
+   "printer": "LONGER LK10 (0.2 nozzle)",
+   "vendor": "Orca_LONGER",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @LONGER LK10 (0.2 nozzle) / Generic PLA @System: run found error, return -51, exit... | Line width too small",
+    "0.16mm Optimal @LONGER LK10 (0.2 nozzle) / Generic PLA @Orca @Template: not in the index of LONGER",
+    "0.16mm Optimal @LONGER LK10 (0.2 nozzle) / Generic PLA @Orca: not in the index of LONGER"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_LONGER/models/LONGER_LK10.json#0.4": {
+   "printer": "LONGER LK10 (0.4 nozzle)",
+   "vendor": "Orca_LONGER",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @LONGER LK10 (0.4 nozzle)",
+    "filament": [
+     "Generic PLA @System"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT_PREPARE BED_TEMP=35",
+    "START_PURGE_WIPE TRAVEL_SPEED=350",
+    "START_PRINT_COOL_PURGE",
+    "START_PRINT_FINAL_HEAT BED_TEMP=35 NOZZLE_TEMP=220 TRAVEL_SPEED=350",
+    "START_PRIME_LINES TRAVEL_SPEED=350",
+    "; filament start gcode",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "PRINT_END",
+    "M84",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "aca0b335cb11061828d15fd462b4987a907fffd881382162b266bc91d73c4124",
+    "end": "3b5e374115e66e006081e5b51ebe17ffb718f5cec7f71031d929bffee867336b"
+   }
+  },
+  "vendors/Orca_LONGER/models/LONGER_LK10.json#0.6": {
+   "printer": "LONGER LK10 (0.6 nozzle)",
+   "vendor": "Orca_LONGER",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @LONGER LK10 (0.6 nozzle)",
+    "filament": [
+     "Generic PLA @System"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT_PREPARE BED_TEMP=35",
+    "START_PURGE_WIPE TRAVEL_SPEED=350",
+    "START_PRINT_COOL_PURGE",
+    "START_PRINT_FINAL_HEAT BED_TEMP=35 NOZZLE_TEMP=220 TRAVEL_SPEED=350",
+    "START_PRIME_LINES TRAVEL_SPEED=350",
+    "; filament start gcode",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "PRINT_END",
+    "M84",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "aca0b335cb11061828d15fd462b4987a907fffd881382162b266bc91d73c4124",
+    "end": "3b5e374115e66e006081e5b51ebe17ffb718f5cec7f71031d929bffee867336b"
+   }
+  },
+  "vendors/Orca_LONGER/models/LONGER_LK10.json#0.8": {
+   "printer": "LONGER LK10 (0.8 nozzle)",
+   "vendor": "Orca_LONGER",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @LONGER LK10 (0.8 nozzle)",
+    "filament": [
+     "Generic PLA @System"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT_PREPARE BED_TEMP=35",
+    "START_PURGE_WIPE TRAVEL_SPEED=350",
+    "START_PRINT_COOL_PURGE",
+    "START_PRINT_FINAL_HEAT BED_TEMP=35 NOZZLE_TEMP=220 TRAVEL_SPEED=350",
+    "START_PRIME_LINES TRAVEL_SPEED=350",
+    "; filament start gcode",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "PRINT_END",
+    "M84",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "aca0b335cb11061828d15fd462b4987a907fffd881382162b266bc91d73c4124",
+    "end": "3b5e374115e66e006081e5b51ebe17ffb718f5cec7f71031d929bffee867336b"
+   }
+  },
+  "vendors/Orca_LONGER/models/LONGER_LK10_Plus.json#0.2": {
+   "printer": "LONGER LK10 Plus (0.2 nozzle)",
+   "vendor": "Orca_LONGER",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @LONGER LK10 Plus (0.2 nozzle) / Generic PLA @System: run found error, return -51, exit... | Line width too small",
+    "0.16mm Optimal @LONGER LK10 (0.2 nozzle) / Generic PLA @Orca @Template: not in the index of LONGER",
+    "0.16mm Optimal @LONGER LK10 (0.2 nozzle) / Generic PLA @Orca: not in the index of LONGER"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_LONGER/models/LONGER_LK10_Plus.json#0.4": {
+   "printer": "LONGER LK10 Plus (0.4 nozzle)",
+   "vendor": "Orca_LONGER",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @LONGER LK10 Plus (0.4 nozzle)",
+    "filament": [
+     "Generic PLA @System"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT_PREPARE BED_TEMP=35",
+    "START_PURGE_WIPE TRAVEL_SPEED=350",
+    "START_PRINT_COOL_PURGE",
+    "START_PRINT_FINAL_HEAT BED_TEMP=35 NOZZLE_TEMP=220 TRAVEL_SPEED=350",
+    "START_PRIME_LINES TRAVEL_SPEED=350",
+    "; filament start gcode",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "PRINT_END",
+    "M84",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "aca0b335cb11061828d15fd462b4987a907fffd881382162b266bc91d73c4124",
+    "end": "3b5e374115e66e006081e5b51ebe17ffb718f5cec7f71031d929bffee867336b"
+   }
+  },
+  "vendors/Orca_LONGER/models/LONGER_LK10_Plus.json#0.6": {
+   "printer": "LONGER LK10 Plus (0.6 nozzle)",
+   "vendor": "Orca_LONGER",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @LONGER LK10 Plus (0.6 nozzle)",
+    "filament": [
+     "Generic PLA @System"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT_PREPARE BED_TEMP=35",
+    "START_PURGE_WIPE TRAVEL_SPEED=350",
+    "START_PRINT_COOL_PURGE",
+    "START_PRINT_FINAL_HEAT BED_TEMP=35 NOZZLE_TEMP=220 TRAVEL_SPEED=350",
+    "START_PRIME_LINES TRAVEL_SPEED=350",
+    "; filament start gcode",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "PRINT_END",
+    "M84",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "aca0b335cb11061828d15fd462b4987a907fffd881382162b266bc91d73c4124",
+    "end": "3b5e374115e66e006081e5b51ebe17ffb718f5cec7f71031d929bffee867336b"
+   }
+  },
+  "vendors/Orca_LONGER/models/LONGER_LK10_Plus.json#0.8": {
+   "printer": "LONGER LK10 Plus (0.8 nozzle)",
+   "vendor": "Orca_LONGER",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @LONGER LK10 Plus (0.8 nozzle)",
+    "filament": [
+     "Generic PLA @System"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "START_PRINT_PREPARE BED_TEMP=35",
+    "START_PURGE_WIPE TRAVEL_SPEED=350",
+    "START_PRINT_COOL_PURGE",
+    "START_PRINT_FINAL_HEAT BED_TEMP=35 NOZZLE_TEMP=220 TRAVEL_SPEED=350",
+    "START_PRIME_LINES TRAVEL_SPEED=350",
+    "; filament start gcode",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "PRINT_END",
+    "M84",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "aca0b335cb11061828d15fd462b4987a907fffd881382162b266bc91d73c4124",
+    "end": "3b5e374115e66e006081e5b51ebe17ffb718f5cec7f71031d929bffee867336b"
+   }
+  }
+ }
+}

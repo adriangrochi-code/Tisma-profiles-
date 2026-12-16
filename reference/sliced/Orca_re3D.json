@@ -1,0 +1,122 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_re3D/models/re3D_GigabotX_2.json#0.8": {
+   "printer": "re3D GigabotX 2 0.8 nozzle",
+   "vendor": "Orca_re3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.6 Standard / re3D rPETG @0.8 nozzle: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/re3D/machine/re3D GigabotX 2 0.8 nozzle.json's from  unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_re3D/models/re3D_GigabotX_2.json#1.75": {
+   "printer": "re3D GigabotX 2 1.75 nozzle",
+   "vendor": "Orca_re3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "1.0 Standard / re3D rPETG @1.75 nozzle: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/re3D/machine/re3D GigabotX 2 1.75 nozzle.json's from  unsupported",
+    "1.0 Standard / re3D rPETG @0.8 nozzle: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/re3D/machine/re3D GigabotX 2 1.75 nozzle.json's from  unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_re3D/models/re3D_GigabotX_2_XLT.json#0.8": {
+   "printer": "re3D GigabotX 2 XLT 0.8 nozzle",
+   "vendor": "Orca_re3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.6 Standard / re3D rPETG @0.8 nozzle: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/re3D/machine/re3D GigabotX 2 XLT 0.8 nozzle.json's from  unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_re3D/models/re3D_GigabotX_2_XLT.json#1.75": {
+   "printer": "re3D GigabotX 2 XLT 1.75 nozzle",
+   "vendor": "Orca_re3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "1.0 Standard / re3D rPETG @1.75 nozzle: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/re3D/machine/re3D GigabotX 2 XLT 1.75 nozzle.json's from  unsupported",
+    "1.0 Standard / re3D rPETG @0.8 nozzle: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/re3D/machine/re3D GigabotX 2 XLT 1.75 nozzle.json's from  unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_re3D/models/re3D_Gigabot_4.json#0.4": {
+   "printer": "re3D Gigabot 4 0.4 nozzle",
+   "vendor": "Orca_re3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.26 Standard / re3D PLA @0.4 nozzle, re3D PETG @0.4 nozzle: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/re3D/machine/re3D Gigabot 4 0.4 nozzle.json's from  unsupported",
+    "0.26 Standard / re3D PLA @0.4 nozzle: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/re3D/machine/re3D Gigabot 4 0.4 nozzle.json's from  unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_re3D/models/re3D_Gigabot_4.json#0.8": {
+   "printer": "re3D Gigabot 4 0.8 nozzle",
+   "vendor": "Orca_re3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.4 Standard / re3D PLA @0.8 nozzle, re3D PETG @0.8 nozzle: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/re3D/machine/re3D Gigabot 4 0.8 nozzle.json's from  unsupported",
+    "0.4 Standard / re3D PLA @0.4 nozzle: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/re3D/machine/re3D Gigabot 4 0.8 nozzle.json's from  unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_re3D/models/re3D_Gigabot_4_XLT.json#0.4": {
+   "printer": "re3D Gigabot 4 XLT 0.4 nozzle",
+   "vendor": "Orca_re3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.26 Standard / re3D PLA @0.4 nozzle, re3D PETG @0.4 nozzle: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/re3D/machine/re3D Gigabot 4 XLT 0.4 nozzle.json's from  unsupported",
+    "0.26 Standard / re3D PLA @0.4 nozzle: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/re3D/machine/re3D Gigabot 4 XLT 0.4 nozzle.json's from  unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_re3D/models/re3D_Gigabot_4_XLT.json#0.8": {
+   "printer": "re3D Gigabot 4 XLT 0.8 nozzle",
+   "vendor": "Orca_re3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.4 Standard / re3D PLA @0.8 nozzle, re3D PETG @0.8 nozzle: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/re3D/machine/re3D Gigabot 4 XLT 0.8 nozzle.json's from  unsupported",
+    "0.4 Standard / re3D PLA @0.4 nozzle: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/re3D/machine/re3D Gigabot 4 XLT 0.8 nozzle.json's from  unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_re3D/models/re3D_TerabotX_2.json#0.8": {
+   "printer": "re3D TerabotX 2 0.8 nozzle",
+   "vendor": "Orca_re3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.6 Standard / re3D rPETG @0.8 nozzle: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/re3D/machine/re3D TerabotX 2 0.8 nozzle.json's from  unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_re3D/models/re3D_TerabotX_2.json#1.75": {
+   "printer": "re3D TerabotX 2 1.75 nozzle",
+   "vendor": "Orca_re3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "1.0 Standard / re3D rPETG @1.75 nozzle: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/re3D/machine/re3D TerabotX 2 1.75 nozzle.json's from  unsupported",
+    "1.0 Standard / re3D rPETG @0.8 nozzle: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/re3D/machine/re3D TerabotX 2 1.75 nozzle.json's from  unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_re3D/models/re3D_Terabot_4.json#0.4": {
+   "printer": "re3D Terabot 4 0.4 nozzle",
+   "vendor": "Orca_re3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.26 Standard / re3D PLA @0.4 nozzle, re3D PETG @0.4 nozzle: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/re3D/machine/re3D Terabot 4 0.4 nozzle.json's from  unsupported",
+    "0.26 Standard / re3D PLA @0.4 nozzle: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/re3D/machine/re3D Terabot 4 0.4 nozzle.json's from  unsupported"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_re3D/models/re3D_Terabot_4.json#0.8": {
+   "printer": "re3D Terabot 4 0.8 nozzle",
+   "vendor": "Orca_re3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.4 Standard / re3D PLA @0.8 nozzle, re3D PETG @0.8 nozzle: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/re3D/machine/re3D Terabot 4 0.8 nozzle.json's from  unsupported",
+    "0.4 Standard / re3D PLA @0.4 nozzle: run found error, return -5, exit... | operator():file /tmp/claude-0/s/856106688304/scratchpad/upstream/OrcaSlicer/resources/profiles/re3D/machine/re3D Terabot 4 0.8 nozzle.json's from  unsupported"
+   ],
+   "status": "not sliced"
+  }
+ }
+}

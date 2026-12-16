@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Innovo/models/Innovo_Inventor.json#0.4": {
+   "printer": "Innovo Inventor 0.4 nozzle",
+   "vendor": "Cura_Innovo",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

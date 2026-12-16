@@ -1,0 +1,25 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Blocks/models/Blocks_One.json#0.4": {
+   "printer": "Blocks One 0.4 nozzle",
+   "vendor": "Cura_Blocks",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Blocks/models/Blocks_One_MKII.json#0.4": {
+   "printer": "Blocks One MKII 0.4 nozzle",
+   "vendor": "Cura_Blocks",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Blocks/models/Blocks_Pro_S30.json#0.4": {
+   "printer": "Blocks Pro S30 0.4 nozzle",
+   "vendor": "Cura_Blocks",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Blocks/models/Blocks_R21.json#0.4": {
+   "printer": "Blocks R21 0.4 nozzle",
+   "vendor": "Cura_Blocks",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

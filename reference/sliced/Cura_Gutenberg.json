@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Gutenberg/models/G-ZERO.json#0.4": {
+   "printer": "G-ZERO 0.4 nozzle",
+   "vendor": "Cura_Gutenberg",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

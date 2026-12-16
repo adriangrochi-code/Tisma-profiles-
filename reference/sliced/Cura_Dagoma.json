@@ -1,0 +1,25 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Dagoma/models/Dagoma_DiscoEasy200.json#0.4": {
+   "printer": "Dagoma DiscoEasy200 0.4 nozzle",
+   "vendor": "Cura_Dagoma",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Dagoma/models/Dagoma_DiscoUltimate.json#0.4": {
+   "printer": "Dagoma DiscoUltimate 0.4 nozzle",
+   "vendor": "Cura_Dagoma",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Dagoma/models/Dagoma_Magis.json#0.4": {
+   "printer": "Dagoma Magis 0.4 nozzle",
+   "vendor": "Cura_Dagoma",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Dagoma/models/Dagoma_Neva.json#0.4": {
+   "printer": "Dagoma Neva 0.4 nozzle",
+   "vendor": "Cura_Dagoma",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

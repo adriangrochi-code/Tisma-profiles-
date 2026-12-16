@@ -1,0 +1,100 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_RH3D/models/E3NG_v1.2S.json#0.2": {
+   "printer": "E3NG v1.2S - 0.2 nozzle",
+   "vendor": "Orca_RH3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.10mm Standard @E3NG v1.2S / Generic PLA @E3NG v1.2S: run found error, return -18, exit... | Param values in 3mf/config error:  | use_firmware_retraction: --use-firmware-retraction is not compatible with --wipe"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_RH3D/models/E3NG_v1.2S.json#0.3": {
+   "printer": "E3NG v1.2S - 0.3 nozzle",
+   "vendor": "Orca_RH3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.15mm Standard @E3NG v1.2S / Generic PLA @E3NG v1.2S: run found error, return -18, exit... | Param values in 3mf/config error:  | use_firmware_retraction: --use-firmware-retraction is not compatible with --wipe"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_RH3D/models/E3NG_v1.2S.json#0.4": {
+   "printer": "E3NG v1.2S - 0.4 nozzle",
+   "vendor": "Orca_RH3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @E3NG v1.2S / Generic PLA @E3NG v1.2S: run found error, return -18, exit... | Param values in 3mf/config error:  | use_firmware_retraction: --use-firmware-retraction is not compatible with --wipe"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_RH3D/models/E3NG_v1.2S.json#0.5": {
+   "printer": "E3NG v1.2S - 0.5 nozzle",
+   "vendor": "Orca_RH3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @E3NG v1.2S / Generic PLA @E3NG v1.2S: run found error, return -18, exit... | Param values in 3mf/config error:  | use_firmware_retraction: --use-firmware-retraction is not compatible with --wipe"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_RH3D/models/E3NG_v1.2S.json#0.6": {
+   "printer": "E3NG v1.2S - 0.6 nozzle",
+   "vendor": "Orca_RH3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.25mm Standard @E3NG v1.2S / Generic PLA @E3NG v1.2S: run found error, return -18, exit... | Param values in 3mf/config error:  | use_firmware_retraction: --use-firmware-retraction is not compatible with --wipe"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_RH3D/models/VIRTU_E3.json#0.2": {
+   "printer": "VIRTU E3 - 0.2 nozzle",
+   "vendor": "Orca_RH3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.10mm Standard @VIRTU E3 / Generic PLA @VIRTU E3: run found error, return -18, exit... | Param values in 3mf/config error:  | use_firmware_retraction: --use-firmware-retraction is not compatible with --wipe",
+    "0.10mm Standard @VIRTU E3 / Generic PLA @E3NG v1.2S: run found error, return -18, exit... | Param values in 3mf/config error:  | use_firmware_retraction: --use-firmware-retraction is not compatible with --wipe"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_RH3D/models/VIRTU_E3.json#0.3": {
+   "printer": "VIRTU E3 - 0.3 nozzle",
+   "vendor": "Orca_RH3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.15mm Standard @VIRTU E3 / Generic PLA @VIRTU E3: run found error, return -18, exit... | Param values in 3mf/config error:  | use_firmware_retraction: --use-firmware-retraction is not compatible with --wipe",
+    "0.15mm Standard @VIRTU E3 / Generic PLA @E3NG v1.2S: run found error, return -18, exit... | Param values in 3mf/config error:  | use_firmware_retraction: --use-firmware-retraction is not compatible with --wipe"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_RH3D/models/VIRTU_E3.json#0.4": {
+   "printer": "VIRTU E3 - 0.4 nozzle",
+   "vendor": "Orca_RH3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @VIRTU E3 / Generic PLA @VIRTU E3: run found error, return -18, exit... | Param values in 3mf/config error:  | use_firmware_retraction: --use-firmware-retraction is not compatible with --wipe",
+    "0.20mm Standard @VIRTU E3 / Generic PLA @E3NG v1.2S: run found error, return -18, exit... | Param values in 3mf/config error:  | use_firmware_retraction: --use-firmware-retraction is not compatible with --wipe"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_RH3D/models/VIRTU_E3.json#0.5": {
+   "printer": "VIRTU E3 - 0.5 nozzle",
+   "vendor": "Orca_RH3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @VIRTU E3 / Generic PLA @VIRTU E3: run found error, return -18, exit... | Param values in 3mf/config error:  | use_firmware_retraction: --use-firmware-retraction is not compatible with --wipe",
+    "0.20mm Standard @VIRTU E3 / Generic PLA @E3NG v1.2S: run found error, return -18, exit... | Param values in 3mf/config error:  | use_firmware_retraction: --use-firmware-retraction is not compatible with --wipe"
+   ],
+   "status": "not sliced"
+  },
+  "vendors/Orca_RH3D/models/VIRTU_E3.json#0.6": {
+   "printer": "VIRTU E3 - 0.6 nozzle",
+   "vendor": "Orca_RH3D",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.25mm Standard @VIRTU E3 / Generic PLA @VIRTU E3: run found error, return -18, exit... | Param values in 3mf/config error:  | use_firmware_retraction: --use-firmware-retraction is not compatible with --wipe",
+    "0.25mm Standard @VIRTU E3 / Generic PLA @E3NG v1.2S: run found error, return -18, exit... | Param values in 3mf/config error:  | use_firmware_retraction: --use-firmware-retraction is not compatible with --wipe"
+   ],
+   "status": "not sliced"
+  }
+ }
+}

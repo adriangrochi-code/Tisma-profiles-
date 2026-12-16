@@ -1,0 +1,2238 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Elegoo/models/Elegoo_Neptune-1.json#0.4": {
+   "printer": "Elegoo Neptune-1",
+   "vendor": "Elegoo",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.16mm OPTIMAL @ELEGOO",
+    "filament": [
+     "Generic PLA @ELEGOO"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,220x124",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M413 S0 ; disable Power Loss Recovery",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M104 S120 ; set temporary nozzle temp to prevent oozing during homing and auto bed leveling",
+    "M140 S60 ; set final bed temp",
+    "G4 S10 ; allow partial nozzle warmup",
+    "G28 ; home all axis",
+    "G1 Z50 F240",
+    "G1 X2 Y10 F3000",
+    "M104 S210 ; set final nozzle temp",
+    "M190 S60 ; wait for bed temp to stabilize",
+    "M109 S210 ; wait for nozzle temp to stabilize",
+    "G1 Z0.28 F240",
+    "G92 E0",
+    "G1 Y140 E10 F1500 ; prime the nozzle",
+    "G1 X2.3 F5000",
+    "G92 E0",
+    "G1 Y10 E10 F1200 ; prime the nozzle",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y168 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z120 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "80cdc146c6e99a59048753c683a1aa641cbe51d38d7d0fb39f49e84efb86b1f0",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-2.json#0.4": {
+   "printer": "Elegoo Neptune-2",
+   "vendor": "Elegoo",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.16mm OPTIMAL @ELEGOO",
+    "filament": [
+     "Generic PLA @ELEGOO"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,220x124",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M413 S0 ; disable Power Loss Recovery",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M104 S120 ; set temporary nozzle temp to prevent oozing during homing and auto bed leveling",
+    "M140 S60 ; set final bed temp",
+    "G4 S10 ; allow partial nozzle warmup",
+    "G28 ; home all axis",
+    "G1 Z50 F240",
+    "G1 X2 Y10 F3000",
+    "M104 S210 ; set final nozzle temp",
+    "M190 S60 ; wait for bed temp to stabilize",
+    "M109 S210 ; wait for nozzle temp to stabilize",
+    "G1 Z0.28 F240",
+    "G92 E0",
+    "G1 Y140 E10 F1500 ; prime the nozzle",
+    "G1 X2.3 F5000",
+    "G92 E0",
+    "G1 Y10 E10 F1200 ; prime the nozzle",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y176 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z150 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "80cdc146c6e99a59048753c683a1aa641cbe51d38d7d0fb39f49e84efb86b1f0",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-2.json#0.6": {
+   "printer": "Elegoo Neptune 2 0.6 nozzle",
+   "vendor": "Elegoo",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ELEGOO-3D/ElegooSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Standard @Elegoo Neptune 0.6 nozzle",
+    "filament": [
+     "Elegoo PLA @EN2 Series"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "320x320/PNG, 160x160/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";;===== date: 20240520 =====================",
+    ";M413 S0 ; disable Power Loss Recovery",
+    ";Elegoo Neptune 2",
+    ";initial_filament:PLA",
+    ";curr_bed_type=Cool Plate",
+    "M220 S100 ;Set the feed speed to 100%",
+    "M221 S100 ;Set the flow rate to 100%",
+    "M104 S140",
+    "M190 S35",
+    "G90",
+    "G28 ; home all axis",
+    ";G29 ; run abl mesh",
+    "M420 S1 ; load mesh",
+    ";",
+    "G1 Z10 F300",
+    "G1 X67.5 Y0.5 F6000",
+    "G1 Z0.4 F300",
+    "M109 S210",
+    "G92 E0 ;Reset Extruder",
+    "G1 X167.5 E30 F400 ;Draw the first line",
+    "G1 Z0.6 F120.0 ;Move to side a little",
+    "M73 P2 R12",
+    "G1 X164.5 F3000",
+    "G92 E0 ;Reset Extruder",
+    ";LAYER_COUNT:67",
+    ";LAYER:0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G1 Z22.1 F600 ; Move print head up",
+    "G1 X5 Y188 F12000 ; present print",
+    "G1 Z90.1 F600 ; Move print head further up",
+    "G1 Z150 F600 ; Move print head further up",
+    "M73 P99 R0",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "21173fa250080c7ffdb2962f26c3d8c51a5a351c7b3f62cd1eb721e33db03731",
+    "end": "607bd5a1f0b837db59c4423470bb8e42472665f1c71c65d44ca1e149501e660f"
+   }
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-2.json#0.8": {
+   "printer": "Elegoo Neptune 2 0.8 nozzle",
+   "vendor": "Elegoo",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ELEGOO-3D/ElegooSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm Standard @Elegoo Neptune 0.8 nozzle",
+    "filament": [
+     "Elegoo PLA @EN2 Series"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "320x320/PNG, 160x160/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";;===== date: 20240520 =====================",
+    ";M413 S0 ; disable Power Loss Recovery",
+    ";Elegoo Neptune 2",
+    ";initial_filament:PLA",
+    ";curr_bed_type=Cool Plate",
+    "M220 S100 ;Set the feed speed to 100%",
+    "M221 S100 ;Set the flow rate to 100%",
+    "M104 S140",
+    "M190 S35",
+    "G90",
+    "G28 ; home all axis",
+    ";G29 ; run abl mesh",
+    "M420 S1 ; load mesh",
+    ";",
+    "G1 Z10 F300",
+    "G1 X67.5 Y0.5 F6000",
+    "G1 Z0.4 F300",
+    "M109 S210",
+    "G92 E0 ;Reset Extruder",
+    "G1 X167.5 E30 F400 ;Draw the first line",
+    "M73 P0 R9",
+    "G1 Z0.6 F120.0 ;Move to side a little",
+    "M73 P3 R9",
+    "G1 X164.5 F3000",
+    "G92 E0 ;Reset Extruder",
+    ";LAYER_COUNT:50",
+    ";LAYER:0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G1 Z22 F600 ; Move print head up",
+    "G1 X5 Y188 F30000 ; present print",
+    "G1 Z90 F600 ; Move print head further up",
+    "G1 Z150 F600 ; Move print head further up",
+    "M73 P98 R0",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "21173fa250080c7ffdb2962f26c3d8c51a5a351c7b3f62cd1eb721e33db03731",
+    "end": "607bd5a1f0b837db59c4423470bb8e42472665f1c71c65d44ca1e149501e660f"
+   }
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-2D.json#0.4": {
+   "printer": "Elegoo Neptune-2D",
+   "vendor": "Elegoo",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.16mm OPTIMAL @ELEGOO",
+    "filament": [
+     "Generic PLA @ELEGOO"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,220x124",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "T0 ; set active extruder",
+    "M413 S0 ; disable Power Loss Recovery",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M140 S60 ; set final bed temp",
+    "M104 S150 ; set temporary nozzle temp to prevent oozing during homing and auto bed leveling",
+    "G4 S10 ; allow partial nozzle warmup",
+    "G28 ; home all axis",
+    ";G29 ; auto bed levelling - remove ; at beginning of line to enable",
+    ";M420 S1 ; enable mesh - remove ; at beginning of line to enable",
+    "G1 Z50 F240",
+    "G1 X2 Y10 F3000",
+    "M104 S210 ; set final nozzle temp",
+    "M190 S60 ; wait for bed temp to stabilize",
+    "M109 S210 ; wait for nozzle temp to stabilize",
+    "G1 Z0.28 F240 ; move down to prime nozzle",
+    "G92 E0 ; reset extruder",
+    "G1 E90 ; load filament",
+    "G92 E0 ; reset extruder",
+    "G1 Y140 E10 F1500 ; prime the nozzle",
+    "G1 X2.3 F5000 ; move over for second prime line",
+    "G92 E0 ; reset extruder",
+    "G1 Y10 E10 F1200 ; prime the nozzle",
+    "G92 E0 ; reset extruder",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y176 F9000 ; present print",
+    "G1 E-80 F2000 ; unload filament",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z150 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "cfabd6e2314f0ddc74061298a36906c84365dd95e1b6e4d65740525ec686f1ef",
+    "end": "d7bc1b79e7e837f93f75d16b9f492e404a60df96e60a793e54fefc72a4110a98"
+   }
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-2D.json#0.6": {
+   "printer": "Elegoo Neptune 2D 0.6 nozzle",
+   "vendor": "Elegoo",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ELEGOO-3D/ElegooSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Standard @Elegoo Neptune 0.6 nozzle",
+    "filament": [
+     "Elegoo PLA @EN2 Series"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "320x320/PNG, 160x160/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";;===== date: 20240520 =====================",
+    "T0 ; set active extruder",
+    ";M413 S0 ; disable Power Loss Recovery",
+    ";Elegoo Neptune 2D",
+    ";initial_filament:PLA",
+    ";curr_bed_type=Cool Plate",
+    "M220 S100 ;Set the feed speed to 100%",
+    "M221 S100 ;Set the flow rate to 100%",
+    "M104 S140 ; set temporary nozzle temp to prevent oozing during homing and auto bed leveling",
+    "M190 S35 ; wait for bed temp to stabilize",
+    "G90 ",
+    "M83 ; extruder relative mode",
+    "G28 ; home all axis",
+    ";G29 ; auto bed levelling - remove ; at beginning of line to enable",
+    "M420 S1 ; enable mesh - remove ; at beginning of line to enable",
+    ";",
+    "G1 Z10 F300",
+    "G1 X67.5 Y0.5 F6000",
+    "M73 P0 R12",
+    "G1 Z0.4 F300",
+    ";",
+    "G92 E0 ; reset extruder",
+    "G1 E90 F600 ; load filament",
+    "M109 S210",
+    "G92 E0 ;Reset Extruder",
+    ";",
+    "G1 X167.5 E30 F400 ;Draw the first line",
+    "G1 Z0.6 F120.0 ;Move to side a little",
+    "M73 P3 R12",
+    "G1 X164.5 F3000",
+    "G92 E0 ;Reset Extruder",
+    ";LAYER_COUNT:67",
+    ";LAYER:0",
+    ";",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G1 Z22.1 F600 ; Move print head up",
+    "G1 X5 Y188 F12000 ; present print",
+    ";If prime tower is not enabled, perform the following refuelling G-Code.",
+    "G1 E-80 F2000 ; unload filament ",
+    "M73 P98 R0",
+    "G1 Z90.1 F600 ; Move print head further up",
+    "G1 Z150 F600 ; Move print head further up",
+    "M73 P99 R0",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "468c14bc7b3e64c99e33ef5d3f10eae20a9f0920dfb7a64be67c22cac89e3775",
+    "end": "d6c71786359ee79153f36c488f3c44916ea89b5f86cbaa740295daf65d40a17d"
+   }
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-2D.json#0.8": {
+   "printer": "Elegoo Neptune 2D 0.8 nozzle",
+   "vendor": "Elegoo",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ELEGOO-3D/ElegooSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm Standard @Elegoo Neptune 0.8 nozzle",
+    "filament": [
+     "Elegoo PLA @EN2 Series"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "320x320/PNG, 160x160/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";;===== date: 20240520 =====================",
+    "T0 ; set active extruder",
+    ";M413 S0 ; disable Power Loss Recovery",
+    ";Elegoo Neptune 2D",
+    ";initial_filament:PLA",
+    ";curr_bed_type=Cool Plate",
+    "M220 S100 ;Set the feed speed to 100%",
+    "M221 S100 ;Set the flow rate to 100%",
+    "M104 S140 ; set temporary nozzle temp to prevent oozing during homing and auto bed leveling",
+    "M190 S35 ; wait for bed temp to stabilize",
+    "G90 ",
+    "M83 ; extruder relative mode",
+    "G28 ; home all axis",
+    ";G29 ; auto bed levelling - remove ; at beginning of line to enable",
+    "M420 S1 ; enable mesh - remove ; at beginning of line to enable",
+    ";",
+    "G1 Z10 F300",
+    "G1 X67.5 Y0.5 F6000",
+    "G1 Z0.4 F300",
+    ";",
+    "G92 E0 ; reset extruder",
+    "G1 E90 F600 ; load filament",
+    "M109 S210",
+    "G92 E0 ;Reset Extruder",
+    ";",
+    "G1 X167.5 E30 F400 ;Draw the first line",
+    "G1 Z0.6 F120.0 ;Move to side a little",
+    "M73 P4 R9",
+    "G1 X164.5 F3000",
+    "G92 E0 ;Reset Extruder",
+    ";LAYER_COUNT:50",
+    ";LAYER:0",
+    ";",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G1 Z22 F600 ; Move print head up",
+    "G1 X5 Y188 F30000 ; present print",
+    ";If prime tower is not enabled, perform the following refuelling G-Code.",
+    "G1 E-80 F2000 ; unload filament ",
+    "G1 Z90 F600 ; Move print head further up",
+    "G1 Z150 F600 ; Move print head further up",
+    "M73 P99 R0",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "468c14bc7b3e64c99e33ef5d3f10eae20a9f0920dfb7a64be67c22cac89e3775",
+    "end": "d6c71786359ee79153f36c488f3c44916ea89b5f86cbaa740295daf65d40a17d"
+   }
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-2S.json#0.4": {
+   "printer": "Elegoo Neptune-2S",
+   "vendor": "Elegoo",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.16mm OPTIMAL @ELEGOO",
+    "filament": [
+     "Generic PLA @ELEGOO"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,220x124",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M413 S0 ; disable Power Loss Recovery",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M104 S120 ; set temporary nozzle temp to prevent oozing during homing and auto bed leveling",
+    "M140 S60 ; set final bed temp",
+    "G4 S10 ; allow partial nozzle warmup",
+    "G28 ; home all axis",
+    "G1 Z50 F240",
+    "G1 X2 Y10 F3000",
+    "M104 S210 ; set final nozzle temp",
+    "M190 S60 ; wait for bed temp to stabilize",
+    "M109 S210 ; wait for nozzle temp to stabilize",
+    "G1 Z0.28 F240",
+    "G92 E0",
+    "G1 Y140 E10 F1500 ; prime the nozzle",
+    "G1 X2.3 F5000",
+    "G92 E0",
+    "G1 Y10 E10 F1200 ; prime the nozzle",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y176 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z150 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "80cdc146c6e99a59048753c683a1aa641cbe51d38d7d0fb39f49e84efb86b1f0",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-2S.json#0.6": {
+   "printer": "Elegoo Neptune 2S 0.6 nozzle",
+   "vendor": "Elegoo",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ELEGOO-3D/ElegooSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Standard @Elegoo Neptune 0.6 nozzle",
+    "filament": [
+     "Elegoo PLA @EN2 Series"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "320x320/PNG, 160x160/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";;===== date: 20250227 =====================",
+    ";M413 S0 ; disable Power Loss Recovery",
+    ";Elegoo Neptune 2S",
+    ";initial_filament:PLA",
+    ";curr_bed_type=Cool Plate",
+    "M220 S100 ;Set the feed speed to 100%",
+    "M221 S100 ;Set the flow rate to 100%",
+    "M104 S140",
+    "M190 S35",
+    "G90",
+    "G28 ; home all axis",
+    ";G29 ; run abl mesh",
+    "M420 S1 ; load mesh",
+    ";",
+    "G1 Z10 F300",
+    "G1 X67.5 Y0.5 F6000",
+    "G1 Z0.4 F300",
+    "M109 S210",
+    "G92 E0 ;Reset Extruder",
+    "G1 X167.5 E30 F400 ;Draw the first line",
+    "G1 Z0.6 F120.0 ;Move to side a little",
+    "M73 P2 R12",
+    "G1 X164.5 F3000",
+    "G92 E0 ;Reset Extruder",
+    ";LAYER_COUNT:67",
+    ";LAYER:0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G1 Z22.1 F600 ; Move print head up",
+    "G1 X5 Y188 F12000 ; present print",
+    "G1 Z90.1 F600 ; Move print head further up",
+    "G1 Z150 F600 ; Move print head further up",
+    "M73 P99 R0",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "94cb6667cd784e5ca33604d597c0b6f5cf7397deadeadc07c53b84fdf21c5c5e",
+    "end": "607bd5a1f0b837db59c4423470bb8e42472665f1c71c65d44ca1e149501e660f"
+   }
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-2S.json#0.8": {
+   "printer": "Elegoo Neptune 2S 0.8 nozzle",
+   "vendor": "Elegoo",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ELEGOO-3D/ElegooSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm Standard @Elegoo Neptune 0.8 nozzle",
+    "filament": [
+     "Elegoo PLA @EN2 Series"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "320x320/PNG, 160x160/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";;===== date: 20250227 =====================",
+    ";M413 S0 ; disable Power Loss Recovery",
+    ";Elegoo Neptune 2S",
+    ";initial_filament:PLA",
+    ";curr_bed_type=Cool Plate",
+    "M220 S100 ;Set the feed speed to 100%",
+    "M221 S100 ;Set the flow rate to 100%",
+    "M104 S140",
+    "M190 S35",
+    "G90",
+    "G28 ; home all axis",
+    ";G29 ; run abl mesh",
+    "M420 S1 ; load mesh",
+    ";",
+    "G1 Z10 F300",
+    "G1 X67.5 Y0.5 F6000",
+    "G1 Z0.4 F300",
+    "M109 S210",
+    "G92 E0 ;Reset Extruder",
+    "G1 X167.5 E30 F400 ;Draw the first line",
+    "G1 Z0.6 F120.0 ;Move to side a little",
+    "M73 P3 R9",
+    "G1 X164.5 F3000",
+    "G92 E0 ;Reset Extruder",
+    ";LAYER_COUNT:50",
+    ";LAYER:0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G1 Z22 F600 ; Move print head up",
+    "G1 X5 Y188 F30000 ; present print",
+    "G1 Z90 F600 ; Move print head further up",
+    "G1 Z150 F600 ; Move print head further up",
+    "M73 P98 R0",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "94cb6667cd784e5ca33604d597c0b6f5cf7397deadeadc07c53b84fdf21c5c5e",
+    "end": "607bd5a1f0b837db59c4423470bb8e42472665f1c71c65d44ca1e149501e660f"
+   }
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-3.json#0.4": {
+   "printer": "Elegoo Neptune-3",
+   "vendor": "Elegoo",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.16mm OPTIMAL @ELEGOO",
+    "filament": [
+     "Generic PLA @ELEGOO"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,220x124",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M413 S0 ; disable Power Loss Recovery",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M104 S120 ; set temporary nozzle temp to prevent oozing during homing and auto bed leveling",
+    "M140 S60 ; set final bed temp",
+    "G4 S10 ; allow partial nozzle warmup",
+    "G28 ; home all axis",
+    ";G29 ; run abl mesh",
+    "M420 S1 ; load mesh",
+    "G1 Z50 F240",
+    "G1 X2 Y10 F3000",
+    "M104 S210 ; set final nozzle temp",
+    "M190 S60 ; wait for bed temp to stabilize",
+    "M109 S210 ; wait for nozzle temp to stabilize",
+    "G1 Z0.28 F240",
+    "G92 E0",
+    "G1 Y140 E10 F1500 ; prime the nozzle",
+    "G1 X2.3 F5000",
+    "G92 E0",
+    "G1 Y10 E10 F1200 ; prime the nozzle",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y176 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z168 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "abec5e265d4b2157911b89f9b7f3e6d672e2db9302980b9d051b43aa2d5f5db4",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-3.json#0.6": {
+   "printer": "Elegoo Neptune 3 0.6 nozzle",
+   "vendor": "Elegoo",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ELEGOO-3D/ElegooSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Standard @Elegoo Neptune 0.6 nozzle",
+    "filament": [
+     "Elegoo PLA @EN2 Series"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "320x320/PNG, 160x160/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";;===== date: 20240520 =====================",
+    ";M413 S0 ; disable Power Loss Recovery",
+    ";Elegoo Neptune 3",
+    ";initial_filament:PLA",
+    ";curr_bed_type=Cool Plate",
+    "M220 S100 ;Set the feed speed to 100%",
+    "M221 S100 ;Set the flow rate to 100%",
+    "M104 S140",
+    "M190 S35",
+    "G90",
+    "G28 ; home all axis",
+    ";G29 ; run abl mesh",
+    "M420 S1 ; load mesh",
+    ";",
+    "G1 Z10 F300",
+    "G1 X67.5 Y0.5 F6000",
+    "G1 Z0.4 F300",
+    "M109 S210",
+    "G92 E0 ;Reset Extruder",
+    "G1 X167.5 E30 F400 ;Draw the first line",
+    "G1 Z0.6 F120.0 ;Move to side a little",
+    "M73 P2 R12",
+    "G1 X164.5 F3000",
+    "G92 E0 ;Reset Extruder",
+    ";LAYER_COUNT:67",
+    ";LAYER:0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G1 Z22.1 F600 ; Move print head up",
+    "G1 X5 Y188 F12000 ; present print",
+    "G1 Z90.1 F600 ; Move print head further up",
+    "M73 P98 R0",
+    "G1 Z168 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "21173fa250080c7ffdb2962f26c3d8c51a5a351c7b3f62cd1eb721e33db03731",
+    "end": "607bd5a1f0b837db59c4423470bb8e42472665f1c71c65d44ca1e149501e660f"
+   }
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-3.json#0.8": {
+   "printer": "Elegoo Neptune 3 0.8 nozzle",
+   "vendor": "Elegoo",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ELEGOO-3D/ElegooSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm Standard @Elegoo Neptune 0.8 nozzle",
+    "filament": [
+     "Elegoo PLA @EN2 Series"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "320x320/PNG, 160x160/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";;===== date: 20240520 =====================",
+    ";M413 S0 ; disable Power Loss Recovery",
+    ";Elegoo Neptune 3",
+    ";initial_filament:PLA",
+    ";curr_bed_type=Cool Plate",
+    "M220 S100 ;Set the feed speed to 100%",
+    "M221 S100 ;Set the flow rate to 100%",
+    "M104 S140",
+    "M190 S35",
+    "G90",
+    "G28 ; home all axis",
+    ";G29 ; run abl mesh",
+    "M420 S1 ; load mesh",
+    ";",
+    "G1 Z10 F300",
+    "G1 X67.5 Y0.5 F6000",
+    "G1 Z0.4 F300",
+    "M109 S210",
+    "G92 E0 ;Reset Extruder",
+    "G1 X167.5 E30 F400 ;Draw the first line",
+    "G1 Z0.6 F120.0 ;Move to side a little",
+    "M73 P3 R9",
+    "G1 X164.5 F3000",
+    "G92 E0 ;Reset Extruder",
+    ";LAYER_COUNT:50",
+    ";LAYER:0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G1 Z22 F600 ; Move print head up",
+    "G1 X5 Y188 F30000 ; present print",
+    "G1 Z90 F600 ; Move print head further up",
+    "G1 Z168 F600 ; Move print head further up",
+    "M73 P98 R0",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "21173fa250080c7ffdb2962f26c3d8c51a5a351c7b3f62cd1eb721e33db03731",
+    "end": "607bd5a1f0b837db59c4423470bb8e42472665f1c71c65d44ca1e149501e660f"
+   }
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-3_Max.json#0.2": {
+   "printer": "Elegoo Neptune 3 Max 0.2 nozzle",
+   "vendor": "Elegoo",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ELEGOO-3D/ElegooSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.10mm Standard @Elegoo N3Max 0.2 nozzle",
+    "filament": [
+     "Elegoo PLA @0.2 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "200x200/COLPIC, 160x160/COLPIC, 160x160/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";;===== date: 20240520 =====================",
+    "M400 ; wait for buffer to clear",
+    ";Elegoo Neptune 3 Max",
+    ";initial_filament:PLA",
+    ";curr_bed_type=Cool Plate",
+    "M220 S100 ;Set the feed speed to 100%",
+    "M221 S100 ;Set the flow rate to 100%",
+    "M104 S140",
+    "M190 S35",
+    "G90",
+    "G28 ;home",
+    ";G29 ; run abl mesh",
+    "M420 S1 ; load mesh",
+    "G1 Z10 F300",
+    "G1 X162.5 Y0.5 F6000",
+    "M73 P0 R57",
+    "G1 Z0.4 F300",
+    "M109 S220",
+    "G92 E0 ;Reset Extruder",
+    "G1 X262.5 E30 F400 ;Draw the first line",
+    "G1 Z0.6 F120.0 ;Move to side a little",
+    "G1 X259.5 F3000",
+    "G92 E0 ;Reset Extruder",
+    ";LAYER_COUNT:199",
+    ";LAYER:0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    ";PRINT_END",
+    "G90 ;Absolute positionning",
+    "M83 ; extruder relative mode",
+    "G1 X10 Y340 Z69.95 E-5 F9000 ; Move print head up",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "19f5bc1a8dafb279ef1ab17e2bfef43fabb549006684463d90e55d1517e8b1bf",
+    "end": "c5c768bcb205cfdfd7403ed384aed76d545a81ff5dee72c89b1639cbe7f737ed"
+   }
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-3_Max.json#0.4": {
+   "printer": "Elegoo Neptune-3 Max",
+   "vendor": "Elegoo",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.16mm OPTIMAL @ELEGOO",
+    "filament": [
+     "Generic PLA @ELEGOO"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,220x124",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M413 S0 ; disable Power Loss Recovery",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M104 S120 ; set temporary nozzle temp to prevent oozing during homing and auto bed leveling",
+    "M140 S60 ; set final bed temp",
+    "G4 S10 ; allow partial nozzle warmup",
+    "G28 ; home all axis",
+    ";G29 ; run abl mesh",
+    "M420 S1 ; load mesh",
+    "G1 Z50 F240",
+    "G1 X2 Y10 F3000",
+    "M104 S210 ; set final nozzle temp",
+    "M190 S60 ; wait for bed temp to stabilize",
+    "M109 S210 ; wait for nozzle temp to stabilize",
+    "G1 Z0.28 F240",
+    "G92 E0",
+    "G1 Y140 E10 F1500 ; prime the nozzle",
+    "G1 X2.3 F5000",
+    "G92 E0",
+    "G1 Y10 E10 F1200 ; prime the nozzle",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y336 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z300 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "abec5e265d4b2157911b89f9b7f3e6d672e2db9302980b9d051b43aa2d5f5db4",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-3_Max.json#0.6": {
+   "printer": "Elegoo Neptune 3 Max 0.6 nozzle",
+   "vendor": "Elegoo",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ELEGOO-3D/ElegooSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Standard @Elegoo N3Max 0.6 nozzle",
+    "filament": [
+     "Elegoo PLA @EN3 Series"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "200x200/COLPIC, 160x160/COLPIC, 160x160/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";;===== date: 20240520 =====================",
+    "M400 ; wait for buffer to clear",
+    ";Elegoo Neptune 3 Max",
+    ";initial_filament:PLA",
+    ";curr_bed_type=Cool Plate",
+    "M220 S100 ;Set the feed speed to 100%",
+    "M221 S100 ;Set the flow rate to 100%",
+    "M104 S140",
+    "M190 S35",
+    "G90",
+    "G28 ;home",
+    ";G29 ; run abl mesh",
+    "M420 S1 ; load mesh",
+    "G1 Z10 F300",
+    "G1 X162.5 Y0.5 F6000",
+    "G1 Z0.4 F300",
+    "M109 S210",
+    "G92 E0 ;Reset Extruder",
+    "G1 X262.5 E30 F400 ;Draw the first line",
+    "G1 Z0.6 F120.0 ;Move to side a little",
+    "M73 P2 R12",
+    "G1 X259.5 F3000",
+    "G92 E0 ;Reset Extruder",
+    ";LAYER_COUNT:67",
+    ";LAYER:0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    ";PRINT_END",
+    "G90 ;Absolute positionning",
+    "M83 ; extruder relative mode",
+    "G1 X10 Y340 Z70.1 E-5 F9000 ; Move print head up",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "19f5bc1a8dafb279ef1ab17e2bfef43fabb549006684463d90e55d1517e8b1bf",
+    "end": "c5c768bcb205cfdfd7403ed384aed76d545a81ff5dee72c89b1639cbe7f737ed"
+   }
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-3_Max.json#0.8": {
+   "printer": "Elegoo Neptune 3 Max 0.8 nozzle",
+   "vendor": "Elegoo",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ELEGOO-3D/ElegooSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm Standard @Elegoo N3Max 0.8 nozzle",
+    "filament": [
+     "Elegoo PLA @EN3 Series"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "200x200/COLPIC, 160x160/COLPIC, 160x160/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";;===== date: 20240520 =====================",
+    "M400 ; wait for buffer to clear",
+    ";Elegoo Neptune 3 Max",
+    ";initial_filament:PLA",
+    ";curr_bed_type=Cool Plate",
+    "M220 S100 ;Set the feed speed to 100%",
+    "M221 S100 ;Set the flow rate to 100%",
+    "M104 S140",
+    "M190 S35",
+    "G90",
+    "G28 ;home",
+    ";G29 ; run abl mesh",
+    "M420 S1 ; load mesh",
+    "G1 Z10 F300",
+    "G1 X162.5 Y0.5 F6000",
+    "G1 Z0.4 F300",
+    "M109 S210",
+    "G92 E0 ;Reset Extruder",
+    "G1 X262.5 E30 F400 ;Draw the first line",
+    "G1 Z0.6 F120.0 ;Move to side a little",
+    "M73 P3 R9",
+    "G1 X259.5 F3000",
+    "G92 E0 ;Reset Extruder",
+    ";LAYER_COUNT:50",
+    ";LAYER:0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    ";PRINT_END",
+    "G90 ;Absolute positionning",
+    "M83 ; extruder relative mode",
+    "G1 X10 Y340 Z70 E-5 F9000 ; Move print head up",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "19f5bc1a8dafb279ef1ab17e2bfef43fabb549006684463d90e55d1517e8b1bf",
+    "end": "c5c768bcb205cfdfd7403ed384aed76d545a81ff5dee72c89b1639cbe7f737ed"
+   }
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-3_Max.json#1": {
+   "printer": "Elegoo Neptune 3 Max 1.0 nozzle",
+   "vendor": "Elegoo",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ELEGOO-3D/ElegooSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.50mm Standard @Elegoo N3Max 1.0 nozzle",
+    "filament": [
+     "Elegoo PLA @EN3 Series"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "200x200/COLPIC, 160x160/COLPIC, 160x160/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";;===== date: 20240520 =====================",
+    "M400 ; wait for buffer to clear",
+    ";Elegoo Neptune 3 Max",
+    ";initial_filament:PLA",
+    ";curr_bed_type=Cool Plate",
+    "M220 S100 ;Set the feed speed to 100%",
+    "M221 S100 ;Set the flow rate to 100%",
+    "M104 S140",
+    "M190 S35",
+    "G90",
+    "G28 ;home",
+    ";G29 ; run abl mesh",
+    "M420 S1 ; load mesh",
+    "G1 Z10 F300",
+    "G1 X162.5 Y0.5 F6000",
+    "G1 Z0.4 F300",
+    "M109 S210",
+    "G92 E0 ;Reset Extruder",
+    "G1 X262.5 E30 F400 ;Draw the first line",
+    "M73 P1 R9",
+    "G1 Z0.6 F120.0 ;Move to side a little",
+    "M73 P3 R9",
+    "G1 X259.5 F3000",
+    "G92 E0 ;Reset Extruder",
+    ";LAYER_COUNT:40",
+    ";LAYER:0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    ";PRINT_END",
+    "G90 ;Absolute positionning",
+    "M83 ; extruder relative mode",
+    "G1 X10 Y340 Z69.9 E-5 F9000 ; Move print head up",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "19f5bc1a8dafb279ef1ab17e2bfef43fabb549006684463d90e55d1517e8b1bf",
+    "end": "c5c768bcb205cfdfd7403ed384aed76d545a81ff5dee72c89b1639cbe7f737ed"
+   }
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-3_Plus.json#0.2": {
+   "printer": "Elegoo Neptune 3 Plus 0.2 nozzle",
+   "vendor": "Elegoo",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ELEGOO-3D/ElegooSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.10mm Standard @Elegoo N3Plus 0.2 nozzle",
+    "filament": [
+     "Elegoo PLA @0.2 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "200x200/COLPIC, 160x160/COLPIC, 160x160/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";;===== date: 20240520 =====================",
+    "M400 ; wait for buffer to clear",
+    ";Elegoo Neptune 3 Plus",
+    ";initial_filament:PLA",
+    ";curr_bed_type=Cool Plate",
+    "M220 S100 ;Set the feed speed to 100%",
+    "M221 S100 ;Set the flow rate to 100%",
+    "M104 S140",
+    "M190 S35",
+    "G90",
+    "G28 ;home",
+    ";G29 ; run abl mesh",
+    "M420 S1 ; load mesh",
+    "G1 Z10 F300",
+    "G1 X112.5 Y0.5 F6000",
+    "G1 Z0.4 F300",
+    "M109 S220",
+    "G92 E0 ;Reset Extruder",
+    "G1 X212.5 E30 F400 ;Draw the first line",
+    "G1 Z0.6 F120.0 ;Move to side a little",
+    "G1 X209.5 F3000",
+    "G92 E0 ;Reset Extruder",
+    ";LAYER_COUNT:199",
+    ";LAYER:0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    ";PRINT_END",
+    "G90 ;Absolute positionning",
+    "M83 ; extruder relative mode",
+    "G1 X10 Y260 Z69.95 E-5 F12000 ; Move print head up",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "19f5bc1a8dafb279ef1ab17e2bfef43fabb549006684463d90e55d1517e8b1bf",
+    "end": "c5c768bcb205cfdfd7403ed384aed76d545a81ff5dee72c89b1639cbe7f737ed"
+   }
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-3_Plus.json#0.4": {
+   "printer": "Elegoo Neptune-3 Plus",
+   "vendor": "Elegoo",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.16mm OPTIMAL @ELEGOO",
+    "filament": [
+     "Generic PLA @ELEGOO"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,220x124",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M413 S0 ; disable Power Loss Recovery",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M104 S120 ; set temporary nozzle temp to prevent oozing during homing and auto bed leveling",
+    "M140 S60 ; set final bed temp",
+    "G4 S10 ; allow partial nozzle warmup",
+    "G28 ; home all axis",
+    ";G29 ; run abl mesh",
+    "M420 S1 ; load mesh",
+    "G1 Z50 F240",
+    "G1 X2 Y10 F3000",
+    "M104 S210 ; set final nozzle temp",
+    "M190 S60 ; wait for bed temp to stabilize",
+    "M109 S210 ; wait for nozzle temp to stabilize",
+    "G1 Z0.28 F240",
+    "G92 E0",
+    "G1 Y140 E10 F1500 ; prime the nozzle",
+    "G1 X2.3 F5000",
+    "G92 E0",
+    "G1 Y10 E10 F1200 ; prime the nozzle",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y256 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z240 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "abec5e265d4b2157911b89f9b7f3e6d672e2db9302980b9d051b43aa2d5f5db4",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-3_Plus.json#0.6": {
+   "printer": "Elegoo Neptune 3 Plus 0.6 nozzle",
+   "vendor": "Elegoo",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ELEGOO-3D/ElegooSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Standard @Elegoo N3Plus 0.6 nozzle",
+    "filament": [
+     "Elegoo PLA @EN3 Series"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "200x200/COLPIC, 160x160/COLPIC, 160x160/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";;===== date: 20240520 =====================",
+    "M400 ; wait for buffer to clear",
+    ";Elegoo Neptune 3 Plus",
+    ";initial_filament:PLA",
+    ";curr_bed_type=Cool Plate",
+    "M220 S100 ;Set the feed speed to 100%",
+    "M221 S100 ;Set the flow rate to 100%",
+    "M104 S140",
+    "M190 S35",
+    "G90",
+    "G28 ;home",
+    ";G29 ; run abl mesh",
+    "M420 S1 ; load mesh",
+    "G1 Z10 F300",
+    "G1 X112.5 Y0.5 F6000",
+    "G1 Z0.4 F300",
+    "M109 S210",
+    "G92 E0 ;Reset Extruder",
+    "G1 X212.5 E30 F400 ;Draw the first line",
+    "G1 Z0.6 F120.0 ;Move to side a little",
+    "M73 P2 R12",
+    "G1 X209.5 F3000",
+    "G92 E0 ;Reset Extruder",
+    ";LAYER_COUNT:67",
+    ";LAYER:0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    ";PRINT_END",
+    "G90 ;Absolute positionning",
+    "M83 ; extruder relative mode",
+    "G1 X10 Y260 Z70.1 E-5 F12000 ; Move print head up",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "19f5bc1a8dafb279ef1ab17e2bfef43fabb549006684463d90e55d1517e8b1bf",
+    "end": "c5c768bcb205cfdfd7403ed384aed76d545a81ff5dee72c89b1639cbe7f737ed"
+   }
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-3_Plus.json#0.8": {
+   "printer": "Elegoo Neptune 3 Plus 0.8 nozzle",
+   "vendor": "Elegoo",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ELEGOO-3D/ElegooSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm Standard @Elegoo N3Plus 0.8 nozzle",
+    "filament": [
+     "Elegoo PLA @EN3 Series"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "200x200/COLPIC, 160x160/COLPIC, 160x160/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";;===== date: 20240520 =====================",
+    "M400 ; wait for buffer to clear",
+    ";Elegoo Neptune 3 Plus",
+    ";initial_filament:PLA",
+    ";curr_bed_type=Cool Plate",
+    "M220 S100 ;Set the feed speed to 100%",
+    "M221 S100 ;Set the flow rate to 100%",
+    "M104 S140",
+    "M190 S35",
+    "G90",
+    "G28 ;home",
+    ";G29 ; run abl mesh",
+    "M420 S1 ; load mesh",
+    "G1 Z10 F300",
+    "G1 X112.5 Y0.5 F6000",
+    "G1 Z0.4 F300",
+    "M109 S210",
+    "G92 E0 ;Reset Extruder",
+    "G1 X212.5 E30 F400 ;Draw the first line",
+    "G1 Z0.6 F120.0 ;Move to side a little",
+    "M73 P3 R9",
+    "G1 X209.5 F3000",
+    "G92 E0 ;Reset Extruder",
+    ";LAYER_COUNT:50",
+    ";LAYER:0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    ";PRINT_END",
+    "G90 ;Absolute positionning",
+    "M83 ; extruder relative mode",
+    "G1 X10 Y260 Z70 E-5 F30000 ; Move print head up",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "19f5bc1a8dafb279ef1ab17e2bfef43fabb549006684463d90e55d1517e8b1bf",
+    "end": "c5c768bcb205cfdfd7403ed384aed76d545a81ff5dee72c89b1639cbe7f737ed"
+   }
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-3_Plus.json#1": {
+   "printer": "Elegoo Neptune 3 Plus 1.0 nozzle",
+   "vendor": "Elegoo",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ELEGOO-3D/ElegooSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.50mm Standard @Elegoo N3Plus 1.0 nozzle",
+    "filament": [
+     "Elegoo PLA @EN3 Series"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "200x200/COLPIC, 160x160/COLPIC, 160x160/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";;===== date: 20240520 =====================",
+    "M400 ; wait for buffer to clear",
+    ";Elegoo Neptune 3 Plus",
+    ";initial_filament:PLA",
+    ";curr_bed_type=Cool Plate",
+    "M220 S100 ;Set the feed speed to 100%",
+    "M221 S100 ;Set the flow rate to 100%",
+    "M104 S140",
+    "M190 S35",
+    "G90",
+    "G28 ;home",
+    ";G29 ; run abl mesh",
+    "M420 S1 ; load mesh",
+    "G1 Z10 F300",
+    "G1 X112.5 Y0.5 F6000",
+    "G1 Z0.4 F300",
+    "M109 S210",
+    "G92 E0 ;Reset Extruder",
+    "G1 X212.5 E30 F400 ;Draw the first line",
+    "G1 Z0.6 F120.0 ;Move to side a little",
+    "M73 P3 R9",
+    "G1 X209.5 F3000",
+    "G92 E0 ;Reset Extruder",
+    ";LAYER_COUNT:40",
+    ";LAYER:0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    ";PRINT_END",
+    "G90 ;Absolute positionning",
+    "M83 ; extruder relative mode",
+    "G1 X10 Y260 Z69.9 E-5 F12000 ; Move print head up",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "19f5bc1a8dafb279ef1ab17e2bfef43fabb549006684463d90e55d1517e8b1bf",
+    "end": "c5c768bcb205cfdfd7403ed384aed76d545a81ff5dee72c89b1639cbe7f737ed"
+   }
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-3_Pro.json#0.2": {
+   "printer": "Elegoo Neptune 3 Pro 0.2 nozzle",
+   "vendor": "Elegoo",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ELEGOO-3D/ElegooSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.10mm Standard @Elegoo N3Pro 0.2 nozzle",
+    "filament": [
+     "Elegoo PLA @0.2 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "200x200/COLPIC, 160x160/COLPIC, 160x160/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";;===== date: 20240520 =====================",
+    "M400 ; wait for buffer to clear",
+    ";Elegoo Neptune 3 Pro",
+    ";initial_filament:PLA",
+    ";curr_bed_type=Cool Plate",
+    "M220 S100 ;Set the feed speed to 100%",
+    "M221 S100 ;Set the flow rate to 100%",
+    "M104 S140",
+    "M190 S35",
+    "G90",
+    "G28 ;home",
+    ";G29 ; run abl mesh",
+    "M420 S1 ; load mesh",
+    "G1 Z10 F300",
+    "G1 X65 Y0.5 F6000",
+    "G1 Z0.4 F300",
+    "M109 S220",
+    "G92 E0 ;Reset Extruder",
+    "G1 X165 E30 F400 ;Draw the first line",
+    "G1 Z0.6 F120.0 ;Move to side a little",
+    "G1 X162 F3000",
+    "G92 E0 ;Reset Extruder",
+    ";LAYER_COUNT:199",
+    ";LAYER:0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    ";PRINT_END",
+    "G90 ;Absolute positionning",
+    "M83 ; extruder relative mode",
+    "G1 X10 Y184 Z69.95 E-5 F12000 ; Move print head up",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "19f5bc1a8dafb279ef1ab17e2bfef43fabb549006684463d90e55d1517e8b1bf",
+    "end": "c5c768bcb205cfdfd7403ed384aed76d545a81ff5dee72c89b1639cbe7f737ed"
+   }
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-3_Pro.json#0.4": {
+   "printer": "Elegoo Neptune-3 Pro",
+   "vendor": "Elegoo",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.16mm OPTIMAL @ELEGOO",
+    "filament": [
+     "Generic PLA @ELEGOO"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,220x124",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M413 S0 ; disable Power Loss Recovery",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M104 S120 ; set temporary nozzle temp to prevent oozing during homing and auto bed leveling",
+    "M140 S60 ; set final bed temp",
+    "G4 S10 ; allow partial nozzle warmup",
+    "G28 ; home all axis",
+    ";G29 ; run abl mesh",
+    "M420 S1 ; load mesh",
+    "G1 Z50 F240",
+    "G1 X2 Y10 F3000",
+    "M104 S210 ; set final nozzle temp",
+    "M190 S60 ; wait for bed temp to stabilize",
+    "M109 S210 ; wait for nozzle temp to stabilize",
+    "G1 Z0.28 F240",
+    "G92 E0",
+    "G1 Y140 E10 F1500 ; prime the nozzle",
+    "G1 X2.3 F5000",
+    "G92 E0",
+    "G1 Y10 E10 F1200 ; prime the nozzle",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y180 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z168 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "abec5e265d4b2157911b89f9b7f3e6d672e2db9302980b9d051b43aa2d5f5db4",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-3_Pro.json#0.6": {
+   "printer": "Elegoo Neptune 3 Pro 0.6 nozzle",
+   "vendor": "Elegoo",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ELEGOO-3D/ElegooSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Standard @Elegoo N3Pro 0.6 nozzle",
+    "filament": [
+     "Elegoo PLA @EN3 Series"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "200x200/COLPIC, 160x160/COLPIC, 160x160/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";;===== date: 20240520 =====================",
+    "M400 ; wait for buffer to clear",
+    ";Elegoo Neptune 3 Pro",
+    ";initial_filament:PLA",
+    ";curr_bed_type=Cool Plate",
+    "M220 S100 ;Set the feed speed to 100%",
+    "M221 S100 ;Set the flow rate to 100%",
+    "M104 S140",
+    "M190 S35",
+    "G90",
+    "G28 ;home",
+    ";G29 ; run abl mesh",
+    "M420 S1 ; load mesh",
+    "G1 Z10 F300",
+    "G1 X65 Y0.5 F6000",
+    "G1 Z0.4 F300",
+    "M109 S210",
+    "G92 E0 ;Reset Extruder",
+    "G1 X165 E30 F400 ;Draw the first line",
+    "G1 Z0.6 F120.0 ;Move to side a little",
+    "M73 P2 R12",
+    "G1 X162 F3000",
+    "G92 E0 ;Reset Extruder",
+    ";LAYER_COUNT:67",
+    ";LAYER:0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    ";PRINT_END",
+    "G90 ;Absolute positionning",
+    "M83 ; extruder relative mode",
+    "G1 X10 Y184 Z70.1 E-5 F12000 ; Move print head up",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "19f5bc1a8dafb279ef1ab17e2bfef43fabb549006684463d90e55d1517e8b1bf",
+    "end": "c5c768bcb205cfdfd7403ed384aed76d545a81ff5dee72c89b1639cbe7f737ed"
+   }
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-3_Pro.json#0.8": {
+   "printer": "Elegoo Neptune 3 Pro 0.8 nozzle",
+   "vendor": "Elegoo",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ELEGOO-3D/ElegooSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm Standard @Elegoo N3Pro 0.8 nozzle",
+    "filament": [
+     "Elegoo PLA @EN3 Series"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "200x200/COLPIC, 160x160/COLPIC, 160x160/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";;===== date: 20240520 =====================",
+    "M400 ; wait for buffer to clear",
+    ";Elegoo Neptune 3 Pro",
+    ";initial_filament:PLA",
+    ";curr_bed_type=Cool Plate",
+    "M220 S100 ;Set the feed speed to 100%",
+    "M221 S100 ;Set the flow rate to 100%",
+    "M104 S140",
+    "M190 S35",
+    "G90",
+    "G28 ;home",
+    ";G29 ; run abl mesh",
+    "M420 S1 ; load mesh",
+    "G1 Z10 F300",
+    "G1 X65 Y0.5 F6000",
+    "G1 Z0.4 F300",
+    "M109 S210",
+    "G92 E0 ;Reset Extruder",
+    "G1 X165 E30 F400 ;Draw the first line",
+    "G1 Z0.6 F120.0 ;Move to side a little",
+    "M73 P3 R9",
+    "G1 X162 F3000",
+    "G92 E0 ;Reset Extruder",
+    ";LAYER_COUNT:50",
+    ";LAYER:0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    ";PRINT_END",
+    "G90 ;Absolute positionning",
+    "M83 ; extruder relative mode",
+    "G1 X10 Y184 Z70 E-5 F30000 ; Move print head up",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "19f5bc1a8dafb279ef1ab17e2bfef43fabb549006684463d90e55d1517e8b1bf",
+    "end": "c5c768bcb205cfdfd7403ed384aed76d545a81ff5dee72c89b1639cbe7f737ed"
+   }
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-3_Pro.json#1": {
+   "printer": "Elegoo Neptune 3 Pro 1.0 nozzle",
+   "vendor": "Elegoo",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ELEGOO-3D/ElegooSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.50mm Standard @Elegoo N3Pro 1.0 nozzle",
+    "filament": [
+     "Elegoo PLA @EN3 Series"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "200x200/COLPIC, 160x160/COLPIC, 160x160/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";;===== date: 20240520 =====================",
+    "M400 ; wait for buffer to clear",
+    ";Elegoo Neptune 3 Pro",
+    ";initial_filament:PLA",
+    ";curr_bed_type=Cool Plate",
+    "M220 S100 ;Set the feed speed to 100%",
+    "M221 S100 ;Set the flow rate to 100%",
+    "M104 S140",
+    "M190 S35",
+    "G90",
+    "G28 ;home",
+    ";G29 ; run abl mesh",
+    "M420 S1 ; load mesh",
+    "G1 Z10 F300",
+    "G1 X65 Y0.5 F6000",
+    "G1 Z0.4 F300",
+    "M109 S210",
+    "G92 E0 ;Reset Extruder",
+    "G1 X165 E30 F400 ;Draw the first line",
+    "G1 Z0.6 F120.0 ;Move to side a little",
+    "M73 P3 R9",
+    "G1 X162 F3000",
+    "G92 E0 ;Reset Extruder",
+    ";LAYER_COUNT:40",
+    ";LAYER:0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    ";PRINT_END",
+    "G90 ;Absolute positionning",
+    "M83 ; extruder relative mode",
+    "G1 X10 Y184 Z69.9 E-5 F12000 ; Move print head up",
+    "M106 S0 ;Turn-off fan",
+    "M104 S0 ;Turn-off hotend",
+    "M140 S0 ;Turn-off bed",
+    "M84 X Y E ;Disable all steppers but Z",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "19f5bc1a8dafb279ef1ab17e2bfef43fabb549006684463d90e55d1517e8b1bf",
+    "end": "c5c768bcb205cfdfd7403ed384aed76d545a81ff5dee72c89b1639cbe7f737ed"
+   }
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-X.json#0.4": {
+   "printer": "Elegoo Neptune-X",
+   "vendor": "Elegoo",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.16mm OPTIMAL @ELEGOO",
+    "filament": [
+     "Generic PLA @ELEGOO"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "16x16,220x124",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "M413 S0 ; disable Power Loss Recovery",
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M104 S120 ; set temporary nozzle temp to prevent oozing during homing and auto bed leveling",
+    "M140 S60 ; set final bed temp",
+    "G4 S10 ; allow partial nozzle warmup",
+    "G28 ; home all axis",
+    "G1 Z50 F240",
+    "G1 X2 Y10 F3000",
+    "M104 S210 ; set final nozzle temp",
+    "M190 S60 ; wait for bed temp to stabilize",
+    "M109 S210 ; wait for nozzle temp to stabilize",
+    "G1 Z0.28 F240",
+    "G92 E0",
+    "G1 Y140 E10 F1500 ; prime the nozzle",
+    "G1 X2.3 F5000",
+    "G92 E0",
+    "G1 Y10 E10 F1200 ; prime the nozzle",
+    "G92 E0",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y176 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "G1 Z180 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors"
+   ],
+   "pack_templates_sha256": {
+    "start": "80cdc146c6e99a59048753c683a1aa641cbe51d38d7d0fb39f49e84efb86b1f0",
+    "end": "df2cac2091bd66121104ec8759a0edce77102b00cba3197f2e3def65cfdc5629"
+   }
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-X.json#0.6": {
+   "printer": "Elegoo Neptune X 0.6 nozzle",
+   "vendor": "Elegoo",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ELEGOO-3D/ElegooSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Standard @Elegoo Neptune 0.6 nozzle",
+    "filament": [
+     "Elegoo PLA @EN2 Series"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "320x320/PNG, 160x160/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";;===== date: 20250227 =====================",
+    ";M413 S0 ; disable Power Loss Recovery",
+    ";Elegoo Neptune X",
+    ";initial_filament:PLA",
+    ";curr_bed_type=Cool Plate",
+    "M220 S100 ;Set the feed speed to 100%",
+    "M221 S100 ;Set the flow rate to 100%",
+    "M104 S140",
+    "M190 S35",
+    "G90",
+    "G28 ; home all axis",
+    ";G29 ; run abl mesh",
+    "M420 S1 ; load mesh",
+    ";",
+    "G1 Z10 F300",
+    "G1 X67.5 Y0.5 F6000",
+    "G1 Z0.4 F300",
+    "M109 S210",
+    "G92 E0 ;Reset Extruder",
+    "G1 X167.5 E30 F400 ;Draw the first line",
+    "G1 Z0.6 F120.0 ;Move to side a little",
+    "M73 P2 R12",
+    "G1 X164.5 F3000",
+    "G92 E0 ;Reset Extruder",
+    ";LAYER_COUNT:67",
+    ";LAYER:0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G1 Z22.1 F600 ; Move print head up",
+    "G1 X5 Y188 F12000 ; present print",
+    "G1 Z90.1 F600 ; Move print head further up",
+    "G1 Z180 F600 ; Move print head further up",
+    "M73 P98 R0",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "94cb6667cd784e5ca33604d597c0b6f5cf7397deadeadc07c53b84fdf21c5c5e",
+    "end": "607bd5a1f0b837db59c4423470bb8e42472665f1c71c65d44ca1e149501e660f"
+   }
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-X.json#0.8": {
+   "printer": "Elegoo Neptune X 0.8 nozzle",
+   "vendor": "Elegoo",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/ELEGOO-3D/ElegooSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm Standard @Elegoo Neptune 0.8 nozzle",
+    "filament": [
+     "Elegoo PLA @EN2 Series"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "320x320/PNG, 160x160/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "no converted copy"
+   },
+   "start": [
+    ";;===== date: 20250227 =====================",
+    ";M413 S0 ; disable Power Loss Recovery",
+    ";Elegoo Neptune X",
+    ";initial_filament:PLA",
+    ";curr_bed_type=Cool Plate",
+    "M220 S100 ;Set the feed speed to 100%",
+    "M221 S100 ;Set the flow rate to 100%",
+    "M104 S140",
+    "M190 S35",
+    "G90",
+    "G28 ; home all axis",
+    ";G29 ; run abl mesh",
+    "M420 S1 ; load mesh",
+    ";",
+    "G1 Z10 F300",
+    "G1 X67.5 Y0.5 F6000",
+    "M73 P0 R9",
+    "G1 Z0.4 F300",
+    "M109 S210",
+    "G92 E0 ;Reset Extruder",
+    "G1 X167.5 E30 F400 ;Draw the first line",
+    "G1 Z0.6 F120.0 ;Move to side a little",
+    "M73 P3 R9",
+    "G1 X164.5 F3000",
+    "G92 E0 ;Reset Extruder",
+    ";LAYER_COUNT:50",
+    ";LAYER:0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "G1 Z22 F600 ; Move print head up",
+    "G1 X5 Y188 F30000 ; present print",
+    "G1 Z90 F600 ; Move print head further up",
+    "G1 Z180 F600 ; Move print head further up",
+    "M73 P98 R0",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "94cb6667cd784e5ca33604d597c0b6f5cf7397deadeadc07c53b84fdf21c5c5e",
+    "end": "607bd5a1f0b837db59c4423470bb8e42472665f1c71c65d44ca1e149501e660f"
+   }
+  }
+ }
+}

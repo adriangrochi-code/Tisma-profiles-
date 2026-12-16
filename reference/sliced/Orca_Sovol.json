@@ -1,0 +1,1902 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_Sovol/models/Sovol_SV01.json#0.4": {
+   "printer": "Sovol SV01 0.4 nozzle",
+   "vendor": "Orca_Sovol",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Sovol SV01",
+    "filament": [
+     "Generic PLA @System"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M140 S35 ; set final bed temp",
+    "M104 S150 ; set temporary nozzle temp to prevent oozing during homing",
+    "G4 S10 ; allow partial nozzle warmup",
+    "G28 ; home all axis",
+    "G1 Z50 F240",
+    "G1 X2 Y10 F3000",
+    "M73 P1 R26",
+    "M104 S220 ; set final nozzle temp",
+    "M190 S35 ; wait for bed temp to stabilize",
+    "M109 S220 ; wait for nozzle temp to stabilize",
+    "G1 Z0.28 F240",
+    "G92 E0",
+    "G1 Y140 E10 F1500 ; prime the nozzle",
+    "M73 P2 R26",
+    "G1 X2.3 F5000",
+    "G92 E0",
+    "G1 Y10 E10 F1200 ; prime the nozzle",
+    "G92 E0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y192 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "M73 P99 R0",
+    "G1 Z180 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "24c25a8c378b89941d1fdbeb144e4b7af47b6377fbe586132c862ff3769b7122",
+    "end": "e04bf5a21ac3fcd1ce7b02aa8b59ff92c309aa72df8754cb8eb397f3d817c4fb"
+   }
+  },
+  "vendors/Orca_Sovol/models/Sovol_SV02.json#0.4": {
+   "printer": "Sovol SV02 0.4 nozzle",
+   "vendor": "Orca_Sovol",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Sovol SV02",
+    "filament": [
+     "Generic PLA @System"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "no converted copy"
+   },
+   "start": [
+    "G90 ; use absolute coordinates",
+    "M83 ; extruder relative mode",
+    "M104 S220 ; set extruder temp",
+    "M140 S35 ; set bed temp",
+    "M190 S35 ; wait for bed temp",
+    "M109 S220 ; wait for extruder temp",
+    "G28 ; home all",
+    "G1 Z2 F240",
+    "G1 X2 Y10 F3000",
+    "G1 Z0.28 F240",
+    "G92 E0",
+    "G1 Y190 E15 F1500 ; intro line",
+    "G1 X2.3 F5000",
+    "G92 E0",
+    "G1 Y10 E15 F1200 ; intro line",
+    "G92 E0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G1 Z22.04 F600 ; Move print head up",
+    "G1 X5 Y192 F9000 ; present print",
+    "G1 Z90.04 F600 ; Move print head further up",
+    "M73 P99 R0",
+    "G1 Z180 F600 ; Move print head further up",
+    "M140 S0 ; turn off heatbed",
+    "M104 S0 ; turn off temperature",
+    "M107 ; turn off fan",
+    "M84 X Y E ; disable motors",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "c97a53f927953bdf8e983f9f9e8feae20376a20da1a78d319f1bf81b5aeb9436",
+    "end": "e04bf5a21ac3fcd1ce7b02aa8b59ff92c309aa72df8754cb8eb397f3d817c4fb"
+   }
+  },
+  "vendors/Orca_Sovol/models/Sovol_SV06_ACE.json#0.2": {
+   "printer": "Sovol SV06 ACE 0.2 nozzle",
+   "vendor": "Orca_Sovol",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.12mm Standard @Sovol SV06 ACE 0.2 nozzle",
+    "filament": [
+     "Generic PLA @Sovol SV06 ACE"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "96x96/PNG, 160x160/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "M140 S35 ;set bed temp",
+    "M190 S35 ;wait for bed temp",
+    "START_PRINT",
+    "G90",
+    "G1 X0 F6000",
+    "G1 Y20",
+    "G1 Z0.200 F600",
+    "G1 Y-4 F6000",
+    "M400",
+    "M104 S235 ;set extruder temp",
+    "M109 S235;wait for extruder temp",
+    "G91",
+    "M83",
+    "G1 E-0.100 Z5 F600",
+    "G1 X73.3333 F6000",
+    "G1 Z-4.800 F600",
+    "G1 X36.6667 E8.8 F3000",
+    "G1 X36.6667 E5.86667 F3000",
+    "G1 Y1 E0.16 F3000",
+    "G1 X-36.6667 E5.86667 F3000",
+    "G1 X-36.6667 E8.8 F3000",
+    "G1 Y1 E0.24 F3000",
+    "G1 X36.6667 E8.8 F3000",
+    "G1 X36.6667 E5.86667 F3000",
+    "G1 E-0.200 Z1 F600",
+    "M400",
+    "",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "6711981105b93d379d6e90191e31d15543de81b2715a5c8c09443d4341acea2e",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/Orca_Sovol/models/Sovol_SV06_ACE.json#0.4": {
+   "printer": "Sovol SV06 ACE 0.4 nozzle",
+   "vendor": "Orca_Sovol",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Sovol SV06 ACE",
+    "filament": [
+     "Generic PLA @Sovol SV06 ACE"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "96x96/PNG, 160x160/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "M140 S35 ;set bed temp",
+    "M190 S35 ;wait for bed temp",
+    "START_PRINT",
+    "G90",
+    "G1 X0 F6000",
+    "G1 Y20",
+    "G1 Z0.400 F600",
+    "G1 Y-4 F6000",
+    "M400",
+    "M104 S235 ;set extruder temp",
+    "M109 S235;wait for extruder temp",
+    "G91",
+    "M83",
+    "G1 E-0.200 Z5 F600",
+    "G1 X73.3333 F6000",
+    "G1 Z-4.800 F600",
+    "G1 X36.6667 E8.8 F3000",
+    "G1 X36.6667 E5.86667 F3000",
+    "G1 Y1 E0.16 F3000",
+    "G1 X-36.6667 E5.86667 F3000",
+    "G1 X-36.6667 E8.8 F3000",
+    "G1 Y1 E0.24 F3000",
+    "G1 X36.6667 E8.8 F3000",
+    "G1 X36.6667 E5.86667 F3000",
+    "G1 E-0.200 Z1 F600",
+    "M400",
+    "",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "b0b04f67988b50a53c21ccb9cbde46fd74234c37dc9a5681751cf23bcfdc9a67",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/Orca_Sovol/models/Sovol_SV06_ACE.json#0.6": {
+   "printer": "Sovol SV06 ACE 0.6 nozzle",
+   "vendor": "Orca_Sovol",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Standard @Sovol SV06 ACE 0.6 nozzle",
+    "filament": [
+     "Generic PLA @Sovol SV06 ACE"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "96x96/PNG, 160x160/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "M140 S35 ;set bed temp",
+    "M190 S35 ;wait for bed temp",
+    "START_PRINT",
+    "G90",
+    "G1 X0 F6000",
+    "G1 Y20",
+    "G1 Z0.600 F600",
+    "G1 Y-4 F6000",
+    "M400",
+    "M104 S235 ;set extruder temp",
+    "M109 S235;wait for extruder temp",
+    "G91",
+    "M83",
+    "G1 E-0.300 Z5 F600",
+    "G1 X73.3333 F6000",
+    "G1 Z-4.800 F600",
+    "G1 X36.6667 E8.8 F3000",
+    "G1 X36.6667 E5.86667 F3000",
+    "G1 Y1 E0.16 F3000",
+    "G1 X-36.6667 E5.86667 F3000",
+    "G1 X-36.6667 E8.8 F3000",
+    "G1 Y1 E0.24 F3000",
+    "M73 P1 R7",
+    "G1 X36.6667 E8.8 F3000",
+    "G1 X36.6667 E5.86667 F3000",
+    "G1 E-0.200 Z1 F600",
+    "M400",
+    "",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "dee9a27a5f2d431c376a48fc852d06003a1c2e3be91dcf3dd9be88fe3f81569a",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/Orca_Sovol/models/Sovol_SV06_ACE.json#0.8": {
+   "printer": "Sovol SV06 ACE 0.8 nozzle",
+   "vendor": "Orca_Sovol",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm Standard @Sovol SV06 ACE 0.8 nozzle",
+    "filament": [
+     "Generic PLA @Sovol SV06 ACE"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "96x96/PNG, 160x160/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "M140 S35 ;set bed temp",
+    "M190 S35 ;wait for bed temp",
+    "START_PRINT",
+    "G90",
+    "G1 X0 F6000",
+    "G1 Y20",
+    "G1 Z0.800 F600",
+    "G1 Y-4 F6000",
+    "M400",
+    "M104 S235 ;set extruder temp",
+    "M109 S235;wait for extruder temp",
+    "G91",
+    "M83",
+    "G1 E-0.300 Z5 F600",
+    "G1 X73.3333 F6000",
+    "G1 Z-4.800 F600",
+    "G1 X36.6667 E8.8 F3000",
+    "G1 X36.6667 E5.86667 F3000",
+    "G1 Y1 E0.16 F3000",
+    "M73 P1 R5",
+    "G1 X-36.6667 E5.86667 F3000",
+    "G1 X-36.6667 E8.8 F3000",
+    "G1 Y1 E0.24 F3000",
+    "G1 X36.6667 E8.8 F3000",
+    "G1 X36.6667 E5.86667 F3000",
+    "G1 E-0.200 Z1 F600",
+    "M400",
+    "",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "8ace5dd48fe1a541317ce912ced904b1bead40487d97d9d32ffd2230d6d4d960",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/Orca_Sovol/models/Sovol_SV06_Plus_ACE.json#0.4": {
+   "printer": "Sovol SV06 Plus ACE 0.4 nozzle",
+   "vendor": "Orca_Sovol",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Sovol SV06 Plus ACE",
+    "filament": [
+     "Generic PLA @Sovol SV06 Plus ACE"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "96x96/PNG, 160x160/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "M140 S35 ;set bed temp",
+    "M190 S35 ;wait for bed temp",
+    "START_PRINT",
+    "G28",
+    "G90",
+    "G1 X0 F6000",
+    "G1 Y-4",
+    "G1 Z0.200 F600",
+    "M400",
+    "M104 S235 ;set extruder temp",
+    "M109 S235;wait for extruder temp",
+    "G91",
+    "M83",
+    "G1 E-0.200 Z5 F600",
+    "G1 X100 F6000",
+    "G1 Z-5 F600",
+    "G1 X50 E12 F3000",
+    "M73 P0 R11",
+    "G1 X50 E8 F3000",
+    "G1 Y1 E0.16 F3000",
+    "G1 X-50 E8 F3000",
+    "G1 X-50 E12 F3000",
+    "G1 Y1 E0.24 F3000",
+    "G1 X50 E12 F3000",
+    "G1 X50 E8 F3000",
+    "G1 E-0.200 Z1 F600",
+    "M73 P1 R11",
+    "M400",
+    "",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "96b74b98402d874af82421d23f06316194e4e6709542ef054977ab54bb83004f",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/Orca_Sovol/models/Sovol_SV07.json#0.4": {
+   "printer": "Sovol SV07 0.4 nozzle",
+   "vendor": "Orca_Sovol",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Sovol SV07",
+    "filament": [
+     "Generic PLA @Sovol SV07"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "G28",
+    "G90",
+    "G1 X0 F9000",
+    "G1 Y20 F9000",
+    "G1 Z0.300 F600",
+    "G1 Y0 F9000",
+    "G91",
+    "M83",
+    "M140 S35 ;set bed temp",
+    "M104 S235 ;set extruder temp",
+    "M190 S35 ;wait for bed temp",
+    "M109 S235;wait for extruder temp",
+    "G1 E25 F480",
+    "G4 P1000",
+    "G1 E-0.200 Z5 F600",
+    "G1 X55.000 Y0.000 F6000",
+    "G1 Z-4.800 F600",
+    "G1 X55.000 E13.2 F3000",
+    "G1 X55.000 E8.8 F3000",
+    "M73 P0 R11",
+    "G1 Y1 E0.16 F3000",
+    "M73 P1 R11",
+    "G1 X-55.000 E8.8 F3000",
+    "G1 X-55.000 E13.2 F3000",
+    "G1 Y1 E0.24 F3000",
+    "G1 X55.000 E13.2 F3000",
+    "G1 X55.000 E8.8 F3000",
+    "G1 E-0.200 Z1 F600",
+    "M400",
+    "",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "ccac16f05c590cf9a30294057480c3b2d0f25f47ae728cb0293d4a2d1bbff348",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/Orca_Sovol/models/Sovol_SV07_Plus.json#0.4": {
+   "printer": "Sovol SV07 Plus 0.4 nozzle",
+   "vendor": "Orca_Sovol",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Sovol SV07 Plus",
+    "filament": [
+     "Generic PLA @System"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "48x48/PNG,300x300/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M190 S35 ; Setting bed temprature",
+    "M109 S220 ; Setting hot-end temprature",
+    "START_PRINT ; Running macro from klipper",
+    "G90",
+    "G21",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; Filament gcode"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "4a278a6124fb669bf58cb0bfbac4c5af2d89a60ed181ccab62ce9ea3a397fe4e",
+    "end": "4cab01e7c7985c20f287871b3d18c5ba3515a05bd8a5468386f7e1ab6aa80ac3"
+   }
+  },
+  "vendors/Orca_Sovol/models/Sovol_SV08.json#0.2": {
+   "printer": "Sovol SV08 0.2 nozzle",
+   "vendor": "Orca_Sovol",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.10mm Standard @Sovol SV08 0.2 nozzle",
+    "filament": [
+     "Generic PLA @Sovol SV08 0.2 nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "300x300/PNG, 400x300/PNG, 32x32/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "G28",
+    "G90",
+    "G1 X0 F9000",
+    "G1 Y20",
+    "G1 Z0.600 F600",
+    "G1 Y0 F9000",
+    "START_PRINT",
+    "G90",
+    "G1 X0 F9000",
+    "G1 Y20",
+    "G1 Z0.600 F600",
+    "G1 Y0 F9000",
+    "M400",
+    "G91",
+    "M83",
+    "M140 S35 ;set bed temp",
+    "M104 S235 ;set extruder temp",
+    "M190 S35 ;wait for bed temp",
+    "M109 S235;wait for extruder temp",
+    "G1 E25 F300",
+    "G4 P1000",
+    "G1 E-0.200 Z5 F600",
+    "G1 X88.000 F9000",
+    "M73 P0 R21",
+    "G1 Z-5.000 F600",
+    "G1 X87.000 E20.88 F1800",
+    "G1 X87.000 E13.92 F1800",
+    "G1 Y1 E0.16 F1800",
+    "M73 P1 R21",
+    "G1 X-87.000 E13.92 F1800",
+    "G1 X-87.000 E20.88 F1800",
+    "G1 Y1 E0.24 F1800",
+    "G1 X87.000 E20.88 F1800",
+    "G1 X87.000 E13.92 F1800",
+    "G1 E-0.200 Z1 F600",
+    "M400",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "78f920b36c10ed48cabbb8401b23346f2edb49620858e8b7bf01f461e8f4eeca",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/Orca_Sovol/models/Sovol_SV08.json#0.4": {
+   "printer": "Sovol SV08 0.4 nozzle",
+   "vendor": "Orca_Sovol",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Sovol SV08",
+    "filament": [
+     "Generic PLA @Sovol SV08"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "300x300/PNG, 400x300/PNG, 32x32/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "G28",
+    "G90",
+    "G1 X0 F9000",
+    "G1 Y20",
+    "G1 Z0.600 F600",
+    "G1 Y0 F9000",
+    "START_PRINT",
+    "G90",
+    "G1 X0 F9000",
+    "G1 Y20",
+    "G1 Z0.600 F600",
+    "G1 Y0 F9000",
+    "M400",
+    "G91",
+    "M83",
+    "M140 S35 ;set bed temp",
+    "M104 S235 ;set extruder temp",
+    "M190 S35 ;wait for bed temp",
+    "M109 S235;wait for extruder temp",
+    "G1 E25 F300",
+    "G4 P1000",
+    "G1 E-0.200 Z5 F600",
+    "G1 X88.000 F9000",
+    "M73 P1 R10",
+    "G1 Z-5.000 F600",
+    "G1 X87.000 E20.88 F1800",
+    "G1 X87.000 E13.92 F1800",
+    "G1 Y1 E0.16 F1800",
+    "M73 P2 R10",
+    "G1 X-87.000 E13.92 F1800",
+    "G1 X-87.000 E20.88 F1800",
+    "G1 Y1 E0.24 F1800",
+    "M73 P3 R9",
+    "G1 X87.000 E20.88 F1800",
+    "G1 X87.000 E13.92 F1800",
+    "G1 E-0.200 Z1 F600",
+    "M73 P4 R9",
+    "M400",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "78f920b36c10ed48cabbb8401b23346f2edb49620858e8b7bf01f461e8f4eeca",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/Orca_Sovol/models/Sovol_SV08.json#0.6": {
+   "printer": "Sovol SV08 0.6 nozzle",
+   "vendor": "Orca_Sovol",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Standard @Sovol SV08 0.6 nozzle",
+    "filament": [
+     "Generic PLA @Sovol SV08"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "300x300/PNG, 400x300/PNG, 32x32/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "G28",
+    "G90",
+    "G1 X0 F9000",
+    "G1 Y20",
+    "G1 Z0.600 F600",
+    "G1 Y0 F9000",
+    "START_PRINT",
+    "G90",
+    "G1 X0 F9000",
+    "G1 Y20",
+    "G1 Z0.600 F600",
+    "G1 Y0 F9000",
+    "M400",
+    "G91",
+    "M83",
+    "M140 S35 ;set bed temp",
+    "M104 S235 ;set extruder temp",
+    "M190 S35 ;wait for bed temp",
+    "M109 S235;wait for extruder temp",
+    "G1 E25 F300",
+    "G4 P1000",
+    "G1 E-0.200 Z5 F600",
+    "G1 X88.000 F9000",
+    "M73 P1 R7",
+    "G1 Z-5.000 F600",
+    "G1 X87.000 E20.88 F1800",
+    "G1 X87.000 E13.92 F1800",
+    "M73 P2 R7",
+    "G1 Y1 E0.16 F1800",
+    "M73 P3 R7",
+    "G1 X-87.000 E13.92 F1800",
+    "G1 X-87.000 E20.88 F1800",
+    "G1 Y1 E0.24 F1800",
+    "M73 P4 R6",
+    "G1 X87.000 E20.88 F1800",
+    "G1 X87.000 E13.92 F1800",
+    "M73 P5 R6",
+    "G1 E-0.200 Z1 F600",
+    "M400",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "78f920b36c10ed48cabbb8401b23346f2edb49620858e8b7bf01f461e8f4eeca",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/Orca_Sovol/models/Sovol_SV08.json#0.8": {
+   "printer": "Sovol SV08 0.8 nozzle",
+   "vendor": "Orca_Sovol",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [
+    "0.20mm Standard @Sovol SV08 0.8 nozzle / Generic PLA @Sovol SV08: not in the index of Sovol"
+   ],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm Standard @Sovol SV08 0.8 nozzle",
+    "filament": [
+     "Generic PLA @Sovol SV08"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "300x300/PNG, 400x300/PNG, 32x32/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "G28",
+    "G90",
+    "G1 X0 F9000",
+    "G1 Y20",
+    "G1 Z0.600 F600",
+    "G1 Y0 F9000",
+    "START_PRINT",
+    "G90",
+    "G1 X0 F9000",
+    "G1 Y20",
+    "G1 Z0.600 F600",
+    "G1 Y0 F9000",
+    "M400",
+    "G91",
+    "M83",
+    "M140 S35 ;set bed temp",
+    "M104 S235 ;set extruder temp",
+    "M190 S35 ;wait for bed temp",
+    "M109 S235;wait for extruder temp",
+    "G1 E25 F300",
+    "G4 P1000",
+    "G1 E-0.200 Z5 F600",
+    "G1 X88.000 F9000",
+    "M73 P2 R5",
+    "G1 Z-5.000 F600",
+    "G1 X87.000 E20.88 F1800",
+    "G1 X87.000 E13.92 F1800",
+    "M73 P3 R5",
+    "G1 Y1 E0.16 F1800",
+    "M73 P4 R5",
+    "G1 X-87.000 E13.92 F1800",
+    "G1 X-87.000 E20.88 F1800",
+    "G1 Y1 E0.24 F1800",
+    "M73 P5 R5",
+    "G1 X87.000 E20.88 F1800",
+    "G1 X87.000 E13.92 F1800",
+    "M73 P6 R5",
+    "G1 E-0.200 Z1 F600",
+    "M73 P7 R5",
+    "M400",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "78f920b36c10ed48cabbb8401b23346f2edb49620858e8b7bf01f461e8f4eeca",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/Orca_Sovol/models/Sovol_SV08_MAX.json#0.4": {
+   "printer": "Sovol SV08 MAX 0.4 nozzle",
+   "vendor": "Orca_Sovol",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Sovol SV08 MAX 0.4 nozzle",
+    "filament": [
+     "Generic PLA @Sovol SV08 MAX"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "32x32/PNG, 64x64/PNG, 160x160/PNG, 256x256/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G28",
+    "M140 S35 ;set bed temp",
+    "M190 S35 ;wait for bed temp",
+    "START_PRINT",
+    "G90",
+    "G1 X0 Y0 F12000",
+    "G1 Z0.300 F600",
+    "M104 S250 ;set extruder temp",
+    "M109 S250;wait for extruder temp",
+    "",
+    "G90",
+    "M83",
+    "G1 E-0.100 F600",
+    "G1 X235.754 Y238.754 F12000",
+    "G1 Z0.3 F600 ;Move to start position",
+    "G1 E0.100 F600",
+    "G1 Y268.754 E7.2  F2262.48",
+    "G1 Y298.754 E4.8  F2262.48",
+    "G1 E-0.100 F600",
+    "G1 Z1 F600",
+    "G1 X236.754 Y238.754 F12000",
+    "G1 Z0.3 F600 ;Move to start position",
+    "G1 E0.100 F600",
+    "G1 Y268.754 E7.2  F2262.48",
+    "G1 Y298.754 E4.8  F2262.48",
+    "G1 E-0.100 F600",
+    "",
+    "SET_PRINT_STATS_INFO TOTAL_LAYER=100",
+    "",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.036; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "9236ff518c8cd6ae00746cb8598c1bb9e39f11bceef4d9a967237f52a7794bdb",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/Orca_Sovol/models/Sovol_SV08_MAX.json#0.6": {
+   "printer": "Sovol SV08 MAX 0.6 nozzle",
+   "vendor": "Orca_Sovol",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Standard @Sovol SV08 MAX 0.6 nozzle",
+    "filament": [
+     "Generic PLA @Sovol SV08 MAX"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "32x32/PNG, 64x64/PNG, 160x160/PNG, 256x256/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G28",
+    "M140 S35 ;set bed temp",
+    "M190 S35 ;wait for bed temp",
+    "START_PRINT",
+    "G90",
+    "G1 X0 Y0 F12000",
+    "G1 Z0.300 F600",
+    "M104 S250 ;set extruder temp",
+    "M109 S250;wait for extruder temp",
+    "",
+    "G90",
+    "M83",
+    "G1 E-0.100 F600",
+    "G1 X235.664 Y238.664 F12000",
+    "G1 Z0.3 F600 ;Move to start position",
+    "G1 E0.100 F600",
+    "G1 Y268.664 E7.2  F3150",
+    "G1 Y298.664 E4.8  F3150",
+    "G1 E-0.100 F600",
+    "G1 Z1 F600",
+    "G1 X236.664 Y238.664 F12000",
+    "G1 Z0.3 F600 ;Move to start position",
+    "G1 E0.100 F600",
+    "G1 Y268.664 E7.2  F3150",
+    "G1 Y298.664 E4.8  F3150",
+    "G1 E-0.100 F600",
+    "",
+    "SET_PRINT_STATS_INFO TOTAL_LAYER=67",
+    "",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.036; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "9236ff518c8cd6ae00746cb8598c1bb9e39f11bceef4d9a967237f52a7794bdb",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/Orca_Sovol/models/Sovol_SV08_MAX.json#0.8": {
+   "printer": "Sovol SV08 MAX 0.8 nozzle",
+   "vendor": "Orca_Sovol",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm Standard @Sovol SV08 MAX 0.8 nozzle",
+    "filament": [
+     "Generic PLA @Sovol SV08 MAX"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "32x32/PNG, 64x64/PNG, 160x160/PNG, 256x256/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "G28",
+    "M140 S35 ;set bed temp",
+    "M190 S35 ;wait for bed temp",
+    "START_PRINT",
+    "G90",
+    "G1 X0 Y0 F12000",
+    "G1 Z0.300 F600",
+    "M104 S250 ;set extruder temp",
+    "M109 S250;wait for extruder temp",
+    "",
+    "G90",
+    "M83",
+    "G1 E-0.100 F600",
+    "G1 X235.486 Y238.486 F12000",
+    "G1 Z0.3 F600 ;Move to start position",
+    "G1 E0.100 F600",
+    "G1 Y268.486 E7.2  F3150",
+    "G1 Y298.486 E4.8  F3150",
+    "G1 E-0.100 F600",
+    "G1 Z1 F600",
+    "G1 X236.486 Y238.486 F12000",
+    "G1 Z0.3 F600 ;Move to start position",
+    "G1 E0.100 F600",
+    "G1 Y268.486 E7.2  F3150",
+    "G1 Y298.486 E4.8  F3150",
+    "M73 P1 R5",
+    "G1 E-0.100 F600",
+    "",
+    "SET_PRINT_STATS_INFO TOTAL_LAYER=50",
+    "",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; Filament gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.036; Override pressure advance value",
+    "M106 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "9236ff518c8cd6ae00746cb8598c1bb9e39f11bceef4d9a967237f52a7794bdb",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/Orca_Sovol/models/Sovol_Zero.json#0.2": {
+   "printer": "Sovol Zero 0.2 nozzle",
+   "vendor": "Orca_Sovol",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.10mm Standard @Sovol Zero 0.2 nozzle",
+    "filament": [
+     "Generic PLA @Sovol Zero"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "300x300/PNG, 32x32/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "M140 S55 ;set bed temp",
+    "M190 S55 ;wait for bed temp",
+    "G28",
+    "START_PRINT",
+    "G28",
+    "G90",
+    "G1 X0 Y0 F12000",
+    "G1 Z0.300 F600",
+    "M104 S230 ;set extruder temp",
+    "M109 S230;wait for extruder temp",
+    "",
+    "G90",
+    "M83",
+    "G1 E-0.5 F600",
+    "G1 X70.0629 Y58.9258 F12000",
+    "G0 Z0.3 F600 ;Move to start position",
+    "G1 E0.200 F600",
+    "",
+    "G0 X76.2 E2.45485 F416.934",
+    "G0 X88.4742 E2.45485F694.889",
+    "",
+    "G1 E-0.300 F600",
+    "G0 Z1 F600",
+    "G1 X70.0629 Y59.9258 F12000",
+    "G0 Z0.3 F600 ;Move to start position",
+    "G1 E0.200 F600",
+    "",
+    "G0 X76.2 E2.45485 F416.934",
+    "G0 X88.4742 E2.45485F694.889",
+    "",
+    "G1 E-0.300 F600",
+    "G0 Z5 F600",
+    "M400",
+    "",
+    "SET_PRINT_STATS_INFO TOTAL_LAYER=200",
+    "",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "16e97f6bc4e9790e90bf0b159156c4155b33608becefe61d73d047ae0b3a5c6e",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/Orca_Sovol/models/Sovol_Zero.json#0.2HS": {
+   "printer": "Sovol Zero 0.2 Hardened Steel nozzle",
+   "vendor": "Orca_Sovol",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.10mm Standard @Sovol Zero 0.2 nozzle",
+    "filament": [
+     "Generic PLA @Sovol Zero Hardened Steel nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "300x300/PNG, 32x32/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "M140 S55 ;set bed temp",
+    "M190 S55 ;wait for bed temp",
+    "G28",
+    "START_PRINT",
+    "G28",
+    "G90",
+    "G1 X0 Y0 F12000",
+    "G1 Z0.300 F600",
+    "M104 S245 ;set extruder temp",
+    "M109 S245;wait for extruder temp",
+    "",
+    "G90",
+    "M83",
+    "G1 E-0.5 F600",
+    "G1 X70.0629 Y58.9258 F12000",
+    "G0 Z0.3 F600 ;Move to start position",
+    "G1 E0.200 F600",
+    "",
+    "G0 X76.2 E2.45485 F416.934",
+    "G0 X88.4742 E2.45485F694.889",
+    "",
+    "G1 E-0.300 F600",
+    "G0 Z1 F600",
+    "G1 X70.0629 Y59.9258 F12000",
+    "G0 Z0.3 F600 ;Move to start position",
+    "G1 E0.200 F600",
+    "",
+    "G0 X76.2 E2.45485 F416.934",
+    "G0 X88.4742 E2.45485F694.889",
+    "",
+    "G1 E-0.300 F600",
+    "G0 Z5 F600",
+    "M400",
+    "",
+    "SET_PRINT_STATS_INFO TOTAL_LAYER=200",
+    "",
+    "M106 P3 S204",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "END_PRINT",
+    "M106 P3 S204",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "16e97f6bc4e9790e90bf0b159156c4155b33608becefe61d73d047ae0b3a5c6e",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/Orca_Sovol/models/Sovol_Zero.json#0.4": {
+   "printer": "Sovol Zero 0.4 nozzle",
+   "vendor": "Orca_Sovol",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Sovol Zero 0.4 nozzle",
+    "filament": [
+     "Generic PLA @Sovol Zero"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "300x300/PNG, 32x32/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "M140 S55 ;set bed temp",
+    "M190 S55 ;wait for bed temp",
+    "G28",
+    "START_PRINT",
+    "G28",
+    "G90",
+    "G1 X0 Y0 F12000",
+    "G1 Z0.300 F600",
+    "M104 S230 ;set extruder temp",
+    "M109 S230;wait for extruder temp",
+    "",
+    "G90",
+    "M83",
+    "G1 E-0.5 F600",
+    "G1 X69.9258 Y58.6515 F12000",
+    "G0 Z0.3 F600 ;Move to start position",
+    "G1 E0.200 F600",
+    "",
+    "G0 X76.2 E2.5097 F1500",
+    "G0 X88.7485 E2.5097F2500",
+    "",
+    "G1 E-0.300 F600",
+    "G0 Z1 F600",
+    "G1 X69.9258 Y59.6515 F12000",
+    "G0 Z0.3 F600 ;Move to start position",
+    "G1 E0.200 F600",
+    "",
+    "G0 X76.2 E2.5097 F1500",
+    "G0 X88.7485 E2.5097F2500",
+    "",
+    "G1 E-0.300 F600",
+    "G0 Z5 F600",
+    "M400",
+    "",
+    "SET_PRINT_STATS_INFO TOTAL_LAYER=100",
+    "",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "16e97f6bc4e9790e90bf0b159156c4155b33608becefe61d73d047ae0b3a5c6e",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/Orca_Sovol/models/Sovol_Zero.json#0.4HS": {
+   "printer": "Sovol Zero 0.4 Hardened Steel nozzle",
+   "vendor": "Orca_Sovol",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Sovol Zero 0.4 nozzle",
+    "filament": [
+     "Generic PLA @Sovol Zero Hardened Steel nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "300x300/PNG, 32x32/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "M140 S55 ;set bed temp",
+    "M190 S55 ;wait for bed temp",
+    "G28",
+    "START_PRINT",
+    "G28",
+    "G90",
+    "G1 X0 Y0 F12000",
+    "G1 Z0.300 F600",
+    "M104 S245 ;set extruder temp",
+    "M109 S245;wait for extruder temp",
+    "",
+    "G90",
+    "M83",
+    "G1 E-0.5 F600",
+    "G1 X69.9258 Y58.6515 F12000",
+    "G0 Z0.3 F600 ;Move to start position",
+    "G1 E0.200 F600",
+    "",
+    "G0 X76.2 E2.5097 F1260",
+    "G0 X88.7485 E2.5097F2100",
+    "",
+    "G1 E-0.300 F600",
+    "G0 Z1 F600",
+    "G1 X69.9258 Y59.6515 F12000",
+    "G0 Z0.3 F600 ;Move to start position",
+    "G1 E0.200 F600",
+    "",
+    "G0 X76.2 E2.5097 F1260",
+    "G0 X88.7485 E2.5097F2100",
+    "",
+    "G1 E-0.300 F600",
+    "G0 Z5 F600",
+    "M400",
+    "",
+    "SET_PRINT_STATS_INFO TOTAL_LAYER=100",
+    "",
+    "M106 P3 S204",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "END_PRINT",
+    "M106 P3 S204",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "16e97f6bc4e9790e90bf0b159156c4155b33608becefe61d73d047ae0b3a5c6e",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/Orca_Sovol/models/Sovol_Zero.json#0.6": {
+   "printer": "Sovol Zero 0.6 nozzle",
+   "vendor": "Orca_Sovol",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Standard @Sovol Zero 0.6 nozzle",
+    "filament": [
+     "Generic PLA @Sovol Zero"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "300x300/PNG, 32x32/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "M140 S55 ;set bed temp",
+    "M190 S55 ;wait for bed temp",
+    "G28",
+    "START_PRINT",
+    "G28",
+    "G90",
+    "G1 X0 Y0 F12000",
+    "G1 Z0.300 F600",
+    "M104 S230 ;set extruder temp",
+    "M109 S230;wait for extruder temp",
+    "",
+    "G90",
+    "M83",
+    "G1 E-0.5 F600",
+    "G1 X69.7886 Y58.3773 F12000",
+    "G0 Z0.3 F600 ;Move to start position",
+    "G1 E0.200 F600",
+    "",
+    "G0 X76.2 E2.56455 F1500",
+    "G0 X89.0227 E2.56455F2500",
+    "",
+    "G1 E-0.300 F600",
+    "G0 Z1 F600",
+    "G1 X69.7886 Y59.3773 F12000",
+    "G0 Z0.3 F600 ;Move to start position",
+    "G1 E0.200 F600",
+    "",
+    "G0 X76.2 E2.56455 F1500",
+    "G0 X89.0227 E2.56455F2500",
+    "",
+    "G1 E-0.300 F600",
+    "G0 Z5 F600",
+    "M400",
+    "",
+    "SET_PRINT_STATS_INFO TOTAL_LAYER=66",
+    "",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "16e97f6bc4e9790e90bf0b159156c4155b33608becefe61d73d047ae0b3a5c6e",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/Orca_Sovol/models/Sovol_Zero.json#0.6HS": {
+   "printer": "Sovol Zero 0.6 Hardened Steel nozzle",
+   "vendor": "Orca_Sovol",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Standard @Sovol Zero 0.6 nozzle",
+    "filament": [
+     "Generic PLA @Sovol Zero Hardened Steel nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "300x300/PNG, 32x32/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "M140 S55 ;set bed temp",
+    "M190 S55 ;wait for bed temp",
+    "G28",
+    "START_PRINT",
+    "G28",
+    "G90",
+    "G1 X0 Y0 F12000",
+    "G1 Z0.300 F600",
+    "M104 S245 ;set extruder temp",
+    "M109 S245;wait for extruder temp",
+    "",
+    "G90",
+    "M83",
+    "G1 E-0.5 F600",
+    "G1 X69.7886 Y58.3773 F12000",
+    "G0 Z0.3 F600 ;Move to start position",
+    "G1 E0.200 F600",
+    "",
+    "G0 X76.2 E2.56455 F1260",
+    "G0 X89.0227 E2.56455F2100",
+    "",
+    "G1 E-0.300 F600",
+    "G0 Z1 F600",
+    "G1 X69.7886 Y59.3773 F12000",
+    "G0 Z0.3 F600 ;Move to start position",
+    "G1 E0.200 F600",
+    "",
+    "G0 X76.2 E2.56455 F1260",
+    "G0 X89.0227 E2.56455F2100",
+    "",
+    "G1 E-0.300 F600",
+    "G0 Z5 F600",
+    "M400",
+    "",
+    "SET_PRINT_STATS_INFO TOTAL_LAYER=66",
+    "",
+    "M106 P3 S204",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "END_PRINT",
+    "M106 P3 S204",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "16e97f6bc4e9790e90bf0b159156c4155b33608becefe61d73d047ae0b3a5c6e",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/Orca_Sovol/models/Sovol_Zero.json#0.8": {
+   "printer": "Sovol Zero 0.8 nozzle",
+   "vendor": "Orca_Sovol",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm Standard @Sovol Zero 0.8 nozzle",
+    "filament": [
+     "Generic PLA @Sovol Zero"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "300x300/PNG, 32x32/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "M140 S55 ;set bed temp",
+    "M190 S55 ;wait for bed temp",
+    "G28",
+    "START_PRINT",
+    "G28",
+    "G90",
+    "G1 X0 Y0 F12000",
+    "G1 Z0.300 F600",
+    "M104 S230 ;set extruder temp",
+    "M109 S230;wait for extruder temp",
+    "",
+    "G90",
+    "M83",
+    "G1 E-0.5 F600",
+    "G1 X69.6515 Y58.103 F12000",
+    "G0 Z0.3 F600 ;Move to start position",
+    "G1 E0.200 F600",
+    "",
+    "G0 X76.2 E2.6194 F1500",
+    "G0 X89.297 E2.6194F2500",
+    "",
+    "G1 E-0.300 F600",
+    "G0 Z1 F600",
+    "G1 X69.6515 Y59.103 F12000",
+    "G0 Z0.3 F600 ;Move to start position",
+    "G1 E0.200 F600",
+    "",
+    "G0 X76.2 E2.6194 F1500",
+    "G0 X89.297 E2.6194F2500",
+    "",
+    "G1 E-0.300 F600",
+    "G0 Z5 F600",
+    "M400",
+    "",
+    "SET_PRINT_STATS_INFO TOTAL_LAYER=50",
+    "",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "16e97f6bc4e9790e90bf0b159156c4155b33608becefe61d73d047ae0b3a5c6e",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/Orca_Sovol/models/Sovol_Zero.json#0.8HS": {
+   "printer": "Sovol Zero 0.8 Hardened Steel nozzle",
+   "vendor": "Orca_Sovol",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm Standard @Sovol Zero 0.8 nozzle",
+    "filament": [
+     "Generic PLA @Sovol Zero Hardened Steel nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "300x300/PNG, 32x32/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "M140 S55 ;set bed temp",
+    "M190 S55 ;wait for bed temp",
+    "G28",
+    "START_PRINT",
+    "G28",
+    "G90",
+    "G1 X0 Y0 F12000",
+    "G1 Z0.300 F600",
+    "M104 S245 ;set extruder temp",
+    "M109 S245;wait for extruder temp",
+    "",
+    "G90",
+    "M83",
+    "G1 E-0.5 F600",
+    "G1 X69.6515 Y58.103 F12000",
+    "G0 Z0.3 F600 ;Move to start position",
+    "G1 E0.200 F600",
+    "",
+    "G0 X76.2 E2.6194 F1260",
+    "G0 X89.297 E2.6194F2100",
+    "",
+    "G1 E-0.300 F600",
+    "G0 Z1 F600",
+    "G1 X69.6515 Y59.103 F12000",
+    "G0 Z0.3 F600 ;Move to start position",
+    "G1 E0.200 F600",
+    "",
+    "G0 X76.2 E2.6194 F1260",
+    "G0 X89.297 E2.6194F2100",
+    "",
+    "G1 E-0.300 F600",
+    "G0 Z5 F600",
+    "M400",
+    "",
+    "SET_PRINT_STATS_INFO TOTAL_LAYER=50",
+    "",
+    "M106 P3 S204",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "END_PRINT",
+    "M106 P3 S204",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "16e97f6bc4e9790e90bf0b159156c4155b33608becefe61d73d047ae0b3a5c6e",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/Orca_Sovol/models/Sovol_Zero.json#1.0": {
+   "printer": "Sovol Zero 1.0 nozzle",
+   "vendor": "Orca_Sovol",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.50mm Standard @Sovol Zero 1.0 nozzle",
+    "filament": [
+     "Generic PLA @Sovol Zero"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "300x300/PNG, 32x32/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "M140 S55 ;set bed temp",
+    "M190 S55 ;wait for bed temp",
+    "G28",
+    "START_PRINT",
+    "G28",
+    "G90",
+    "G1 X0 Y0 F12000",
+    "G1 Z0.300 F600",
+    "M104 S230 ;set extruder temp",
+    "M109 S230;wait for extruder temp",
+    "",
+    "G90",
+    "M83",
+    "G1 E-0.5 F600",
+    "G1 X70.1144 Y59.0288 F12000",
+    "G0 Z0.3 F600 ;Move to start position",
+    "G1 E0.200 F600",
+    "",
+    "G0 X76.2 E2.43425 F893.429",
+    "G0 X88.3712 E2.43425F1489.05",
+    "",
+    "G1 E-0.300 F600",
+    "G0 Z1 F600",
+    "G1 X70.1144 Y60.0288 F12000",
+    "G0 Z0.3 F600 ;Move to start position",
+    "G1 E0.200 F600",
+    "",
+    "G0 X76.2 E2.43425 F893.429",
+    "G0 X88.3712 E2.43425F1489.05",
+    "",
+    "G1 E-0.300 F600",
+    "M73 P1 R4",
+    "G0 Z5 F600",
+    "M400",
+    "",
+    "SET_PRINT_STATS_INFO TOTAL_LAYER=40",
+    "",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "END_PRINT",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "16e97f6bc4e9790e90bf0b159156c4155b33608becefe61d73d047ae0b3a5c6e",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  },
+  "vendors/Orca_Sovol/models/Sovol_Zero.json#1.0HS": {
+   "printer": "Sovol Zero 1.0 Hardened Steel nozzle",
+   "vendor": "Orca_Sovol",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.50mm Standard @Sovol Zero 1.0 nozzle",
+    "filament": [
+     "Generic PLA @Sovol Zero Hardened Steel nozzle"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "300x300/PNG, 32x32/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "no converted copy",
+    "end": "equal"
+   },
+   "start": [
+    "M140 S55 ;set bed temp",
+    "M190 S55 ;wait for bed temp",
+    "G28",
+    "START_PRINT",
+    "G28",
+    "G90",
+    "G1 X0 Y0 F12000",
+    "G1 Z0.300 F600",
+    "M104 S245 ;set extruder temp",
+    "M109 S245;wait for extruder temp",
+    "",
+    "G90",
+    "M83",
+    "G1 E-0.5 F600",
+    "G1 X70.1144 Y59.0288 F12000",
+    "G0 Z0.3 F600 ;Move to start position",
+    "G1 E0.200 F600",
+    "",
+    "G0 X76.2 E2.43425 F893.429",
+    "G0 X88.3712 E2.43425F1489.05",
+    "",
+    "G1 E-0.300 F600",
+    "G0 Z1 F600",
+    "G1 X70.1144 Y60.0288 F12000",
+    "G0 Z0.3 F600 ;Move to start position",
+    "G1 E0.200 F600",
+    "",
+    "G0 X76.2 E2.43425 F893.429",
+    "G0 X88.3712 E2.43425F1489.05",
+    "",
+    "G1 E-0.300 F600",
+    "M73 P1 R5",
+    "G0 Z5 F600",
+    "M400",
+    "",
+    "SET_PRINT_STATS_INFO TOTAL_LAYER=40",
+    "",
+    "M106 P3 S204",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.03; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode ",
+    "END_PRINT",
+    "M106 P3 S204",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "16e97f6bc4e9790e90bf0b159156c4155b33608becefe61d73d047ae0b3a5c6e",
+    "end": "fa44cc47c8096b39f26aeb1b617076903c735859d09355432d318c476a45fe9a"
+   }
+  }
+ }
+}

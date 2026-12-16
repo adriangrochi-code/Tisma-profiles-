@@ -1,0 +1,50 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Mingda/models/Mingda_1000Pro.json#0.4": {
+   "printer": "Mingda 1000Pro 0.4 nozzle",
+   "vendor": "Cura_Mingda",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Mingda/models/Mingda_4H.json#0.4": {
+   "printer": "Mingda 4H 0.4 nozzle",
+   "vendor": "Cura_Mingda",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Mingda/models/Mingda_600Pro.json#0.4": {
+   "printer": "Mingda 600Pro 0.4 nozzle",
+   "vendor": "Cura_Mingda",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Mingda/models/Mingda_6H.json#0.4": {
+   "printer": "Mingda 6H 0.4 nozzle",
+   "vendor": "Cura_Mingda",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Mingda/models/Mingda_D2.json#0.4": {
+   "printer": "Mingda D2 0.4 nozzle",
+   "vendor": "Cura_Mingda",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Mingda/models/Mingda_D4_Pro.json#0.4": {
+   "printer": "Mingda D4 Pro 0.4 nozzle",
+   "vendor": "Cura_Mingda",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Mingda/models/Mingda_Magician_Max.json#0.4": {
+   "printer": "Mingda Magician Max 0.4 nozzle",
+   "vendor": "Cura_Mingda",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Mingda/models/Mingda_Magician_Pro.json#0.4": {
+   "printer": "Mingda Magician Pro 0.4 nozzle",
+   "vendor": "Cura_Mingda",
+   "status": "no program to slice it here (source_program, cura)"
+  },
+  "vendors/Cura_Mingda/models/Mingda_Magician_X.json#0.4": {
+   "printer": "Mingda Magician X 0.4 nozzle",
+   "vendor": "Cura_Mingda",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/INAT/models/INAT_Proton_XE-750.json#0.4": {
+   "printer": "Proton XE-750",
+   "vendor": "INAT",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2mm Standard @PROTON_XE750",
+    "filament": [
+     "Generic PLA @PROTON_XE750"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "G28 ;Home",
+    "G0 Z10 F1000",
+    "G29",
+    "G0 X0 Y0 Z30 F6000",
+    "M84 E",
+    "M0",
+    "G1 Z15.0 F6000 ;Move the platform down 15mm",
+    "M109 S210 ; set temperature and wait for it to be reached",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; Filament start gcode BEGIN",
+    "M104 S210",
+    "G4 S20",
+    "; Filament start gcode END",
+    "M107"
+   ],
+   "end": [
+    "; Filament end gcode BEGIN",
+    "G0 X-5 Y250 F10000",
+    "M104 S160",
+    "; Filament end gcode END",
+    "; Filament end gcode BEGIN",
+    "G0 X-5 Y250 F10000",
+    "M104 S160",
+    "; Filament end gcode END",
+    "M400",
+    "M104 S0",
+    "M140 S0",
+    "M107",
+    ";Retract the filament",
+    "G92 E1",
+    "G1 E-1 F300",
+    "G28 X R5",
+    "G0 Y300 F2000",
+    "M84",
+    "G4 S180",
+    "M81 S30",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "8acad23bfc054f2b43f60a190357a26c00996e046cd9087ac211d80b7f0f4665",
+    "end": "76fbe9e9a4c40f99838fb65413b5aec7fe195d2d2a2b6cc7397573899d8c3c11"
+   }
+  },
+  "vendors/INAT/models/INAT_Proton_X_Rail.json#0.4": {
+   "printer": "Proton X Rail",
+   "vendor": "INAT",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2mm Standard @PROTON_X",
+    "filament": [
+     "Generic PLA @PROTON_X"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "G28 ;Home",
+    "G0 X-2 Y150 F6000 ;Move to the side",
+    "G0 Z0.3 F200 ;Move nozzle down",
+    "M192 ; Wait for probe temperature to settle",
+    "G28 Z",
+    "G29",
+    "G0 X0 Y0 Z30 F6000",
+    "M84 E",
+    "M0",
+    "G1 Z15.0 F6000 ;Move the platform down 15mm",
+    "M109 S210 ; set temperature and wait for it to be reached",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M400",
+    "M104 S0",
+    "M140 S0",
+    "M107",
+    ";Retract the filament",
+    "G92 E1",
+    "G1 E-1 F300",
+    "G28 X R5",
+    "G0 Y300 F2000",
+    "M73 P99 R0",
+    "M84",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "916a067744d327f9763803114817d7b2b3fe2d9b0b7149413312089ff6b062ae",
+    "end": "74da908c0b07154a8ab1f312b5b08e29bdbbf7cfc01d9b54a28c075d15586397"
+   }
+  },
+  "vendors/INAT/models/INAT_Proton_X_Rod.json#0.4": {
+   "printer": "Proton X Rod",
+   "vendor": "INAT",
+   "program": "PrusaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.2mm Standard @PROTON_X",
+    "filament": [
+     "Generic PLA @PROTON_X"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "G28 ;Home",
+    "G0 X-2 Y150 F6000 ;Move to the side",
+    "G0 Z0.3 F200 ;Move nozzle down",
+    "M192 ; Wait for probe temperature to settle",
+    "G28 Z",
+    "G29",
+    "G0 X0 Y0 Z30 F6000",
+    "M84 E",
+    "M0",
+    "G1 Z15.0 F6000 ;Move the platform down 15mm",
+    "M109 S210 ; set temperature and wait for it to be reached",
+    "G21 ; set units to millimeters",
+    "G90 ; use absolute coordinates",
+    "M82 ; use absolute distances for extrusion",
+    "G92 E0",
+    "; Filament gcode",
+    "M107"
+   ],
+   "end": [
+    "; Filament-specific end gcode ",
+    ";END gcode for filament",
+    "M400",
+    "M104 S0",
+    "M140 S0",
+    "M107",
+    ";Retract the filament",
+    "G92 E1",
+    "G1 E-1 F300",
+    "G28 X R5",
+    "G0 Y300 F2000",
+    "M73 P99 R0",
+    "M84",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "916a067744d327f9763803114817d7b2b3fe2d9b0b7149413312089ff6b062ae",
+    "end": "74da908c0b07154a8ab1f312b5b08e29bdbbf7cfc01d9b54a28c075d15586397"
+   }
+  }
+ }
+}

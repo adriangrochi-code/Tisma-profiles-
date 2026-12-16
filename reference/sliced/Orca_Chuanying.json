@@ -1,0 +1,252 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Orca_Chuanying/models/Chuanying_X1.json#0.25": {
+   "printer": "Chuanying X1 0.25 Nozzle",
+   "vendor": "Orca_Chuanying",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.12mm Standard @Chuanying X1 0.25 Nozzle",
+    "filament": [
+     "Generic PLA @Chuanying"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "140x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M190 S35",
+    "M104 S220",
+    "G1 Z5 F6000",
+    "G90 E0",
+    "M83",
+    "G1 E-1 F600",
+    "G1 E8 F300",
+    "G1 X85 Y110 Z0.2 F1200",
+    "G1 X-110 E15 F2400",
+    "M73 P0 R20",
+    "G1 Y0 E4 F2400",
+    "M73 P1 R20",
+    "G1 X-109.6 F2400",
+    "G1 Y110 E5 F2400",
+    "G92 E0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    ";right_extruder_material: PLA",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.025; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G1 E-3 F3600",
+    "G0 X50 Y50 F30000",
+    "M104 S0 ; turn off temperature",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "af7fc34f5b6fb29d9a18f95ba46b6246dcac57d0d2cedc304b065ab91bd08e91",
+    "end": "5168be4e7fa96779791bec7106c6df46640e18f7c0d0633af1e4547d2d1e61e5"
+   }
+  },
+  "vendors/Orca_Chuanying/models/Chuanying_X1.json#0.4": {
+   "printer": "Chuanying X1 0.4 Nozzle",
+   "vendor": "Orca_Chuanying",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.20mm Standard @Chuanying X1 0.4 Nozzle",
+    "filament": [
+     "Generic PLA @Chuanying"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "140x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M190 S35",
+    "M104 S220",
+    "G90",
+    "M83",
+    "G1 Z5 F6000",
+    "G1 E-0.2 F800",
+    "G1 X110 Y-110 F6000",
+    "G1 E2 F800",
+    "G1 Y-110 X55 Z0.25 F4800",
+    "G1 X-55 E8 F2400",
+    "G1 Y-109.6 F2400",
+    "G1 X55 E5 F2400",
+    "G1 Y-110 X55 Z0.45 F4800",
+    "M73 P1 R12",
+    "G1 X-55 E8 F2400",
+    "G1 Y-109.6 F2400",
+    "M73 P1 R11",
+    "G1 X55 E5 F2400",
+    "G92 E0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    ";right_extruder_material: PLA",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.025; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G1 E-3 F3600",
+    "G0 X50 Y50 F30000",
+    "M104 S0 ; turn off temperature",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "da342ddd73ab1c668e4c46d324e5a0f05c85e09c074ff75b38b6539152e6fc60",
+    "end": "5168be4e7fa96779791bec7106c6df46640e18f7c0d0633af1e4547d2d1e61e5"
+   }
+  },
+  "vendors/Orca_Chuanying/models/Chuanying_X1.json#0.6": {
+   "printer": "Chuanying X1 0.6 Nozzle",
+   "vendor": "Orca_Chuanying",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.30mm Standard @Chuanying X1 0.6 Nozzle",
+    "filament": [
+     "Generic PLA @Chuanying"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "140x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M190 S35",
+    "M104 S220",
+    "G90",
+    "M83",
+    "G1 Z5 F6000",
+    "G1 E-0.2 F800",
+    "G1 X110 Y-110 F6000",
+    "G1 E2 F800",
+    "G1 Y-110 X55 Z0.25 F4800",
+    "G1 X-55 E8 F2400",
+    "G1 Y-109.6 F2400",
+    "M73 P1 R8",
+    "G1 X55 E5 F2400",
+    "G1 Y-110 X55 Z0.45 F4800",
+    "G1 X-55 E8 F2400",
+    "G1 Y-109.6 F2400",
+    "M73 P2 R7",
+    "G1 X55 E5 F2400",
+    "G92 E0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    ";right_extruder_material: PLA",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.025; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G1 E-3 F3600",
+    "G0 X50 Y50 F30000",
+    "M104 S0 ; turn off temperature",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "da342ddd73ab1c668e4c46d324e5a0f05c85e09c074ff75b38b6539152e6fc60",
+    "end": "5168be4e7fa96779791bec7106c6df46640e18f7c0d0633af1e4547d2d1e61e5"
+   }
+  },
+  "vendors/Orca_Chuanying/models/Chuanying_X1.json#0.8": {
+   "printer": "Chuanying X1 0.8 Nozzle",
+   "vendor": "Orca_Chuanying",
+   "program": "OrcaSlicer executable on the profiles of https://github.com/SoftFever/OrcaSlicer",
+   "messages": [],
+   "status": "sliced",
+   "profiles": {
+    "print": "0.40mm Standard @Chuanying X1 0.8 Nozzle",
+    "filament": [
+     "Generic PLA @Chuanying"
+    ]
+   },
+   "container": "text",
+   "thumbnails": [],
+   "thumbnails_setting": "140x110/PNG",
+   "templates": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "converted_copy": {
+    "start": "equal",
+    "end": "equal"
+   },
+   "start": [
+    "M190 S35",
+    "M104 S220",
+    "G1 Z5 F6000",
+    "G1 E-1.5 F600",
+    "G1 E12 F800",
+    "G1 X85 Y110 Z0.3 F1200",
+    "G1 X-110 E30 F2400",
+    "M73 P2 R5",
+    "G1 Y0 E8 F2400",
+    "M73 P3 R5",
+    "G1 X-109.6 F2400",
+    "M73 P4 R5",
+    "G1 Y110 E10 F2400",
+    "G92 E0",
+    "G90",
+    "G21",
+    "M83 ; use relative distances for extrusion",
+    "; filament start gcode",
+    ";right_extruder_material: PLA",
+    "SET_PRESSURE_ADVANCE ADVANCE=0.025; Override pressure advance value",
+    "M106 S0",
+    "M106 P2 S0"
+   ],
+   "end": [
+    "; filament end gcode",
+    "G1 E-3 F3600",
+    "G0 X50 Y50 F30000",
+    "M104 S0 ; turn off temperature",
+    "M73 P100 R0"
+   ],
+   "pack_templates_sha256": {
+    "start": "32490995460cb436409746a4d04bf7b48410fa56ff529ab83d408a8842e26a38",
+    "end": "5168be4e7fa96779791bec7106c6df46640e18f7c0d0633af1e4547d2d1e61e5"
+   }
+  }
+ }
+}

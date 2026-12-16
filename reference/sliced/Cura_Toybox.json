@@ -1,0 +1,10 @@
+{
+ "model": "20 mm cube",
+ "printers": {
+  "vendors/Cura_Toybox/models/Toybox_Alpha_One_Two_Three.json#0.4": {
+   "printer": "Toybox Alpha One/Two/Three 0.4 nozzle",
+   "vendor": "Cura_Toybox",
+   "status": "no program to slice it here (source_program, cura)"
+  }
+ }
+}
