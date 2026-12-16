@@ -76,6 +76,12 @@ changes.
   expanded by the graphical program; BlackBelt 40). Bambu Studio could not be installed in the cloud container (no
   cached build; GitHub release downloads are blocked by the environment's network policy): to slice the Bambu Lab,
   Creality Print and QIDI printers, run the tool where those programs are installed.
+- **Asked of the local session «TISMA SLICER»** (owner, 2026-12-16: «Pedile a una sesión local que lo haga así
+  comprobamos»; message delivered after the owner allowed this session to reach the ones on his computer): slice
+  the 163 printers of Bambu Studio, Creality Print, QIDI Studio and Orca-Flashforge with each manufacturer's
+  installed program (`--program REPOSITORY=EXECUTABLE`, commit 0d607cb), report counts, differences and program
+  versions, and push the reference files on a new branch `profiles/sliced-local`. Not answered yet; the tool has
+  only been run on Linux.
 - **Tools used for the slicing** (cloud container, from the Nix cache): `nix build nixpkgs#prusa-slicer` (2.9.8),
   `nixpkgs#orca-slicer` (2.5.3), `nixpkgs#libbgcode`; the tool takes the executables as arguments. A full run takes
   about 40 minutes on 4 cores (Prusa's own bundle needs 25 s per start).
