@@ -77,7 +77,8 @@ material:
   «Regular» (263 filamentos, entre ellos su Prusament PLA): le toca «Regular».
 - *Filamento*, por extrusor y en este orden: el que nombra, si vale; el del mismo nombre hecho para esa impresora (la
   conversión de formato parte «Flashforge Generic PLA» en uno por impresora); el primero que valga del **mismo
-  material**; el primero que valga. Antes un extrusor podía recibir el primero por orden alfabético, de cualquier
+  material**; el primero de los materiales por defecto del modelo (`default_materials`) que valga; el primero que
+  valga. Antes un extrusor podía recibir el primero por orden alfabético, de cualquier
   material (un ABS donde la fábrica pone PLA).
 
 **Placa de fábrica (`model.default_bed_type`).** En la familia OrcaSlicer el modelo de máquina (su archivo
@@ -371,8 +372,9 @@ común del paquete de PrusaSlicer de Geeetech traza la línea de purga hasta Y20
 impresoras chicas. La E180, GiantArm D200, Me Creator, Me Creator 2 y Me Ducer llevan el bloque entero (inicio y fin)
 de la definición de Cura de la misma máquina, con la purga a la medida de su cama (E180: hasta Y120); el bloque es
 `cura` y `source_program`, y el resto de la impresora sigue siendo del paquete. Las gCreate gMax 2 Pro y gMax 2 Dual
-2in1 no tienen fin en el paquete y el de PrusaSlicer por defecto deja la cama caliente prendida: llevan el fin de la
-gMax 2 del mismo paquete (`from` nombra esa sección).
+2in1 no tienen fin en el paquete: llevan el de PrusaSlicer por defecto, que es lo que el programa imprime para ellas
+y **deja la cama caliente prendida** (decisión del dueño, 2026-12-16: la definición de fábrica de cada máquina; del
+2026-12-11 al 16 llevaron el fin de la gMax 2 del mismo paquete).
 
 **G-code de Cura corregido por decisión del dueño** (`source.decision` en el bloque, decisión del 17-11-2026): la
 Z-Bolt Classic tiene en Cura su G-code de fin como una expresión guardada como texto fijo (`default_value`, desde el

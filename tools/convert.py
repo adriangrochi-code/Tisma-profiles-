@@ -772,16 +772,13 @@ def cura_definition_gcode(b, c, rel, sources, stats):
 #         same frame that turns hotend and bed off.
 #   Effect: the key's text is the section's (block "from" names that section; source.decision records why). A printer
 #         that sets the key itself keeps its own.
-GCODE_KEY_FROM_SECTION = {
-    ('gCreate', 'GMAX2PRO'): {'end_gcode': (
-        '*gCreate gMax 2*',
-        "owner, 2026-12-11: gCreate.ini sets no end G-code for the gMax 2 Pro and PrusaSlicer's default leaves the "
-        "heated bed on; the end G-code of the bundle's gMax 2 is used")},
-    ('gCreate', 'GMAX2DUAL2IN1'): {'end_gcode': (
-        '*gCreate gMax 2*',
-        "owner, 2026-12-11: gCreate.ini sets no end G-code for the gMax 2 Dual 2in1 (one hotend) and PrusaSlicer's "
-        "default leaves the heated bed on; the end G-code of the bundle's gMax 2 is used")},
-}
+#   Now:  EMPTY. Owner, 2026-12-16 (confirmed in the pack session): «Usa los gcodes originales sin importar lo
+#         demás hagamos que todo funcione como la definición de fábrica de cada máquina». The gCreate gMax 2 Pro and
+#         gMax 2 Dual 2in1 had, from 2026-12-11, the end G-code of the bundle's gMax 2 so the bed was turned off;
+#         they are back to what PrusaSlicer itself prints for them, its default end G-code ("M104 S0", "G28 X0",
+#         "M84"), which does not turn the heated bed off. tools/audit_gcode_safety.py reports them. The mechanism
+#         stays for a future owner's decision.
+GCODE_KEY_FROM_SECTION = {}
 
 
 def section_gcode_keys(b, c, everything, templates, keys, origin, stats):
@@ -2444,6 +2441,10 @@ def main():
         return [], 'none'
 
     name_of_entry = {hit[0]: name for (kind, _, name), hit in by_name.items() if kind == 'filament'}
+    # printer entry path -> the default materials its model's source lists (machine_model, "default_materials"), the
+    # factory's own short list of filaments for the model.
+    model_materials = {rel: m.get('default_materials', []) for v in index['vendors'] for m in v['models']
+                       for rel in m.get('printers', [])}
 
     def named(kind, name, rel):
         """The pack entry (path, compatible set) that a profile name of a printer's source means, or None."""
@@ -2460,8 +2461,9 @@ def main():
         For each extruder, in this order: the named filament if it fits; the filament of the same name made for
         this printer (the format conversion splits "Flashforge Generic PLA" into one filament per printer, and
         leaves the plain name as a hidden base); the first one that fits of the same material as the named one
-        (the source programs prefer the same filament type when the selected one does not fit); the first one that
-        fits. Without this an extruder got the first filament in alphabetical order, of any material (an ABS
+        (the source programs prefer the same filament type when the selected one does not fit); the first of the
+        model's own default materials that fits (Creality Print's K2 Pro 0.8 names "Hyper PLA ", which no filament
+        is called); the first one that fits. Without this an extruder got the first filament in alphabetical order, of any material (an ABS
         where the factory default is a PLA). Returns ([entry path, one per extruder that got one], how): 'source'
         when every extruder has the named filament, 'compatible' when some has another, 'source, nothing fits',
         'none'."""
@@ -2472,6 +2474,9 @@ def main():
             if compat is not None and fits(compat, pid) and also(r2):
                 usable.append((0 if b2 == bid else 1 if canonical_vendor(b2) == brand else 2, order, r2))
         usable.sort()
+        wanted_names = model_materials.get(rel, [])
+        listed = sorted((r for _, _, r in usable if name_of_entry.get(r) in wanted_names),
+                        key=lambda r: wanted_names.index(name_of_entry[r]))
         out, exact, unfit_hits = [], 0, []
         for name in names:
             hit = named('filament', name, rel)
@@ -2494,14 +2499,14 @@ def main():
                 except KeyError:
                     material = None
             same_material = [r for _, _, r in usable if material and material_of.get(r) == material]
-            choice = (same_name or same_material or [r for _, _, r in usable])[:1]
+            choice = (same_name or same_material or listed or [r for _, _, r in usable])[:1]
             out += choice
         if unfit_hits:
             w.stats['default filament named by the source but not compatible'] += 1
         if out:
             return out, 'source' if exact == len(names) else 'compatible'
         if not names and usable:
-            return [usable[0][2]], 'compatible'
+            return [(listed or [usable[0][2]])[0]], 'compatible'
         if unfit_hits:
             return unfit_hits, 'source, nothing fits'
         return [], 'none'

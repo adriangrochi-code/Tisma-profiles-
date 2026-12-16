@@ -10,6 +10,7 @@ import json
 import sys
 import tempfile
 import unittest
+import unittest.mock
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
@@ -528,7 +529,14 @@ class OwnerDecisions(unittest.TestCase):
             b = convert.Bundle(path)
         c = b.flat('printer', 'gMax 2 Pro - 0.4mm nozzle', b.sections)
         templates, keys, origin = {'end': 'M104 S0'}, {'end': 'end_gcode'}, {'end': 'PrintConfig.cpp'}
-        decisions = convert.section_gcode_keys(b, c, b.sections, templates, keys, origin, collections.Counter())
+        # The table is empty since 2026-12-16 (the owner wants each machine's factory G-code): the program's own
+        # end G-code stays. The mechanism is still tested, with the entry the table had.
+        self.assertEqual(convert.section_gcode_keys(b, c, b.sections, templates, keys, origin,
+                                                    collections.Counter()), [])
+        self.assertEqual(templates['end'], 'M104 S0')
+        entry = {('gCreate', 'GMAX2PRO'): {'end_gcode': ('*gCreate gMax 2*', 'a decision')}}
+        with unittest.mock.patch.dict(convert.GCODE_KEY_FROM_SECTION, entry):
+            decisions = convert.section_gcode_keys(b, c, b.sections, templates, keys, origin, collections.Counter())
         self.assertEqual(templates['end'], 'M104 S0 T0\nM140 S0')
         self.assertEqual(origin['end'], '*gCreate gMax 2*')
         self.assertEqual(len(decisions), 1)

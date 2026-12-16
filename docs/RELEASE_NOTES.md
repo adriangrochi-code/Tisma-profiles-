@@ -33,6 +33,10 @@ sus herramientas de conversión de formato y su paquete `ElegooSLA`. AGPL-3.0-or
   material. Lo señaló la sesión local al laminar con los programas de los fabricantes.
 - **Placa de fábrica** (`model.default_bed_type`, 62 modelos; las 15 Bambu Lab, «Textured PEI Plate»): sin ella el
   inicio de las Bambu Lab perdía el ajuste `G29.1` de la altura para esa placa.
+- **gCreate gMax 2 Pro y gMax 2 Dual 2in1, con el fin de fábrica** (decisión del dueño, 2026-12-16: todo como la
+  definición de fábrica de cada máquina). Vuelven al fin que imprime PrusaSlicer para ellas (`M104 S0`, `G28 X0`,
+  `M84`). **No apaga la cama caliente:** hay que apagarla a mano o desde la impresora. Con esto la plantilla de
+  inicio y la de fin son las del programa original en las 1697 impresoras laminadas.
 - Las tres Caribou IDEX de 0,35 mm no entran: su paquete oficial no tiene ningún perfil de impresión para ellas.
 - **Imágenes y datos de impresión de la Prusa MINI:** documentado, a partir del archivo que escribe PrusaSlicer, qué
   imágenes pide la impresora, cómo van en el archivo binario y en el de texto, y qué datos y líneas `M73` necesita la

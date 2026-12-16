@@ -65,7 +65,7 @@ objetos (`M486`); no son parte del G-code de inicio y no están en la referencia
 | Comparación | Igual | Distinto |
 |---|---|---|
 | Plantilla de inicio del programa contra la del paquete | 1697 | 0 |
-| Plantilla de fin | 1691 | 6: las gCreate gMax 2 Pro y gMax 2 Dual 2in1, que llevan el fin de la gMax 2 por decisión del dueño (2026-12-11); el programa usa su fin por defecto, que deja la cama encendida |
+| Plantilla de fin | 1697 | 0. Las 6 gCreate gMax 2 Pro y gMax 2 Dual 2in1 llevaban el fin de la gMax 2 por una decisión del 2026-12-11; el dueño la revirtió el 2026-12-16 («como la definición de fábrica de cada máquina») y ahora llevan el fin que imprime PrusaSlicer, que no apaga la cama |
 | Copia convertida del inicio contra lo impreso | 793 (904 impresoras no tienen copia: su inicio necesita macros) | 0, después de corregir 224 |
 | Copia convertida del fin | 839 (858 sin copia) | 0 |
 

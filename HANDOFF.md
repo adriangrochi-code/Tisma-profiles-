@@ -91,6 +91,19 @@ changes.
   pack built there is not valid; build it on Linux (the CI does). It also relayed an owner's decision («Usa los
   gcodes originales sin importar lo demás…»), read by it as: the gCreate end G-code goes back to the program's own
   (bed left on); Geeetech, Snapmaker U1 and Z-Bolt stay. **Relayed, not acted on: asked of the owner here.**
+- **gCreate back to the factory end G-code** (owner, 2026-12-16, confirmed in this session after the local session
+  relayed it): `GCODE_KEY_FROM_SECTION` is empty; the gMax 2 Pro and gMax 2 Dual 2in1 print PrusaSlicer's default
+  end, which leaves the heated bed on (the safety audit reports it). Re-sliced: end template equal in all 1697.
+  Geeetech (Cura's definition), Snapmaker U1 0.4+0.6 and Z-Bolt keep their earlier decisions.
+- **Second answer of the local session:** PrusaSlicer 2.9.8 sliced 1157 of 1157 there (with `infill_extruder = 1`
+  forced for the 24 QIDI and `compatible_printers` removed from a filament copy for 13 Geeetech); only template
+  difference, the gCreate end, now gone. Its «Bambu filaments lose printers» does not reproduce in a pack built on
+  Linux («Bambu PLA Basic @BBL P1S 0.4 nozzle» fits 9 printers here, and no Bambu Lab variant has a default
+  filament other than the factory one): an effect of building on Windows. Open, real: the format conversion keeps
+  one filament for presets that differ only in the values of the second nozzle variant (X1C against P1S 0.4:
+  `filament_flow_ratio` 0.98 / 0.985, retraction speeds nil / 50, second element only).
+- **Default filament when the source names none or one that does not exist:** the first of the model's own
+  `default_materials` that fits (47 more printers changed, e.g. Creality CR-10 SE: PLA, not ABS).
 - **Tools used for the slicing** (cloud container, from the Nix cache): `nix build nixpkgs#prusa-slicer` (2.9.8),
   `nixpkgs#orca-slicer` (2.5.3), `nixpkgs#libbgcode`; the tool takes the executables as arguments. A full run takes
   about 40 minutes on 4 cores (Prusa's own bundle needs 25 s per start).
