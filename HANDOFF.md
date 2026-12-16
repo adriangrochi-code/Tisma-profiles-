@@ -35,6 +35,19 @@ changes.
 
 ## Release
 
+- **Prerelease `pack-2026.12.16-d74b074` published** (owner in this session, 2026-12-16: «al terminar hacé la
+  release de todo esto corregido», after a last review; 252 files; CI green on d74b074 by a manual run, since a
+  docs-only commit does not start the check). `releases/latest` is still `pack-2026.11.10-2378e66`.
+- **Not published as latest, on purpose: 316 printer identifiers of the latest release do not exist in this pack**
+  (reported by the local session, which simulated the update with the engine: «the pack has no printer
+  vendors/Orca_BBL/models/Bambu_Lab_A1.json#0.4»). Both apps download `releases/latest` and update only the
+  installed vendors. Gone by vendor: Orca_Creality 66, Orca_BBL 56, PrusaResearch 44, Orca_Elegoo 43, RatRig 27,
+  Orca_Flashforge 21, Orca_Anycubic 17, CrealityPrint_Creality 16, Orca_Qidi 16, Orca_Snapmaker 5, CocoaPress 2,
+  Orca_Prusa 2, Cura_Velleman 1 (most since the manufacturers' slicers replaced OrcaSlicer's models on 2026-11-12;
+  44 + 27 + 2 from the newer official bundles). To do before a latest release: keep the published identifiers or
+  add an old-to-new table to index.json (documented in FORMAT.md; needs a new app), a hand table for about 70
+  without a unique match, and a CI check that fails when a published identifier disappears without one.
+
 - `docs/RELEASE_NOTES.md` is the text of the next release (the CI puts it first in the release notes). The owner
   publishes by merging `profiles/next` into `main`.
 - With engine dev 3667e62: all 2267 FFF variants slice with their own G-code; GM13 0 changed lines. Re-run
