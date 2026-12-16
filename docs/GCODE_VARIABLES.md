@@ -19,8 +19,8 @@ Definiciones: PrusaSlicer 2.9.8 (9d6d124), OrcaSlicer 1d577ea, Creality Print 59
 | `first_layer_bed_temperature` | lista de enteros | `start` (1117) | First layer bed temperature | `first_layer_bed_temperature` |
 | `layer_z` | número | `before_layer_change`, `layer_change`, `end`, `toolchange` (1057) | Height of the current layer above the print bed, measured to the top of the layer | `layer_z` |
 | `max_layer_z` | número | `end` (663) | Maximal layer Z | `max_layer_z` |
-| `max_print_height` | número | `end`, `start` (618) | Max print height | `max_print_height` |
-| `z_offset` | número | `end` (590) | Z offset | `z_offset` |
+| `max_print_height` | número | `end`, `start` (612) | Max print height | `max_print_height` |
+| `z_offset` | número | `end` (584) | Z offset | `z_offset` |
 | `print_bed_max` | lista de números | `start`, `end` (413) | Top-right corner of print bed bounding box | `print_bed_max` |
 | `travel_speed` | número | `start`, `end`, `toolchange` (354) | Speed for travel moves (jumps between distant extrusion points) | `travel_speed` |
 | `nozzle_diameter` | lista de números | `start`, `toolchange` (341) | This is the diameter of your extruder nozzle (for example: 0.5, 0.35 etc.) | `nozzle_diameter` |

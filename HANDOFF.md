@@ -104,6 +104,13 @@ changes.
   `filament_flow_ratio` 0.98 / 0.985, retraction speeds nil / 50, second element only).
 - **Default filament when the source names none or one that does not exist:** the first of the model's own
   `default_materials` that fits (47 more printers changed, e.g. Creality CR-10 SE: PLA, not ABS).
+- **Last review before the release** (owner, 2026-12-16: «hacé una última revisión para que no se nos escape
+  nada»), on the pack of 925b4a1: every one of the 2427 FFF variants has a default print, a default filament, a
+  start and an end template and a firmware; no converted copy holds a variable the engine does not fill or a
+  nested one; 619 default filaments come from another bundle, 582 of them the shared OrcaFilamentLibrary. Known and
+  left as the originals have them: TriLAB DeltiQ 2 (Plus) + FlexPrint name a print that is not in their bundle and
+  a FLEX filament made for the FlexPrint 2 (they get «0.20mm Normal @DQ» and a PLA). The CI failed on 925b4a1 only
+  because docs/GCODE_VARIABLES.md had not been regenerated after the gCreate change.
 - **Tools used for the slicing** (cloud container, from the Nix cache): `nix build nixpkgs#prusa-slicer` (2.9.8),
   `nixpkgs#orca-slicer` (2.5.3), `nixpkgs#libbgcode`; the tool takes the executables as arguments. A full run takes
   about 40 minutes on 4 cores (Prusa's own bundle needs 25 s per start).
