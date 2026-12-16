@@ -51,7 +51,7 @@ changes.
   «Si», then «Hagamos que lea la update nueva total estamos en una fase de beta interna no perdemos nada»).
   Same pack as 02f4be1 but for index.json and stats.json. The local session was told what the apps have to read
   (`renamed_printers`, `retired_printers`, `model.default_bed_type`); the apps are its side, not this repository's.
-- **On `profiles/next`, not released: factory pressure advance and merged filaments** (local session, 2026-12-16,
+- **Factory pressure advance and merged filaments (released in 66b423b)** (local session, 2026-12-16,
   comparing the engine's G-code with the originals'): (1) `enable_pressure_advance` / `pressure_advance` always in
   a filament's `source_values` (`PROGRAM_WRITTEN_FILAMENT_KEYS`); Creality Print's had none; (2) a filament the
   format conversion merged into another is its own entry again when any source value differs
@@ -61,7 +61,10 @@ changes.
   merges 489 processes; they are compared on converted values only), and Flashforge Guider 3 Ultra 0.6 / 0.8,
   whose factory filament is a hidden base. An application that stored a merged filament for a printer that now
   has its own must pick again.
-- **Also on `profiles/next`, not released:** more values the programs write themselves, in a filament's
+- **Latest release `pack-2026.12.16-66b423b`** (owner in this session, 2026-12-16: «Publicar correcciones»):
+  the two items below, released. Not through the engine nor the local session's G-code comparison before the
+  release; asked of the local session afterwards.
+- **Also on `profiles/next` (released in 66b423b):** more values the programs write themselves, in a filament's
   `source_values` (air filtration, exhaust fan, chamber control and temperature, Creality Print's
   `activate_chamber_layer`, QIDI's `box_temperature`), and a print's `notes` (asked by the engine session through
   the local one). A key the source preset does not set is not written: the program's default applies, and the pack
