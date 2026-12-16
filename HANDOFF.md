@@ -38,7 +38,11 @@ changes.
 - **Prerelease `pack-2026.12.16-d74b074` published** (owner in this session, 2026-12-16: «al terminar hacé la
   release de todo esto corregido», after a last review; 252 files; CI green on d74b074 by a manual run, since a
   docs-only commit does not start the check). `releases/latest` is still `pack-2026.11.10-2378e66`.
-- **Not published as latest, on purpose: 316 printer identifiers of the latest release do not exist in this pack**
+- **Latest release `pack-2026.12.16-02f4be1`** (owner in this session, 2026-12-16, told of the 316 identifiers
+  below: «Subilo igual»). Published by the release workflow run by hand on `profiles/next` (same pack as the
+  prerelease; this session may not edit a release directly). `main` was not touched. The identifier table is still
+  to do: until then a printer added under one of those 316 identifiers does not update.
+- **First published as a prerelease, on purpose: 316 printer identifiers of the latest release do not exist in this pack**
   (reported by the local session, which simulated the update with the engine: «the pack has no printer
   vendors/Orca_BBL/models/Bambu_Lab_A1.json#0.4»). Both apps download `releases/latest` and update only the
   installed vendors. Gone by vendor: Orca_Creality 66, Orca_BBL 56, PrusaResearch 44, Orca_Elegoo 43, RatRig 27,
