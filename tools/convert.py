@@ -1505,11 +1505,28 @@ PRESET_IDENTITY_KEYS = frozenset((
 
 # PROGRAM_WRITTEN_FILAMENT_KEYS
 #   Filament values that the programs of the OrcaSlicer family write into the G-code themselves, with no variable
-#   in any template: the pressure advance (a SET_PRESSURE_ADVANCE or M900 line at the start and at each filament
-#   change, when it is enabled). They go into a filament's source_values with the template variables, whichever
-#   printers the dialect has: Creality Print's own printers use no such variable in their G-code, and its 38
-#   variants with a factory pressure advance had none in the pack.
-PROGRAM_WRITTEN_FILAMENT_KEYS = frozenset(('enable_pressure_advance', 'pressure_advance'))
+#   in any template, so the engine needs them to write the same lines:
+#     - the pressure advance (SET_PRESSURE_ADVANCE or M900 at the start and at each filament change, when it is
+#       enabled) and its adaptive form;
+#     - the air filtration and exhaust fan (speed while printing and when the print ends);
+#     - the chamber: whether the printer is told to heat it, to what temperature and from which layer (Creality
+#       Print's activate_chamber_layer), and QIDI Studio's box_temperature for its filament box.
+#   They go into a filament's source_values with the template variables, whichever printers the dialect has. A key
+#   that the source preset does not set is not written. Before, only the ones some machine template of the dialect
+#   used as a variable were kept: Creality Print's filaments had no pressure advance at all.
+PROGRAM_WRITTEN_FILAMENT_KEYS = frozenset((
+    'enable_pressure_advance', 'pressure_advance', 'adaptive_pressure_advance', 'adaptive_pressure_advance_model',
+    'adaptive_pressure_advance_overhangs', 'adaptive_pressure_advance_bridges',
+    'activate_air_filtration', 'during_print_exhaust_fan_speed', 'complete_print_exhaust_fan_speed',
+    'activate_air_filtration_during_print', 'activate_air_filtration_on_completion',
+    'activate_chamber_temp_control', 'chamber_temperature', 'chamber_temperatures', 'chamber_minimal_temperature',
+    'activate_chamber_layer', 'box_temperature'))
+
+# PRINT_KEYS_BY_SOURCE_NAME
+#   Print values that a machine G-code of the OrcaSlicer family reads by name and that PrusaSlicer has under the
+#   same name, so the rule "only what PrusaSlicer does not have" would leave them out although the engine has no
+#   setting for them: the profile's notes (RH3D's E3NG start G-code branches on notes being "normal").
+PRINT_KEYS_BY_SOURCE_NAME = ('notes',)
 
 
 # RENAMED_PRINTERS_FILE
@@ -2450,6 +2467,10 @@ def main():
                     # settings (OrcaSlicer's per-extruder default_acceleration list would take the place of its
                     # number).
                     given = template_values(source_values, template_variables.get(src[0], set()), exclude=OPTION_TYPES)
+                    for key in PRINT_KEYS_BY_SOURCE_NAME:
+                        if key in template_variables.get(src[0], set()) and source_values.get(key) not in (None, ''):
+                            given[key] = source_values[key]
+                    given = dict(sorted(given.items()))
                     if given:
                         entry['source_values'] = {'dialect': src[0], 'values': given,
                                                   'preset': name if name != kept_name else from_source[0]}

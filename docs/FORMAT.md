@@ -89,10 +89,16 @@ origen (todo menos su nombre, identificadores, herencia e impresoras) vuelve a s
 de fábrica, sus `source_values` y sus impresoras; el conservado queda para las demás. Son 2287 entradas más. Una
 impresora que nombra el conservado recibe el suyo.
 
-**Avance de presión.** `enable_pressure_advance` y `pressure_advance` están siempre en `source_values.values` de un
-filamento de la familia OrcaSlicer cuando su origen los fija: esos programas escriben la orden ellos mismos
-(`SET_PRESSURE_ADVANCE` o `M900`), sin variable en ninguna plantilla. Antes solo estaban si alguna máquina del
-dialecto usaba la variable, y los filamentos de Creality Print no los llevaban.
+**Valores que el programa escribe por su cuenta.** Hay valores de filamento que los programas de la familia
+OrcaSlicer pasan al G-code ellos mismos, sin variable en ninguna plantilla, y el motor los necesita para escribir las
+mismas líneas. Están siempre en `source_values.values` del filamento cuando su origen los fija:
+`enable_pressure_advance`, `pressure_advance` y los `adaptive_pressure_advance…` (la orden `SET_PRESSURE_ADVANCE` o
+`M900`); `activate_air_filtration`, `during_print_exhaust_fan_speed` y `complete_print_exhaust_fan_speed`;
+`activate_chamber_temp_control`, `chamber_temperature`, `activate_chamber_layer` (Creality Print) y `box_temperature`
+(QIDI Studio). Una clave que el perfil de origen no fija no se escribe: vale el valor por defecto del programa. Antes
+solo estaban las que alguna máquina del dialecto usaba como variable, y los filamentos de Creality Print no llevaban
+avance. En los perfiles de impresión, `notes` va en `source_values.values` cuando alguna máquina del dialecto la lee
+(el inicio de las E3NG de RH3D depende de que valga `normal`).
 
 **Placa de fábrica (`model.default_bed_type`).** En la familia OrcaSlicer el modelo de máquina (su archivo
 `machine_model`) puede nombrar la placa que el programa pone cuando el usuario no eligió ninguna («Textured PEI

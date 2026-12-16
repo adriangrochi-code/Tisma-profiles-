@@ -9,6 +9,10 @@ sus herramientas de conversión de formato y su paquete `ElegooSLA`. AGPL-3.0-or
 
 ## Qué cambia desde pack-2026.11.10-dcb4250
 
+- **Más ajustes de fábrica para el motor:** filtración de aire y ventilador de extracción, control y temperatura de
+  cámara (con la capa desde la que se activa, en Creality Print), temperatura de la caja de filamento de QIDI y las
+  notas del perfil de impresión que lee el G-code de RH3D. Van en `source_values` de cada filamento o impresión que
+  los fija en su programa.
 - **Avance de presión de fábrica.** Faltaba o era el de otra impresora en unas 48 variantes (Creality K1, K2,
   Ender-3 V3, Ender-5 Max, SPARKX i7…; Elegoo Centauri 2 y Centauri Carbon 2; Anycubic Kobra 2 Plus y Pro). Dos
   causas: los filamentos de Creality Print no llevaban el avance, y la conversión de formato unificaba filamentos

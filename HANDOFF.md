@@ -61,6 +61,12 @@ changes.
   merges 489 processes; they are compared on converted values only), and Flashforge Guider 3 Ultra 0.6 / 0.8,
   whose factory filament is a hidden base. An application that stored a merged filament for a printer that now
   has its own must pick again.
+- **Also on `profiles/next`, not released:** more values the programs write themselves, in a filament's
+  `source_values` (air filtration, exhaust fan, chamber control and temperature, Creality Print's
+  `activate_chamber_layer`, QIDI's `box_temperature`), and a print's `notes` (asked by the engine session through
+  the local one). A key the source preset does not set is not written: the program's default applies, and the pack
+  gives no program defaults for filaments. Default filament by the factory NAME: 542 of 864 OrcaSlicer-family
+  printers; the other 322 (Voron 64, RatRig 33, Flashforge 36…) were not gone through one by one.
 - **Identifier table (released in 5ab131c):** `tools/renamed_printers.json` (315 renamed, 1
   retired: Vertex K8600), written into `index.json` (`renamed_printers`, `retired_printers`, FORMAT.md), built
   from the local session's list and checked here: every new identifier exists in the pack; CORE One / CORE One L /
