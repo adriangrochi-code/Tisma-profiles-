@@ -42,6 +42,11 @@ changes.
   below: «Subilo igual»). Published by the release workflow run by hand on `profiles/next` (same pack as the
   prerelease; this session may not edit a release directly). `main` was not touched. The identifier table is still
   to do: until then a printer added under one of those 316 identifiers does not update.
+- **Engine validation of the latest release** (local session, 2026-12-16, engine 1373f66e, a 20 mm cube with each
+  printer's default profiles, installed from scratch): the pack installs whole and 2578 of 2583 printers slice
+  (2422 FFF, 156 resin). The 5 that do not are the chocolate printers (Cocoa Press CCP1 / CCP2 0.8 and 1.6,
+  Print4Taste mycusini 2.0): the engine accepts `filament_diameter` only from 0.5 to 10 mm; asked of the engine,
+  nothing to change in the pack. It does not cover an update from one of the 316 old identifiers.
 - **Identifier table, on `profiles/next`, not released yet:** `tools/renamed_printers.json` (315 renamed, 1
   retired: Vertex K8600), written into `index.json` (`renamed_printers`, `retired_printers`, FORMAT.md), built
   from the local session's list and checked here: every new identifier exists in the pack; CORE One / CORE One L /
