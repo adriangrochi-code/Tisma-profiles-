@@ -101,6 +101,8 @@ entrada de `index.json`, 62 modelos; un modelo que no la nombra no lleva la clav
 | `printers` | Todas las impresoras como `<archivo del modelo>#<variante>`, en orden: el número de una impresora es su lugar en esta lista (para `compatible.json`) |
 | `compatible`, `community`, `translation_archive` | Nombre, tamaño y SHA-256 de esos archivos |
 | `translation` | La ruta de la tabla de traducción de cada dialecto, dentro de la carpeta del paquete: `{"prusaslicer": "translation/prusaslicer.json", …}` |
+| `renamed_printers` | `{identificador viejo: identificador nuevo}` de las impresoras que un paquete publicado tenía con otro identificador (`<archivo del modelo>#<variante>`). **Quien guarda las impresoras que el usuario agregó tiene que pasar por esta tabla antes de buscar una en `printers`**: si el identificador guardado está aquí, la impresora es la del nuevo (hay que bajar el fabricante del nuevo, que puede ser otro: las Bambu Lab pasaron de `Orca_BBL` a `BambuStudio_BBL`) y conviene guardar el nuevo. 315 en este paquete |
+| `retired_printers` | `{identificador viejo: por qué}` de las que ya no están (la Vertex K8600, sacada por decisión del dueño). No hay reemplazo: se avisa al usuario |
 | `counts` | Cuentas de la conversión |
 
 **Un fabricante** (`vendors[i]`):

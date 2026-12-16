@@ -42,6 +42,17 @@ changes.
   below: «Subilo igual»). Published by the release workflow run by hand on `profiles/next` (same pack as the
   prerelease; this session may not edit a release directly). `main` was not touched. The identifier table is still
   to do: until then a printer added under one of those 316 identifiers does not update.
+- **Identifier table, on `profiles/next`, not released yet:** `tools/renamed_printers.json` (315 renamed, 1
+  retired: Vertex K8600), written into `index.json` (`renamed_printers`, `retired_printers`, FORMAT.md), built
+  from the local session's list and checked here: every new identifier exists in the pack; CORE One / CORE One L /
+  MMU3 go to the renamed official models, the XL without Input Shaper to the XL Input Shaper (the only XL profiles
+  of Prusa Research 2.5.19; newer firmware may be needed), Cocoa Press 0.8 / 1.6 to «CCP1», RatRig V-Core-4.0 to
+  the renamed V-Core 4.0. `tools/check_pack.py` now fails when an identifier of
+  `reference/published_printers.json` (2899, the two latest releases) is neither in the pack, renamed nor retired;
+  after each latest release its identifiers are added to that file. Compared by model name and nozzle, not by the
+  printers' contents. **The apps must read the table**; keeping the old identifiers inside the pack (so that
+  installed apps update without a new version) was not done: it needs the engine's update behaviour, which this
+  session cannot see.
 - **First published as a prerelease, on purpose: 316 printer identifiers of the latest release do not exist in this pack**
   (reported by the local session, which simulated the update with the engine: «the pack has no printer
   vendors/Orca_BBL/models/Bambu_Lab_A1.json#0.4»). Both apps download `releases/latest` and update only the

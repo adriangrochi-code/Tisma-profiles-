@@ -989,5 +989,23 @@ class NestedLegacyVariable(unittest.TestCase):
         self.assertTrue(reason)
 
 
+class RenamedPrinters(unittest.TestCase):
+    """index.json gets the renamed and retired printers that apply to the pack, and only those."""
+
+    def test_only_what_applies_is_written(self):
+        table = {'renamed': {'old#0.4': 'new#0.4', 'back#0.4': 'x#0.4', 'lost#0.4': 'missing#0.4'},
+                 'retired': {'gone#0.35': 'a reason', 'back#0.4': 'never mind'}}
+        with tempfile.TemporaryDirectory() as d:
+            path = os.path.join(d, 'renamed.json')
+            with open(path, 'w') as f:
+                json.dump(table, f)
+            index, stats = {'printers': ['new#0.4', 'back#0.4']}, collections.Counter()
+            with unittest.mock.patch.object(convert, 'RENAMED_PRINTERS_FILE', path):
+                convert.renamed_printers(index, stats)
+        self.assertEqual(index['renamed_printers'], {'old#0.4': 'new#0.4'})  # back is in the pack, lost has no target
+        self.assertEqual(index['retired_printers'], {'gone#0.35': 'a reason'})
+        self.assertEqual(stats['renamed printer whose new identifier is not in the pack'], 1)
+
+
 if __name__ == '__main__':
     unittest.main()

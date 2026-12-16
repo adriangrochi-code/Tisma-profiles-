@@ -293,6 +293,37 @@ def check_tables(pack, index, problems, counts):
                     problems['translation row unlike its PrusaSlicer key'].append('%s %s %s' % (dialect, kind, key))
 
 
+# PUBLISHED_PRINTERS_FILE
+#   Every printer identifier ("<model file>#<variant>") of the packs published as the latest release so far. The
+#   applications remember the printers their users added by this identifier; one that disappears from the pack
+#   without a new identifier in index.json "renamed_printers" (or a reason in "retired_printers") can no longer be
+#   updated. After a release, its identifiers are added to the file.
+PUBLISHED_PRINTERS_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'reference',
+                                       'published_printers.json')
+
+
+def check_published_printers(index, problems, counts):
+    """Every identifier ever published is still in the pack, renamed to one that is, or retired with a reason.
+
+    index     the pack's index.json.
+    problems  receives the identifiers that are lost, and the renamed ones that point outside the pack.
+    counts    receives how many identifiers were checked and how many are renamed or retired."""
+    if not os.path.isfile(PUBLISHED_PRINTERS_FILE):
+        return
+    published = json.load(open(PUBLISHED_PRINTERS_FILE, encoding='utf-8'))['printers']
+    have = set(index['printers'])
+    renamed, retired = index.get('renamed_printers', {}), index.get('retired_printers', {})
+    counts['published printer identifiers'] = len(published)
+    counts['published identifiers renamed'] = sum(1 for p in published if p in renamed)
+    counts['published identifiers retired'] = sum(1 for p in published if p in retired)
+    for old, new in renamed.items():
+        if new not in have:
+            problems['renamed printer whose new identifier is not in the pack'].append('%s -> %s' % (old, new))
+    for identifier in published:
+        if identifier not in have and identifier not in renamed and identifier not in retired:
+            problems['published printer identifier lost: add it to tools/renamed_printers.json'].append(identifier)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('pack')
@@ -484,6 +515,7 @@ def main():
                 if (pm.get('bundle'), pm.get('id')) not in models:
                     problems['community printer without a pack model of the pack'].append(path)
         check_community_filaments(args.pack, args.community, problems, counts, notes)
+    check_published_printers(index, problems, counts)
     check_tables(args.pack, index, problems, counts)
     report = {'counts': dict(counts), 'problems': dict(problems), 'notes': dict(notes)}
     if args.report:

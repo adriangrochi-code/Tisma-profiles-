@@ -1493,6 +1493,46 @@ class Writer:
             f.write('\n')
 
 
+# RENAMED_PRINTERS_FILE
+#   The table of printer identifiers ("<model file>#<variant>") that a published pack had and this one no longer
+#   has: "renamed" {old identifier: the identifier of the same machine now}, "retired" {old identifier: why it is
+#   gone}. An application keeps the identifier of each printer its user added, and updates by it: without this
+#   table a printer whose bundle changed (the Bambu Lab ones moved from OrcaSlicer's bundle to Bambu Studio's) is
+#   never updated. An entry is added by hand when a published identifier disappears; tools/check_pack.py fails
+#   until it is.
+RENAMED_PRINTERS_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'renamed_printers.json')
+
+
+def renamed_printers(index, stats):
+    """Writes the renamed and retired printers of RENAMED_PRINTERS_FILE into the index.
+
+    index  the pack's index, with its "printers" list complete.
+    stats  counter of the conversion.
+
+    Only what applies to this pack is written: an old identifier that the pack has again is left out, and a
+    renamed one whose new identifier is not in the pack is counted and left out (tools/check_pack.py then reports
+    the old identifier as lost)."""
+    if not os.path.isfile(RENAMED_PRINTERS_FILE):
+        return
+    table = json.load(open(RENAMED_PRINTERS_FILE, encoding='utf-8'))
+    have = set(index['printers'])
+    renamed = {}
+    for old, new in sorted(table.get('renamed', {}).items()):
+        if old in have:
+            continue
+        if new in have:
+            renamed[old] = new
+        else:
+            stats['renamed printer whose new identifier is not in the pack'] += 1
+    retired = {old: why for old, why in sorted(table.get('retired', {}).items()) if old not in have}
+    if renamed:
+        index['renamed_printers'] = renamed
+        stats['renamed printers'] = len(renamed)
+    if retired:
+        index['retired_printers'] = retired
+        stats['retired printers'] = len(retired)
+
+
 # BUNDLE_ORIGINS
 #   Where each bundle of the input folder came from, as tools/fetch_sources.py wrote it (bundles.json, given with
 #   --bundle-origins): "prusaslicer" {bundle: {"repository", "commit", "file", "config_version"}} for the bundles
@@ -2612,6 +2652,7 @@ def main():
             for row in rows.values():
                 w.stats['translation %s %s: %s' % (dialect, kind, row['group'])] += 1
     w.write('compatible.json', {'format': 'tisma-pack-compatible', 'version': FORMAT_VERSION, 'sets': compat_out})
+    renamed_printers(index, w.stats)
     index['counts'] = dict(w.stats)
     w.write('index.json', index)
     w.write('stats.json', {'counts': dict(w.stats),

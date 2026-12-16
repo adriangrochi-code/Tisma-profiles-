@@ -9,6 +9,14 @@ sus herramientas de conversión de formato y su paquete `ElegooSLA`. AGPL-3.0-or
 
 ## Qué cambia desde pack-2026.11.10-dcb4250
 
+- **Tabla de impresoras que cambiaron de identificador** (`index.json`, `renamed_printers` y `retired_printers`):
+  315 impresoras de la versión del 10/11 están ahora con otro identificador, casi todas porque pasaron del paquete
+  de OrcaSlicer al del slicer de su fabricante (Bambu Lab, Creality, Elegoo, Flashforge, Anycubic, Qidi, Snapmaker)
+  o porque Prusa y RatRig renombraron el modelo (CORE One, CORE One L, XL, V-Core 4.0); una, la Vertex K8600, ya no
+  está. Con la tabla, la app encuentra la impresora que el usuario ya tenía agregada y la actualiza. **La app tiene
+  que leerla**: una app que no la lea sigue sin actualizar esas impresoras. Las XL sin «Input Shaper» pasan a la XL
+  Input Shaper, la única que trae el paquete oficial actual de Prusa: conviene tener el firmware al día.
+
 - **Los perfiles salen de los slicers originales, no de las copias de Tisma Slicer** (pedido del dueño, 2026-12-16).
   Los 37 paquetes de PrusaSlicer se copian byte por byte de los repositorios de Prusa, en su versión actual: Prusa
   Research pasa de 2.4.14 a 2.5.19 (111 inicios actualizados: líneas de purga de las MK4 y CORE, avisos de firmware;
