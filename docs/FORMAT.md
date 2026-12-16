@@ -98,7 +98,15 @@ mismas líneas. Están siempre en `source_values.values` del filamento cuando su
 (QIDI Studio). Una clave que el perfil de origen no fija no se escribe: vale el valor por defecto del programa. Antes
 solo estaban las que alguna máquina del dialecto usaba como variable, y los filamentos de Creality Print no llevaban
 avance. En los perfiles de impresión, `notes` va en `source_values.values` cuando alguna máquina del dialecto la lee
-(el inicio de las E3NG de RH3D depende de que valga `normal`).
+(el inicio de las E3NG de RH3D depende de que valga `normal`). También van `long_retractions_when_ec` y
+`retraction_distances_when_ec` de los filamentos (la retracción larga al cortar el filamento, de Bambu Studio).
+
+**Borde de fábrica (`brim_type`).** En la familia OrcaSlicer el perfil de impresión dice `auto_brim` (borde solo
+donde el programa decide que la pieza lo necesita), `no_brim`, `outer_only`… PrusaSlicer no tiene `auto_brim`, y la
+conversión de formato lo pasa a `outer_only`, que es borde siempre: así quedan `original` y los ajustes traducidos
+de 522 perfiles (y de 5 que de fábrica son `no_brim`). El valor de fábrica, tal cual, está en
+`source_values.values.brim_type` de cada perfil de impresión que lo fija (1095: 540 `auto_brim`, 420 `no_brim`, 135
+`outer_only`); **es el que vale**. Un perfil sin `brim_type` en su origen no lleva la clave.
 
 **Placa de fábrica (`model.default_bed_type`).** En la familia OrcaSlicer el modelo de máquina (su archivo
 `machine_model`) puede nombrar la placa que el programa pone cuando el usuario no eligió ninguna («Textured PEI

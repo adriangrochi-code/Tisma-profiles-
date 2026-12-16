@@ -1520,13 +1520,25 @@ PROGRAM_WRITTEN_FILAMENT_KEYS = frozenset((
     'activate_air_filtration', 'during_print_exhaust_fan_speed', 'complete_print_exhaust_fan_speed',
     'activate_air_filtration_during_print', 'activate_air_filtration_on_completion',
     'activate_chamber_temp_control', 'chamber_temperature', 'chamber_temperatures', 'chamber_minimal_temperature',
-    'activate_chamber_layer', 'box_temperature'))
+    'activate_chamber_layer', 'box_temperature',
+    # Bambu Studio's long retraction when a filament is cut (H2D and the others with a cutter): the program writes
+    # the retraction itself before the cut.
+    'long_retractions_when_ec', 'retraction_distances_when_ec'))
 
 # PRINT_KEYS_BY_SOURCE_NAME
 #   Print values that a machine G-code of the OrcaSlicer family reads by name and that PrusaSlicer has under the
 #   same name, so the rule "only what PrusaSlicer does not have" would leave them out although the engine has no
 #   setting for them: the profile's notes (RH3D's E3NG start G-code branches on notes being "normal").
 PRINT_KEYS_BY_SOURCE_NAME = ('notes',)
+
+# PRINT_KEYS_KEPT_AS_THE_SOURCE_HAS_THEM
+#   Print values of the OrcaSlicer family whose meaning the format conversion cannot keep, so the factory value
+#   goes into the print's source_values as it is, whenever the source preset sets it:
+#     brim_type  "auto_brim" (a brim only where the program decides the part needs one) has no PrusaSlicer
+#                equivalent and is converted to "outer_only", a brim always: 522 factory profiles got a brim they
+#                do not always have, and 5 "no_brim" ones too. With the factory word the engine can do the same
+#                as the program. A preset without brim_type gets no value.
+PRINT_KEYS_KEPT_AS_THE_SOURCE_HAS_THEM = ('brim_type',)
 
 
 # RENAMED_PRINTERS_FILE
@@ -2469,6 +2481,9 @@ def main():
                     given = template_values(source_values, template_variables.get(src[0], set()), exclude=OPTION_TYPES)
                     for key in PRINT_KEYS_BY_SOURCE_NAME:
                         if key in template_variables.get(src[0], set()) and source_values.get(key) not in (None, ''):
+                            given[key] = source_values[key]
+                    for key in PRINT_KEYS_KEPT_AS_THE_SOURCE_HAS_THEM:
+                        if source_values.get(key) not in (None, ''):
                             given[key] = source_values[key]
                     given = dict(sorted(given.items()))
                     if given:

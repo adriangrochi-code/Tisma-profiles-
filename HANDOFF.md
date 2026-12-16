@@ -61,6 +61,10 @@ changes.
   merges 489 processes; they are compared on converted values only), and Flashforge Guider 3 Ultra 0.6 / 0.8,
   whose factory filament is a hidden base. An application that stored a merged filament for a printer that now
   has its own must pick again.
+- **On `profiles/next`, not released: factory `brim_type`** in a print's `source_values` (the conversion turns
+  `auto_brim` into `outer_only`: 522 profiles, and 5 `no_brim`; counted by the local session and the same here),
+  and `long_retractions_when_ec` / `retraction_distances_when_ec` in the filaments'. `original` and the translated
+  settings still say `outer_only`: the engine has to take the source value.
 - **Latest release `pack-2026.12.16-66b423b`** (owner in this session, 2026-12-16: «Publicar correcciones»):
   the two items below, released. Not through the engine nor the local session's G-code comparison before the
   release; asked of the local session afterwards.

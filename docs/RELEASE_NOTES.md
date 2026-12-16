@@ -9,6 +9,10 @@ sus herramientas de conversión de formato y su paquete `ElegooSLA`. AGPL-3.0-or
 
 ## Qué cambia desde pack-2026.11.10-dcb4250
 
+- **Borde de fábrica.** 527 perfiles de impresión de la familia OrcaSlicer (Creality 223, Snapmaker 66, Anycubic 66,
+  Flashforge 40, Artillery 30, Sovol 26…) quedaban con borde siempre, porque la conversión de formato pasa el
+  `auto_brim` de fábrica a `outer_only`. El valor de fábrica va ahora en `source_values` de cada perfil de impresión
+  y es el que tiene que usar el motor. También la retracción larga al cortar el filamento de las Bambu Lab.
 - **Más ajustes de fábrica para el motor:** filtración de aire y ventilador de extracción, control y temperatura de
   cámara (con la capa desde la que se activa, en Creality Print), temperatura de la caja de filamento de QIDI y las
   notas del perfil de impresión que lee el G-code de RH3D. Van en `source_values` de cada filamento o impresión que
