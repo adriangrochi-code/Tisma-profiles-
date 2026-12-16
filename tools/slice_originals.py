@@ -52,8 +52,12 @@ CONVENTIONS
 USAGE
     slice_originals.py <pack> <upstream.args> <bundles dir> <out dir>
                        [--prusa-slicer BIN] [--bgcode BIN] [--orca-slicer BIN --orca-share DIR]
-                       [--only TEXT] [--jobs N]
+                       [--program REPOSITORY=EXECUTABLE ...] [--only TEXT] [--jobs N]
     slice_originals.py <pack> <upstream.args> <bundles dir> <out dir> --check-reference reference/sliced
+
+    --program gives a manufacturer's own slicer installed on the computer (Bambu Studio, Creality Print, QIDI
+    Studio...) for the printers read from its repository, which OrcaSlicer's executable cannot load:
+        --program https://github.com/bambulab/BambuStudio=/opt/BambuStudio/bin/bambu-studio --only BambuStudio_BBL
 
     The second form needs no slicer: it compares the pack's converted copies with the sections of a reference made
     by an earlier run (the one kept in reference/sliced), for the printers whose templates have not changed since.
@@ -347,8 +351,21 @@ class OrcaProfiles:
     executable is copied into <work>/orca/<n>/bin and the share folder is rebuilt with links, its "profiles" being
     the program's own folder at the pinned commit."""
 
-    def __init__(self, profiles, tools, work, number):
+    def __init__(self, profiles, tools, work, number, installed=None):
+        """profiles   the program's resources/profiles folder at the pinned commit.
+        tools      the executables given on the command line.
+        work       the work folder.
+        number     a number that names this program's folder inside it.
+        installed  the program's own executable, installed on this computer (--program): it is then run where it
+                   is, with its own resources, and only the presets to slice are given to it from `profiles`. The
+                   parents of a preset ("inherits") are then the installed version's, which may not be the pinned
+                   commit's: the comparison of templates shows it if they differ."""
         self.profiles = profiles
+        self.indexes = {}
+        self.installed = bool(installed)
+        if installed:
+            self.executable = installed
+            return
         root = os.path.join(work, 'orca', str(number))
         share = os.path.join(root, 'share', 'OrcaSlicer')
         if os.path.isdir(root):
@@ -362,7 +379,6 @@ class OrcaProfiles:
             if entry != 'profiles':
                 os.symlink(os.path.join(tools['orca_share'], entry), os.path.join(share, entry))
         os.symlink(profiles, os.path.join(share, 'profiles'))
-        self.indexes = {}
 
     def file_of(self, vendor, kind, name):
         """Path of the preset `name` of a vendor (kind: 'machine', 'process' or 'filament'), by the vendor's index;
@@ -572,7 +588,10 @@ def work_on(printer, tools, programs, bundles, work, cube):
             gcode['source'].get('repository') in programs:
         family = 'orcaslicer'
         path, used, messages = slice_orca(printer, programs[gcode['source']['repository']], work, cube)
-        entry['program'] = 'OrcaSlicer executable on the profiles of %s' % gcode['source']['repository']
+        program = programs[gcode['source']['repository']]
+        entry['program'] = ('%s, installed on the computer' % os.path.basename(program.executable)
+                            if program.installed
+                            else 'OrcaSlicer executable on the profiles of %s' % gcode['source']['repository'])
     else:
         entry['status'] = 'no program to slice it here (%s, %s)' % (gcode.get('origin'), gcode.get('dialect'))
         return entry
@@ -632,6 +651,11 @@ def main():
     ap.add_argument('--bgcode', help="Prusa's binary G-code converter (libbgcode's bgcode)")
     ap.add_argument('--orca-slicer', help='OrcaSlicer executable itself (not a wrapper script)')
     ap.add_argument('--orca-share', help="OrcaSlicer's resources folder (share/OrcaSlicer)")
+    ap.add_argument('--program', action='append', default=[], metavar='REPOSITORY=EXECUTABLE',
+                    help="a program of the OrcaSlicer family installed on this computer, for the printers read from "
+                         "that repository (e.g. https://github.com/bambulab/BambuStudio=C:/.../bambu-studio.exe). It "
+                         "must take OrcaSlicer's command line (--slice, --load-settings, --load-filaments, "
+                         "--outputdir), as Bambu Studio and its forks do")
     ap.add_argument('--check-reference', metavar='DIR',
                     help='slice nothing: compare the pack with the reference in DIR, made by an earlier run')
     ap.add_argument('--only', default='', help='only the printers whose key or vendor contains this text')
@@ -653,13 +677,17 @@ def main():
     tools = {'prusa_slicer': args.prusa_slicer, 'bgcode': args.bgcode, 'orca_slicer': args.orca_slicer,
              'orca_share': args.orca_share}
     programs = {}
-    if args.orca_slicer and args.orca_share:
-        for number, spec in enumerate(open(args.upstream_args, encoding='utf-8').read().split()):
-            if spec.startswith('--upstream='):
-                repository, _, folder = spec[len('--upstream='):].rpartition('=')
-                profiles = os.path.join(folder, 'resources', 'profiles')
-                if os.path.isdir(profiles) and any(n.endswith('.json') for n in os.listdir(profiles)):
-                    programs[repository] = OrcaProfiles(profiles, tools, work, number)
+    installed = dict(spec.split('=', 1) for spec in args.program)
+    for number, spec in enumerate(open(args.upstream_args, encoding='utf-8').read().split()):
+        if spec.startswith('--upstream='):
+            repository, _, folder = spec[len('--upstream='):].rpartition('=')
+            profiles = os.path.join(folder, 'resources', 'profiles')
+            if not os.path.isdir(profiles) or not any(n.endswith('.json') for n in os.listdir(profiles)):
+                continue
+            if repository in installed:  # the program itself, over OrcaSlicer's executable on its profiles
+                programs[repository] = OrcaProfiles(profiles, tools, work, number, installed[repository])
+            elif args.orca_slicer and args.orca_share:
+                programs[repository] = OrcaProfiles(profiles, tools, work, number)
 
     printers = [p for p in pack_printers(args.pack) if args.only in p['key'] or args.only in p['vendor']]
     by_vendor = collections.defaultdict(dict)
