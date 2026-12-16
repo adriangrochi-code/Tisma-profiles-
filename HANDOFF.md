@@ -47,7 +47,11 @@ changes.
   (2422 FFF, 156 resin). The 5 that do not are the chocolate printers (Cocoa Press CCP1 / CCP2 0.8 and 1.6,
   Print4Taste mycusini 2.0): the engine accepts `filament_diameter` only from 0.5 to 10 mm; asked of the engine,
   nothing to change in the pack. It does not cover an update from one of the 316 old identifiers.
-- **Identifier table, on `profiles/next`, not released yet:** `tools/renamed_printers.json` (315 renamed, 1
+- **Latest release `pack-2026.12.16-5ab131c`, with the identifier table** (owner in this session, 2026-12-16:
+  «Si», then «Hagamos que lea la update nueva total estamos en una fase de beta interna no perdemos nada»).
+  Same pack as 02f4be1 but for index.json and stats.json. The local session was told what the apps have to read
+  (`renamed_printers`, `retired_printers`, `model.default_bed_type`); the apps are its side, not this repository's.
+- **Identifier table (released in 5ab131c):** `tools/renamed_printers.json` (315 renamed, 1
   retired: Vertex K8600), written into `index.json` (`renamed_printers`, `retired_printers`, FORMAT.md), built
   from the local session's list and checked here: every new identifier exists in the pack; CORE One / CORE One L /
   MMU3 go to the renamed official models, the XL without Input Shaper to the XL Input Shaper (the only XL profiles
