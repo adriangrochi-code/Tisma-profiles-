@@ -61,7 +61,17 @@ changes.
   merges 489 processes; they are compared on converted values only), and Flashforge Guider 3 Ultra 0.6 / 0.8,
   whose factory filament is a hidden base. An application that stored a merged filament for a printer that now
   has its own must pick again.
-- **On `profiles/next`, not released: factory `brim_type`** in a print's `source_values` (the conversion turns
+- **Latest release `pack-2026.12.16-5cf5701`** (owner in this session, 2026-12-16: «Publicar el borde»): the
+  factory `brim_type` item below. The local session had validated 66b423b just before (installed from GitHub, all
+  2583 printers slice; no earlier value changed) and advised to wait for an engine that reads `brim_type`; the
+  value is an addition to `source_values`, which an engine that does not read it ignores.
+- **On `profiles/next`, not released: a filament that 66b423b and 5cf5701 lost.** «Snapmaker PLA-CF @U1 0.4
+  nozzle» (the only file gone, found by the local session): when a merged filament was separated, the kept one's
+  printers went to another preset of the group that names them too, and it was left without printers. Now each
+  preset keeps the printers its source names (a printer can have both) and the kept one is for its own and for
+  those of the presets equal to it; no file of 5ab131c or 5cf5701 is missing (16 211 filaments). There is no CI
+  check yet that a published profile file (not only a printer identifier) does not disappear.
+- **Factory `brim_type` (released in 5cf5701)** in a print's `source_values` (the conversion turns
   `auto_brim` into `outer_only`: 522 profiles, and 5 `no_brim`; counted by the local session and the same here),
   and `long_retractions_when_ec` / `retraction_distances_when_ec` in the filaments'. `original` and the translated
   settings still say `outer_only`: the engine has to take the source value.

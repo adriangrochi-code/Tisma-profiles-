@@ -2314,23 +2314,34 @@ def main():
                     values = vendor_presets.resolve(preset)[0]
                     return {k: v for k, v in values.items() if k not in PRESET_IDENTITY_KEYS}
 
-                kept_values = essence(from_source[0])
-                taken, separate = set(), []
-                for member in merged_names[vendor_presets].get(from_source[0], []):
-                    if member == from_source[0] or essence(member) == kept_values:
-                        continue
-                    own = set()
-                    for x in upstream.orca_compatible(vendor_presets, member)[1]:
+                def printers_named(listed_names):
+                    found = set()
+                    for x in listed_names:
                         hit = sources.names.get((src[1], x)) or printer_names.get((b.id, x)) or \
                             same_model(src[3], x, vendor['name'], b.id, model_index)
                         if hit:
-                            own.update(hit if isinstance(hit, list) else [hit])
-                    rels = [rel for rel in compatible if rel in own and rel not in taken]
+                            found.update(hit if isinstance(hit, list) else [hit])
+                    return found
+
+                kept_values = essence(from_source[0])
+                # Each preset keeps the printers it names itself, as in the source program. Two of a group may name
+                # the same printer ("Snapmaker PLA-CF @U1" lists every U1 nozzle and "@U1 0.4 nozzle" the 0.4 one):
+                # that printer then has both filaments, as it does in the program. The kept entry is for its own
+                # printers and for those of the presets that are equal to it.
+                kept_printers = printers_named(from_source[1])
+                separate = []
+                for member in merged_names[vendor_presets].get(from_source[0], []):
+                    if member == from_source[0]:
+                        continue
+                    own = printers_named(upstream.orca_compatible(vendor_presets, member)[1])
+                    if essence(member) == kept_values:
+                        kept_printers |= own
+                        continue
+                    rels = [rel for rel in compatible if rel in own]
                     if rels:
                         separate.append((rels, None, member, vendor_presets.resolve(member)[0]))
-                        taken.update(rels)
                 if separate:
-                    rest = [rel for rel in compatible if rel not in taken]
+                    rest = [rel for rel in compatible if rel in kept_printers]
                     plan = ([(rest, None, name, source_values)] if rest else []) + separate
                     w.stats['filaments separated from a merged one (their source values differ)'] += len(separate)
             if kind == 'print' and compatible and source_values and args.tisma_converter and \
