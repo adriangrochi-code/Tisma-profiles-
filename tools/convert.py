@@ -1493,6 +1493,25 @@ class Writer:
             f.write('\n')
 
 
+# PRESET_IDENTITY_KEYS
+#   What tells one preset of the OrcaSlicer family from another without being a value of the filament: its name and
+#   identifiers, where it inherits from, and the printers it is for. Two presets that are equal in everything else
+#   are the same filament for different printers; anything else that differs (a pressure advance, a flow ratio, a
+#   temperature) makes them two filaments.
+PRESET_IDENTITY_KEYS = frozenset((
+    'name', 'inherits', 'from', 'type', 'version', 'instantiation', 'setting_id', 'filament_id', 'base_id',
+    'filament_settings_id', 'renamed_from', 'description', 'compatible_printers', 'compatible_printers_condition',
+    'compatible_prints', 'compatible_prints_condition', 'include', 'is_custom_defined'))
+
+# PROGRAM_WRITTEN_FILAMENT_KEYS
+#   Filament values that the programs of the OrcaSlicer family write into the G-code themselves, with no variable
+#   in any template: the pressure advance (a SET_PRESSURE_ADVANCE or M900 line at the start and at each filament
+#   change, when it is enabled). They go into a filament's source_values with the template variables, whichever
+#   printers the dialect has: Creality Print's own printers use no such variable in their G-code, and its 38
+#   variants with a factory pressure advance had none in the pack.
+PROGRAM_WRITTEN_FILAMENT_KEYS = frozenset(('enable_pressure_advance', 'pressure_advance'))
+
+
 # RENAMED_PRINTERS_FILE
 #   The table of printer identifiers ("<model file>#<variant>") that a published pack had and this one no longer
 #   has: "renamed" {old identifier: the identifier of the same machine now}, "retired" {old identifier: why it is
@@ -2175,6 +2194,7 @@ def main():
                                                                 if not local)
 
     merged_lists = {}  # source vendor folder reader -> upstream.merged_compatible
+    merged_names = {}  # source vendor folder reader -> {preset name: the names of its merge group}
     synthetic = add_source_prints(deferred, sources, everything, merged_lists, args.tisma_converter, w.stats)
     for b, vendor, printers, vdir, lic, origin in deferred:
         generic = b.id in ('Templates',) or not printers
@@ -2210,8 +2230,10 @@ def main():
                 # Tisma Slicer merged into this one (the same base name and values: "0.20mm Standard @BBL X1C" is
                 # kept as "0.20mm Standard @BBL P1P").
                 if vendor_presets not in merged_lists:
-                    merged_lists[vendor_presets] = upstream.merged_compatible(
-                        vendor_presets, tisma_merge_key(args.tisma_converter, kind, src, vendor_presets))
+                    merge_key = tisma_merge_key(args.tisma_converter, kind, src, vendor_presets)
+                    merged_lists[vendor_presets] = upstream.merged_compatible(vendor_presets, merge_key)
+                    merged_names[vendor_presets] = {n: names for names, _ in
+                                                    upstream.merged_groups(vendor_presets, merge_key) for n in names}
                 listed_source = merged_lists[vendor_presets].get(from_source[0]) or from_source[1]
                 if len(listed_source) > len(from_source[1]):
                     w.stats['%s compatible printers of merged presets' % kind] += 1
@@ -2251,7 +2273,37 @@ def main():
             # A print for printers with several nozzles whose source widths are a percent of each one's nozzle
             # (OrcaSlicer's line_width = 105%): one entry per nozzle, each with that nozzle's widths in mm, as the
             # source program computes them for each printer. Otherwise one entry.
-            plan = [(compatible, None)]
+            plan = [(compatible, None, name, source_values)]
+            kept_name = name
+            if kind == 'filament' and compatible and from_source and from_source[1] and \
+                    vendor_presets in merged_names:
+                # The format conversion keeps one filament for several of the source program that are equal in the
+                # values it converts. They may still differ in values it drops (the pressure advance: "Anycubic PLA
+                # @Anycubic Kobra 2 Plus" 0.04 and enabled, kept as the Kobra 2 Max's, 0.02 and disabled): each one
+                # that differs from the kept one is its own entry again, with its own name, values and printers.
+                def essence(preset):
+                    values = vendor_presets.resolve(preset)[0]
+                    return {k: v for k, v in values.items() if k not in PRESET_IDENTITY_KEYS}
+
+                kept_values = essence(from_source[0])
+                taken, separate = set(), []
+                for member in merged_names[vendor_presets].get(from_source[0], []):
+                    if member == from_source[0] or essence(member) == kept_values:
+                        continue
+                    own = set()
+                    for x in upstream.orca_compatible(vendor_presets, member)[1]:
+                        hit = sources.names.get((src[1], x)) or printer_names.get((b.id, x)) or \
+                            same_model(src[3], x, vendor['name'], b.id, model_index)
+                        if hit:
+                            own.update(hit if isinstance(hit, list) else [hit])
+                    rels = [rel for rel in compatible if rel in own and rel not in taken]
+                    if rels:
+                        separate.append((rels, None, member, vendor_presets.resolve(member)[0]))
+                        taken.update(rels)
+                if separate:
+                    rest = [rel for rel in compatible if rel not in taken]
+                    plan = ([(rest, None, name, source_values)] if rest else []) + separate
+                    w.stats['filaments separated from a merged one (their source values differ)'] += len(separate)
             if kind == 'print' and compatible and source_values and args.tisma_converter and \
                     print_nozzle(name, c, compatible, pool)[0] is None:
                 by_nozzle = collections.defaultdict(list)
@@ -2262,9 +2314,9 @@ def main():
                 if len(by_nozzle) > 1 and None not in by_nozzle and any(
                         k.endswith('extrusion_width') for n in by_nozzle
                         for k in source_over_bundle('print', c, source_values, conv0, n)):
-                    plan = [(rels, n) for n, rels in sorted(by_nozzle.items())]
+                    plan = [(rels, n, name, source_values) for n, rels in sorted(by_nozzle.items())]
                     w.stats['prints split by nozzle (widths in % of the nozzle in the source)'] += 1
-            for compatible, split_nozzle in plan:
+            for compatible, split_nozzle, name, source_values in plan:
                 nozzle, nozzle_from = None, None
                 if kind == 'print':
                     nozzle, nozzle_from = (split_nozzle, 'split') if split_nozzle else \
@@ -2375,7 +2427,7 @@ def main():
                         if given:
                             entry['source_values'] = {'dialect': 'prusaslicer', 'preset': name, 'values': given}
                             w.stats['filaments with source_values (prusaslicer)'] += 1
-                    wanted = (template_variables.get(src[0], set()) |
+                    wanted = (template_variables.get(src[0], set()) | PROGRAM_WRITTEN_FILAMENT_KEYS |
                               template_names((own or {}).get('templates') or {})) \
                         if src and source_values else None
                     if wanted:
@@ -2383,7 +2435,10 @@ def main():
                         if given:
                             # The filament's values in the source program for the variables of the machines' G-code
                             # (Tisma Slicer's bundle does not keep all of them).
-                            entry['source_values'] = {'dialect': src[0], 'preset': from_source[0], 'values': given}
+                            entry['source_values'] = {'dialect': src[0], 'values': given,
+                                                      'preset': name if name != kept_name else from_source[0]}
+                            entry['source_values'] = {k: entry['source_values'][k]
+                                                      for k in ('dialect', 'preset', 'values')}
                             w.stats['filaments with source_values (%s)' % src[0]] += 1
                     if fblock:
                         entry['gcode'] = fblock
@@ -2396,7 +2451,10 @@ def main():
                     # number).
                     given = template_values(source_values, template_variables.get(src[0], set()), exclude=OPTION_TYPES)
                     if given:
-                        entry['source_values'] = {'dialect': src[0], 'preset': from_source[0], 'values': given}
+                        entry['source_values'] = {'dialect': src[0], 'values': given,
+                                                  'preset': name if name != kept_name else from_source[0]}
+                        entry['source_values'] = {k: entry['source_values'][k]
+                                                  for k in ('dialect', 'preset', 'values')}
                         w.stats['prints with source_values (%s)' % src[0]] += 1
                 if kind == 'print':
                     print_configs[(b.id, rel)] = (name, c)
@@ -2408,8 +2466,10 @@ def main():
                 w.stats[kind] += 1
                 by_name.setdefault((kind, b.id, name), (rel, entry['compatible']))
                 by_name.setdefault((kind, None, name), (rel, entry['compatible']))
-                if split_nozzle:
-                    split_of[by_name[(kind, b.id, name)][0]].append((rel, entry['compatible']))
+                by_name.setdefault((kind, b.id, kept_name), (rel, entry['compatible']))
+                if split_nozzle or (kind == 'filament' and len(plan) > 1):
+                    # Found by the kept name (the one a printer of the bundle names): the entry for that printer.
+                    split_of[by_name[(kind, b.id, kept_name)][0]].append((rel, entry['compatible']))
                 by_kind[kind].append((b.id, rel, entry['compatible']))
                 if kind == 'filament':
                     material_of[rel] = entry['material']['type']
@@ -2520,6 +2580,8 @@ def main():
         out, exact, unfit_hits = [], 0, []
         for name in names:
             hit = named('filament', name, rel)
+            if hit and hit[0] in split_of:  # a filament separated by printer: the one for this printer
+                hit = next((h for h in split_of[hit[0]] if fits(h[1], pid)), hit)
             if hit and fits(hit[1], pid) and also(hit[0]):
                 out.append(hit[0])
                 exact += 1

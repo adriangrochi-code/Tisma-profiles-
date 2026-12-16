@@ -81,6 +81,19 @@ material:
   valga. Antes un extrusor podía recibir el primero por orden alfabético, de cualquier
   material (un ABS donde la fábrica pone PLA).
 
+**Filamentos que la conversión de formato unifica.** La herramienta de Tisma Slicer deja un solo filamento para
+varios del programa de origen que son iguales en los valores que ella convierte. Pueden diferir en valores que no
+convierte, como el avance de presión («Anycubic PLA @Anycubic Kobra 2 Plus 0.4 nozzle», activado y 0,04, quedaba como
+el de la Kobra 2 Max, desactivado y 0,02). Cada uno que difiere del conservado en cualquier valor del programa de
+origen (todo menos su nombre, identificadores, herencia e impresoras) vuelve a ser una entrada propia, con su nombre
+de fábrica, sus `source_values` y sus impresoras; el conservado queda para las demás. Son 2287 entradas más. Una
+impresora que nombra el conservado recibe el suyo.
+
+**Avance de presión.** `enable_pressure_advance` y `pressure_advance` están siempre en `source_values.values` de un
+filamento de la familia OrcaSlicer cuando su origen los fija: esos programas escriben la orden ellos mismos
+(`SET_PRESSURE_ADVANCE` o `M900`), sin variable en ninguna plantilla. Antes solo estaban si alguna máquina del
+dialecto usaba la variable, y los filamentos de Creality Print no los llevaban.
+
 **Placa de fábrica (`model.default_bed_type`).** En la familia OrcaSlicer el modelo de máquina (su archivo
 `machine_model`) puede nombrar la placa que el programa pone cuando el usuario no eligió ninguna («Textured PEI
 Plate» en las 15 Bambu Lab). Es lo que vale `curr_bed_type` en el G-code en ese caso, y el inicio depende de ella

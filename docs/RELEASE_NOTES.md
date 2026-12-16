@@ -9,6 +9,14 @@ sus herramientas de conversión de formato y su paquete `ElegooSLA`. AGPL-3.0-or
 
 ## Qué cambia desde pack-2026.11.10-dcb4250
 
+- **Avance de presión de fábrica.** Faltaba o era el de otra impresora en unas 48 variantes (Creality K1, K2,
+  Ender-3 V3, Ender-5 Max, SPARKX i7…; Elegoo Centauri 2 y Centauri Carbon 2; Anycubic Kobra 2 Plus y Pro). Dos
+  causas: los filamentos de Creality Print no llevaban el avance, y la conversión de formato unificaba filamentos
+  que solo diferían en él. Ahora cada filamento que difiere en algún valor de fábrica es una entrada propia (2287
+  más, 16 210 en total) y todos llevan su avance. Lo encontró la sesión local comparando el G-code del motor con el
+  de los programas originales. Quien tenía elegido un filamento unificado para una impresora que ahora tiene el suyo
+  tiene que volver a elegirlo.
+
 - **Tabla de impresoras que cambiaron de identificador** (`index.json`, `renamed_printers` y `retired_printers`):
   315 impresoras de la versión del 10/11 están ahora con otro identificador, casi todas porque pasaron del paquete
   de OrcaSlicer al del slicer de su fabricante (Bambu Lab, Creality, Elegoo, Flashforge, Anycubic, Qidi, Snapmaker)

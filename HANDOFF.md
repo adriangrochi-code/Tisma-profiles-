@@ -51,6 +51,16 @@ changes.
   «Si», then «Hagamos que lea la update nueva total estamos en una fase de beta interna no perdemos nada»).
   Same pack as 02f4be1 but for index.json and stats.json. The local session was told what the apps have to read
   (`renamed_printers`, `retired_printers`, `model.default_bed_type`); the apps are its side, not this repository's.
+- **On `profiles/next`, not released: factory pressure advance and merged filaments** (local session, 2026-12-16,
+  comparing the engine's G-code with the originals'): (1) `enable_pressure_advance` / `pressure_advance` always in
+  a filament's `source_values` (`PROGRAM_WRITTEN_FILAMENT_KEYS`); Creality Print's had none; (2) a filament the
+  format conversion merged into another is its own entry again when any source value differs
+  (`PRESET_IDENTITY_KEYS`): 2287 more entries, 16 210 filaments. Printers whose default filament carried values
+  other than the factory one's: 296 -> 253 (what is left: factory default not compatible or not in the files, the
+  generic library's variants; not looked at one by one). Not done: the same for print profiles (the conversion
+  merges 489 processes; they are compared on converted values only), and Flashforge Guider 3 Ultra 0.6 / 0.8,
+  whose factory filament is a hidden base. An application that stored a merged filament for a printer that now
+  has its own must pick again.
 - **Identifier table (released in 5ab131c):** `tools/renamed_printers.json` (315 renamed, 1
   retired: Vertex K8600), written into `index.json` (`renamed_printers`, `retired_printers`, FORMAT.md), built
   from the local session's list and checked here: every new identifier exists in the pack; CORE One / CORE One L /
