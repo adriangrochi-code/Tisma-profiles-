@@ -71,8 +71,9 @@ la versión del paquete: con otra versión la impresora vuelve.
 extrusor) que nombra su origen. Cuando el que nombra no le sirve, se elige como lo hace el programa, sin cambiar de
 material:
 
-- *Impresión:* si la que nombra no vale para la impresora, la primera que valga **y** para la que sirva su filamento
-  por defecto (un filamento puede ser solo para algunas impresiones, `compatible_prints_condition`). La Prusa CORE One
+- *Impresión:* si la que nombra no vale para la impresora, la más parecida que valga, con el orden que usan
+  PrusaSlicer y OrcaSlicer: el mismo nombre antes de « @» («0.20mm Standard»), después la misma altura de capa y
+  recién entonces la primera; siempre una para la que sirva su filamento por defecto (un filamento puede ser solo para algunas impresiones, `compatible_prints_condition`). La Prusa CORE One
   con hotend de alta temperatura tiene dos impresiones en PrusaSlicer, «High Temperature» (ningún PLA es para ella) y
   «Regular» (263 filamentos, entre ellos su Prusament PLA): le toca «Regular».
 - *Filamento*, por extrusor y en este orden: el que nombra, si vale; el del mismo nombre hecho para esa impresora (la

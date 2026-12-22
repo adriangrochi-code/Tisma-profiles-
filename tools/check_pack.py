@@ -324,6 +324,48 @@ def check_published_printers(index, problems, counts):
             problems['published printer identifier lost: add it to tools/renamed_printers.json'].append(identifier)
 
 
+def check_default_prints(pack, index, sets, problems, counts):
+    """A printer whose default print is not the one its source names has the closest one: no other print of its
+    bundle that fits it has the named one's product name (before " @"), or else its layer height, when the default
+    has neither (the order in which PrusaSlicer and OrcaSlicer look for a print).
+
+    pack, index, sets  the pack's folder, index.json and compatible sets (lists of printer numbers).
+    problems, counts   receive the printers that open with a farther print, and how many were compared.
+
+    The height of the named print is read from its name ("0.20mm Standard"), since it may not be in the pack."""
+    number = {p: i for i, p in enumerate(index['printers'])}
+    members = [set(s) for s in sets]
+    for v in index['vendors']:
+        prints = {}
+        for rel in v['prints']:
+            e = load(pack, rel)
+            height = str(e['original'].get('layer_height', '')).split(',')[0]
+            prints[rel] = (e['profile']['name'], float(height) if re.fullmatch(r'[\d.]+', height) else None,
+                           e['compatible'])
+        for m in v['models']:
+            if m['technology'] != 'fff':
+                continue
+            for var in load(pack, m['file'])['variants']:
+                wanted = (var.get('source_defaults') or {}).get('print') or ''
+                chosen = (var['defaults'].get('print') or [None])[0]
+                stated = re.match(r'(\d*\.\d+) ?mm', wanted)
+                if not stated or chosen not in prints or prints[chosen][0] == wanted:
+                    continue
+                counts['default prints compared with the named one'] += 1
+                where = '%s#%s' % (m['file'], var['id'])
+
+                def rank(print_entry):
+                    name, height, _ = print_entry
+                    if name.split(' @')[0] == wanted.strip('*').split(' @')[0]:
+                        return 0
+                    return 1 if height is not None and abs(height - float(stated.group(1))) < 0.0005 else 2
+
+                fitting = [p for p in prints.values() if p[2] is not None and number.get(where) in members[p[2]]]
+                if fitting and rank(prints[chosen]) > min(rank(p) for p in fitting):
+                    problems['default print farther from the named one than another that fits'].append(
+                        '%s: %s, named %s' % (where, prints[chosen][0], wanted))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('pack')
@@ -516,6 +558,7 @@ def main():
                     problems['community printer without a pack model of the pack'].append(path)
         check_community_filaments(args.pack, args.community, problems, counts, notes)
     check_published_printers(index, problems, counts)
+    check_default_prints(args.pack, index, sets, problems, counts)
     check_tables(args.pack, index, problems, counts)
     report = {'counts': dict(counts), 'problems': dict(problems), 'notes': dict(notes)}
     if args.report:

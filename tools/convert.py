@@ -2806,6 +2806,41 @@ def main():
         name = name[:-len(' @Template')] if name.endswith(' @Template') else name
         return by_name.get((kind, bundle_of[rel], name)) or by_name.get((kind, None, name))
 
+    print_name = {rel: (name, num(c.get('layer_height'))) for (_, rel), (name, c) in print_configs.items()}
+
+    def pick_print(wanted, rel, also=lambda entry_path: True):
+        """The default print of a printer, as pack entries, and how it was found.
+
+        wanted  the print name the printer's source gives ('' when it gives none).
+        rel     the printer's entry path.
+        also    one more condition the print must meet.
+
+        The named one if it fits. If not, what is closest to it, by the two things that PrusaSlicer and OrcaSlicer
+        compare (PresetBundle.cpp, PreferedPrintProfileMatch): the same name before " @" ("0.20mm Standard"), then
+        the same layer height, then the first that fits; of the printer's own bundle before others. Without this a
+        printer whose "0.20mm Standard" does not list it opened with the first print of the alphabet, at 0.08 mm."""
+        out, how = pick('print', [wanted] if wanted else [], rel, also)
+        if how != 'compatible' or not wanted:
+            return out, how
+        pid, bid = printer_ids[rel], bundle_of[rel]
+        try:
+            height = num(by_id[bid].flat('print', wanted, everything).get('layer_height')) if bid in by_id else None
+        except KeyError:
+            height = None
+        if height is None:  # the named print is not in the bundle: the height its name begins with ("0.20mm ...")
+            stated = re.match(r'(\d*\.\d+) ?mm', wanted)
+            height = float(stated.group(1)) if stated else None
+        alias = wanted.strip('*').split(' @')[0]
+        best = None
+        for order, (b2, r2, compat) in enumerate(by_kind['print']):
+            if b2 != bid or compat is None or not fits(compat, pid) or not also(r2):
+                continue
+            name, own_height = print_name[r2]
+            same_height = height is not None and own_height is not None and abs(own_height - height) < 0.0005
+            score = (0 if name.split(' @')[0] == alias else 1 if same_height else 2, order)
+            best = min(best, (score, r2)) if best else (score, r2)
+        return ([best[1]] if best else out), how
+
     def pick_filaments(names, rel, also):
         """The default filament of each extruder of a printer, as pack entries, and how they were found.
 
@@ -2889,19 +2924,17 @@ def main():
             # The print first: a filament may be for some prints only (compatible_prints_condition: in PrusaSlicer's
             # own bundle, the CORE One with the high-temperature hotend names a default filament that is not for
             # its prints), and the program then selects the first filament that fits both the printer and the print.
-            prints, how_p = pick('print', [d['print']] if d['print'] else [], rel)
-            # When the print the printer names does not fit it, the first print that fits AND that the printer's
+            prints, how_p = pick_print(d['print'], rel)
+            # When the print the printer names does not fit it, the closest print that fits AND that the printer's
             # default filament is for, so the factory filament stays: for the CORE One with the high-temperature
             # hotend PrusaSlicer has two prints, "High Temperature" (no PLA is for it) and "Regular" (263 filaments,
             # the default Prusament PLA among them).
             first_named = named('filament', d['filament'][0], rel) if d['filament'] else None
             if how_p != 'source' and prints and first_named and fits(first_named[1], printer_ids[rel]) and \
                     first_named[0] in limited_to and prints[0] not in limited_to[first_named[0]]:
-                for b2, r2, compat in by_kind['print']:
-                    if b2 == bundle_of[rel] and compat is not None and fits(compat, printer_ids[rel]) and \
-                            r2 in limited_to[first_named[0]]:
-                        prints, how_p = [r2], 'compatible, for the default filament'
-                        break
+                other, _ = pick_print(d['print'], rel, lambda r: r in limited_to[first_named[0]])
+                if other:
+                    prints, how_p = other, 'compatible, for the default filament'
             default_print = prints[0] if prints else None
             fils, how_f = pick_filaments(
                 d['filament'], rel,

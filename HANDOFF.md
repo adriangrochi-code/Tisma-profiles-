@@ -61,6 +61,12 @@ changes.
   merges 489 processes; they are compared on converted values only), and Flashforge Guider 3 Ultra 0.6 / 0.8,
   whose factory filament is a hidden base. An application that stored a merged filament for a printer that now
   has its own must pick again.
+- **On `profiles/next`, not released: default print by likeness** (2026-12-22, found while closing the open item on
+  print profiles). When the named print does not fit the printer, the closest one, in the programs' own order
+  (`PreferedPrintProfileMatch`: name before « @», then layer height, then the first): 226 printers changed, no
+  filament default did. `check_pack` fails now if a closer one that fits exists. Still open: about 25 printers whose
+  named process was merged into one that differs only in values that the format conversion drops (Bambu Lab X1C / P1P:
+  `smooth_coefficient` 150 / 80; Creality GS-01 / GS-02): not separated, unlike the filaments.
 - **On `profiles/next`, not released: filament sizes** (owner, 2026-12-22: «Sigue con lo pendiente en tamaños de
   filamento»). Found by comparing every filament's and printer's diameter with the originals: (1) five Cura
   printers that do not print plastic (Eazao clay ×4, Discov3ry silicone) opened with a PLA at 220 °C; the Cura

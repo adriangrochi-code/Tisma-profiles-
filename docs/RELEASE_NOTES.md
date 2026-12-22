@@ -9,6 +9,10 @@ sus herramientas de conversión de formato y su paquete `ElegooSLA`. AGPL-3.0-or
 
 ## Qué cambia desde pack-2026.11.10-dcb4250
 
+- **Perfil de impresión por defecto más parecido al de fábrica, en 226 impresoras.** Cuando el que nombra la fábrica
+  no lista la impresora, el pack ponía el primero por orden alfabético (0,05 u 0,08 mm); ahora va el del mismo
+  nombre o la misma altura de capa, como en PrusaSlicer y OrcaSlicer: 108 Voron, 37 Caribou, 20 Sovol, 20 Flashforge,
+  17 Prusa, AnkerMake M5 y otras.
 - **Impresoras de arcilla y silicona: ya no abren con PLA a 220 °C.** Las Eazao M500, M600, M700 y Potter llevan su
   arcilla y la Discov3ry su silicona (3,175 mm), las dos a 0 °C, tomadas de los materiales de Cura. Otras 31
   impresoras de Cura abren con el material de su fabricante (Goofoo, XYZprinting, Dagoma…) y 13 con ABS genérico, que
