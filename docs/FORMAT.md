@@ -142,6 +142,11 @@ filamento compartido (la biblioteca de OrcaSlicer, las plantillas de PrusaSlicer
 otro diámetro cuando es de otro programa, y nunca a una de Cura, que compara los diámetros redondeados (1,75 es 2;
 2,85 y 3,175 son 3). Entre impresora y filamento del mismo programa queda como en el programa, que no lo filtra.
 
+**Temperatura del filamento de reemplazo.** Si el filamento que nombra el origen no vale y el primero del mismo tipo
+queda más de 10 °C por encima del de fábrica, va el del mismo tipo (los nylon son uno; con fibra de carbono, solo con
+fibra) cuya temperatura está más cerca: las iQ TiQ2 y TiQ8 nombran un PACF a 265 °C y llevan «Fiberlogy Nylon
+PA12+CF15» (265 °C), no «AliZ PA-CF» (290 °C).
+
 **Placa de fábrica (`model.default_bed_type`).** En la familia OrcaSlicer el modelo de máquina (su archivo
 `machine_model`) puede nombrar la placa que el programa pone cuando el usuario no eligió ninguna («Textured PEI
 Plate» en las 15 Bambu Lab). Es lo que vale `curr_bed_type` en el G-code en ese caso, y el inicio depende de ella

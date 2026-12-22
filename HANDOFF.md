@@ -61,6 +61,11 @@ changes.
   merges 489 processes; they are compared on converted values only), and Flashforge Guider 3 Ultra 0.6 / 0.8,
   whose factory filament is a hidden base. An application that stored a merged filament for a printer that now
   has its own must pick again.
+- **On `profiles/next`, not released: replacement filament by temperature** (the local session, after dfc4cb4:
+  2426 of 2427 slice with engine 0.15.0-beta.1, the Discov3ry aside; install and update over 5cf5701 fine). The
+  seven iQ TiQ variants opened with «AliZ PA-CF» 290 °C where the factory names a PACF at 265 °C; now «Fiberlogy
+  Nylon PA12+CF15» 265 °C. Rule: a same-type replacement more than 10 °C hotter than the named filament gives way to
+  the closest one (`HOTTER_THAN_FACTORY_C`). Only those seven change.
 - **Latest release `pack-2026.12.22-dfc4cb4`** (owner in this session, 2026-12-22: «Publicar ya», without waiting for
   the engine): everything noted below as «not released» is in it. Checked in the published archives: LNL3D fans
   100/100 and 20/50, Eryone ER20 «Generic PLA». Not yet validated with the engine as a whole (the local session is

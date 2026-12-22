@@ -1690,6 +1690,13 @@ def bundle_family(bundle_id):
     return 'orcaslicer' if bundle_id in BUNDLE_PROGRAM else 'prusaslicer'
 
 
+# HOTTER_THAN_FACTORY_C
+#   How many degrees above the factory filament's nozzle temperature a replacement may be before another of the same
+#   type, closer to it, is looked for. Too low and printers change filament for a few degrees; too high and a hot end
+#   runs hotter than its maker intended.
+HOTTER_THAN_FACTORY_C = 10
+
+
 # MATERIAL_TYPES
 #   The filament types looked for in a name, the longer ones first ("PLA-CF" is not "PLA", "PETG" is not "PET").
 MATERIAL_TYPES = ('PLA-CF', 'PETG-CF', 'PET-CF', 'PA-CF', 'PCTG', 'PETG', 'PET', 'PLA', 'ABS', 'ASA', 'TPU', 'PC', 'PA')
@@ -2413,6 +2420,7 @@ def main():
     print_configs = {}  # (bundle, print entry path) -> (name, its values), for the filaments for some prints only
     print_limited = []  # (bundle, filament entry path, entry, its values) of the filaments for some prints only
     material_of = {}  # filament entry path -> its material type (PLA, PETG…)
+    temperature_of = {}  # filament entry path -> its nozzle temperature, degrees C
 
     def compat_id(compatible):
         if compatible is None:
@@ -2750,6 +2758,8 @@ def main():
                 by_kind[kind].append((b.id, rel, entry['compatible']))
                 if kind == 'filament':
                     material_of[rel] = entry['material']['type']
+                    temperature_of[rel] = num((entry['profile']['settings'].get('machine', {}).get('variables', {})
+                                               or {}).get('temperature'))
 
     # Filaments for some prints only (compatible_prints / compatible_prints_condition): the prints of the pack they fit,
     # as the source program decides it (a print named in the list, or else one whose values meet the condition).
@@ -2948,6 +2958,14 @@ def main():
                              if material and (material_of.get(r) == material or
                                               (kind and material_name(material_of.get(r)) == kind))]
             choice = (same_name or same_material or listed or last_resort)[:1]
+            wanted_temperature = temperature_of.get(hit[0]) if hit else None
+            if choice and not same_name and wanted_temperature and material and \
+                    (temperature_of.get(choice[0]) or 0) > wanted_temperature + HOTTER_THAN_FACTORY_C:
+                # The first of the same type is much hotter than the factory's: the one of that type whose
+                # temperature is closest to it (the iQ TiQ8: PACF Pro at 265 C, "AliZ PA-CF" is at 290 C and
+                # Fiberlogy PA12+CF15 at 265 C).
+                close = closest_in_temperature(material, wanted_temperature, [r for _, _, r in usable])
+                choice = close[:1] or choice
             out += choice
         if unfit_hits:
             w.stats['default filament named by the source but not compatible'] += 1
@@ -2958,6 +2976,24 @@ def main():
         if unfit_hits:
             return unfit_hits, 'source, nothing fits'
         return [], 'none'
+
+    def closest_in_temperature(material, wanted, candidates):
+        """The candidates of the type of `material`, the closest to `wanted` degrees C first.
+
+        Nylons are one family (PA, PA6-CF, PAHT-CF...); a carbon-fibre one only by carbon-fibre ones. Candidates
+        hotter than the factory's by more than HOTTER_THAN_FACTORY_C are left out."""
+        def family(text):
+            upper = (text or '').upper()
+            return 'PA' if re.match(r'(PA|PAHT|PACF|PPA)(?![A-Z])|PA\d|PACF|PAHT', upper) else material_name(upper)
+
+        def fibre(r):
+            return 'CF' in ((name_of_entry.get(r) or '') + ' ' + (material_of.get(r) or '')).upper()
+
+        wants_fibre = 'CF' in material.upper()
+        found = [r for r in candidates if family(material_of.get(r)) == family(material) and
+                 fibre(r) == wants_fibre and temperature_of.get(r) and
+                 temperature_of[r] <= wanted + HOTTER_THAN_FACTORY_C]
+        return sorted(found, key=lambda r: abs(temperature_of[r] - wanted))
 
     for rel, entry in printer_entries.items():
         d = entry.pop('defaults')
