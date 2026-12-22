@@ -1145,6 +1145,9 @@ def model_from_source(model, assets, base, mid, out, vdir):
         filled.append('default_bed_type')
     for key, f in (('thumbnail', mid + '_cover.png'), ('bed_model', sm.get('bed_model', '')),
                    ('bed_texture', sm.get('bed_texture', ''))):
+        # The file's name as it is on disk: a preset may write it with other capitals, which the program finds on a
+        # case-insensitive disk (the bed models of the Guider 3 Ultra, the Adventurer 3 and the Z-Bolt S1000).
+        f = asset_file(base, f) if f else ''
         src = os.path.join(base, f) if f else ''
         if key not in assets and f and os.path.isfile(src):
             rel = os.path.join(vdir, 'assets', f)

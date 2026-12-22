@@ -1072,5 +1072,16 @@ class FallbackFilament(unittest.TestCase):
         self.assertEqual(convert.library_name('Generic PLA @system'), 'Generic PLA @Orca')
 
 
+class AssetFile(unittest.TestCase):
+    """A picture or bed model is found when the preset writes its name with other capitals."""
+
+    def test_other_capitals(self):
+        with tempfile.TemporaryDirectory() as d:
+            open(os.path.join(d, 'Bed_Model.STL'), 'w').close()
+            self.assertEqual(convert.asset_file(d, 'bed_model.stl'), 'Bed_Model.STL')
+            self.assertEqual(convert.asset_file(d, 'Bed_Model.STL'), 'Bed_Model.STL')
+            self.assertEqual(convert.asset_file(d, 'other.stl'), 'other.stl')
+
+
 if __name__ == '__main__':
     unittest.main()

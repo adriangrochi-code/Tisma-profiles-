@@ -66,6 +66,10 @@ changes.
   seven iQ TiQ variants opened with «AliZ PA-CF» 290 °C where the factory names a PACF at 265 °C; now «Fiberlogy
   Nylon PA12+CF15» 265 °C. Rule: a same-type replacement more than 10 °C hotter than the named filament gives way to
   the closest one (`HOTTER_THAN_FACTORY_C`). Only those seven change.
+- **On `profiles/next`, not released: four bed models** (found by the local session comparing its Windows build):
+  `model_from_source` looks the file up ignoring case now (Guider 3 Ultra, Adventurer 3 Series, Z-Bolt S1000 and
+  S1000 Dual had none). Engine 0.14.0-beta.1 with the published dfc4cb4: 2425 of 2427 slice (IdeaFormer IR3 V2 0.4,
+  fixed in engine 0.15; Discov3ry).
 - **Latest release `pack-2026.12.22-dfc4cb4`** (owner in this session, 2026-12-22: «Publicar ya», without waiting for
   the engine): everything noted below as «not released» is in it. Checked in the published archives: LNL3D fans
   100/100 and 20/50, Eryone ER20 «Generic PLA». Not yet validated with the engine as a whole (the local session is
