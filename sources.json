@@ -85,6 +85,13 @@
    "directory": "resources/profiles/IdeaFormer"
   }
  ],
+ "cura_materials": {
+  "program": "UltiMaker Cura materials",
+  "repository": "https://github.com/Ultimaker/fdm_materials",
+  "commit": "701b1a6c1e07ccc374dbad7e2c1db28c081b7646",
+  "license": "CC0-1.0 (LICENSE at the commit: Creative Commons CC0 1.0 Universal)",
+  "note": "the material that a Cura machine definition names as preferred_material (clay, silicone, the maker's own PLA), for the default filament of the Cura printers"
+ },
  "belt_printers": {
   "program": "BlackBelt Cura",
   "repository": "https://github.com/BlackBelt3D/Cura",

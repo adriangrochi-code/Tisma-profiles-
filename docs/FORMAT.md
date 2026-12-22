@@ -119,6 +119,21 @@ programa), el bloque lleva `values` con ella: las Dagoma DiscoEasy200 y DiscoUlt
 que una laminada toma de sus perfiles de impresión y de filamento (temperaturas de impresión y de cama, altura de
 capa, relleno…), aunque la definición de la máquina les dé un valor.
 
+**Material de fábrica de las impresoras de Cura.** La definición de una máquina de Cura nombra el material que
+prefiere (`preferred_material`). Cuando es uno propio (no un genérico), entra como filamento de su paquete, leído del
+repositorio de materiales de UltiMaker (`fdm_materials`, CC0-1.0), y es el filamento por defecto: 36 impresoras,
+entre ellas las cuatro Eazao (arcilla) y la Discov3ry (silicona, 3,175 mm), que van a 0 °C y antes abrían con un PLA
+a 220 °C. Lleva `license` `CC0-1.0` y `source_material` (`repository`, `commit`, `file`). Una temperatura que el
+material no da es la de la definición de la máquina, y la cama va a 0 si la máquina no tiene cama caliente. Una
+densidad de más de 25 g/cm³ (la arcilla dice 1600) está en otra unidad y no se toma. Las 13 que prefieren
+`generic_abs` abren con «Generic ABS @Orca».
+
+**Diámetro del filamento.** `settings.machine.filament_diameter` está en todos los filamentos. Si su origen no lo
+da (30), es el valor por defecto de su programa, 1,75, y la clave está en `from_program_default` del filamento. Un
+filamento compartido (la biblioteca de OrcaSlicer, las plantillas de PrusaSlicer) no se ofrece a una impresora de
+otro diámetro cuando es de otro programa, y nunca a una de Cura, que compara los diámetros redondeados (1,75 es 2;
+2,85 y 3,175 son 3). Entre impresora y filamento del mismo programa queda como en el programa, que no lo filtra.
+
 **Placa de fábrica (`model.default_bed_type`).** En la familia OrcaSlicer el modelo de máquina (su archivo
 `machine_model`) puede nombrar la placa que el programa pone cuando el usuario no eligió ninguna («Textured PEI
 Plate» en las 15 Bambu Lab). Es lo que vale `curr_bed_type` en el G-code en ese caso, y el inicio depende de ella

@@ -1007,5 +1007,36 @@ class RenamedPrinters(unittest.TestCase):
         self.assertEqual(stats['renamed printer whose new identifier is not in the pack'], 1)
 
 
+class CuraMaterials(unittest.TestCase):
+    """The material that a Cura definition prefers, read from UltiMaker's material files."""
+
+    SILICONE = '''<?xml version='1.0' encoding='utf-8'?>
+<fdmmaterial version="1.3" xmlns="http://www.ultimaker.com/material"><metadata><name><brand>Structur3d</brand>
+<material>Silicone</material><color>Clear</color><label>DAP 100% Silicone</label></name></metadata>
+<properties><diameter>3.175</diameter><density>{density}</density></properties>
+<settings><setting key="print temperature">0.0</setting><setting key="print cooling">0.0</setting>
+<machine><machine_identifier manufacturer="S" product="special"/><setting key="print temperature">30</setting>
+</machine></settings></fdmmaterial>'''
+
+    def read(self, definition='other', density='1'):
+        with tempfile.TemporaryDirectory() as d:
+            path = os.path.join(d, 'm.xml.fdm_material')
+            with open(path, 'w', encoding='utf-8') as f:
+                f.write(self.SILICONE.format(density=density))
+            return convert.read_cura_material(path, definition)
+
+    def test_values(self):
+        name, values = self.read()
+        self.assertEqual(name, 'Structur3d DAP 100% Silicone')
+        self.assertEqual((values['filament_diameter'], values['temperature'], values['max_fan_speed']),
+                         ('3.175', '0', '0'))
+
+    def test_the_machines_own_setting_wins(self):
+        self.assertEqual(self.read('special')[1]['temperature'], '30')
+
+    def test_density_in_another_unit_is_left_out(self):
+        self.assertNotIn('filament_density', self.read(density='1600')[1])
+
+
 if __name__ == '__main__':
     unittest.main()

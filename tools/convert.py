@@ -26,6 +26,7 @@ import re
 import shutil
 import subprocess
 import sys
+import xml.etree.ElementTree
 
 import gcode_variables
 import cura_platform
@@ -1541,6 +1542,177 @@ PRINT_KEYS_BY_SOURCE_NAME = ('notes',)
 PRINT_KEYS_KEPT_AS_THE_SOURCE_HAS_THEM = ('brim_type',)
 
 
+# ---------------------------------------------------------------------------------------------------------------------
+# Filament diameter and Cura's materials
+
+# FILAMENT_DIAMETER_DEFAULT_MM
+#   Diameter, in mm, that PrusaSlicer and the OrcaSlicer family use for a filament preset that states none
+#   (PrintConfig.cpp, filament_diameter: 1.75). 30 filaments of the pack state none (27 of Anycubic's MEGA). It is
+#   written into the profile with "machine.filament_diameter" in from_program_default, so that nobody has to guess:
+#   a wrong diameter changes the extruded volume by its square (2.85 taken as 1.75 extrudes 2.65 times too much).
+FILAMENT_DIAMETER_DEFAULT_MM = 1.75
+
+# CURA_MATERIAL_KEYS
+#   Setting of a Cura material file (.xml.fdm_material) -> the PrusaSlicer filament options with the same meaning.
+#   Temperatures in degrees C, retraction in mm and mm/s, fan in percent. A setting that is not here has no
+#   filament option ("standby temperature", "adhesion tendency"...) and is left out.
+CURA_MATERIAL_KEYS = {
+    'print temperature': ('temperature', 'first_layer_temperature'),
+    'heated bed temperature': ('bed_temperature', 'first_layer_bed_temperature'),
+    'retraction amount': ('filament_retract_length',),
+    'retraction speed': ('filament_retract_speed',),
+    'print cooling': ('min_fan_speed', 'max_fan_speed'),
+}
+
+# CURA_MATERIAL_FALLBACK
+#   Filament option -> the machine setting whose value Cura uses when the material states no temperature
+#   (fdmprinter.def.json: material_print_temperature takes default_material_print_temperature).
+CURA_MATERIAL_FALLBACK = {'temperature': 'default_material_print_temperature',
+                          'bed_temperature': 'default_material_bed_temperature'}
+
+# CURA_DENSITY_MAX
+#   Largest density, in g/cm3, taken from a material file (the densest metal is below 23). Eazao's clay says 1600,
+#   which is in another unit: it is left out instead of guessing which. Lower and a metal-filled filament would lose
+#   its density; higher and the weight of a print would come out a thousand times too large.
+CURA_DENSITY_MAX = 25
+
+# CURA_GENERIC_MATERIALS
+#   Cura's generic materials that a definition may prefer -> the same generic of OrcaSlicer's library, which the
+#   conversion tool gives every Cura printer. generic_pla is what the tool already uses as the default.
+CURA_GENERIC_MATERIALS = {'generic_abs': 'Generic ABS @Orca @Template'}
+
+# Filaments that add_cura_materials made: (bundle, name) -> {"repository", "commit", "file"} of the material.
+CURA_MATERIAL_SOURCE = {}
+
+
+def read_cura_material(path, definition):
+    """A Cura material file as (name, {PrusaSlicer filament option: text}).
+
+    path        the .xml.fdm_material file.
+    definition  the machine's definition id: the settings that the file gives for that machine ("machine" with its
+                machine_identifier) replace the general ones, as in Cura.
+
+    The name is the brand and the label ("Structur3d DAP 100% Silicone")."""
+    ns = {'m': 'http://www.ultimaker.com/material'}
+    root = xml.etree.ElementTree.parse(path).getroot()
+
+    def text(where):
+        return (root.findtext(where, '', ns) or '').strip()
+
+    brand, label = text('m:metadata/m:name/m:brand'), text('m:metadata/m:name/m:label')
+    kind = text('m:metadata/m:name/m:material')
+    stated = {e.get('key'): (e.text or '').strip() for e in root.findall('m:settings/m:setting', ns)}
+    for machine in root.findall('m:settings/m:machine', ns):
+        if definition in [i.get('product') for i in machine.findall('m:machine_identifier', ns)]:
+            stated.update({e.get('key'): (e.text or '').strip() for e in machine.findall('m:setting', ns)})
+    values = {'filament_type': kind.upper() if kind.upper() in ('PLA', 'ABS', 'PETG') else kind,
+              'filament_vendor': brand}
+    diameter, density = num(text('m:properties/m:diameter')), num(text('m:properties/m:density'))
+    if diameter:
+        values['filament_diameter'] = '%g' % diameter
+    if density and density <= CURA_DENSITY_MAX:
+        values['filament_density'] = '%g' % density
+    if text('m:metadata/m:color_code'):
+        values['filament_colour'] = text('m:metadata/m:color_code')
+    for key, options in CURA_MATERIAL_KEYS.items():
+        if num(stated.get(key)) is not None:
+            values.update({option: '%g' % num(stated[key]) for option in options})
+    name = label or kind
+    return (name if name.lower().startswith(brand.lower()) else '%s %s' % (brand, name)), values
+
+
+def add_cura_materials(bundles, cura, folder, repository, commit, stats):
+    """Gives the Cura printers the material that their machine definition prefers, as their default filament.
+
+    bundles     the loaded bundles; those of Cura get a filament section per material and the new default in their
+                printer sections (changed in place).
+    cura        the upstream.CuraDefinitions reader.
+    folder      a checkout of UltiMaker's fdm_materials.
+    repository, commit  of that checkout, for the filament's provenance.
+    stats       counter of the conversion.
+
+    The conversion tool gives every Cura printer the same generic PLA, at 220 C. That is wrong for a machine that
+    does not print plastic: Eazao's clay printers and Structur3d's Discov3ry (silicone, 3.175 mm) name a material at
+    0 C. The filament is only for the printers whose definition prefers it. A machine without a heated bed gets a
+    bed at 0; a temperature that the material does not state is the one Cura takes from the definition."""
+    for b in bundles:
+        if not b.id.startswith('Cura_'):
+            continue
+        made = {}  # (name, values) -> (filament name, its values)
+        for (kind, printer), section in list(b.sections.items()):
+            if kind != 'printer' or printer.startswith('*'):
+                continue
+            m = re.search(r'CURA_DEFINITION_(\S+?)(?:\\n|$)', section.get('printer_notes', ''))
+            if not m or m.group(1) not in cura.defs:
+                continue
+            definition = m.group(1)
+            material = cura.properties(definition)[2].get('preferred_material', '')
+            if material in CURA_GENERIC_MATERIALS:
+                section['default_filament_profile'] = CURA_GENERIC_MATERIALS[material]
+                stats['Cura printers with their preferred generic material'] += 1
+                continue
+            path = os.path.join(folder, material + '.xml.fdm_material')
+            if not material or material.startswith('generic_') or not os.path.isfile(path):
+                continue
+            name, values = read_cura_material(path, definition)
+            for option, setting in CURA_MATERIAL_FALLBACK.items():
+                given = cura.effective(definition, setting)
+                if option not in values and isinstance(given, (int, float)):
+                    values[option] = values['first_layer_' + option] = '%g' % given
+            if cura.effective(definition, 'machine_heated_bed') is not True:
+                values['bed_temperature'] = values['first_layer_bed_temperature'] = '0'
+            key = (name, tuple(sorted(values.items())))
+            if key not in made:
+                full = '%s @%s' % (name, b.id)
+                if ('filament', full) in b.sections:  # the same material with other values for another machine
+                    full = '%s @%s' % (name, section.get('printer_model', printer))
+                values['compatible_printers'] = ''
+                b.sections[('filament', full)] = values
+                made[key] = (full, values)
+                CURA_MATERIAL_SOURCE[(b.id, full)] = {'repository': repository, 'commit': commit,
+                                                      'file': os.path.basename(path)}
+                stats['filaments from Cura\'s materials'] += 1
+            full, values = made[key]
+            values['compatible_printers'] = ';'.join(
+                [x for x in values['compatible_printers'].split(';') if x] + ['"%s"' % printer])
+            section['default_filament_profile'] = '"%s"' % full
+            stats['Cura printers with their preferred material'] += 1
+
+
+def bundle_family(bundle_id):
+    """The family of programs that a bundle's profiles come from: 'cura', 'prusaslicer' or 'orcaslicer' (with its
+    forks: Bambu Studio, Creality Print...). It says which shared filaments its program offers its printers."""
+    if bundle_id.startswith('Cura_') or bundle_id == 'Belt_BLACKBELT_3D':
+        return 'cura'
+    return 'orcaslicer' if bundle_id in BUNDLE_PROGRAM else 'prusaslicer'
+
+
+def printer_filament_diameter(b, c, cura, everything):
+    """The filament diameter, in mm, that a printer is made for, or None when nothing says it.
+
+    b, c        the printer's bundle and its values.
+    cura        the CuraDefinitions reader, or None.
+    everything  the sections of all the bundles.
+
+    For a Cura printer, the material_diameter of its first extruder's definition (or its own); for the others, the
+    diameter of the filament that the printer names as its default."""
+    m = re.search(r'CURA_DEFINITION_(\S+?)(?:\\n|$)', c.get('printer_notes', ''))
+    if m and cura and m.group(1) in cura.defs:
+        definition = m.group(1)
+        stated, _, meta = cura.properties(definition)
+        trains = meta.get('machine_extruder_trains') or {}
+        first = trains[min(trains, key=int)] if trains else None
+        where = definition if 'material_diameter' in stated or first not in cura.defs else first
+        value = cura.effective(where, 'material_diameter')
+        return float(value) if isinstance(value, (int, float)) else None
+    names = split_list(c.get('default_filament_profile', ''))
+    try:
+        f = b.flat('filament', names[0].strip('"'), everything) if names else {}
+    except KeyError:
+        return None
+    return num((split_list(f.get('filament_diameter', '')) or [None])[0])
+
+
 # RENAMED_PRINTERS_FILE
 #   The table of printer identifiers ("<model file>#<variant>") that a published pack had and this one no longer
 #   has: "renamed" {old identifier: the identifier of the same machine now}, "retired" {old identifier: why it is
@@ -1879,6 +2051,8 @@ def main():
     ap.add_argument('profiles')
     ap.add_argument('out')
     ap.add_argument('--source-commit', default='')
+    ap.add_argument('--cura-materials', metavar='REPOSITORY=DIR',
+                    help="a checkout of UltiMaker's fdm_materials, for the preferred material of the Cura printers")
     ap.add_argument('--bundle-origins', metavar='bundles.json',
                     help='where each bundle of the folder came from (tools/fetch_sources.py writes it), for the '
                          'sources named in index.json')
@@ -1951,6 +2125,12 @@ def main():
             replaced_repo[path] = src[1]
     if args.uvtools:
         bundles += uvtools_bundles(args.uvtools)
+    cura_reader = next((s[3] for s in (sources.of(b, early_stats) for b in bundles if b.id.startswith('Cura_'))
+                        if s and s[3]), None)
+    if args.cura_materials and cura_reader:
+        repository, _, folder = args.cura_materials.partition('=')
+        add_cura_materials(bundles, cura_reader, folder, repository, Sources([args.cura_materials]).repos[
+            repository.rstrip('/')][1], early_stats)
     everything = {}
     for b in bundles:
         for key, values in b.sections.items():
@@ -1992,9 +2172,14 @@ def main():
     if args.uvtools:
         index['other_sources'].append({'program': 'UVtools', 'repository': 'https://github.com/sn4k3/UVtools',
                                        'commit': args.uvtools_commit, 'directory': 'PrusaSlicer'})
+    if CURA_MATERIAL_SOURCE:
+        used = next(iter(CURA_MATERIAL_SOURCE.values()))
+        index['other_sources'].append({'program': 'UltiMaker Cura materials', 'repository': used['repository'],
+                                       'commit': used['commit'], 'directory': ''})
     if not index['other_sources']:
         del index['other_sources']
     all_printers = []  # (config, entry id) of every FDM printer, for the generic (template) bundles
+    other_diameter = {}  # printer entry path -> (its filament diameter in mm, the program its bundle comes from)
     all_sla = []  # the same for resin printers: resin materials name their printers by keywords of any bundle
     deferred = []
     printer_ids = {}  # entry path -> number, its place in index['printers']
@@ -2166,6 +2351,10 @@ def main():
                 sources.unmatched.add(b.path)
             printers.append((match, rel, sla))
             (all_sla if sla else all_printers).append((match, rel))
+            if not sla:
+                diameter = printer_filament_diameter(b, c, cura_reader, everything)
+                if diameter:
+                    other_diameter[rel] = (diameter, bundle_family(b.id))
             w.stats['sla printers' if sla else 'printers'] += 1
 
         base = sources.bases.get(b.path) if sources.of(b, w.stats) else None
@@ -2288,6 +2477,18 @@ def main():
                 w.stats['conditions not understood'] += 1
             else:
                 compatible = [rel for pc, rel in pool if cond(pc)]
+            if kind == 'filament' and generic and compatible:
+                # A shared filament (OrcaSlicer's library, PrusaSlicer's templates) of another diameter than the
+                # printer's: Cura never offers it (cura/Machines/VariantNode.py compares the rounded diameters),
+                # and no program offers another program's. Where the printer and the filament are of the same
+                # program, it stays as that program has it.
+                own = num((split_list(c.get('filament_diameter', '')) or [None])[0], FILAMENT_DIAMETER_DEFAULT_MM)
+                family = bundle_family(b.id)
+                fitting = [rel for rel in compatible if rel not in other_diameter or
+                           other_diameter[rel][1] == family or round(other_diameter[rel][0]) == round(own)]
+                if len(fitting) < len(compatible):
+                    w.stats['shared filaments not offered to printers of another diameter'] += 1
+                compatible = fitting
             if compatible is not None and not compatible:
                 # Fits no printer, in the pack or in its source program (a condition no printer meets, or a list of
                 # printers that are not there): left out, and listed in stats.json.
@@ -2411,6 +2612,9 @@ def main():
                                          'cost_per_kg': num(mc.get('filament_cost')),
                                          'colour': first_text(mc.get('filament_colour')),
                                          'soluble': flag(mc.get('filament_soluble', '0'))}
+                if (b.id, name) in CURA_MATERIAL_SOURCE and kind == 'filament':
+                    entry['license'], entry['origin'] = 'CC0-1.0', 'UltiMaker Cura materials'
+                    entry['source_material'] = CURA_MATERIAL_SOURCE[(b.id, name)]
                 if kind == 'print' and nozzle:
                     entry['nozzle'] = nozzle
                 if (b.id, kind, name) in synthetic:
@@ -2442,6 +2646,10 @@ def main():
                             if key in lost and entry['material'][field] is None:
                                 entry['material'][field] = num(lost[key])
                                 entry.setdefault('from_source_program', []).append('material.' + field)
+                if kind == 'filament' and not settings.get('machine', {}).get('filament_diameter'):
+                    settings.setdefault('machine', {})['filament_diameter'] = '%g' % FILAMENT_DIAMETER_DEFAULT_MM
+                    entry['from_program_default'] = ['machine.filament_diameter']
+                    w.stats["filament diameter from the program's default"] += 1
                 if kind == 'filament':
                     fblock = filament_gcode(b, name, c, everything, sources, w.stats)
                     own = source_filament_gcode(src, from_source, source_values) \

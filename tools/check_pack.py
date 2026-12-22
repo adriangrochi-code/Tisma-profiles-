@@ -349,7 +349,7 @@ def main():
             for rel in v[group]:
                 e = load(args.pack, rel)
                 settings = json.loads(json.dumps(e['profile']['settings']))
-                for path in e.get('from_source_program', []):  # filled from the source program, not translated
+                for path in e.get('from_source_program', []) + e.get('from_program_default', []):  # filled from the source program, not translated
                     parts = path.split('.')
                     node = settings
                     for part in parts[:-1]:

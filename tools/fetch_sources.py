@@ -389,6 +389,13 @@ def main():
         say('converted from the checkouts: %s'
             % ', '.join('%s %d' % (p, n) for p, n in sorted(record['converted'].items())))
 
+        # --- Cura's materials (the preferred material of its machine definitions) ---
+        materials = data.get('cura_materials')
+        if materials:
+            folder = fetch(materials, os.path.join(root, 'cura_materials'))
+            out.append('--cura-materials=%s=%s' % (materials['repository'], os.path.abspath(folder)))
+            say('%s at %s' % (materials['program'], materials['commit']))
+
         # --- the manufacturers' own slicers ---
         for s in data.get('official', []):
             folder, made = convert_official(s, root, converter, tisma_root)

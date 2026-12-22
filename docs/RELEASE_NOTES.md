@@ -9,6 +9,12 @@ sus herramientas de conversión de formato y su paquete `ElegooSLA`. AGPL-3.0-or
 
 ## Qué cambia desde pack-2026.11.10-dcb4250
 
+- **Impresoras de arcilla y silicona: ya no abren con PLA a 220 °C.** Las Eazao M500, M600, M700 y Potter llevan su
+  arcilla y la Discov3ry su silicona (3,175 mm), las dos a 0 °C, tomadas de los materiales de Cura. Otras 31
+  impresoras de Cura abren con el material de su fabricante (Goofoo, XYZprinting, Dagoma…) y 13 con ABS genérico, que
+  es lo que pide su definición.
+- **Diámetro de filamento:** 30 filamentos no lo decían y ahora llevan el de su programa (1,75). Las impresoras de
+  2,85 mm de PrusaSlicer y de Cura ya no ofrecen los genéricos de 1,75 de otro programa.
 - **Filamento por defecto: el mismo producto para esa impresora.** Cuando el que nombra la fábrica no le sirve a la
   impresora, ahora va el del mismo nombre hecho para ella antes que cualquier otro del mismo material: las Prusa
   MK4S, MK3.9S, MK4, XL y CORE One abren con Prusament PLA y no con Buddy3D PLA; las RatRig V-Core 4 de 0,8 con

@@ -61,6 +61,15 @@ changes.
   merges 489 processes; they are compared on converted values only), and Flashforge Guider 3 Ultra 0.6 / 0.8,
   whose factory filament is a hidden base. An application that stored a merged filament for a printer that now
   has its own must pick again.
+- **On `profiles/next`, not released: filament sizes** (owner, 2026-12-22: «Sigue con lo pendiente en tamaños de
+  filamento»). Found by comparing every filament's and printer's diameter with the originals: (1) five Cura
+  printers that do not print plastic (Eazao clay ×4, Discov3ry silicone) opened with a PLA at 220 °C; the Cura
+  printers now take their definition's `preferred_material` from UltiMaker's `fdm_materials` (`sources.json`,
+  `cura_materials`): 36 own materials, 13 generic ABS; (2) 30 filaments without a diameter get the program's 1.75
+  (re3D rPP ×2 among them, whose printers are 2.85: the original states none); (3) shared filaments of another
+  diameter are no longer offered across programs. Every other default filament has its printer's diameter (55
+  variants of 2.85 mm). Left as the programs have it: OrcaSlicer offers its 1.75 library to its own 2.85 printers
+  (Meltingplot, re3D, LulzBot). `generic_pla` stays OrcaSlicer's (220 °C; Cura's says 200).
 - **On `profiles/next`, not released (the local session tests it with the engine before any release):**
   (1) b6d4dc6, the lost Snapmaker filament; (2) default filament by alias, the name before « @», when the named
   one does not fit (107 printers: Prusa 33, RatRig 33, HartSmartProducts 12, Flashforge 9…); (3) Cura printers'
