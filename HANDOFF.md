@@ -68,6 +68,10 @@ changes.
   prints' `source_values`, and `gcode.object_labels` in QIDI's 165 prints (its default, which Tisma Slicer's
   converter replaces by OrcaSlicer's). Watch for the same pattern: the converter applies OrcaSlicer's defaults to every
   program; only `exclude_object` has been compared with each program's `PrintConfig.cpp`.
+  Validated by the local session (c3b9d9b, Windows build against 32838aa: only added fields; 356 variants of
+  Creality, QIDI, Bambu, Elegoo, Flashforge, RatRig and Voron slice with 31b60a96; aux fan and QIDI's
+  EXCLUDE_OBJECT as the originals). The engine does not use the prints' `source_values` but `brim_type` yet (jerks,
+  timelapse) nor the H3C's optional fan: engine side, told to it. It reruns all 2427 with the engine's next commit.
 - **On `profiles/next`, not released: replacement filament by temperature** (the local session, after dfc4cb4:
   2426 of 2427 slice with engine 0.15.0-beta.1, the Discov3ry aside; install and update over 5cf5701 fine). The
   seven iQ TiQ variants opened with «AliZ PA-CF» 290 °C where the factory names a PACF at 265 °C; now «Fiberlogy
