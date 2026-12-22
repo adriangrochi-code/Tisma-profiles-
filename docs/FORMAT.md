@@ -584,6 +584,9 @@ paquete, da exactamente su `profile.settings`.
 | `points` | `"XxY,XxY,…"` como lista de puntos, con 3 o más |
 | `rule` | Una conversión con sus pasos, por nombre (`rule`), descrita en `note`: `acceleration`, `fans`, `wall_width`, `role_width` (el ancho de un tipo de línea en mm: el suyo, si es 0 `extrusion_width`, y si los dos son 0 el automático del programa de origen solo donde el 0 del motor es otro, `auto` veces la boquilla), `xy_gap`, `extruders` (con dos boquillas o más: `machine.extruders`, la lista de boquillas si difieren y `machine.extruder_offset` si alguna no es 0, salvo con una MMU de una boquilla), `junction_deviation` (solo con `marlin2`), `gap_fill`, `limits_usage`, `correction`, `resin_notes`, `gcode_template` |
 
+- **Un valor por extrusor:** una opción escrita con un valor por extrusor (`cooling = 1,1`, `fan_always_on = 1,1`,
+  `"15%,15%"`) vale el primero, también en las reglas y en los sí/no. No es lo mismo en las resinas, donde `1,1,1` es
+  la corrección en X, Y y Z.
 - **`with`:** las otras claves que usa la misma regla (nombres de PrusaSlicer).
 - **Los otros dialectos** pasan cada clave a su nombre de PrusaSlicer (`prusaslicer`) y usan su traducción. El nombre
   sale de los mismos perfiles en el programa de origen y en el paquete de Tisma Slicer: la clave tiene el mismo valor

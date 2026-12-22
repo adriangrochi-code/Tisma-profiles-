@@ -13,6 +13,13 @@ sus herramientas de conversión de formato y su paquete `ElegooSLA`. AGPL-3.0-or
   no lista la impresora, el pack ponía el primero por orden alfabético (0,05 u 0,08 mm); ahora va el del mismo
   nombre o la misma altura de capa, como en PrusaSlicer y OrcaSlicer: 108 Voron, 37 Caribou, 20 Sovol, 20 Flashforge,
   17 Prusa, AnkerMake M5 y otras.
+- **Las LNL3D D3, D3 Vulcan, D3 V2, D5 y D6 imprimían sin ventilador de pieza.** Sus dos filamentos (PLA y PETG)
+  traen un valor por extrusor («1,1») y se leía como «no»: el ventilador quedaba en 0 %. Ahora PLA va al 100 % y PETG
+  entre 20 y 50 %, como en PrusaSlicer. La CI compara en cada cambio que un valor repetido se lea como uno solo.
+- **Retracción antes de limpiar la boquilla:** en las impresoras cuyo perfil trae dos valores («0%,0%», entre ellas
+  las Bambu Lab) este ajuste se perdía; ahora está.
+- **Las Anycubic i3 Mega y Mega S vuelven a laminar** (la versión de prueba de ayer escribía el diámetro del
+  filamento como texto en 30 perfiles; no llegó a la versión publicada).
 - **Impresoras de arcilla y silicona: ya no abren con PLA a 220 °C.** Las Eazao M500, M600, M700 y Potter llevan su
   arcilla y la Discov3ry su silicona (3,175 mm), las dos a 0 °C, tomadas de los materiales de Cura. Otras 31
   impresoras de Cura abren con el material de su fabricante (Goofoo, XYZprinting, Dagoma…) y 13 con ABS genérico, que

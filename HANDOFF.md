@@ -61,6 +61,16 @@ changes.
   merges 489 processes; they are compared on converted values only), and Flashforge Guider 3 Ultra 0.6 / 0.8,
   whose factory filament is a hidden base. An application that stored a merged filament for a printer that now
   has its own must pick again.
+- **Fixed, not released: LNL3D part fan at 0** (found by the local session against the originals: M106 S255 in
+  the program, none from the engine). `translation.flag` and `pct_or_abs` read "1,1" (one value per extruder) as
+  no / unknown; they take the first now. Only the two LNL3D filaments change. `check_pack` compares a repeated value
+  with the single one (FFF only: a resin printer's "1,1,1" is the X, Y, Z correction). Same bug in the published pack
+  `5cf5701` and in the prerelease `c8b40a3`.
+- **Fixed with it, same day:** `retract_before_wipe` written per extruder ("0%,0%": Bambu Lab, BIBO and others) was
+  lost; now kept. The 30 filaments given the program's default diameter had it as text ("1.75") and the engine
+  refused them (only in e809640 / c8b40a3, never in a release); `check_pack` now fails on a number written as text.
+  The Z-Bolt Classic end G-code was left unevaluated in a pack built on Windows (file label with "\\"); fixed. The
+  rest of the Windows path separators in the pack's index remain: build on Linux.
 - **Engine session's answers (relayed by the local one, 2026-12-22):** `filament_diameter` 0.5 to 30 mm since engine
   0.15.0-beta.1 (chocolate printers slice; not published yet); filaments at 0 °C accepted, the Eazao slice; the
   Discov3ry was refused as cold extrusion (`M104 S0`), fixed in the engine's next commit. **Release order:** until an

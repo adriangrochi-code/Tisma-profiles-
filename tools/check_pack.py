@@ -139,6 +139,55 @@ KINDS = {'filaments': 'filament', 'prints': 'print', 'resins': 'sla_material', '
 GROUPS = ('translated', 'similar', 'none')
 
 
+# REPEATED_VALUE
+#   An option with one value per extruder, all the same, as a PrusaSlicer bundle writes it: "1,1", "100,100",
+#   "PLA,PLA". It means the same as the single value. Point lists ("0x0,200x0") do not repeat one item.
+REPEATED_VALUE = re.compile(r'([^,;"]+)(,\1)+')
+
+# EXTRUDER_COUNT_KEYS
+#   Options whose number of values says how many extruders a printer has ("0.4,0.4" is two): never written once.
+EXTRUDER_COUNT_KEYS = frozenset(('nozzle_diameter', 'extruder_offset'))
+
+
+def one_extruder(original):
+    """original with each value repeated per extruder written once ({key: text}); None when it has none."""
+    out, changed = {}, False
+    for key, value in original.items():
+        m = REPEATED_VALUE.fullmatch(value.strip()) if isinstance(value, str) and key not in EXTRUDER_COUNT_KEYS \
+            else None
+        out[key] = m.group(1) if m else value
+        changed = changed or bool(m)
+    return out if changed else None
+
+
+def same_for_one_extruder(kind, original, where, problems, counts, nozzle=None):
+    """A value repeated per extruder gives the same settings as the single value.
+
+    The two LNL3D filaments had "cooling = 1,1" read as "no" and their part fan at 0; re-translating the pack's own
+    values cannot find that, since the converter and the check read them alike. Lists that the engine takes whole
+    (machine limits, per-extruder arrays) are compared by their first item."""
+    # Resin printers have no extruders: their "1,1,1" is the correction of the X, Y and Z scale, three values.
+    single = None if kind in ('sla_material', 'sla_print', 'printer_sla') else one_extruder(original)
+    if single is None:
+        return
+
+    def firsts(o):
+        if isinstance(o, dict):
+            return {k: firsts(v) for k, v in o.items()}
+        return firsts(o[0]) if isinstance(o, list) and o else o
+
+    # The G-code templates are texts, not options with one value per extruder: left out of this comparison.
+    skip = {'gcode_template': lambda e, c, s: (True, ())}
+    both = [firsts(translation.translate(kind, c, nozzle=nozzle, rules=skip)[0]) for c in (original, single)]
+    counts['profiles with a value per extruder compared'] += 1
+    if both[0] != both[1]:
+        keys = sorted('%s.%s' % (g, k) for g in set(both[0]) | set(both[1])
+                      if isinstance(both[0].get(g, both[1].get(g)), dict)
+                      for k in set(both[0].get(g, {})) | set(both[1].get(g, {}))
+                      if both[0].get(g, {}).get(k) != both[1].get(g, {}).get(k))
+        problems['value per extruder read as another than the single value'].append('%s: %s' % (where, keys[:6]))
+
+
 def same_translation(kind, original, settings, where, problems, counts, nozzle=None):
     """The translation table applied to a profile's source values gives the profile's settings."""
 
@@ -150,6 +199,7 @@ def same_translation(kind, original, settings, where, problems, counts, nozzle=N
     expected, _ = translation.translate(kind, original, nozzle=nozzle, rules={'gcode_template': copy_gcode})
     got = json.loads(json.dumps(settings))
     counts['profiles translated again'] += 1
+    same_for_one_extruder(kind, original, where, problems, counts, nozzle=nozzle)
     if expected != got:
         problems['translation table does not give the profile\'s settings'].append(where)
 
@@ -322,6 +372,40 @@ def check_published_printers(index, problems, counts):
     for identifier in published:
         if identifier not in have and identifier not in renamed and identifier not in retired:
             problems['published printer identifier lost: add it to tools/renamed_printers.json'].append(identifier)
+
+
+def check_number_types(pack, index, problems, counts):
+    """A setting that is a number in the pack is a number in every profile, never a text.
+
+    pack, index       the pack's folder and index.json.
+    problems, counts  receive the profiles that write as text ("1.75") what the others write as a number (1.75).
+
+    The engine refuses a text there ("machine.filament_diameter: must be a number") and the profile does not load:
+    30 filaments were written so. The G-code variables (settings.machine.variables) are texts by design."""
+    numbers, texts = set(), collections.defaultdict(list)
+
+    def walk(node, path, where):
+        if isinstance(node, dict):
+            for key, value in node.items():
+                if key != 'variables':
+                    walk(value, path + '.' + key if path else key, where)
+        elif isinstance(node, (int, float)) and not isinstance(node, bool):
+            numbers.add(path)
+        elif isinstance(node, str) and re.fullmatch(r'-?\d+(\.\d+)?', node):
+            texts[path].append(where)
+
+    for v in index['vendors']:
+        for group in ('filaments', 'prints', 'resins', 'resin_prints'):
+            for rel in v[group]:
+                walk(load(pack, rel)['profile']['settings'], '', rel)
+        for m in v['models']:
+            doc = load(pack, m['file'])
+            walk(doc['common']['settings'], '', m['file'])
+            for var in doc['variants']:
+                walk(var['settings'], '', '%s#%s' % (m['file'], var['id']))
+    counts['settings written as numbers'] = len(numbers)
+    for path in sorted(numbers & set(texts)):
+        problems['setting written as text where it is a number: ' + path].extend(texts[path])
 
 
 def check_default_prints(pack, index, sets, problems, counts):
@@ -558,6 +642,7 @@ def main():
                     problems['community printer without a pack model of the pack'].append(path)
         check_community_filaments(args.pack, args.community, problems, counts, notes)
     check_published_printers(index, problems, counts)
+    check_number_types(args.pack, index, problems, counts)
     check_default_prints(args.pack, index, sets, problems, counts)
     check_tables(args.pack, index, problems, counts)
     report = {'counts': dict(counts), 'problems': dict(problems), 'notes': dict(notes)}

@@ -169,7 +169,9 @@ class CuraDefinitions:
                     d = json.load(open(f, encoding='utf-8'))
                 except (ValueError, UnicodeDecodeError):
                     continue
-                self.defs[os.path.basename(f)[:-len('.def.json')]] = (os.path.join(kind, os.path.basename(f)), d)
+                # The label of the file, with "/" on every system: CURA_TEXT_AS_EXPRESSION names files this way, and
+                # with os.path.join a pack built on Windows lost the owner's decision for the Z-Bolt Classic.
+                self.defs[os.path.basename(f)[:-len('.def.json')]] = (kind + '/' + os.path.basename(f), d)
 
     def properties(self, def_id, depth=0):
         """The "default_value" and "value" properties that the overrides of a definition and of its parents state,

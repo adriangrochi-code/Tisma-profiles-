@@ -15,6 +15,7 @@ import unittest.mock
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import convert  # noqa: E402
+import translation  # noqa: E402
 
 
 class LostValues(unittest.TestCase):
@@ -1036,6 +1037,25 @@ class CuraMaterials(unittest.TestCase):
 
     def test_density_in_another_unit_is_left_out(self):
         self.assertNotIn('filament_density', self.read(density='1600')[1])
+
+
+class OneValuePerExtruder(unittest.TestCase):
+    """A bundle writes "1,1" for two extruders: it reads as the first value."""
+
+    def test_yes_no_and_percentages(self):
+        self.assertTrue(translation.flag('1,1'))
+        self.assertFalse(translation.flag('0,0'))
+        self.assertEqual(translation.pct_or_abs('50%,50%', 4), 2)
+
+    def test_the_part_fan_stays_on(self):
+        source = {'cooling': '1,1', 'fan_always_on': '1,1', 'min_fan_speed': '20,20', 'max_fan_speed': '50,50'}
+        settings = translation.translate('filament', source)[0]
+        self.assertEqual((settings['cooling']['fan_min'], settings['cooling']['fan_max']), (20, 50))
+
+    def test_percent_before_wipe(self):
+        skip = {'gcode_template': lambda e, c, s: (True, ())}
+        settings = translation.translate('printer', {'retract_before_wipe': '70%,70%'}, rules=skip)[0]
+        self.assertEqual(settings['retraction']['before_wipe'], 70)
 
 
 if __name__ == '__main__':

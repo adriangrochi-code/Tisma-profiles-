@@ -170,7 +170,7 @@ TABLE = {
         E('chamber_temperature', 'extrusion.chamber_temperature', nonzero=True, used='never',
           note='also a variable (above); not written when 0'),
         E(['cooling', 'fan_always_on', 'min_fan_speed', 'max_fan_speed'], 'cooling.fan_min, cooling.fan_max', 'rule',
-          rule='fans', note='cooling off and fan not always on: both 0; else min_fan_speed and max_fan_speed'),
+          rule='fans', note='cooling off and fan not always on (first extruder): both 0; else min_fan_speed and max_fan_speed'),
         E('slowdown_below_layer_time', 'cooling.min_layer_time'),
         E('min_print_speed', 'cooling.min_speed', positive=True),
         E('disable_fan_first_layers', 'cooling.fan_off_layers'),
@@ -483,7 +483,7 @@ def pct_or_abs(v, base):
     """'50%' of base, or an absolute number; None if unknown."""
     if v is None:
         return None
-    v = str(v).strip()
+    v = str(v).split(',')[0].strip().strip('"')  # one value per extruder ("15%,15%"): the first one
     if v.endswith('%'):
         p = num(v[:-1])
         return None if p is None or base is None else base * p / 100
@@ -491,7 +491,12 @@ def pct_or_abs(v, base):
 
 
 def flag(v):
-    return str(v).strip() in ('1', 'true', 'True')
+    """A yes/no option of a bundle: True for "1".
+
+    v  the value as the bundle writes it. An option that has one value per extruder is written "1,1" (or "0,0"): the
+       first one counts, as num() takes it for a number. Comparing the whole text made "1,1" a no, and the two
+       LNL3D filaments lost their part fan (cooling = 1,1, fan_always_on = 1,1 gave fan 0 %)."""
+    return str(v).split(',')[0].strip().strip('"') in ('1', 'true', 'True')
 
 
 def clean_num(x):
@@ -723,11 +728,12 @@ def value_of(e, c, s):
     if how == 'first_item':
         return first_text(v) if key in c else None
     if how == 'number_strip_percent':
-        n = num(str(v if v is not None else '').rstrip('%'))
+        n = num(str(v if v is not None else '').split(',')[0].strip().rstrip('%'))  # "0%,0%": the first extruder's
         if n is not None and ((e.get('nonnegative') and n < 0) or (e.get('max') is not None and n > e['max'])):
             return None
         return n
     if how == 'number_or_percent':
+        v = str(v or '').split(',')[0].strip()  # "50%,50%": the first extruder's
         if not v:
             return None
         if e.get('nonzero') and not num(v.rstrip('%')):

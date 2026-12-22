@@ -2650,7 +2650,7 @@ def main():
                                 entry['material'][field] = num(lost[key])
                                 entry.setdefault('from_source_program', []).append('material.' + field)
                 if kind == 'filament' and not settings.get('machine', {}).get('filament_diameter'):
-                    settings.setdefault('machine', {})['filament_diameter'] = '%g' % FILAMENT_DIAMETER_DEFAULT_MM
+                    settings.setdefault('machine', {})['filament_diameter'] = clean_num(FILAMENT_DIAMETER_DEFAULT_MM)
                     entry['from_program_default'] = ['machine.filament_diameter']
                     w.stats["filament diameter from the program's default"] += 1
                 if kind == 'filament':
