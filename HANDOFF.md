@@ -66,10 +66,11 @@ changes.
   one does not fit (107 printers: Prusa 33, RatRig 33, HartSmartProducts 12, Flashforge 9…); (3) Cura printers'
   own values for the variables of their G-code (`cura_gcode_values`: Dagoma `material_standby_temperature` 90).
   Lulzbot Mini 2 SE: no definition of its chain states `material_standby_temperature`, so Cura's value is
-  fdmprinter's 150; nothing added. **Open for the owner:** the local session proposes to use the filament the
-  factory declares even when it does not list the printer as compatible (RatRig V-Core 4 0.8 → «Generic ABS
-  @RatRig», which lists 34 printers but not that one; iQ TiQ2 0.25 → a 0.4-nozzle filament; Volumic EXO42 IDRE;
-  Snapmaker U1). Not done: the pack follows the programs, which fall back to a compatible one.
+  fdmprinter's 150; nothing added. **Owner's decision (this session, 2026-12-22: «Seguir al programa»):** when the filament the factory
+  declares does not list the printer as compatible (RatRig V-Core 4 0.8 → «Generic ABS @RatRig», which lists 34
+  printers but not that one; iQ TiQ2 0.25 → a 0.4-nozzle filament; Volumic EXO42 IDRE; Snapmaker U1), the pack
+  does as the program: a compatible one, the closest to the named. The local session's proposal to use the
+  declared one anyway is not taken.
 - **Latest release `pack-2026.12.16-5cf5701`** (owner in this session, 2026-12-16: «Publicar el borde»): the
   factory `brim_type` item below. The local session had validated 66b423b just before (installed from GitHub, all
   2583 printers slice; no earlier value changed) and advised to wait for an engine that reads `brim_type`; the

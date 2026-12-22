@@ -2610,7 +2610,9 @@ def main():
         leaves the plain name as a hidden base); the first one that fits of the same material as the named one
         (the source programs prefer the same filament type when the selected one does not fit); the first of the
         model's own default materials that fits (Creality Print's K2 Pro 0.8 names "Hyper PLA ", which no filament
-        is called); the first one that fits. Without this an extruder got the first filament in alphabetical order, of any material (an ABS
+        is called); the first one that fits. A named filament that does not list the printer is never forced onto
+        it (owner, 2026-12-22: as the program does, which falls back to a compatible one). Without this an
+        extruder got the first filament in alphabetical order, of any material (an ABS
         where the factory default is a PLA). Returns ([entry path, one per extruder that got one], how): 'source'
         when every extruder has the named filament, 'compatible' when some has another, 'source, nothing fits',
         'none'."""
