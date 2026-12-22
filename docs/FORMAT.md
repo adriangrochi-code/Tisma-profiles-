@@ -76,7 +76,10 @@ material:
   con hotend de alta temperatura tiene dos impresiones en PrusaSlicer, «High Temperature» (ningún PLA es para ella) y
   «Regular» (263 filamentos, entre ellos su Prusament PLA): le toca «Regular».
 - *Filamento*, por extrusor y en este orden: el que nombra, si vale; el del mismo nombre hecho para esa impresora (la
-  conversión de formato parte «Flashforge Generic PLA» en uno por impresora); el primero que valga del **mismo
+  conversión de formato parte «Flashforge Generic PLA» en uno por impresora); el mismo producto para esa impresora o
+  boquilla, es decir el mismo nombre antes de « @» (la Prusa CORE One L 0.25 nombra «Prusament PLA @COREONE HF0.4»,
+  que es para la boquilla de 0,4 de alto caudal, y recibe «Prusament PLA @COREONE»; es lo que prefiere PrusaSlicer
+  cuando el elegido no sirve); el primero que valga del **mismo
   material**; el primero de los materiales por defecto del modelo (`default_materials`) que valga; el primero que
   valga. Antes un extrusor podía recibir el primero por orden alfabético, de cualquier
   material (un ABS donde la fábrica pone PLA).
@@ -107,6 +110,14 @@ conversión de formato lo pasa a `outer_only`, que es borde siempre: así quedan
 de 522 perfiles (y de 5 que de fábrica son `no_brim`). El valor de fábrica, tal cual, está en
 `source_values.values.brim_type` de cada perfil de impresión que lo fija (1095: 540 `auto_brim`, 420 `no_brim`, 135
 `outer_only`); **es el que vale**. Un perfil sin `brim_type` en su origen no lleva la clave.
+
+**Valores propios de una impresora de Cura (`gcode.values`).** Si el G-code de una impresora de Cura usa una
+variable que su propia cadena de definiciones fija (no solo `fdmprinter.def.json`, que es el valor por defecto del
+programa), el bloque lleva `values` con ella: las Dagoma DiscoEasy200 y DiscoUltimate,
+`material_standby_temperature` = 90 (de `dagoma_disco.def.json`; su inicio y su fin escriben
+`M109 R{material_standby_temperature}`), y `machine_depth`, `machine_height` o `machine_name` en 42. No entran las
+que una laminada toma de sus perfiles de impresión y de filamento (temperaturas de impresión y de cama, altura de
+capa, relleno…), aunque la definición de la máquina les dé un valor.
 
 **Placa de fábrica (`model.default_bed_type`).** En la familia OrcaSlicer el modelo de máquina (su archivo
 `machine_model`) puede nombrar la placa que el programa pone cuando el usuario no eligió ninguna («Textured PEI

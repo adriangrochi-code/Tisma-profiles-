@@ -487,6 +487,47 @@ CURA_TEXT_AS_EXPRESSION = {
 }
 
 
+# CURA_GCODE_VARIABLE
+#   A variable of a Cura G-code text: "{material_standby_temperature}" or, with the extruder it is read from,
+#   "{material_print_temperature, 1}". Group 1 is the setting's name.
+CURA_GCODE_VARIABLE = re.compile(r'\{\s*([a-z_][a-z_0-9]*)\s*(?:,[^}]*)?\}')
+
+# CURA_FILLED_BY_THE_PROFILES
+#   Settings that a slice takes from its print and filament profiles, whatever default the machine's definition
+#   gives them (in Cura the quality and material profiles are applied over the definition). A machine definition
+#   that states one (38 state material_print_temperature_layer_0, a few layer_height or infill_sparse_density) is
+#   not a reason to fix it for every print, so they are never written into the block's values.
+CURA_FILLED_BY_THE_PROFILES = frozenset((
+    'material_print_temperature', 'material_print_temperature_layer_0', 'material_initial_print_temperature',
+    'material_final_print_temperature', 'material_bed_temperature', 'material_bed_temperature_layer_0',
+    'build_volume_temperature', 'layer_height', 'layer_height_0', 'infill_sparse_density', 'wall_thickness',
+    'top_bottom_thickness', 'speed_travel', 'speed_print', 'retraction_amount', 'retraction_speed'))
+
+
+def cura_gcode_values(cura, def_id, texts):
+    """The machine's own values for the variables of its G-code: {setting: value}.
+
+    cura    the definitions reader.
+    def_id  the machine's definition.
+    texts   the G-code texts of the machine (start, end, extruders').
+
+    A variable is given a value when a definition of the machine's own chain states it (the "overrides" of the
+    definition or of a parent: Dagoma's dagoma_disco.def.json sets material_standby_temperature to 90, which its
+    start and end G-code use in "M109 R{material_standby_temperature}") and Cura's value for it can be worked out
+    here (effective()). A setting that only fdmprinter.def.json declares is the program's default, not the
+    machine's, and is left to whoever prints the G-code; so are the settings of CURA_FILLED_BY_THE_PROFILES and the
+    G-code texts themselves."""
+    stated = cura.properties(def_id)[0]
+    values = {}
+    for name in sorted({n for text in texts if isinstance(text, str) for n in CURA_GCODE_VARIABLE.findall(text)}):
+        if name not in stated or name in CURA_FILLED_BY_THE_PROFILES or name.endswith('_gcode'):
+            continue
+        value = cura.effective(def_id, name)
+        if isinstance(value, (bool, int, float, str)):
+            values[name] = value
+    return values
+
+
 def cura_machine_gcode(cura, def_id):
     """The G-code block of a Cura machine definition and its extruders, or None if the definition is unknown.
     A template that Cura computes with a value expression is evaluated when it only uses text and fixed values of the
@@ -543,6 +584,11 @@ def cura_machine_gcode(cura, def_id):
     out = {'preset': def_id, 'templates': templates, 'keys': keys, 'from': origin,
            'relative_extrusion': bool(cura.effective(def_id, 'relative_extrusion')),
            'flavor': cura.effective(def_id, 'machine_gcode_flavor')}
+    texts = [t for t in templates.values() if isinstance(t, str)] + \
+        [t for per in templates.values() if isinstance(per, list) for t in per if t]
+    machine_values = cura_gcode_values(cura, def_id, texts)
+    if machine_values:
+        out['values'] = machine_values
     if expressions:
         out['expressions'] = expressions
     if evaluated:

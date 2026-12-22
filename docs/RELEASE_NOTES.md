@@ -9,6 +9,12 @@ sus herramientas de conversión de formato y su paquete `ElegooSLA`. AGPL-3.0-or
 
 ## Qué cambia desde pack-2026.11.10-dcb4250
 
+- **Filamento por defecto: el mismo producto para esa impresora.** Cuando el que nombra la fábrica no le sirve a la
+  impresora, ahora va el del mismo nombre hecho para ella antes que cualquier otro del mismo material: las Prusa
+  MK4S, MK3.9S, MK4, XL y CORE One abren con Prusament PLA y no con Buddy3D PLA; las RatRig V-Core 4 de 0,8 con
+  Generic ABS; las QIDI X-Plus 4 + BOX con Generic PLA. 107 impresoras.
+- **Dagoma DiscoEasy200 y DiscoUltimate:** llevan su temperatura de espera de Cura (90 °C), que su G-code de inicio
+  y de fin usa; sin ella el motor escribía 150.
 - **Borde de fábrica.** 527 perfiles de impresión de la familia OrcaSlicer (Creality 223, Snapmaker 66, Anycubic 66,
   Flashforge 40, Artillery 30, Sovol 26…) quedaban con borde siempre, porque la conversión de formato pasa el
   `auto_brim` de fábrica a `outer_only`. El valor de fábrica va ahora en `source_values` de cada perfil de impresión

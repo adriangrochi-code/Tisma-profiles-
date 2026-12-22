@@ -61,6 +61,15 @@ changes.
   merges 489 processes; they are compared on converted values only), and Flashforge Guider 3 Ultra 0.6 / 0.8,
   whose factory filament is a hidden base. An application that stored a merged filament for a printer that now
   has its own must pick again.
+- **On `profiles/next`, not released (the local session tests it with the engine before any release):**
+  (1) b6d4dc6, the lost Snapmaker filament; (2) default filament by alias, the name before « @», when the named
+  one does not fit (107 printers: Prusa 33, RatRig 33, HartSmartProducts 12, Flashforge 9…); (3) Cura printers'
+  own values for the variables of their G-code (`cura_gcode_values`: Dagoma `material_standby_temperature` 90).
+  Lulzbot Mini 2 SE: no definition of its chain states `material_standby_temperature`, so Cura's value is
+  fdmprinter's 150; nothing added. **Open for the owner:** the local session proposes to use the filament the
+  factory declares even when it does not list the printer as compatible (RatRig V-Core 4 0.8 → «Generic ABS
+  @RatRig», which lists 34 printers but not that one; iQ TiQ2 0.25 → a 0.4-nozzle filament; Volumic EXO42 IDRE;
+  Snapmaker U1). Not done: the pack follows the programs, which fall back to a compatible one.
 - **Latest release `pack-2026.12.16-5cf5701`** (owner in this session, 2026-12-16: «Publicar el borde»): the
   factory `brim_type` item below. The local session had validated 66b423b just before (installed from GitHub, all
   2583 printers slice; no earlier value changed) and advised to wait for an engine that reads `brim_type`; the

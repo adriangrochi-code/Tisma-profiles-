@@ -2639,6 +2639,14 @@ def main():
             base = re.sub(r' @%s$' % re.escape(bid), '', name.strip('*'))
             same_name = [r for _, _, r in usable if name_of_entry.get(r, '') == base
                          or name_of_entry.get(r, '').startswith(base + ' @')]
+            if not same_name:
+                # The same product for another printer or nozzle: the name before " @" (the programs call it the
+                # preset's alias, and prefer it when the selected filament does not fit: PrusaSlicer's
+                # PreferedFilamentProfileMatch). The Prusa CORE One L 0.25 names "Prusament PLA @COREONE HF0.4",
+                # which is for the high-flow 0.4 nozzle: it gets the Prusament PLA made for it, not the first PLA
+                # of the alphabet.
+                alias = base.split(' @')[0]
+                same_name = [r for _, _, r in usable if name_of_entry.get(r, '').split(' @')[0] == alias]
             material = material_of.get(hit[0]) if hit else None
             if not material and bid in by_id and ('filament', name) in everything:
                 # A hidden base ("*Flashforge Generic PLA @...*") is no pack entry, but its section says its type.
