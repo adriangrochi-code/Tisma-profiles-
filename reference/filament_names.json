@@ -1,0 +1,1115 @@
+{
+ "_about": "Factory default filament names of printers of the OrcaSlicer family that the pack holds under another name (or not at all), for comparing against the original programs. Not part of the pack.",
+ "printers": {
+  "vendors/BambuStudio_BBL/models/Bambu_Lab_A2L.json#0.8": {
+   "original": "Bambu PLA Basic @BBL A2L 0.8 nozzle",
+   "pack": "vendors/BambuStudio_BBL/filaments/Bambu_PLA_Basic_@BBL_A2L_0.6_nozzle.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/BambuStudio_BBL/models/Bambu_Lab_H3C.json#0.8": {
+   "original": "Bambu PLA Basic @BBL H3C 0.8 nozzle",
+   "pack": "vendors/BambuStudio_BBL/filaments/Bambu_PLA_Basic_@BBL_H3C_0.6_nozzle.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/BambuStudio_BBL/models/Bambu_Lab_P1P.json#0.6": {
+   "original": "Bambu PLA Basic @BBL P1P 0.6 nozzle",
+   "pack": "vendors/BambuStudio_BBL/filaments/Bambu_PLA_Basic_@BBL_P1P.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/BambuStudio_BBL/models/Bambu_Lab_P1S.json#0.6": {
+   "original": "Bambu PLA Basic @BBL P1S 0.6 nozzle",
+   "pack": "vendors/BambuStudio_BBL/filaments/Bambu_PLA_Basic_@BBL_P1S_0.4_nozzle.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/BambuStudio_BBL/models/Bambu_Lab_X1_Carbon.json#0.6": {
+   "original": "Bambu PLA Basic @BBL X1C 0.6 nozzle",
+   "pack": "vendors/BambuStudio_BBL/filaments/Bambu_PLA_Basic_@BBL_P1S_0.4_nozzle.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Belt_IdeaFormer/models/IR3_V2.json#0.4": {
+   "original": "Generic PLA @IdeaFormer",
+   "pack": null,
+   "why": "not in the pack"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_CR-10_SE.json#0.2": {
+   "original": "CR-PLA @CR-10-all",
+   "pack": null,
+   "why": "not in the pack"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_CR-10_SE.json#0.6": {
+   "original": "CR-PLA @CR-10-all",
+   "pack": null,
+   "why": "not in the pack"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_CR-10_SE.json#0.8": {
+   "original": "CR-PLA @CR-10-all",
+   "pack": null,
+   "why": "not in the pack"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K1.json#0.4": {
+   "original": "Hyper PLA @Creality K1 0.4 nozzle",
+   "pack": "vendors/CrealityPrintOfficial_Creality/filaments/Hyper_PLA_@Creality_K1_Max_0.4_nozzle.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K1C.json#0.4": {
+   "original": "Hyper PLA @Creality K1C 0.4 nozzle",
+   "pack": "vendors/CrealityPrintOfficial_Creality/filaments/Hyper_PLA_@Creality_K1C_CFS-C_0.4_nozzle.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K1C_2025_CFS-C.json#0.4": {
+   "original": "Hyper PLA @Creality K1C 2025_CFS-C 0.4 nozzle",
+   "pack": "vendors/CrealityPrintOfficial_Creality/filaments/Hyper_PLA_@Creality_K1C_CFS-C_0.4_nozzle.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K1_SE.json#0.4": {
+   "original": "Hyper PLA @Creality K1 SE 0.4 nozzle",
+   "pack": "vendors/CrealityPrintOfficial_Creality/filaments/Hyper_PLA_@Creality_K1_SE_CFS-C_0.4_nozzle.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K2.json#0.4": {
+   "original": "Hyper PLA @Creality K2 0.4 nozzle",
+   "pack": "vendors/CrealityPrintOfficial_Creality/filaments/Hyper_PLA_@Creality_GS-04_0.4_nozzle.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K2.json#0.8": {
+   "original": "Hyper PLA @Creality K2 0.8 nozzle",
+   "pack": "vendors/CrealityPrintOfficial_Creality/filaments/Hyper_PLA_@Creality_K2_0.6_nozzle.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_K2_Pro.json#0.8": {
+   "original": "Hyper PLA ",
+   "pack": null,
+   "why": "not in the pack"
+  },
+  "vendors/CrealityPrintOfficial_Creality/models/Creality_Sermoon_D3.json#0.4": {
+   "original": "Hyper PLA @Creality Sermoon D3 0.4 nozzle",
+   "pack": "vendors/CrealityPrintOfficial_Creality/filaments/Hyper_PLA_@Creality_Sermoon_V1_Pro_0.4_nozzle.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-2.json#0.6": {
+   "original": "Elegoo PLA @EN2 Series",
+   "pack": "vendors/ElegooSlicerOfficial_Elegoo/filaments/Elegoo_PLA_@EN3_Series.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-2.json#0.8": {
+   "original": "Elegoo PLA @EN2 Series",
+   "pack": "vendors/ElegooSlicerOfficial_Elegoo/filaments/Elegoo_PLA_@EN3_Series.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-2D.json#0.6": {
+   "original": "Elegoo PLA @EN2 Series",
+   "pack": "vendors/ElegooSlicerOfficial_Elegoo/filaments/Elegoo_PLA_@EN3_Series.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-2D.json#0.8": {
+   "original": "Elegoo PLA @EN2 Series",
+   "pack": "vendors/ElegooSlicerOfficial_Elegoo/filaments/Elegoo_PLA_@EN3_Series.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-2S.json#0.6": {
+   "original": "Elegoo PLA @EN2 Series",
+   "pack": "vendors/ElegooSlicerOfficial_Elegoo/filaments/Elegoo_PLA_@EN3_Series.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-2S.json#0.8": {
+   "original": "Elegoo PLA @EN2 Series",
+   "pack": "vendors/ElegooSlicerOfficial_Elegoo/filaments/Elegoo_PLA_@EN3_Series.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-3.json#0.6": {
+   "original": "Elegoo PLA @EN2 Series",
+   "pack": "vendors/ElegooSlicerOfficial_Elegoo/filaments/Elegoo_PLA_@EN3_Series.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-3.json#0.8": {
+   "original": "Elegoo PLA @EN2 Series",
+   "pack": "vendors/ElegooSlicerOfficial_Elegoo/filaments/Elegoo_PLA_@EN3_Series.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-X.json#0.6": {
+   "original": "Elegoo PLA @EN2 Series",
+   "pack": "vendors/ElegooSlicerOfficial_Elegoo/filaments/Elegoo_PLA_@EN3_Series.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Elegoo/models/Elegoo_Neptune-X.json#0.8": {
+   "original": "Elegoo PLA @EN2 Series",
+   "pack": "vendors/ElegooSlicerOfficial_Elegoo/filaments/Elegoo_PLA_@EN3_Series.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/ElegooSlicerOfficial_Elegoo/models/Elegoo_Centauri.json#0.2": {
+   "original": "Elegoo PLA @EC",
+   "pack": "vendors/ElegooSlicerOfficial_Elegoo/filaments/Elegoo_PLA_@ECC.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/ElegooSlicerOfficial_Elegoo/models/Elegoo_Centauri.json#0.4": {
+   "original": "Elegoo PLA @EC",
+   "pack": "vendors/ElegooSlicerOfficial_Elegoo/filaments/Elegoo_PLA_@ECC.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/ElegooSlicerOfficial_Elegoo/models/Elegoo_Centauri.json#0.6": {
+   "original": "Elegoo PLA @EC",
+   "pack": "vendors/ElegooSlicerOfficial_Elegoo/filaments/Elegoo_PLA_@ECC.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/ElegooSlicerOfficial_Elegoo/models/Elegoo_Centauri.json#0.8": {
+   "original": "Elegoo PLA @EC",
+   "pack": "vendors/ElegooSlicerOfficial_Elegoo/filaments/Elegoo_PLA_@ECC.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/ElegooSlicerOfficial_Elegoo/models/Elegoo_Neptune.json#0.4": {
+   "original": "Elegoo PLA @EN2 Series",
+   "pack": "vendors/ElegooSlicerOfficial_Elegoo/filaments/Elegoo_PLA_@EN3_Series.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/ElegooSlicerOfficial_Elegoo/models/Elegoo_Neptune.json#0.6": {
+   "original": "Elegoo PLA @EN2 Series",
+   "pack": "vendors/ElegooSlicerOfficial_Elegoo/filaments/Elegoo_PLA_@EN3_Series.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/ElegooSlicerOfficial_Elegoo/models/Elegoo_Neptune.json#0.8": {
+   "original": "Elegoo PLA @EN2 Series",
+   "pack": "vendors/ElegooSlicerOfficial_Elegoo/filaments/Elegoo_PLA_@EN3_Series.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_AD5X.json#0.4": {
+   "original": "Flashforge Generic PLA",
+   "pack": null,
+   "why": "not in the pack"
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_AD5X.json#0.6": {
+   "original": "Flashforge Generic PLA",
+   "pack": null,
+   "why": "not in the pack"
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_AD5X.json#0.8": {
+   "original": "Flashforge Generic PLA",
+   "pack": null,
+   "why": "not in the pack"
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Adventurer_5M.json#0.25": {
+   "original": "Flashforge Generic PLA",
+   "pack": null,
+   "why": "not in the pack"
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Adventurer_5M.json#0.4": {
+   "original": "Flashforge Generic PLA",
+   "pack": null,
+   "why": "not in the pack"
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Adventurer_5M.json#0.6": {
+   "original": "Flashforge Generic PLA",
+   "pack": null,
+   "why": "not in the pack"
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Adventurer_5M.json#0.8": {
+   "original": "Flashforge Generic PLA",
+   "pack": null,
+   "why": "not in the pack"
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Adventurer_5M_Pro.json#0.25": {
+   "original": "Flashforge Generic PLA",
+   "pack": null,
+   "why": "not in the pack"
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Adventurer_5M_Pro.json#0.4": {
+   "original": "Flashforge Generic PLA",
+   "pack": null,
+   "why": "not in the pack"
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Adventurer_5M_Pro.json#0.6": {
+   "original": "Flashforge Generic PLA",
+   "pack": null,
+   "why": "not in the pack"
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Adventurer_5M_Pro.json#0.8": {
+   "original": "Flashforge Generic PLA",
+   "pack": null,
+   "why": "not in the pack"
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Adventurer_A5.json#0.25": {
+   "original": "Flashforge Generic PLA",
+   "pack": null,
+   "why": "not in the pack"
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Adventurer_A5.json#0.4": {
+   "original": "Flashforge Generic PLA",
+   "pack": null,
+   "why": "not in the pack"
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Adventurer_A5.json#0.6": {
+   "original": "Flashforge Generic PLA",
+   "pack": null,
+   "why": "not in the pack"
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Adventurer_A5.json#0.8": {
+   "original": "Flashforge Generic PLA",
+   "pack": null,
+   "why": "not in the pack"
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Guider_3_Ultra.json#0.4": {
+   "original": "Flashforge Generic PLA @G3U",
+   "pack": null,
+   "why": "not in the pack"
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Guider_3_Ultra.json#0.6": {
+   "original": "Flashforge Generic PLA @G3U 0.6 Nozzle",
+   "pack": null,
+   "why": "not in the pack"
+  },
+  "vendors/OrcaFlashforge_Flashforge/models/Flashforge_Guider_3_Ultra.json#0.8": {
+   "original": "Flashforge Generic PLA @G3U 0.8 Nozzle",
+   "pack": null,
+   "why": "not in the pack"
+  },
+  "vendors/Orca_Artillery/models/Artillery_M1_Pro.json#0.2": {
+   "original": "Artillery PLA Basic",
+   "pack": null,
+   "why": "not in the pack"
+  },
+  "vendors/Orca_Artillery/models/Artillery_M1_Pro.json#0.4": {
+   "original": "Artillery PLA Basic",
+   "pack": null,
+   "why": "not in the pack"
+  },
+  "vendors/Orca_Artillery/models/Artillery_M1_Pro.json#0.6": {
+   "original": "Artillery PLA Basic",
+   "pack": null,
+   "why": "not in the pack"
+  },
+  "vendors/Orca_Artillery/models/Artillery_M1_Pro.json#0.8": {
+   "original": "Artillery PLA Basic",
+   "pack": null,
+   "why": "not in the pack"
+  },
+  "vendors/Orca_BIQU/models/BIQU_B1.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_BIQU/models/BIQU_Hurakan.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Blocks/models/BLOCKS_RD50_V2.json#0.4": {
+   "original": "Blocks PLA @Blocks_RD50_V2",
+   "pack": "vendors/Orca_Blocks/filaments/Blocks_PLA_@Blocks_Pro_S100.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Orca_Blocks/models/BLOCKS_RD50_V2.json#0.6": {
+   "original": "Blocks PLA @Blocks_RD50_V2",
+   "pack": "vendors/Orca_Blocks/filaments/Blocks_PLA_@Blocks_Pro_S100.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Orca_Blocks/models/BLOCKS_RD50_V2.json#0.8": {
+   "original": "Blocks PLA @Blocks_RD50_V2",
+   "pack": "vendors/Orca_Blocks/filaments/Blocks_PLA_@Blocks_Pro_S100.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Orca_Blocks/models/BLOCKS_RF50.json#0.4": {
+   "original": "Blocks PLA @Blocks_RF50",
+   "pack": "vendors/Orca_Blocks/filaments/Blocks_PLA_@Blocks_Pro_S100.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Orca_Blocks/models/BLOCKS_RF50.json#0.6": {
+   "original": "Blocks PLA @Blocks_RF50",
+   "pack": "vendors/Orca_Blocks/filaments/Blocks_PLA_@Blocks_Pro_S100.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Orca_Blocks/models/BLOCKS_RF50.json#0.8": {
+   "original": "Blocks PLA @Blocks_RF50",
+   "pack": "vendors/Orca_Blocks/filaments/Blocks_PLA_@Blocks_Pro_S100.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Orca_Cubicon/models/Cubicon_xCeler-Mini.json#0.4": {
+   "original": "Cubicon PLA @Cubicon xCeler-Mini 0.4 nozzle",
+   "pack": "vendors/Orca_Cubicon/filaments/Cubicon_PLA_@Cubicon_xCeler-I_0.4_nozzle.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Orca_Cubicon/models/Cubicon_xCeler-Plus.json#0.4": {
+   "original": "Cubicon PLA @Cubicon xCeler-Plus 0.4 nozzle",
+   "pack": "vendors/Orca_Cubicon/filaments/Cubicon_PLA_@Cubicon_xCeler-I_0.4_nozzle.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Orca_Eryone/models/Thinker_X400.json#0.2": {
+   "original": "Eryone PLA @0.2 nozzle;Eryone ABS @0.2 nozzle;Eryone ASA @0.2 nozzle;Eryone PETG @0.2 nozzle;Eryone Silk PLA @0.2 nozzle;Eryone TPU @0.2 nozzle;Eryone ABS-CF @0.2 nozzle;Eryone ASA-CF @0.2 nozzle;Eryone PA @0.2 nozzle;Eryone PA-CF @0.2 nozzle;Eryone PA-GF @0.2 nozzle;Eryone PETG-CF @0.2 nozzle;Eryone PLA-CF @0.2 nozzle;Eryone PP @0.2 nozzle;Eryone PP-CF @0.2 nozzle;",
+   "pack": null,
+   "why": "not in the pack"
+  },
+  "vendors/Orca_Eryone/models/Thinker_X400.json#0.4": {
+   "original": "Eryone PLA;Eryone ABS;Eryone ASA;Eryone PETG;Eryone Silk PLA;Eryone TPU;Eryone ABS-CF;Eryone ASA-CF;Eryone PA;Eryone PA-CF;Eryone PA-GF;Eryone PETG-CF;Eryone PLA-CF;Eryone PP;Eryone PP-CF;",
+   "pack": null,
+   "why": "not in the pack"
+  },
+  "vendors/Orca_Flashforge/models/Flashforge_Guider4_Pro.json#0.4": {
+   "original": "Flashforge PLA Basic @FF G4P",
+   "pack": "vendors/Orca_Flashforge/filaments/Flashforge_PLA_Basic_@FF_G4.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Orca_Flashforge/models/Flashforge_Guider4_Pro.json#0.6": {
+   "original": "Flashforge PLA Basic @FF G4P 0.6 nozzle",
+   "pack": "vendors/Orca_Flashforge/filaments/Flashforge_PLA_Basic_@FF_G4_0.6_nozzle.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Orca_Flashforge/models/Flashforge_Guider4_Pro.json#0.6HF": {
+   "original": "Flashforge PLA Basic @FF G4P 0.6 HF nozzle",
+   "pack": "vendors/Orca_Flashforge/filaments/Flashforge_PLA_Basic_@FF_G4_0.6_HF_nozzle.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Orca_Flashforge/models/Flashforge_Guider4_Pro.json#0.8HF": {
+   "original": "Flashforge PLA Basic @FF G4P 0.8 HF nozzle",
+   "pack": "vendors/Orca_Flashforge/filaments/Flashforge_PLA_Basic_@FF_G4_0.8_HF_nozzle.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Orca_Folgertech/models/Folgertech_FT-5.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Folgertech/models/Folgertech_FT-5.json#0.6": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Folgertech/models/Folgertech_FT-6.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Folgertech/models/Folgertech_FT-6.json#0.6": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Folgertech/models/Folgertech_i3.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Folgertech/models/Folgertech_i3.json#0.6": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_InfiMech/models/InfiMech_EX+APS.json#0.4": {
+   "original": "InfiMech PLA Basic @EX+APS",
+   "pack": "vendors/Orca_InfiMech/filaments/InfiMech_PLA_Basic_@EX.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Orca_Kingroon/models/Kingroon_KLP1.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Kingroon/models/Kingroon_KP3S_PRO_V2.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Kingroon/models/Kingroon_KP3S_V1.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_LONGER/models/LONGER_LK10.json#0.2": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_LONGER/models/LONGER_LK10.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_LONGER/models/LONGER_LK10.json#0.6": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_LONGER/models/LONGER_LK10.json#0.8": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_LONGER/models/LONGER_LK10_Plus.json#0.2": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_LONGER/models/LONGER_LK10_Plus.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_LONGER/models/LONGER_LK10_Plus.json#0.6": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_LONGER/models/LONGER_LK10_Plus.json#0.8": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Lulzbot/models/Lulzbot_Taz_Pro_S.json#0.5": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_MagicMaker/models/MM_BoneKing.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_MagicMaker/models/MM_hj_SK.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_MagicMaker/models/MM_hqs_SF.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_MagicMaker/models/MM_hqs_hj.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_MagicMaker/models/MM_slb.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Mellow/models/M1.json#0.2": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Mellow/models/M1.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Mellow/models/M1.json#0.6": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Mellow/models/M1.json#0.8": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_OpenEYE/models/OpenEYE_Peacock_V2.json#0.2": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_OpenEYE/models/OpenEYE_Peacock_V2.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_OpenEYE/models/OpenEYE_Peacock_V2.json#0.6": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_OpenEYE/models/OpenEYE_Peacock_V2.json#0.8": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Positron3D/models/The_Positron.json#0.2": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Positron3D/models/The_Positron.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Positron3D/models/The_Positron.json#0.6": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Positron3D/models/The_Positron.json#0.8": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Prusa/models/Prusa_MK4_MMU3_HF.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_RH3D/models/VIRTU_E3.json#0.2": {
+   "original": "Generic PLA @VIRTU E3",
+   "pack": "vendors/Orca_RH3D/filaments/Generic_PLA_@E3NG_v1.2S.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Orca_RH3D/models/VIRTU_E3.json#0.3": {
+   "original": "Generic PLA @VIRTU E3",
+   "pack": "vendors/Orca_RH3D/filaments/Generic_PLA_@E3NG_v1.2S.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Orca_RH3D/models/VIRTU_E3.json#0.4": {
+   "original": "Generic PLA @VIRTU E3",
+   "pack": "vendors/Orca_RH3D/filaments/Generic_PLA_@E3NG_v1.2S.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Orca_RH3D/models/VIRTU_E3.json#0.5": {
+   "original": "Generic PLA @VIRTU E3",
+   "pack": "vendors/Orca_RH3D/filaments/Generic_PLA_@E3NG_v1.2S.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Orca_RH3D/models/VIRTU_E3.json#0.6": {
+   "original": "Generic PLA @VIRTU E3",
+   "pack": "vendors/Orca_RH3D/filaments/Generic_PLA_@E3NG_v1.2S.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Orca_Raise3D/models/Raise3D_Pro3.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Raise3D/models/Raise3D_Pro3.json#Raise3D Pro3 0.4 nozzle (Left)": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Raise3D/models/Raise3D_Pro3.json#Raise3D Pro3 0.4 nozzle (Right)": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Raise3D/models/Raise3D_Pro3_Plus.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Raise3D/models/Raise3D_Pro3_Plus.json#Raise3D Pro3 Plus 0.4 nozzle (Left)": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Raise3D/models/Raise3D_Pro3_Plus.json#Raise3D Pro3 Plus 0.4 nozzle (Right)": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_RolohaunDesign/models/Rolohaun_Delta_Flyer_Refit.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_RolohaunDesign/models/Rook_MK1_LDO.json#0.2": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_RolohaunDesign/models/Rook_MK1_LDO.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_RolohaunDesign/models/Rook_MK1_LDO.json#0.6": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_RolohaunDesign/models/Rook_MK1_LDO.json#0.8": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Sovol/models/Sovol_SV01.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Sovol/models/Sovol_SV02.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Sovol/models/Sovol_SV06_Plus_ACE.json#0.4": {
+   "original": "Generic PLA @Sovol SV06 Plus ACE",
+   "pack": "vendors/Orca_Sovol/filaments/Generic_PLA_@Sovol_SV06_ACE.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Orca_Sovol/models/Sovol_SV07_Plus.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Tronxy/models/Tronxy_X5SA_400_Marlin_Firmware.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_TwoTrees/models/TwoTrees_SK1.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_TwoTrees/models/TwoTrees_SP-5_Klipper.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_UltiMaker/models/UltiMaker_2_extended+.json#0.6": {
+   "original": "Generic PLA @UltiMaker 2 extended+ 0.6 nozzle",
+   "pack": "vendors/Orca_UltiMaker/filaments/Generic_PLA_@UltiMaker_2_extended+_0.4_nozzle.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Orca_UltiMaker/models/UltiMaker_2_extended+.json#0.8": {
+   "original": "Generic PLA @UltiMaker 2 extended+ 0.8 nozzle",
+   "pack": "vendors/Orca_UltiMaker/filaments/Generic_PLA_@UltiMaker_2_extended+_0.4_nozzle.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Orca_UltiMaker/models/UltiMaker_S5.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_UltiMaker/models/UltiMaker_S5.json#UltiMaker S5 0.4 nozzle - Single Extruder": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Vivedino/models/Troodon_2.0_-_Klipper.json#0.4": {
+   "original": "Generic ABS @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_ABS_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Vivedino/models/Troodon_2.0_-_RRF.json#0.4": {
+   "original": "Generic ABS @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_ABS_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_0.1.json#0.15": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_0.1.json#0.2": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_0.1.json#0.25": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_0.1.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_0.1.json#0.5": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_0.1.json#0.6": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_0.1.json#0.8": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_0.1.json#1.0": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_2.4_250.json#0.15": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_2.4_250.json#0.2": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_2.4_250.json#0.25": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_2.4_250.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_2.4_250.json#0.5": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_2.4_250.json#0.6": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_2.4_250.json#0.8": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_2.4_250.json#1.0": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_2.4_300.json#0.15": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_2.4_300.json#0.2": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_2.4_300.json#0.25": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_2.4_300.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_2.4_300.json#0.5": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_2.4_300.json#0.6": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_2.4_300.json#0.8": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_2.4_300.json#1.0": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_2.4_350.json#0.15": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_2.4_350.json#0.2": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_2.4_350.json#0.25": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_2.4_350.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_2.4_350.json#0.5": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_2.4_350.json#0.6": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_2.4_350.json#0.8": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_2.4_350.json#1.0": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Switchwire_250.json#0.15": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Switchwire_250.json#0.2": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Switchwire_250.json#0.25": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Switchwire_250.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Switchwire_250.json#0.5": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Switchwire_250.json#0.6": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Switchwire_250.json#0.8": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Switchwire_250.json#1.0": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Trident_250.json#0.15": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Trident_250.json#0.2": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Trident_250.json#0.25": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Trident_250.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Trident_250.json#0.5": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Trident_250.json#0.6": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Trident_250.json#0.8": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Trident_250.json#1.0": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Trident_300.json#0.15": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Trident_300.json#0.2": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Trident_300.json#0.25": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Trident_300.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Trident_300.json#0.5": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Trident_300.json#0.6": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Trident_300.json#0.8": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Trident_300.json#1.0": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Trident_350.json#0.15": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Trident_350.json#0.2": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Trident_350.json#0.25": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Trident_350.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Trident_350.json#0.5": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Trident_350.json#0.6": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Trident_350.json#0.8": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voron/models/Voron_Trident_350.json#1.0": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Voxelab/models/Voxelab_Aquila_X2.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Wanhao/models/Wanhao_D12-300.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Wanhao/models/Wanhao_D9-300_MK1.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Wanhao/models/Wanhao_D9-300_MK1_BLTouch_kit.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Wanhao/models/Wanhao_D9-300_MK2.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Wanhao/models/Wanhao_D9-300_MK3.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Wanhao/models/Wanhao_D9-400_MK1.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Wanhao/models/Wanhao_D9-400_MK1_BLTouch_kit.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Wanhao/models/Wanhao_D9-400_MK2.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Wanhao/models/Wanhao_D9-400_MK3.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Wanhao/models/Wanhao_D9-500_MK1.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Wanhao/models/Wanhao_D9-500_MK1_BLTouch_kit.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Wanhao/models/Wanhao_D9-500_MK2.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_Wanhao/models/Wanhao_D9-500_MK3.json#0.4": {
+   "original": "Generic PLA @System",
+   "pack": "vendors/Orca_OrcaFilamentLibrary/filaments/Generic_PLA_@Orca.json",
+   "why": "shared library, @System is @Orca"
+  },
+  "vendors/Orca_re3D/models/re3D_GigabotX_2.json#1.75": {
+   "original": "re3D rPETG @1.75 nozzle",
+   "pack": "vendors/Orca_re3D/filaments/re3D_rPETG_@0.8_nozzle.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Orca_re3D/models/re3D_GigabotX_2_XLT.json#1.75": {
+   "original": "re3D rPETG @1.75 nozzle",
+   "pack": "vendors/Orca_re3D/filaments/re3D_rPETG_@0.8_nozzle.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Orca_re3D/models/re3D_Gigabot_4.json#0.8": {
+   "original": "re3D PLA @0.8 nozzle",
+   "pack": "vendors/Orca_re3D/filaments/re3D_PLA_@0.4_nozzle.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Orca_re3D/models/re3D_Gigabot_4_XLT.json#0.8": {
+   "original": "re3D PLA @0.8 nozzle",
+   "pack": "vendors/Orca_re3D/filaments/re3D_PLA_@0.4_nozzle.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Orca_re3D/models/re3D_TerabotX_2.json#1.75": {
+   "original": "re3D rPETG @1.75 nozzle",
+   "pack": "vendors/Orca_re3D/filaments/re3D_rPETG_@0.8_nozzle.json",
+   "why": "kept under the name of an identical preset"
+  },
+  "vendors/Orca_re3D/models/re3D_Terabot_4.json#0.8": {
+   "original": "re3D PLA @0.8 nozzle",
+   "pack": "vendors/Orca_re3D/filaments/re3D_PLA_@0.4_nozzle.json",
+   "why": "kept under the name of an identical preset"
+  }
+ }
+}

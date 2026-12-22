@@ -67,13 +67,14 @@ changes.
   with the single one (FFF only: a resin printer's "1,1,1" is the X, Y, Z correction). Same bug in the published pack
   `5cf5701` and in the prerelease `c8b40a3`.
 - **Safety fix, not released (the published `5cf5701` has it):** with no filament named by the source, the pack
-  took the first compatible one of the alphabet: «AliZ PA-CF» at 290 °C on 22 printers (found by the local session
-  against the original program, which opens Generic PLA). Now: a PLA of the model's list, its list, Generic PLA
+  took the first compatible one of the alphabet: «AliZ PA-CF» at 290 °C on 22 printers (found by the local session;
+  its «original» Generic PLA for these was set by its own script, so what the program opens with is not verified:
+  OrcaSlicer's ORCA_DEFAULT_FILAMENT is «Generic PLA @System», only the model's materials are shown). Now: a PLA of the model's list, its list, Generic PLA
   (OrcaSlicer family); the model's list, by name or by alias (PrusaSlicer bundles). «@System» in a model's list now
   matches the pack's «@Orca»; a hidden base's material is read from its name (Guider 3 Ultra 0.8: PLA, not PET-CF).
   iQ TiQ2 / TiQ8 (7) open «AliZ PA-CF» 290 °C, the same type as the factory's PACF at 265 °C: kept.
-  Local session's question on U1 0.4+0.6: it says the original opens «Generic ABS»; the preset inherits
-  `default_filament_profile` «Snapmaker PLA»; the pack gives Generic PLA.
+  U1 0.4+0.6: the preset inherits `default_filament_profile` «Snapmaker PLA», which is not compatible; the pack
+  gives Generic PLA.
 - **Fixed with it, same day:** `retract_before_wipe` written per extruder ("0%,0%": Bambu Lab, BIBO and others) was
   lost; now kept. The 30 filaments given the program's default diameter had it as text ("1.75") and the engine
   refused them (only in e809640 / c8b40a3, never in a release); `check_pack` now fails on a number written as text.

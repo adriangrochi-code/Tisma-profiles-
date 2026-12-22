@@ -21,8 +21,8 @@ sus herramientas de conversión de formato y su paquete `ElegooSLA`. AGPL-3.0-or
 - **Las Anycubic i3 Mega y Mega S vuelven a laminar** (la versión de prueba de ayer escribía el diámetro del
   filamento como texto en 30 perfiles; no llegó a la versión publicada).
 - **Filamento por defecto a temperatura segura.** 22 impresoras (Eryone ER20, Kingroon KP3S 3.0 y PRO S1, WEMAKE3D,
-  M3D Enabler D8500, Snapmaker U1 0.4+0.6) abrían con un nylon con fibra a 290 °C donde el programa original usa PLA;
-  un hotend con tubo de PTFE no debe llegar a esa temperatura. Ahora abren con Generic PLA. La Flashforge Guider 3
+  M3D Enabler D8500, Snapmaker U1 0.4+0.6) abrían con un nylon con fibra a 290 °C, elegido por orden alfabético sin que
+  nada lo declare; un hotend con tubo de PTFE no debe llegar a esa temperatura. Ahora abren con Generic PLA. La Flashforge Guider 3
   Ultra 0.8 abre con PLA y no con PET-CF. La CI falla si una impresora sin filamento declarado vuelve a abrir con
   algo que no sea PLA ni lo que lista su modelo. **El error está en la versión publicada.**
 - **Impresoras de arcilla y silicona: ya no abren con PLA a 220 °C.** Las Eazao M500, M600, M700 y Potter llevan su

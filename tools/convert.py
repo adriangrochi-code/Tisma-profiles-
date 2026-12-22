@@ -2897,8 +2897,9 @@ def main():
         any_pla = [r for _, _, r in usable if material_name(material_of.get(r)) == 'PLA']
         # When nothing else says which filament: never simply the first of the alphabet (that gave "AliZ PA-CF" at
         # 290 C, too hot for a hot end with a PTFE tube, to 22 printers).
-        #  - OrcaSlicer family: a PLA of the model's own list; else its list; else Generic PLA, which is what the
-        #    program opens a machine that declares nothing with.
+        #  - OrcaSlicer family: a PLA of the model's own list; else its list; else Generic PLA (OrcaSlicer's own
+        #    ORCA_DEFAULT_FILAMENT). Which one the program ends up on for these machines is not verified; the order
+        #    is chosen for safety.
         #  - A PrusaSlicer bundle: its model's list (Voron: ABS first), also by the name before " @" (the list names
         #    the high-flow 0.4 nozzle's profiles, and the other nozzles have their own).
         listed_pla = [r for r in listed if material_name(material_of.get(r)) == 'PLA']

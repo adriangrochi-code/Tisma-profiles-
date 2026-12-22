@@ -83,7 +83,8 @@ material:
   cuando el elegido no sirve); el primero que valga del **mismo
   material**; el primero de los materiales por defecto del modelo (`default_materials`) que valga; el primero que
   valga. **Cuando el origen no nombra ninguno**, nunca el primero del alfabeto: en la familia OrcaSlicer, un PLA de los
-  materiales del modelo, si no su lista, si no «Generic PLA» (lo que abre el programa); en un paquete de PrusaSlicer,
+  materiales del modelo, si no su lista, si no «Generic PLA» (el filamento por defecto del propio OrcaSlicer; no está comprobado con cuál
+  termina abriendo el programa estas máquinas, el orden es por seguridad); en un paquete de PrusaSlicer,
   la lista de su modelo, también por el nombre antes de « @» (Voron: ABS). `@System` de los programas es `@Orca` en el
   paquete. `check_pack` falla si una impresora sin filamento declarado abre con uno que no es PLA ni de la lista de su
   modelo. Antes un extrusor podía recibir el primero por orden alfabético, de cualquier

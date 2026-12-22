@@ -416,7 +416,7 @@ def check_default_materials(pack, index, problems, counts, notes):
                              that is neither a PLA nor one of the materials their model lists; notes, the printers
                              that open with another type of filament than the one their source names (to look at).
 
-    22 printers opened with "AliZ PA-CF" at 290 C, the first of the alphabet, where the program uses Generic PLA."""
+    22 printers opened with "AliZ PA-CF" at 290 C, the first of the alphabet, although nothing declares it."""
     types, cache = ('PLA', 'PETG', 'PCTG', 'PET', 'ABS', 'ASA', 'TPU', 'FLEX', 'PA', 'PC'), {}
 
     def kind_of(text):
