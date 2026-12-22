@@ -61,6 +61,8 @@ changes.
   merges 489 processes; they are compared on converted values only), and Flashforge Guider 3 Ultra 0.6 / 0.8,
   whose factory filament is a hidden base. An application that stored a merged filament for a printer that now
   has its own must pick again.
+- **Held for the next release** (owner in this session, 2026-12-22: «Juntamos con los próximos»): the two items
+  below are not published on their own; they go out with the next changes. CI green on both (4cb80cf, 32838aa).
 - **On `profiles/next`, not released: replacement filament by temperature** (the local session, after dfc4cb4:
   2426 of 2427 slice with engine 0.15.0-beta.1, the Discov3ry aside; install and update over 5cf5701 fine). The
   seven iQ TiQ variants opened with «AliZ PA-CF» 290 °C where the factory names a PACF at 265 °C; now «Fiberlogy
