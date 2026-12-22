@@ -61,7 +61,13 @@ changes.
   merges 489 processes; they are compared on converted values only), and Flashforge Guider 3 Ultra 0.6 / 0.8,
   whose factory filament is a hidden base. An application that stored a merged filament for a printer that now
   has its own must pick again.
-- **Held back while the local session tests e809640, not released: `filament_id`** in the filaments' `source_values`
+- **Engine session's answers (relayed by the local one, 2026-12-22):** `filament_diameter` 0.5 to 30 mm since engine
+  0.15.0-beta.1 (chocolate printers slice; not published yet); filaments at 0 °C accepted, the Eazao slice; the
+  Discov3ry was refused as cold extrusion (`M104 S0`), fixed in the engine's next commit. **Release order:** until an
+  engine with that fix is out, the Discov3ry does not slice with this pack (before, it sliced with a PLA at 220 °C).
+  Known engine limit: one diameter for all the extruders of a print. No printer of the pack has defaults of two
+  diameters; only the Bambu Lab H3C offers both (its own 2.85 mm TPU next to 1.75 mm filaments).
+- **On `profiles/next` (875f0d2), not released: `filament_id`** in the filaments' `source_values`
   (the H3C and A2L templates read `filament_ids`; the engine wrote it empty). The other G-code differences it sent
   (engine 0.15.0-beta.1, pack 5cf5701; 1326 of 1723 starts and 1654 ends without a relevant one) have the right
   value in the pack and are the engine's: H2S 0.2 flush speed (`filament_flush_volumetric_speed` 3, not the maximum
