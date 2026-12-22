@@ -408,6 +408,47 @@ def check_number_types(pack, index, problems, counts):
         problems['setting written as text where it is a number: ' + path].extend(texts[path])
 
 
+def check_default_materials(pack, index, problems, counts, notes):
+    """A default filament that nothing declares is never a hot material picked at random.
+
+    pack, index              the pack's folder and index.json.
+    problems, counts, notes  problems receives the printers whose source names no filament and that open with one
+                             that is neither a PLA nor one of the materials their model lists; notes, the printers
+                             that open with another type of filament than the one their source names (to look at).
+
+    22 printers opened with "AliZ PA-CF" at 290 C, the first of the alphabet, where the program uses Generic PLA."""
+    types, cache = ('PLA', 'PETG', 'PCTG', 'PET', 'ABS', 'ASA', 'TPU', 'FLEX', 'PA', 'PC'), {}
+
+    def kind_of(text):
+        upper = (text or '').upper()
+        return next((k for k in types if re.search(r'(?<![A-Z])%s(?![A-Z])' % k, upper)), None)
+
+    for v in index['vendors']:
+        for m in v['models']:
+            if m['technology'] != 'fff':
+                continue
+            listed = {n.split(' @')[0] for n in m.get('default_materials', [])}
+            for var in load(pack, m['file'])['variants']:
+                chosen = var['defaults'].get('filament') or []
+                if not chosen:
+                    continue
+                if chosen[0] not in cache:
+                    e = load(pack, chosen[0])
+                    cache[chosen[0]] = (e['profile']['name'], (e.get('material') or {}).get('type'))
+                name, material = cache[chosen[0]]
+                got = kind_of(material)
+                where = '%s#%s' % (m['file'], var['id'])
+                named = [n for n in (var.get('source_defaults') or {}).get('filament', []) if n]
+                if not named:
+                    counts['default filaments that the source does not name'] += 1
+                    if got != 'PLA' and name.split(' @')[0] not in listed:
+                        problems['default filament that nothing declares and is not PLA'].append(
+                            '%s: %s (%s)' % (where, name, material))
+                elif kind_of(named[0]) and got and kind_of(named[0]) != got:
+                    notes['default filament of another type than the named one'].append(
+                        '%s: %s, named %s' % (where, name, named[0]))
+
+
 def check_default_prints(pack, index, sets, problems, counts):
     """A printer whose default print is not the one its source names has the closest one: no other print of its
     bundle that fits it has the named one's product name (before " @"), or else its layer height, when the default
@@ -643,6 +684,7 @@ def main():
         check_community_filaments(args.pack, args.community, problems, counts, notes)
     check_published_printers(index, problems, counts)
     check_number_types(args.pack, index, problems, counts)
+    check_default_materials(args.pack, index, problems, counts, notes)
     check_default_prints(args.pack, index, sets, problems, counts)
     check_tables(args.pack, index, problems, counts)
     report = {'counts': dict(counts), 'problems': dict(problems), 'notes': dict(notes)}

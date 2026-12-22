@@ -1058,5 +1058,19 @@ class OneValuePerExtruder(unittest.TestCase):
         self.assertEqual(settings['retraction']['before_wipe'], 70)
 
 
+class FallbackFilament(unittest.TestCase):
+    """How the pack reads material types and shared names when it has to choose a default filament."""
+
+    def test_material_of_a_name(self):
+        self.assertEqual(convert.material_name('Flashforge Generic PLA @G3U 0.8 Nozzle'), 'PLA')
+        self.assertEqual(convert.material_name('PLA Basic'), 'PLA')
+        self.assertEqual(convert.material_name('Fiberthree PACF Pro P1'), 'PA-CF')
+        self.assertIsNone(convert.material_name('Cocoa Press Chocolates'))
+
+    def test_the_shared_library_is_named_orca(self):
+        self.assertEqual(convert.library_name('Generic PLA @System'), 'Generic PLA @Orca')
+        self.assertEqual(convert.library_name('Generic PLA @system'), 'Generic PLA @Orca')
+
+
 if __name__ == '__main__':
     unittest.main()

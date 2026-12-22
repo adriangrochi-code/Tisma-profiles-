@@ -1690,6 +1690,25 @@ def bundle_family(bundle_id):
     return 'orcaslicer' if bundle_id in BUNDLE_PROGRAM else 'prusaslicer'
 
 
+# MATERIAL_TYPES
+#   The filament types looked for in a name, the longer ones first ("PLA-CF" is not "PLA", "PETG" is not "PET").
+MATERIAL_TYPES = ('PLA-CF', 'PETG-CF', 'PET-CF', 'PA-CF', 'PCTG', 'PETG', 'PET', 'PLA', 'ABS', 'ASA', 'TPU', 'PC', 'PA')
+
+
+def material_name(text):
+    """The filament type that a text says ("Flashforge Generic PLA @G3U" or "PLA Basic": PLA), or None."""
+    upper = (text or '').upper().replace('PACF', 'PA-CF')
+    for kind in MATERIAL_TYPES:
+        if re.search(r'(?<![A-Z])%s(?![A-Z])' % kind, upper):
+            return kind
+    return None
+
+
+def library_name(name):
+    """A shared filament's name as the pack has it: the programs' "@System" is "@Orca" after the conversion."""
+    return re.sub(r'@[Ss]ystem\b', '@Orca', name)
+
+
 def printer_filament_diameter(b, c, cura, everything):
     """The filament diameter, in mm, that a printer is made for, or None when nothing says it.
 
@@ -2869,9 +2888,28 @@ def main():
             if compat is not None and fits(compat, pid) and also(r2):
                 usable.append((0 if b2 == bid else 1 if canonical_vendor(b2) == brand else 2, order, r2))
         usable.sort()
-        wanted_names = model_materials.get(rel, [])
-        listed = sorted((r for _, _, r in usable if name_of_entry.get(r) in wanted_names),
-                        key=lambda r: wanted_names.index(name_of_entry[r]))
+        # The model's materials are named as in the source program ("Generic PLA @System"); the format conversion
+        # calls the shared ones "@Orca". Compared as one, or a model that lists only Generic PLA matched nothing.
+        wanted_names = [library_name(n) for n in model_materials.get(rel, [])]
+        listed = sorted((r for _, _, r in usable if library_name(name_of_entry.get(r, '')) in wanted_names),
+                        key=lambda r: wanted_names.index(library_name(name_of_entry[r])))
+        plain_pla = [r for _, _, r in usable if name_of_entry.get(r, '').split(' @')[0] == 'Generic PLA']
+        any_pla = [r for _, _, r in usable if material_name(material_of.get(r)) == 'PLA']
+        # When nothing else says which filament: never simply the first of the alphabet (that gave "AliZ PA-CF" at
+        # 290 C, too hot for a hot end with a PTFE tube, to 22 printers).
+        #  - OrcaSlicer family: a PLA of the model's own list; else its list; else Generic PLA, which is what the
+        #    program opens a machine that declares nothing with.
+        #  - A PrusaSlicer bundle: its model's list (Voron: ABS first), also by the name before " @" (the list names
+        #    the high-flow 0.4 nozzle's profiles, and the other nozzles have their own).
+        listed_pla = [r for r in listed if material_name(material_of.get(r)) == 'PLA']
+        if bundle_family(bid) == 'orcaslicer':
+            last_resort = listed_pla or listed or plain_pla or any_pla
+        else:
+            aliases = [n.split(' @')[0] for n in wanted_names]
+            by_alias = sorted((r for _, _, r in usable if name_of_entry.get(r, '').split(' @')[0] in aliases),
+                              key=lambda r: aliases.index(name_of_entry[r].split(' @')[0]))
+            last_resort = listed or by_alias or plain_pla or any_pla
+        last_resort = last_resort or [r for _, _, r in usable]
         out, exact, unfit_hits = [], 0, []
         for name in names:
             hit = named('filament', name, rel)
@@ -2903,15 +2941,19 @@ def main():
                     material = types[0].strip('"') if types else None
                 except KeyError:
                     material = None
-            same_material = [r for _, _, r in usable if material and material_of.get(r) == material]
-            choice = (same_name or same_material or listed or [r for _, _, r in usable])[:1]
+            material = material or material_name(name)  # the type that the name itself says ("... Generic PLA @...")
+            kind = material_name(material)  # "PLA Basic" is PLA, "PACF Pro" is PA-CF
+            same_material = [r for _, _, r in usable
+                             if material and (material_of.get(r) == material or
+                                              (kind and material_name(material_of.get(r)) == kind))]
+            choice = (same_name or same_material or listed or last_resort)[:1]
             out += choice
         if unfit_hits:
             w.stats['default filament named by the source but not compatible'] += 1
         if out:
             return out, 'source' if exact == len(names) else 'compatible'
         if not names and usable:
-            return [(listed or [usable[0][2]])[0]], 'compatible'
+            return last_resort[:1], 'compatible'
         if unfit_hits:
             return unfit_hits, 'source, nothing fits'
         return [], 'none'
