@@ -61,6 +61,12 @@ changes.
   merges 489 processes; they are compared on converted values only), and Flashforge Guider 3 Ultra 0.6 / 0.8,
   whose factory filament is a hidden base. An application that stored a merged filament for a printer that now
   has its own must pick again.
+- **Held back while the local session tests e809640, not released: `filament_id`** in the filaments' `source_values`
+  (the H3C and A2L templates read `filament_ids`; the engine wrote it empty). The other G-code differences it sent
+  (engine 0.15.0-beta.1, pack 5cf5701; 1326 of 1723 starts and 1654 ends without a relevant one) have the right
+  value in the pack and are the engine's: H2S 0.2 flush speed (`filament_flush_volumetric_speed` 3, not the maximum
+  2), H2C end (`long_retractions_when_cut` 1, 14 mm) and start (no wipe tower position with one filament), Creality's
+  exhaust fan (Creality Print writes `M106 P1` for the printers of its own vendor, `P3` for the others).
 - **On `profiles/next`, not released: default print by likeness** (2026-12-22, found while closing the open item on
   print profiles). When the named print does not fit the printer, the closest one, in the programs' own order
   (`PreferedPrintProfileMatch`: name before « @», then layer height, then the first): 226 printers changed, no

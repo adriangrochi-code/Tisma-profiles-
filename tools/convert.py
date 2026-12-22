@@ -1524,7 +1524,10 @@ PROGRAM_WRITTEN_FILAMENT_KEYS = frozenset((
     'activate_chamber_layer', 'box_temperature',
     # Bambu Studio's long retraction when a filament is cut (H2D and the others with a cutter): the program writes
     # the retraction itself before the cut.
-    'long_retractions_when_ec', 'retraction_distances_when_ec'))
+    'long_retractions_when_ec', 'retraction_distances_when_ec',
+    # The filament's identifier in the program ("GFA00", Bambu PLA Basic). The program makes the list "filament_ids"
+    # of a print from it, which the Bambu Lab H3C and A2L G-code writes ("M1002 set_next_filament_id:GFA00").
+    'filament_id'))
 
 # PRINT_KEYS_BY_SOURCE_NAME
 #   Print values that a machine G-code of the OrcaSlicer family reads by name and that PrusaSlicer has under the

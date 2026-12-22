@@ -103,7 +103,9 @@ mismas líneas. Están siempre en `source_values.values` del filamento cuando su
 solo estaban las que alguna máquina del dialecto usaba como variable, y los filamentos de Creality Print no llevaban
 avance. En los perfiles de impresión, `notes` va en `source_values.values` cuando alguna máquina del dialecto la lee
 (el inicio de las E3NG de RH3D depende de que valga `normal`). También van `long_retractions_when_ec` y
-`retraction_distances_when_ec` de los filamentos (la retracción larga al cortar el filamento, de Bambu Studio).
+`retraction_distances_when_ec` de los filamentos (la retracción larga al cortar el filamento, de Bambu Studio), y
+`filament_id`, el identificador del filamento en su programa (`GFA00`): la variable `filament_ids` de una plantilla
+es la lista de los `filament_id` de los filamentos de la impresión (el G-code de las Bambu Lab H3C y A2L la usa).
 
 **Borde de fábrica (`brim_type`).** En la familia OrcaSlicer el perfil de impresión dice `auto_brim` (borde solo
 donde el programa decide que la pieza lo necesita), `no_brim`, `outer_only`… PrusaSlicer no tiene `auto_brim`, y la
