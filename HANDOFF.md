@@ -63,6 +63,11 @@ changes.
   has its own must pick again.
 - **Held for the next release** (owner in this session, 2026-12-22: «Juntamos con los próximos»): the two items
   below are not published on their own; they go out with the next changes. CI green on both (4cb80cf, 32838aa).
+- **On `profiles/next`, not released: values the program uses itself** (the local session against the originals,
+  engine 31b60a96, where all 2427 variants slice): aux fan speeds in the filaments, jerks and `timelapse_type` in the
+  prints' `source_values`, and `gcode.object_labels` in QIDI's 165 prints (its default, which Tisma Slicer's
+  converter replaces by OrcaSlicer's). Watch for the same pattern: the converter applies OrcaSlicer's defaults to every
+  program; only `exclude_object` has been compared with each program's `PrintConfig.cpp`.
 - **On `profiles/next`, not released: replacement filament by temperature** (the local session, after dfc4cb4:
   2426 of 2427 slice with engine 0.15.0-beta.1, the Discov3ry aside; install and update over 5cf5701 fine). The
   seven iQ TiQ variants opened with «AliZ PA-CF» 290 °C where the factory names a PACF at 265 °C; now «Fiberlogy

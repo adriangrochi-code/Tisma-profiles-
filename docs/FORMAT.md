@@ -104,7 +104,10 @@ mismas líneas. Están siempre en `source_values.values` del filamento cuando su
 `enable_pressure_advance`, `pressure_advance` y los `adaptive_pressure_advance…` (la orden `SET_PRESSURE_ADVANCE` o
 `M900`); `activate_air_filtration`, `during_print_exhaust_fan_speed` y `complete_print_exhaust_fan_speed`;
 `activate_chamber_temp_control`, `chamber_temperature`, `activate_chamber_layer` (Creality Print) y `box_temperature`
-(QIDI Studio). Una clave que el perfil de origen no fija no se escribe: vale el valor por defecto del programa. Antes
+(QIDI Studio); el ventilador auxiliar (`M106 P2`): `additional_cooling_fan_speed` (porcentaje),
+`close_additional_fan_first_x_layers` (primeras capas apagado) y `additional_fan_full_speed_layer` (capa en la que
+llega a esa velocidad); y el segundo auxiliar de la Bambu Lab H3C (`M106 P10`): `optional_cooling_fan_speed`,
+`close_optional_fan_first_x_layers` y `optional_fan_full_speed_layer`. Una clave que el perfil de origen no fija no se escribe: vale el valor por defecto del programa. Antes
 solo estaban las que alguna máquina del dialecto usaba como variable, y los filamentos de Creality Print no llevaban
 avance. En los perfiles de impresión, `notes` va en `source_values.values` cuando alguna máquina del dialecto la lee
 (el inicio de las E3NG de RH3D depende de que valga `normal`). También van `long_retractions_when_ec` y
@@ -118,6 +121,13 @@ conversión de formato lo pasa a `outer_only`, que es borde siempre: así quedan
 de 522 perfiles (y de 5 que de fábrica son `no_brim`). El valor de fábrica, tal cual, está en
 `source_values.values.brim_type` de cada perfil de impresión que lo fija (1095: 540 `auto_brim`, 420 `no_brim`, 135
 `outer_only`); **es el que vale**. Un perfil sin `brim_type` en su origen no lleva la clave.
+
+**Sacudida (jerk) y timelapse.** PrusaSlicer no tiene estos ajustes, así que van con los nombres del programa de
+origen en `source_values.values` del perfil de impresión cuando su perfil de origen los fija: `default_jerk`,
+`outer_wall_jerk`, `inner_wall_jerk`, `infill_jerk`, `top_surface_jerk`, `travel_jerk` e `initial_layer_jerk`
+(mm/s; con `default_jerk` en 0 el programa no escribe ninguno) y `timelapse_type` (`0`, una foto por capa; `1`, el
+suave; `-1`, no se escribe nunca el G-code de timelapse). Un perfil sin `timelapse_type` usa el valor por defecto de
+su programa, que no es el mismo en todos: `-1` en Creality Print y `0` en los demás.
 
 **Valores propios de una impresora de Cura (`gcode.values`).** Si el G-code de una impresora de Cura usa una
 variable que su propia cadena de definiciones fija (no solo `fdmprinter.def.json`, que es el valor por defecto del
@@ -313,6 +323,10 @@ comparten:
   porcentaje de la boquilla de cada una (OrcaSlicer: `line_width = 105%`) se escribe una vez por boquilla, con el mismo
   nombre, `nozzle` y sus impresoras de esa boquilla, y los anchos en mm que da el origen para ella; la ruta lleva la
   boquilla (`…_0.4mm.json`). El perfil por defecto de cada impresora es el de su boquilla.
+- **`from_program_default`** (en un perfil de impresión): `["gcode.object_labels"]` cuando el perfil de origen no
+  dice nada y su programa etiqueta los objetos por defecto (`exclude_object` en su `PrintConfig.cpp`: QIDI Studio y
+  Bambu Studio sí, OrcaSlicer no) y todas sus impresoras son Klipper, que es cuando el programa escribe
+  `EXCLUDE_OBJECT_START/END`: el perfil lleva `gcode.object_labels` = `firmware`.
 - **`from_program_default`** (en una variante de impresora): las claves del perfil (`grupo.clave`) que ni el paquete
   ni el perfil del programa de origen dicen, y que valen el valor por defecto del programa, que es lo que usa al
   laminar. Hoy solo el firmware (`machine.flavor`) de 4 variantes: las M3D Enabler D7500 y D8500 de OrcaSlicer y de

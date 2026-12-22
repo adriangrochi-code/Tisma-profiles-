@@ -28,6 +28,12 @@ sus herramientas de conversión de formato y su paquete `ElegooSLA`. AGPL-3.0-or
 - **Siete iQ TiQ2 y TiQ8 abren con un nylon a la temperatura de fábrica** (PA12+CF15, 265 °C) y no con uno a 290 °C.
 - **Vuelve la cama 3D** de las Flashforge Guider 3 Ultra y Adventurer 3 Series y de las Z-Bolt S1000 y S1000 Dual (el
   perfil escribe el nombre del archivo con otras mayúsculas).
+- **Ventilador lateral en Creality, Elegoo y Flashforge.** Los filamentos no llevaban su velocidad y el ventilador no
+  se encendía (K2, K2 Pro, K2 Plus, K1, Ender-3 V3 y otras; en la K2 Plus con Hyper PLA va al 80 %). También el segundo
+  ventilador de la Bambu Lab H3C.
+- **Cancelar un objeto en las QIDI:** los perfiles de impresión de QIDI Studio vuelven a etiquetar los objetos.
+- **Velocidades de esquina (jerk) y timelapse de fábrica** en los perfiles de impresión que los fijan. Las Creality Hi
+  y SPARKX i7 no escriben G-code de timelapse, como en Creality Print.
 - **Impresoras de arcilla y silicona: ya no abren con PLA a 220 °C.** Las Eazao M500, M600, M700 y Potter llevan su
   arcilla y la Discov3ry su silicona (3,175 mm), las dos a 0 °C, tomadas de los materiales de Cura. Otras 31
   impresoras de Cura abren con el material de su fabricante (Goofoo, XYZprinting, Dagoma…) y 13 con ABS genérico, que

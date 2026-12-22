@@ -697,6 +697,41 @@ class MergedPresets(unittest.TestCase):
         self.assertEqual(len(convert.upstream.merged_groups(vendor, converted)), 1)
 
 
+class ValuesTheProgramUsesItself(unittest.TestCase):
+    """What the source program writes into the G-code on its own, with no variable in any machine template (found by
+    the local session comparing the engine's G-code with the originals')."""
+
+    def test_fans_the_program_switches(self):
+        for key in ('additional_cooling_fan_speed', 'close_additional_fan_first_x_layers',
+                    'additional_fan_full_speed_layer', 'optional_cooling_fan_speed',
+                    'close_optional_fan_first_x_layers', 'optional_fan_full_speed_layer'):
+            self.assertIn(key, convert.PROGRAM_WRITTEN_FILAMENT_KEYS)
+
+    def test_print_keeps_jerks_and_timelapse(self):
+        preset = {'default_jerk': '12', 'outer_wall_jerk': '8', 'inner_wall_jerk': '8', 'infill_jerk': '10',
+                  'top_surface_jerk': '10', 'travel_jerk': '12', 'initial_layer_jerk': '8', 'timelapse_type': '-1',
+                  'layer_height': '0.2'}
+        wanted = dict(preset)
+        del wanted['layer_height']
+        self.assertEqual(convert.print_source_values(preset, set()), dict(sorted(wanted.items())))
+        # A key the preset does not set is not made up.
+        self.assertEqual(convert.print_source_values({'layer_height': '0.2'}, set()), {})
+
+    def test_object_labels_of_a_program_that_excludes_by_default(self):
+        klipper = [{'gcode_flavor': 'klipper'}]
+        self.assertEqual(convert.default_object_labels({}, klipper, True), 'firmware')
+        # OrcaSlicer's default is off.
+        self.assertIsNone(convert.default_object_labels({}, klipper, False))
+        # The preset's own word wins.
+        self.assertIsNone(convert.default_object_labels({'exclude_object': '0'}, klipper, True))
+        self.assertIsNone(convert.default_object_labels({'gcode_label_objects': '1'}, klipper, True))
+        # The programs write EXCLUDE_OBJECT for Klipper only.
+        self.assertIsNone(convert.default_object_labels({}, klipper + [{'gcode_flavor': 'marlin'}], True))
+        # No preset or no printer to tell by: nothing.
+        self.assertIsNone(convert.default_object_labels(None, klipper, True))
+        self.assertIsNone(convert.default_object_labels({}, [], True))
+
+
 class CuraBeds(unittest.TestCase):
     def test_platform_in_the_bed_frame(self):
         # A 100 x 80 mm plate 5 mm thick, top at Z 0, as an STL in Cura's files (Z up, around the bed's centre), and

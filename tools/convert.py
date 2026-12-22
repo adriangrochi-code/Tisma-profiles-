@@ -493,6 +493,7 @@ class Sources:
         self.cache = {}
         self.bases = {}
         self.kinds = {}
+        self.excluding = {}  # repository -> exclude_object's default (excludes_objects_by_default)
         self.names = {}  # (repository, preset name in the source program) -> printer entry path
         self.matched = set()  # bundles with printers that the source program has
         self.unmatched = set()  # bundles with printers that it has not (made by hand from it, like the belt ones)
@@ -1513,6 +1514,9 @@ PRESET_IDENTITY_KEYS = frozenset((
 #     - the pressure advance (SET_PRESSURE_ADVANCE or M900 at the start and at each filament change, when it is
 #       enabled) and its adaptive form;
 #     - the air filtration and exhaust fan (speed while printing and when the print ends);
+#     - the auxiliary part fan (M106 P2: its speed in percent, the first layers it stays off and the layer it reaches
+#       full speed) and the second one of the Bambu Lab H3C (M106 P10, the "optional_..." keys). Without the speed
+#       the fan never turns on: Creality Print's K2, K1 and Ender-3 V3 printers print with it at 80 %;
 #     - the chamber: whether the printer is told to heat it, to what temperature and from which layer (Creality
 #       Print's activate_chamber_layer), and QIDI Studio's box_temperature for its filament box.
 #   They go into a filament's source_values with the template variables, whichever printers the dialect has. A key
@@ -1522,6 +1526,8 @@ PROGRAM_WRITTEN_FILAMENT_KEYS = frozenset((
     'enable_pressure_advance', 'pressure_advance', 'adaptive_pressure_advance', 'adaptive_pressure_advance_model',
     'adaptive_pressure_advance_overhangs', 'adaptive_pressure_advance_bridges',
     'activate_air_filtration', 'during_print_exhaust_fan_speed', 'complete_print_exhaust_fan_speed',
+    'additional_cooling_fan_speed', 'close_additional_fan_first_x_layers', 'additional_fan_full_speed_layer',
+    'optional_cooling_fan_speed', 'close_optional_fan_first_x_layers', 'optional_fan_full_speed_layer',
     'activate_air_filtration_during_print', 'activate_air_filtration_on_completion',
     'activate_chamber_temp_control', 'chamber_temperature', 'chamber_temperatures', 'chamber_minimal_temperature',
     'activate_chamber_layer', 'box_temperature',
@@ -1545,7 +1551,70 @@ PRINT_KEYS_BY_SOURCE_NAME = ('notes',)
 #                equivalent and is converted to "outer_only", a brim always: 522 factory profiles got a brim they
 #                do not always have, and 5 "no_brim" ones too. With the factory word the engine can do the same
 #                as the program. A preset without brim_type gets no value.
-PRINT_KEYS_KEPT_AS_THE_SOURCE_HAS_THEM = ('brim_type',)
+#     *_jerk     the jerk in mm/s the program sets for each kind of line (M205, or Klipper's square corner velocity);
+#                default_jerk 0 means the program sets none of them. PrusaSlicer has no such settings.
+#     timelapse_type  "0" one picture each layer, "1" the smooth one, "-1" never writes the timelapse G-code
+#                (Creality Hi, SPARKX i7). PrusaSlicer has no such setting. A preset without it takes the program's
+#                own default, which is not the same everywhere: "-1" in Creality Print, "0" in the others.
+PRINT_KEYS_KEPT_AS_THE_SOURCE_HAS_THEM = (
+    'brim_type', 'default_jerk', 'outer_wall_jerk', 'inner_wall_jerk', 'infill_jerk', 'top_surface_jerk',
+    'travel_jerk', 'initial_layer_jerk', 'timelapse_type')
+
+
+def print_source_values(source_values, variables):
+    """The source program's values that go with a print profile (its "source_values").
+
+    source_values  the preset of the source program, inheritance resolved: {its option name: value}.
+    variables      the names that the machine G-code of the preset's dialect reads.
+    Returns {option: value}, sorted by name; only options the preset sets.
+
+    Variables that PrusaSlicer has too are left out (the engine fills them from the translated print settings, and
+    OrcaSlicer's per-extruder list would take the place of its number), except PRINT_KEYS_BY_SOURCE_NAME, which the
+    engine has no setting for. PRINT_KEYS_KEPT_AS_THE_SOURCE_HAS_THEM go whether a template reads them or not."""
+    given = template_values(source_values, variables, exclude=OPTION_TYPES)
+    for key in PRINT_KEYS_BY_SOURCE_NAME:
+        if key in variables and source_values.get(key) not in (None, ''):
+            given[key] = source_values[key]
+    for key in PRINT_KEYS_KEPT_AS_THE_SOURCE_HAS_THEM:
+        if source_values.get(key) not in (None, ''):
+            given[key] = source_values[key]
+    return dict(sorted(given.items()))
+
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Object labels: the program's default
+
+def excludes_objects_by_default(sources, repo):
+    """Whether the program of a repository labels objects so they can be cancelled when a preset says nothing: the
+    default of "exclude_object" in its own PrintConfig.cpp (yes in QIDI Studio and Bambu Studio, no in OrcaSlicer).
+
+    sources  the Sources with the checkouts given by --upstream.
+    repo     the repository of the program.
+    Returns False when the checkout or the file is not there. Read once per repository."""
+    if repo not in sources.excluding:
+        have = sources.repos.get(repo)
+        config = os.path.join(have[0], 'src', 'libslic3r', 'PrintConfig.cpp') if have else None
+        sources.excluding[repo] = bool(config and os.path.exists(config) and
+                                       flag(upstream.program_defaults(config).get('exclude_object', '0')))
+    return sources.excluding[repo]
+
+
+def default_object_labels(preset, printers, excludes):
+    """The "gcode.object_labels" of a print profile whose preset leaves it to the program's default.
+
+    preset    the source program's preset, inheritance resolved, or None when there is none.
+    printers  the configurations (bundle keys) of the printers the profile is for.
+    excludes  whether that program's default is to label objects (excludes_objects_by_default).
+    Returns 'firmware' or None.
+
+    Tisma Slicer's converter applies OrcaSlicer's default (no labels) to every program, so QIDI's prints lost the
+    EXCLUDE_OBJECT_START/END their own slicer writes and no object could be cancelled. The programs write those
+    commands for Klipper only, so every printer of the profile has to be a Klipper one."""
+    if not excludes or preset is None or 'exclude_object' in preset or 'gcode_label_objects' in preset:
+        return None
+    if not printers or any(dict(c).get('gcode_flavor') != 'klipper' for c in printers):
+        return None
+    return 'firmware'
 
 
 # ---------------------------------------------------------------------------------------------------------------------
@@ -2679,6 +2748,13 @@ def main():
                             if key in lost and entry['material'][field] is None:
                                 entry['material'][field] = num(lost[key])
                                 entry.setdefault('from_source_program', []).append('material.' + field)
+                if kind == 'print' and src and not settings.get('gcode', {}).get('object_labels'):
+                    mine = [pc for pc, prel in pool if compatible is None or prel in compatible]
+                    labels = default_object_labels(source_values, mine, excludes_objects_by_default(sources, src[1]))
+                    if labels:
+                        settings.setdefault('gcode', {})['object_labels'] = labels
+                        entry['from_program_default'] = ['gcode.object_labels']
+                        w.stats["print object labels from the program's default"] += 1
                 if kind == 'filament' and not settings.get('machine', {}).get('filament_diameter'):
                     settings.setdefault('machine', {})['filament_diameter'] = clean_num(FILAMENT_DIAMETER_DEFAULT_MM)
                     entry['from_program_default'] = ['machine.filament_diameter']
@@ -2724,20 +2800,10 @@ def main():
                     if fblock:
                         entry['gcode'] = fblock
                 if kind == 'print' and src and source_values:
-                    # The print's values in the source program for the variables of the machines' G-code (OrcaSlicer's
-                    # outer_wall_acceleration, timelapse_type…): the bundle keeps them under PrusaSlicer names or not
-                    # at all, and the machine G-code reads them by the source program's names.
-                    # Only the ones PrusaSlicer does not have: those the engine fills from the print's translated
-                    # settings (OrcaSlicer's per-extruder default_acceleration list would take the place of its
-                    # number).
-                    given = template_values(source_values, template_variables.get(src[0], set()), exclude=OPTION_TYPES)
-                    for key in PRINT_KEYS_BY_SOURCE_NAME:
-                        if key in template_variables.get(src[0], set()) and source_values.get(key) not in (None, ''):
-                            given[key] = source_values[key]
-                    for key in PRINT_KEYS_KEPT_AS_THE_SOURCE_HAS_THEM:
-                        if source_values.get(key) not in (None, ''):
-                            given[key] = source_values[key]
-                    given = dict(sorted(given.items()))
+                    # The print's values in the source program that the engine needs by the program's own names: the
+                    # machine G-code's variables that the bundle keeps under PrusaSlicer names or not at all
+                    # (outer_wall_acceleration…) and what the program uses itself (print_source_values).
+                    given = print_source_values(source_values, template_variables.get(src[0], set()))
                     if given:
                         entry['source_values'] = {'dialect': src[0], 'values': given,
                                                   'preset': name if name != kept_name else from_source[0]}
