@@ -2,7 +2,11 @@
 "_about": "Every printer identifier of the packs published as the latest release, so far.",
 "releases": [
 "pack-2026.11.10-2378e66",
-"pack-2026.12.16-02f4be1"
+"pack-2026.12.16-02f4be1",
+"pack-2026.12.16-5ab131c",
+"pack-2026.12.16-66b423b",
+"pack-2026.12.16-5cf5701",
+"pack-2026.12.22-dfc4cb4"
 ],
 "printers": [
 "vendors/Anker/models/AnkerMake_M5.json#0.2",

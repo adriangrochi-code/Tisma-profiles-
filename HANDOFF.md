@@ -61,6 +61,10 @@ changes.
   merges 489 processes; they are compared on converted values only), and Flashforge Guider 3 Ultra 0.6 / 0.8,
   whose factory filament is a hidden base. An application that stored a merged filament for a printer that now
   has its own must pick again.
+- **Latest release `pack-2026.12.22-dfc4cb4`** (owner in this session, 2026-12-22: «Publicar ya», without waiting for
+  the engine): everything noted below as «not released» is in it. Checked in the published archives: LNL3D fans
+  100/100 and 20/50, Eryone ER20 «Generic PLA». Not yet validated with the engine as a whole (the local session is
+  testing 3493faa, same pack). Until an engine with the cold-extrusion fix is out, the Discov3ry does not slice.
 - **Fixed, not released: LNL3D part fan at 0** (found by the local session against the originals: M106 S255 in
   the program, none from the engine). `translation.flag` and `pct_or_abs` read "1,1" (one value per extruder) as
   no / unknown; they take the first now. Only the two LNL3D filaments change. `check_pack` compares a repeated value
